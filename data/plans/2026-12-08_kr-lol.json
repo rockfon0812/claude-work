@@ -1,0 +1,426 @@
+[
+  {
+    "id": "youtube:NsNrkN_SqMY@670.1",
+    "series": "t1_live",
+    "length_class": "A",
+    "ab": {
+      "E1": "B",
+      "E2": "A",
+      "E3": "B"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "layout": "fill",
+    "zoom": 1.0,
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "orig_volume": 1.0,
+    "bgm": "upbeat/Life of Riley",
+    "bgm_volume": 0.42,
+    "auto_sfx": false,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "sub_font": "huninn",
+    "sub_size": 62,
+    "sub_margin": 420,
+    "title_anim": false,
+    "title_y": 0.02,
+    "credit_y": 0.875,
+    "title": "Zeus爆Peyz首播彩蛋",
+    "url": "data/work/2026-12-08_scout/stack_1208/z01_hook.mp4",
+    "source_url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+    "credit": "T1 官方 YouTube（2026-12-04）",
+    "yt_title": "見面 20 分鐘就講平語！Zeus 爆回歸首播「坐椅子」全是 Peyz 主意，原本還要戴我眼鏡冒充我？ #Shorts",
+    "description": "T1 官方 2026 年 12 月 4 日〈제우스의 T1 사옥 정착기〉（172 萬觀看）爆笑幕後！\n\n回歸 T1 總部的 Zeus 親口曝光與新隊友 Peyz 的初見面秘辛：入團儀式剛結束、開播前 20 分鐘兩人就講好說平語，原本怕生的 Zeus 反而被超主動的 Peyz 嚇到——連首播時 Peyz 坐在自己椅子上給粉絲的驚喜，都是 Peyz 主動提議的！Zeus 更自爆原本想把自己的眼鏡戴在 Peyz 臉上假裝是自己，最後直接被駁回哈哈！\n\n訂閱熊博士，每天 1 分鐘追 T1 新五人實況笑點與 2027 LCK 動態！",
+    "hashtags": [
+      "Shorts",
+      "T1",
+      "Zeus",
+      "Peyz",
+      "LCK",
+      "英雄聯盟",
+      "T1實況",
+      "T1回歸"
+    ],
+    "emphasis": [
+      "20 分鐘",
+      "平語",
+      "Peyz",
+      "椅子",
+      "眼鏡",
+      "冒充",
+      "駁回"
+    ],
+    "cover": {
+      "image": "data/cards/2026-12-08_kr-lol/kr01_cover_src.png",
+      "text": "首播坐椅子|竟是Peyz主意",
+      "tag": "T1實況",
+      "tag_color": "22C55E",
+      "focus": 0.52,
+      "lift": 0.06
+    },
+    "design": "2026-12-08 Short #1（t1_live，E1=A／E2=A 34s／E3=B）：classic 單行頂標＋huninn 62px 白字黑框無黑底；全程滿高人像框 y=170..1668（底部空區嚴格 13%），開頭 3.4s 台灣女聲鉤子＋3 段原聲緊湊剪接＋72% 處 E1=A 導流長片跳字＋CC BY 配樂 sidechain 自動讓位。",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-12-04〈제우스의 T1 사옥 정착기〉（NsNrkN_SqMY，1,716,189 觀看）：Zeus 親述開播前 20 分鐘與 Peyz 見面即約定講平語，首播 Peyz 坐他椅子是 Peyz 提議，Zeus 原本提議讓 Peyz 戴自己眼鏡冒充自己但遭駁回。",
+        "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/z01_hook.mp4",
+        "start": 0.0,
+        "end": 3.9,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "whoosh",
+        "say": "回T1才見面，Zeus竟想讓Peyz假扮自己？",
+        "note": "3.8s 台灣女聲鉤子（開頭即動作＋聲音，零靜態卡）",
+        "source_text": "熊博士開場鉤子"
+      },
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/z02_20min.mp4",
+        "start": 0.0,
+        "end": 8.4,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.2,
+        "note": "8.4s 原聲：入團儀式後開播前 20 分鐘就講好說平語",
+        "source_text": "670.1-678.5s Zeus 講與 Peyz 初見面",
+        "subs": [
+          [
+            0.0,
+            3.6,
+            "（Zeus）入團儀式結束、開播前 20 分鐘我才到"
+          ],
+          [
+            3.6,
+            5.5,
+            "（Zeus）跟大家打完招呼後"
+          ],
+          [
+            5.5,
+            8.3,
+            "（Zeus）就跟 Peyz 說好直接講平語了"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/z03_chair_peyz.mp4",
+        "start": 0.0,
+        "end": 11.4,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.2,
+        "note": "11.4s 原聲：首播坐椅子驚喜竟是 Peyz 主意",
+        "source_text": "687.9-699.3s 坐椅子是 Peyz 提議",
+        "subs": [
+          [
+            0.0,
+            5.2,
+            "（Zeus）首播那時候，Peyz 不是坐在我椅子上嗎？"
+          ],
+          [
+            5.2,
+            8.4,
+            "（Zeus）其實也是他自己提的"
+          ],
+          [
+            8.4,
+            11.3,
+            "（Zeus）他說那樣感覺會很好玩！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/z04_glasses.mp4",
+        "start": 0.0,
+        "end": 10.3,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.2,
+        "sfx": "pop",
+        "note": "10.3s 原聲收尾＋E1=A 導流跳字：原本想讓 Peyz 戴眼鏡冒充自己結果被駁回",
+        "source_text": "712.0-722.3s 眼鏡互換計畫遭駁回",
+        "subs": [
+          [
+            0.0,
+            2.9,
+            "（Zeus）原本我是想把我的眼鏡戴在他臉上"
+          ],
+          [
+            2.9,
+            5.3,
+            "（Zeus）讓他假裝是我來開播的"
+          ],
+          [
+            5.3,
+            7.0,
+            "（Zeus）這個才是我的點子"
+          ],
+          [
+            7.0,
+            10.2,
+            "（Zeus）後來覺得不太好，就駁回了"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "youtube:2Y7n348Lbdg@224.3",
+    "series": "esports_lore",
+    "length_class": "std",
+    "ab": {
+      "E1": "B",
+      "E2": null,
+      "E3": "B"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "layout": "fill",
+    "zoom": 1.0,
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "orig_volume": 1.0,
+    "bgm": "epic/Heroic Age",
+    "bgm_volume": 0.4,
+    "auto_sfx": false,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "sub_font": "rounded",
+    "sub_size": 62,
+    "sub_margin": 830,
+    "title_anim": false,
+    "title_y": 0.02,
+    "credit_y": 0.875,
+    "title": "T1語音對決台灣CFO",
+    "url": "data/work/2026-12-08_scout/stack_1208/c01_hook_fight.mp4",
+    "source_url": "https://www.youtube.com/watch?v=2Y7n348Lbdg",
+    "credit": "T1 官方 YouTube（2026 世界賽）",
+    "yt_title": "台灣 CFO 凱莎肥到讓 T1 語音直喊要小心！聽 2026 世界賽隊內語音：T1 如何 27 分鐘逆轉？ #Shorts",
+    "description": "T1 官方《T1scord 2026 世界賽 vs 台灣 CFO》（65 萬觀看）隊內語音精選拆解！\n\n2026 世界賽瑞士輪關鍵戰，台灣戰隊 CFO 把凱莎養得極肥，Keria 在語音裡提醒「凱莎太肥了，得小心看他」，Faker 也回「嗯，凱莎長很大」！但 24 分鐘 Faker 喊出「我有中婭沙漏」、Keria 金色銳空衝進團戰，T1 抓下凱莎，接著 Peyz 裝備追上、Keria 冷靜喊出「急的是他們，我們打營運就好」，僅花 27 分鐘就逆轉晉級 2 勝 1 敗組！\n\n※ 註：畫面為 2026 世界賽期間（當時上路為 Doran）。\n\n延伸看：完整長片《為什麼 Keria 被公認是史上最強怪物輔助？》（點左下角相關影片）\n訂閱熊博士，每週持續拆解 T1／LCK 隊內語音與深度電競故事！",
+    "hashtags": [
+      "Shorts",
+      "T1",
+      "CFO",
+      "Keria",
+      "Faker",
+      "Peyz",
+      "Oner",
+      "LCK",
+      "英雄聯盟",
+      "世界賽"
+    ],
+    "emphasis": [
+      "CFO",
+      "凱莎",
+      "中婭沙漏",
+      "銳空",
+      "急的是他們",
+      "27 分鐘",
+      "翻盤"
+    ],
+    "cover": {
+      "image": "data/cards/2026-12-08_kr-lol/kr02_cover_src.png",
+      "text": "CFO凱莎超肥！|Keria銳空翻盤",
+      "tag": "電競科普",
+      "tag_color": "3B82F6",
+      "focus": 0.45,
+      "fit": false
+    },
+    "design": "2026-12-08 Short #2（esports_lore，E1=B 無片內訂閱 CTA／E3=B）：news 單行紅條止於 y=164＋rounded 62px 白字黑框無黑底；嚴格沿用 gartic_v2 標準上下分割（上遊戲 y=170..896、中字幕 896..1106、下大視訊框 720x562 y=1106..1668、底區 13%）；穿插 1 張直式 inline 數據卡＋4 段台灣女聲拆解＋3 段 T1scord 隊內原聲；明確標註 2026 世界賽與台灣官方英雄譯名。",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-10-27〈금빛 라칸 [T1scord 2026 vs CFO]〉（2Y7n348Lbdg，649,864 觀看）：2026 世界賽 T1 對陣台灣 CFO，中期 Keria 與 Faker 警示凱莎過肥，24 分鐘靠 Faker 中婭沙漏與 Keria 銳空抓死凱莎，27 分鐘逆轉進入 2 勝 1 敗組。",
+        "url": "https://www.youtube.com/watch?v=2Y7n348Lbdg"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/c01_hook_fight.mp4",
+        "start": 0.0,
+        "end": 3.6,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "boom",
+        "callout": {
+          "text": "2026 世界賽 T1 vs CFO",
+          "at": 0.2,
+          "dur": 3.2,
+          "color": "3B82F6",
+          "y": 0.486
+        },
+        "say": "凱莎超肥，T1語音直喊要小心！",
+        "note": "開頭鉤子（2026-12-08 重審小修：拿掉『全員拉響警報』誇大）",
+        "source_text": "熊博士開場鉤子"
+      },
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/c02_kaisa_fed.mp4",
+        "start": 0.0,
+        "end": 7.4,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.05,
+        "note": "7.4s 隊內原聲：Keria 提醒凱莎太肥、得斷一次發育；Oner 報凱莎沒閃沒大（上方遊戲畫面 138.5s 起團戰）",
+        "source_text": "147.4-154.8s Keria/Faker/Oner 語音",
+        "subs": [
+          [
+            0.0,
+            2.2,
+            "（Keria）凱莎太肥了，得小心看他"
+          ],
+          [
+            2.2,
+            3.3,
+            "嗯，凱莎長很大"
+          ],
+          [
+            3.3,
+            5.1,
+            "得斷他一次發育"
+          ],
+          [
+            5.1,
+            7.3,
+            "（Oner）凱莎這波沒閃沒大絕"
+          ]
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-08_kr-lol/c01_cfo_comeback.png",
+        "seconds": 5.6,
+        "transition": "flash",
+        "mute": true,
+        "sfx": "whoosh",
+        "credit": "",
+        "say": "轉折出在24分鐘，Faker喊出中婭沙漏，Keria銳空直接開團！",
+        "note": "4.2s 直式 inline 數據卡（無頂部 credit 疊字）",
+        "source_text": "熊博士轉折解說"
+      },
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/c03_peak_engage.mp4",
+        "start": 0.0,
+        "end": 12.9,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.05,
+        "note": "12.9s 熱度最高點（0.58）原聲：Faker 中婭沙漏＋Keria 銳空抓死凱莎",
+        "source_text": "224.3-237.2s 中河團戰擊殺凱莎",
+        "subs": [
+          [
+            0.0,
+            2.2,
+            "這波打 5 打 5 嗎？我有中婭沙漏"
+          ],
+          [
+            4.2,
+            7.2,
+            "找開團機會，看凱莎！"
+          ],
+          [
+            7.4,
+            9.6,
+            "凱莎！凱莎！"
+          ],
+          [
+            10.5,
+            12.8,
+            "凱莎抓得到……抓到了！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/c04_macro_calm.mp4",
+        "start": 0.0,
+        "end": 9.3,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.05,
+        "sfx": "pop",
+        "note": "9.3s 熱度次高點（0.48）原聲：Peyz 裝備追上、Keria 喊急的是他們",
+        "source_text": "258.3-267.6s Peyz＆Keria 冷靜營運語音",
+        "subs": [
+          [
+            0.0,
+            0.9,
+            "（Peyz）我裝備追上了"
+          ],
+          [
+            0.9,
+            1.7,
+            "應該不用抓凱莎了吧？"
+          ],
+          [
+            1.7,
+            3.0,
+            "（Faker）嗯，應該吧"
+          ],
+          [
+            3.0,
+            6.1,
+            "（Faker）安比薩很強，在前面頂就好"
+          ],
+          [
+            6.3,
+            9.2,
+            "（Keria）急的是他們，我們打營運就好！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/c05_final_fight.mp4",
+        "start": 0.0,
+        "end": 11.5,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.05,
+        "note": "10.6s 終極團戰原聲：Faker 中婭＋傳送進場收掉凱莎喊結束",
+        "source_text": "277.4-288.0s 終極團戰收掉凱莎",
+        "subs": [
+          [
+            0.0,
+            2.2,
+            "這波能開！中婭沙漏！"
+          ],
+          [
+            2.8,
+            6.0,
+            "我傳送下來了，看這波！"
+          ],
+          [
+            6.8,
+            8.8,
+            "凱莎凱莎！抓到了！"
+          ],
+          [
+            8.8,
+            11.4,
+            "很好很好，結束了結束了！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-08_scout/stack_1208/c06_victory.mp4",
+        "start": 0.0,
+        "end": 5.1,
+        "transition": "flash",
+        "mute": true,
+        "sfx": "ding",
+        "say": "僅花27分鐘完成逆轉，這就是T1世界賽的執行力！",
+        "note": "4.4s 拆主堡＋選手歡呼收尾（有聲收尾無縫循環回開頭）",
+        "source_text": "熊博士收尾點題"
+      }
+    ]
+  }
+]

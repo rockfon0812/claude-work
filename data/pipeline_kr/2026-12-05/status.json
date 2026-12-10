@@ -1,0 +1,8 @@
+{
+ "analyst": "done",
+ "scout": "done 2 構想＋1 standby（kr01 Zeus首播Part2 E2=A＋kr02 T1 Faker開發遊戲 E2=B＋W49_S1紅牛賽後standby，禁用缺席角度）",
+ "editor": "2/2 fix1 完成重交複審（kr01 34.10s I=-14.2/LRA=4.2/TP=-1.4 第0-10格零溶接零淡入＋單機位zoom1.8；kr02 57.37s I=-14.4/LRA=7.9/TP=-1.3 單機位zoom1.72-1.85＋s11改456.0-461.3對齊字卡聲音＋s08/s02延長＋大標不遮樓層＋文字修正；兩支皆完成say_check/gap/audio/ebur128/sheet/listen ko+zh，已寫入review_queue.md待複審）",
+ "reviewer": "done 2 PASS（kr01 15、kr02 13）；上架包 output/2026-12-05/kr-lol_上架包.md",
+ "growth": "done（conversion_2026-12-05.md；領導者裁定：XBVSBXjeGzo、modVWBpYCVs 的 E3 單列；12-06 投票用無缺席修訂版）",
+ "longform": "W50 急件《롤리나잇》長片方案＋五欄腳本已交件待審（data/growth/longform/2026-W50_方案書.md；6:39，原聲 91.5%／AI 旁白 26.0s，已完本機 Whisper 對位＋全段抽格核對發言者，已寫入 review_queue.md，未算圖，等領導者腳本關 PASS）"
+}

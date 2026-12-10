@@ -1,0 +1,216 @@
+[
+  {
+    "name": "01_黃仁勳復職第2天_川普_願意特赦",
+    "style": "knowledge",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-25\\knowledge\\01_黃仁勳復職第2天_川普_願意特赦\\short.mp4",
+    "seconds": 50,
+    "segments": 8,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "MS NOW（2026-11-23 直播）",
+        "data/cache/jensen_2026/msnow_reinstate.mp4"
+      ],
+      [
+        "India Today（新聞畫面）",
+        "data/cache/jensen_2026/news_trump_surge30.mp4"
+      ],
+      [
+        "PBS NewsHour（2026-11-20）",
+        "https://www.youtube.com/watch?v=DiNzdlOOitQ"
+      ],
+      [
+        "NVIDIA 官方（總部空拍）",
+        "data/cache/jensen_2026/casual/nvidia_hq_aerial.mp4"
+      ],
+      [
+        "NVIDIA 官方（GTC 2026）",
+        "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "黃仁勳復職第2天|川普：願意特赦",
+    "credit": "MS NOW／PBS NewsHour／India Today／NVIDIA",
+    "url": "data/cache/jensen_2026/msnow_reinstate.mp4",
+    "id": "youtube:DiNzdlOOitQ@45",
+    "yt_title": "黃仁勳復職才第 2 天：股價回吐、川普說願意特赦、12/3 要上參議院聽證 #shorts #黃仁勳 #輝達",
+    "layout": "fit",
+    "zoom": 1.3,
+    "look": "classic",
+    "avg_seg": 6.2,
+    "callouts": 1,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "dip",
+    "narr_chars": 181,
+    "first_say": "董事會宣布復職當天，輝達大漲約三成一，隔天就回吐將近百分之六。"
+  },
+  {
+    "name": "01_T1_送走三位教練_今晚公布選手陣容",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-25\\gaming\\01_T1_送走三位教練_今晚公布選手陣容\\short.mp4",
+    "seconds": 54,
+    "segments": 8,
+    "mode": "narrated",
+    "bgm": "Inspired",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube",
+        "https://www.youtube.com/watch?v=AeXICD73EWQ"
+      ]
+    ],
+    "chapters": [],
+    "start": 491,
+    "auto_window": false,
+    "title": "T1 送走三位教練|今晚公布選手陣容",
+    "credit": "T1 官方 YouTube〈Thank You, kkOma & Tom & Mata〉",
+    "url": "https://www.youtube.com/watch?v=AeXICD73EWQ",
+    "id": "youtube:AeXICD73EWQ@491",
+    "yt_title": "T1 送走 kkOma、Tom、Mata！Roach 回鍋接總教練，今晚 6 點公布 2027 陣容 #shorts #t1 #lol #faker #zeus",
+    "layout": "fit",
+    "zoom": 1.45,
+    "look": "elegant",
+    "avg_seg": 6.8,
+    "callouts": 0,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 174,
+    "first_say": "T1 十一月二十一號發了官方影片，正式送別三位教練：kkOma、Tom 和 Mata。"
+  },
+  {
+    "name": "01_T1_送走三位冠軍教練_今晚公布選手陣容",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-25\\gaming\\01_T1_送走三位冠軍教練_今晚公布選手陣容\\short.mp4",
+    "seconds": 55,
+    "segments": 12,
+    "mode": "narrated",
+    "bgm": "Inspired、Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube",
+        "https://www.youtube.com/watch?v=AeXICD73EWQ"
+      ]
+    ],
+    "chapters": [],
+    "start": 451,
+    "auto_window": false,
+    "title": "T1 送走三位冠軍教練|今晚公布選手陣容",
+    "credit": "T1 官方 YouTube〈Thank You, kkOma & Tom & Mata〉",
+    "url": "https://www.youtube.com/watch?v=AeXICD73EWQ",
+    "id": "youtube:AeXICD73EWQ@491",
+    "yt_title": "T1 送走 kkOma、Tom、Mata！Roach 回鍋接總教練，今晚 6 點公布 2027 陣容 #shorts #t1 #lol #faker #zeus",
+    "layout": "zoom",
+    "zoom": 1.55,
+    "look": "elegant",
+    "avg_seg": 4.6,
+    "callouts": 1,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 196,
+    "first_say": "三位帶 T1 拿過世界冠軍的教練，一起走了。"
+  },
+  {
+    "name": "01_黃仁勳復職第2天_12月要上國會",
+    "style": "knowledge",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-25\\knowledge\\01_黃仁勳復職第2天_12月要上國會\\short.mp4",
+    "seconds": 49,
+    "segments": 10,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "MS NOW（2026-11-23 直播）",
+        "data/cache/jensen_2026/msnow_reinstate.mp4"
+      ],
+      [
+        "India Today（新聞畫面）",
+        "data/cache/jensen_2026/news_trump_surge30.mp4"
+      ],
+      [
+        "PBS NewsHour（2026-11-20）",
+        "https://www.youtube.com/watch?v=DiNzdlOOitQ"
+      ],
+      [
+        "Cleo Abram（訪談）",
+        "data/cache/jensen_2026/casual/cleo_jensen_fireside.mp4"
+      ],
+      [
+        "NVIDIA 官方（GTC 2026）",
+        "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4"
+      ],
+      [
+        "NVIDIA 官方（總部空拍）",
+        "data/cache/jensen_2026/casual/nvidia_hq_aerial.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "黃仁勳復職第2天|12月要上國會",
+    "credit": "MS NOW／PBS NewsHour／India Today／NVIDIA",
+    "url": "data/cache/jensen_2026/msnow_reinstate.mp4",
+    "id": "youtube:DiNzdlOOitQ@45",
+    "yt_title": "黃仁勳復職第 2 天：股價回吐、12/3 要上參議院聽證，川普還說願意特赦 #shorts #黃仁勳 #輝達",
+    "layout": "fit",
+    "zoom": 1.3,
+    "look": "classic",
+    "avg_seg": 4.9,
+    "callouts": 1,
+    "fx": [],
+    "speeds": [],
+    "transition": "dip",
+    "narr_chars": 178,
+    "first_say": "董事會宣布復職當天，輝達大漲約三成一，隔天就回吐將近百分之六。"
+  },
+  {
+    "name": "01_T1_送走三位冠軍教練_今晚6點2027發表",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-25\\gaming\\01_T1_送走三位冠軍教練_今晚6點2027發表\\short.mp4",
+    "seconds": 57,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Inspired、Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube",
+        "https://www.youtube.com/watch?v=AeXICD73EWQ"
+      ]
+    ],
+    "chapters": [],
+    "start": 451,
+    "auto_window": false,
+    "title": "T1 送走三位冠軍教練|今晚6點2027發表",
+    "credit": "T1 官方 YouTube〈Thank You, kkOma & Tom & Mata〉",
+    "url": "https://www.youtube.com/watch?v=AeXICD73EWQ",
+    "id": "youtube:AeXICD73EWQ@491",
+    "yt_title": "T1 送走 kkOma、Tom、Mata！Roach 回鍋接總教練，今晚 6 點舉行 2027 發表會 #shorts #t1 #lol #faker #zeus",
+    "layout": "zoom",
+    "zoom": 1.55,
+    "look": "elegant",
+    "avg_seg": 3.8,
+    "callouts": 1,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 202,
+    "first_say": "三位帶 T1 拿過世界冠軍的教練，一起走了。"
+  }
+]

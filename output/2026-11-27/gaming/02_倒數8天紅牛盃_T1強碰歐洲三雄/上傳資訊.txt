@@ -1,0 +1,29 @@
+# 上傳資訊（kr02：倒數 8 天紅牛盃 T1 強碰歐洲三雄）
+PASS 可上架（獨立審核 AGENT 第 2 輪複審 14/16，版權風險：高，紀錄見 docs/reviews/2026-11-27_kr-lol.md）
+
+【YouTube Shorts】
+標題：倒數8天！T1 12/5 飛西班牙巴塞隆納打紅牛盃，強碰G2、KC、KOI歐洲三雄，Zeus回歸後首場國際大秀來了？ #shorts #t1 #lol #zeus #faker
+說明：
+距離 2026 Red Bull League of Its Own 紅牛盃只剩最後 8 天！12 月 5 日賽事首度移師西班牙巴塞隆納奧林匹克體育館，韓國 T1 將正面迎戰 G2 Esports、Karmine Corp（KC）與西班牙地主 Movistar KOI 三大歐洲勁旅！剛官宣 Zeus 回歸的 T1 會打出什麼火花？
+（註：片中賽事畫面為歷屆紅牛盃官方回顧）
+
+資料與畫面出處：
+- Red Bull League of Its Own 官方活動頁：https://www.redbull.com/int-en/events/red-bull-league-of-its-own
+- T1 官方《Welcome Back Home, Zeus》：https://www.youtube.com/watch?v=gfVF1LRvluY
+- Red Bull Esports 官方《Voice Comms Highlights: Red Bull League of Its Own》：https://www.youtube.com/watch?v=DZDsrh-inWY
+- Esport.Vision 賽制與對戰報導：https://esport.vision/lol/news/red-bull-league-of-its-own-2026-teams-format-schedule
+- NOWnews 報導：https://www.nownews.com/news/6895537
+
+音樂：Heroic Age — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#shorts #英雄聯盟 #LOL #T1 #Zeus #Faker #RedBull #G2 #LCK
+
+【TikTok】
+文案：
+倒數8天！T1 12/5 飛西班牙巴塞隆納打紅牛盃，強碰G2、KC、KOI歐洲三雄，Zeus回歸後首場國際大秀來了？ #shorts #英雄聯盟 #LOL #T1 #Zeus #Faker #RedBull #G2 #LCK
+（來源：YouTube @T1／@Red Bull Esports／Red Bull 官方｜音樂：Heroic Age — Kevin MacLeod, CC BY 4.0）
+
+【第 2 輪自查紀錄】
+長度：47.4 秒｜片段數：11｜模式：narrated｜look：news｜轉場：100% 硬切（零閃頻）
+版權風險：高（含 Red Bull Esports 官方線下賽事畫面，已加註歷屆回顧說明）
+修訂確認：已刪除 4 張數據卡頂部 credit 消除撞字、全面清除外露英文字幕（純圖卡 1.1s＋無字團戰＋cover_subs 0.28）、修正 KC 標語為「法國人氣勁旅」、補全 Esport.Vision 與 NOWnews 原文網址、徹底裁除蝴蝶餅與 T1 vs LR 過場卡、壓縮靜態卡並讓第 7 段五人名單與旁白合一。

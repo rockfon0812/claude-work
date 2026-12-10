@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-30",
+  "for_upload": "2026-12-01",
+  "domain": "gaming",
+  "topic_code": "lpl-transfers",
+  "requested_by": "使用者 11-30：「製作lpl轉會大整理short 可以分上下級」",
+  "series_note": "上下兩集，各 ≤58 秒（官方轉播畫面有 Content ID 風險，一律靜音、不超過 60 秒）。上集講『已經官宣的離隊』，下集講『自由市場骨牌（合約資料＋報導）』。上集結尾預告下集，下集開頭一句接上集。",
+  "replaces": "output/2026-11-29/gaming/01_LPL轉會大地震_四大豪門全洗牌（Antigravity 11-27 自做、來源只有首頁網址且多傳聞，作廢不上）",
+  "items": [
+    {
+      "id": "lp1",
+      "part": "上集",
+      "topic": "LPL 大清洗：WBG 送別四個位置的先發＋教練 Clearlove，JDG 送走台灣中野 JunJia、HongQ",
+      "first_frame": "WBG 或 JDG 選手在 LPL 舞台的畫面，疊大字（例：『LPL大清洗』）",
+      "angle": "轉會期開打不到兩週，兩支豪門幾乎清空陣容；台灣觀眾最有感的是 JDG 台灣中野雙雙離隊",
+      "script_draft": [
+        "出大事了！LPL轉會期才開打，兩支豪門直接大清洗！",
+        "11月26日，WBG官方一口氣送別五名選手，包括下路Elk，",
+        "隔天連教練Clearlove也離開，上一季先發只剩中路Xiaohu沒有被送別。",
+        "同一天JDG也送走四名選手，包括台灣中野JunJia跟HongQ，還有下路GALA，",
+        "據合約資料，JDG簽到2027的只剩輔助Vampire。",
+        "11月28日，iG也送別下路Assum。",
+        "兩支豪門清空陣容，空位要補誰？下集告訴你。"
+      ],
+      "facts": [
+        {"id": "F1", "level": "official", "text": "WBG 官方微博 2026-11-26 送別 Zika（上）、Xiaohao（野）、Elk（下）、Jwei（輔）、Moham（輔）", "url": "https://weibo.com/5937903233/5369835447125220", "via": "Leaguepedia RosterChanges 引用（Claude Code 11-30 查；微博原文未親開）"},
+        {"id": "F2", "level": "official", "text": "WBG 官方微博 2026-11-27 送別 Clearlove、Shine、Tselin（Leaguepedia 未列選手位置＝教練組／工作人員）", "url": "https://weibo.com/5937903233/RtluiyQhS", "via": "Leaguepedia RosterChanges 引用"},
+        {"id": "F3", "level": "official", "text": "JDG 官方微博 2026-11-27 送別 JunJia（野）、xiaofang（野）、HongQ（中）、GALA（下）及 Xiaobai（工作人員）", "url": "https://weibo.com/6174976862/Rtli7f1pt", "via": "Leaguepedia RosterChanges 引用"},
+        {"id": "F4", "level": "official", "text": "iG 官方微博 2026-11-28 送別 Assum（下）", "url": "https://weibo.com/2099708877/RtBAOvMTn", "via": "Leaguepedia RosterChanges 引用"},
+        {"id": "F5", "level": "report", "text": "DPM.LOL 2026-11-19（依 Riot 全球合約資料庫 GCD 11-12 版）：LPL 2026 合約 11-17 全部到期；WBG 幾乎全隊合約到期，只有 Hang（輔）簽到 2027，報導指 Xiaohu 會留下當核心；JDG 只有輔助 Vampire 簽到 2027", "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"},
+        {"id": "F6", "level": "report", "text": "JunJia（余峻嘉 Yu Chun-Chia）、HongQ（蔡明鴻 Tsai Ming-Hong）為台灣選手（DPM 列英文姓名；中文名以 Leaguepedia 為準，旁白不念中文本名）", "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"}
+      ],
+      "clips_candidates": [
+        {"url": "https://www.youtube.com/watch?v=TTkpozb7Fuw", "channel": "呆梦demo官方频道", "title": "JDG vs WBG（2026 LPL 第一賽段季後賽）JunJia／HongQ 單殺 Xiaohu", "use": "JDG 台灣中野、WBG Xiaohu 同框；要 peek 找選手特寫或擊殺，避開對方頻道浮水印字幕"},
+        {"url": "https://www.youtube.com/watch?v=5vueEiSpPM0", "channel": "NLF賽事精華", "title": "TES vs JDG HongQ JunJia LPL 正賽首戰", "use": "JDG 選手畫面備案"},
+        {"url": "https://www.youtube.com/watch?v=WiKZvGc-dPw", "channel": "呆梦demo官方频道", "title": "WBG vs TES Elk 吉茵珂絲三殺（2026 第一賽段季後賽）", "use": "Elk 畫面"},
+        {"url": "https://www.youtube.com/watch?v=nIi-fq8vIdI", "channel": "LPL_English", "title": "2026 LPL Split 3 Play-offs JDG vs WE（長 VOD）", "use": "官方轉播：JDG 選手入場、舞台特寫（長片要先用 hotspots.py／peek 找段落）"},
+        {"url": "https://www.youtube.com/watch?v=i64wpWX2o04", "channel": "EpicSkillshot", "title": "JDG vs WBG Game 3（2026 第一賽段）", "use": "雙方對戰畫面備案"}
+      ],
+      "cards": ["離隊總表直式卡（card.py inline）：WBG 11/26 五名選手、11/27 教練 Clearlove 等；JDG 11/27 四名選手；iG 11/28 Assum——綠色＝官方微博"],
+      "copyright_risk": "高（官方轉播／賽事精華頻道），全片靜音、≤58 秒"
+    },
+    {
+      "id": "lp2",
+      "part": "下集",
+      "topic": "LPL 自由市場骨牌：冠軍下路 Viper 去留未定、TES 先發幾乎全到期、Creme／JiaQi／Tarzan 被搶",
+      "first_frame": "Viper 世界賽決賽舉盃或 BLG 奪冠畫面，疊大字（例：『Viper去哪？』）",
+      "angle": "上集清空的位置要補誰？答案卡在幾張骨牌：第一張是冠軍下路 Viper",
+      "script_draft": [
+        "上集講完大清洗，這集看自由市場！第一張骨牌，竟然是冠軍下路Viper。",
+        "BLG 11月14日3比1擊敗Gen.G拿下世界冠軍，",
+        "但據合約資料，Viper的合約到期日在11月12日被改到今年，BLG到現在還沒宣布他的去留，也有報導指他可能回韓國。",
+        "第二張骨牌是TES，除了上路ZUIAN，先發合約全部到期，包括JackeyLove跟Creme，",
+        "據報導，JDG和AL都把Creme當成中路首選。",
+        "打進世界賽四強的iG，TheShy合約也到期，只剩Rookie簽到2027，下路JiaQi據報導想留隊。",
+        "AL打野Tarzan雖然簽到2027，但JDG傳出最想要他。",
+        "Viper一動，整個LPL都要跟著動，你覺得他會去哪？"
+      ],
+      "facts": [
+        {"id": "F1", "level": "official", "text": "2026 世界賽決賽 BLG 3-1 Gen.G 奪冠（11-14，Brooklyn），Knight 獲決賽 MVP", "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI", "url2": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"},
+        {"id": "F2", "level": "report", "text": "DPM.LOL 11-19：Viper 在 GCD 的合約到期日於 11-12 由 2027 改為今年；BLG 對 Bin、Viper 都還沒宣布；多支缺 ADC 的隊伍在等 Viper 的答案；回韓國（Kiwoom DRX）也被提及", "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"},
+        {"id": "F3", "level": "report", "text": "DPM Esports 11-27 轉述 OSEN：Viper 將以一年約加入 KIWOOM DRX；DRX 拒絕回應。Leaguepedia 至 11-30 無 Viper 離隊／加盟紀錄（Claude Code 查）", "url": "https://x.com/DPMEsports_"},
+        {"id": "F4", "level": "report", "text": "DPM.LOL 11-19：TES 369、Tian、Creme、JackeyLove、Zhuo 合約到期，只有 ZUIAN 簽到 2027；JDG、AL 據報都把 Creme 當中路首選", "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"},
+        {"id": "F5", "level": "report", "text": "DPM.LOL 11-19：iG 打進世界賽四強（2019 年後首次），TheShy、Wei、JiaQi、Assum、Meiko 到期，只有 Rookie 簽到 2027；JiaQi 據說想留 iG，回 TES 也在討論", "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"},
+        {"id": "F6", "level": "report", "text": "DPM.LOL 11-19：Tarzan 與 AL 合約到 2027，但 JDG 是最常被連結的隊伍（另一選項 Kanavi）", "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"}
+      ],
+      "clips_candidates": [
+        {"url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI", "channel": "LoL Esports", "title": "GEN vs BLG | WORLDS 2026 | Grand Final（3.5 小時 VOD）", "use": "BLG 奪冠瞬間、舉盃、Viper 特寫（用 hotspots.py 找最後 20 分鐘）"},
+        {"url": "https://www.youtube.com/watch?v=C0Ej-hkfgIk", "channel": "바이퍼 Viper", "title": "BLG VLOG（Worlds Final）", "use": "Viper 本人視角（個人頻道，風險中）"},
+        {"url": "https://www.youtube.com/watch?v=oGUAMDgVRGU", "channel": "Onivia Highlights", "title": "TES vs IG Highlights ALL GAMES（Worlds 2026 八強）", "use": "TheShy／Rookie／JackeyLove／Creme 同場（精華頻道，風險高）"},
+        {"url": "https://www.youtube.com/watch?v=H7sAwHBmclg", "channel": "LoL Esports", "title": "TES vs IG | WORLDS 2026 | Quarters Day 1（長 VOD）", "use": "選手入場特寫備案"},
+        {"url": "https://www.youtube.com/watch?v=lasvi7iK_gE", "channel": "呆梦demo官方频道", "title": "BLG vs AL Finals：Tarzan 奇亞娜", "use": "Tarzan 畫面"}
+      ],
+      "cards": ["骨牌卡直式（card.py inline）：Viper 去留未宣布；TES 先發只剩 ZUIAN 有約；Creme 被 JDG／AL 搶；iG 只剩 Rookie 有約；Tarzan 約到 2027 但 JDG 想要——黃色＝報導／合約資料"],
+      "copyright_risk": "高（LoL Esports 官方轉播、精華頻道），全片靜音、≤58 秒"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "_note": "2026-11-21 中午查證：涵蓋 11-20 大阪京瓷巨蛋『2026 MAMA Awards Chapter 1』最新得獎名單與得獎感言／爭議，以及張員瑛香港迪士尼（K4）、LE SSERAFIM 台北行與 Vogue Taiwan 專訪（K5）的講話素材核對。注意：本機沙盒無外網 DNS，無法在沙盒內對 YouTube 跑 transcript.py / listen.py / peek.py，因此以下將『已查證新聞事實與高觀看講話影片網址』與『已於 11-19 親眼確認秒數的官方 vlog／專訪』結合，剪輯部門開剪 M1、M2 前請先對 tstehANJQs8 與 rOg5XHKgxMk 跑 peek/listen 取精確秒數，或直接搭配 card.py 數據卡。",
+  "as_of": "2026-11-21 台灣時間中午 12:55",
+  "project": {
+    "title_working": "2026 MAMA 大阪首日風暴：IVE 奪最佳女團為何引發『40% 評審分』論戰？LE SSERAFIM 睽違三年重返 MAMA！（長片 16:9，8–10 分鐘）＋ 2 支 Shorts",
+    "style": "entertainment",
+    "tone": "理性專業帶娛樂熱度（M1 爭議解析用理性客觀、不偏袒任何一團；M2 專訪拷問用幽默輕快吐槽）。",
+    "trend": {
+      "summary": "2026 MAMA Awards Chapter 1 於 11-20 在日本大阪京瓷巨蛋登場（Chapter 2 於 11-21 舉行）。首日最大爆點是 IVE 擊敗事前數據預測領先的 LE SSERAFIM、aespa、BABYMONSTER、ILLIT 等強敵奪下『最佳女團（Best Female Group）』，韓網與 Reddit 立刻為『40% 評審分數』吵翻天；同時 LE SSERAFIM 奪下『Fans' Choice Female Top 10』並於睽違 3 年後重返 MAMA 舞台。這兩個女團剛好前幾天分別在香港迪士尼（張員瑛 11-16）與台北林口（LE SSERAFIM 11-14/15 演唱會＋Vogue Taiwan 犀利拷問專訪 5.4 萬觀看）留下大量無版權音樂風險的『純講話／互動』素材！",
+      "pain_points": [
+        "頒獎典禮官方舞台影片（Mnet K-POP）有極強的音樂 Content ID 與電視台版權認領，直剪唱歌舞台一定被封鎖或黃標 → 我們完全避開舞台唱歌段，只用『飯拍得獎感言（純講話無音樂）』＋『港台媒體專訪／活動現場』＋『card.py 評分比例數據卡』。"
+      ],
+      "thrill_points": [
+        "【官方得獎】2026 MAMA Chapter 1（11-20 大阪）：大賞由 BTS（Artist of the Year）與 ENHYPEN（Fans' Choice of the Year）奪下；女團方面 IVE 奪『Best Female Group（最佳女團）』，LE SSERAFIM、ILLIT、BABYMONSTER、(G)I-DLE、TWICE、NMIXX 等奪『Fans' Choice Female Top 10』（Soompi 11-20 完整名單 https://www.soompi.com/article/1889291wpp/winners-of-2026-mama-awards-chapter-1 ）。",
+        "IVE 一週雙喜臨門：11-15 才在 MMA 2026 奪下年度歌曲（Song of the Year），11-16 張員瑛旋風現身香港迪士尼聖誕樹亮燈用廣東話甜喊『大家好，我係員瑛！』，11-20 再奪 MAMA 最佳女團並發表感言『我們會努力成為帶來正面影響力的團體』（MK 每日經濟 11-20）。",
+        "LE SSERAFIM 台灣熱度延燒到 MAMA：11-14/15 台北林口兩場 1.7 萬人、允真與采源逛夜市巧遇粉絲約『明天演出見』，Vogue Taiwan《挑戰犀利拷問》（rOg5XHKgxMk）爆出『Kazuha 手機零未讀訊息』『Sakura 轉扭蛋失心瘋』『允真裝病翹排練？』『恩採警告不要找我小帳』四大笑點，接著 11-20 奪 MAMA Fans' Choice Top 10、11-21 Chapter 2 登台演出。"
+      ],
+      "controversy": [
+        "MAMA『最佳女團』評分標準大論戰（Kagit、Reddit 熱議）：MAMA 最佳女團計分方式為『音源 15% ＋ 專輯銷量 30% ＋ 全球評審/投票 15% ＋ 評審團分數 40%』。事前網友依音源與銷量數據預測 LE SSERAFIM 領先，但最終由擁有百萬銷量、熱門曲〈BANG BANG〉與世巡成績的 IVE 靠著 40% 評審團高分逆轉奪獎！支持派認為 IVE 實體銷量與大眾傳唱度實至名歸，質疑派則要求公開 40% 評審標準——這正是最適合做成『理性數據卡解說』的爆款爭議題材！"
+      ]
+    },
+    "materials": [
+      {
+        "type": "2026 MAMA 得獎感言飯拍（IVE Best Female Group 純講話，無舞台音樂）",
+        "url": "https://www.youtube.com/watch?v=tstehANJQs8",
+        "channel": "Luz Liz",
+        "ranges": [],
+        "peek": "11-20 上傳，不到一天 2.38 萬觀看，長 114 秒（4K 飯拍 IVE Best Female Group 得獎感言）；另有全體感言 1RiMEaUEmlU（長 226 秒）與 uE72P-H0mfY（長 128 秒）。剪輯前請跑 peek.py 挑成員拿獎盃對麥克風講話的特寫格（每段 ≤6 秒）。",
+        "use": "Shorts M1 開場得獎畫面＋長片 CH1",
+        "risk": "個人飯拍（中），無演唱歌曲，大幅降低 Mnet Content ID 風險"
+      },
+      {
+        "type": "香港迪士尼聖誕亮燈現場（張員瑛公開活動畫面）",
+        "url": "https://www.youtube.com/watch?v=PBJCt03B6Ig",
+        "channel": "星島娛樂",
+        "ranges": [],
+        "peek": "11-19 已跑過 listen.py（長 266 秒，現場以環境音樂為主，無清晰語音，適合當 M1 旁白底下的張員瑛公主造型畫面佐證）。",
+        "use": "Shorts M1 中段『從 MMA、香港迪士尼到 MAMA 的魔鬼行程』畫面",
+        "risk": "港媒新聞頻道（中高），單段 ≤6 秒並標註出處"
+      },
+      {
+        "type": "香港迪士尼聖誕亮燈直擊（張員瑛廣東話打招呼『大家好，我係員瑛！』）",
+        "url": "https://www.youtube.com/watch?v=j8uFrtp3OWk",
+        "channel": "Viu1 HK",
+        "ranges": [],
+        "peek": "長 22 分鐘，港媒 U Lifestyle 與 HK01 報導張員瑛出場時用廣東話說『大家好，我係員瑛！』並與米奇、聖誕高飛互動。剪輯部若要用原音，請對前 3 分鐘跑 listen.py --lang zh 抓這句廣東話。",
+        "use": "Shorts M1 亮點原音或畫面",
+        "risk": "港媒頻道（中高）"
+      },
+      {
+        "type": "台灣時尚媒體專訪（LE SSERAFIM 挑戰犀利拷問，韓語原音＋繁中內嵌字幕）",
+        "url": "https://www.youtube.com/watch?v=rOg5XHKgxMk",
+        "channel": "VOGUE Taiwan",
+        "ranges": [],
+        "peek": "11-14 上傳，5.4 萬觀看，長 15 分鐘。標題已確認四大爆點：①KAZUHA 手機沒有未讀訊息；②SAKURA 轉扭蛋失心瘋；③允真裝病翹排練？④恩採警告『不要去找我的小帳！』。剪輯前請跑 transcript.py 或 peek.py 定位這四個問題的秒數（畫面自帶 Vogue 繁中字幕，注意我們的字幕或跳字不要壓到原片字幕）。",
+        "use": "Shorts M2 主力素材＋長片 CH3",
+        "risk": "時尚媒體專訪（中高），純講話無打歌音樂，無唱片公司音源認領風險"
+      },
+      {
+        "type": "官方 vlog 與 TOUR-LOG（已於 11-19 完整驗證秒數與台詞的備用講話素材）",
+        "url": "https://www.youtube.com/watch?v=4oAA6esif9E",
+        "channel": "aespa",
+        "ranges": [
+          [213, 232, "Karina 第一次進鬼屋前嘴硬『當然不會哭啦！』"],
+          [236, 290, "鬼屋內『說了不哭，又沒說不怕』『快逃』"]
+        ],
+        "peek": "11-19 已 peek 確認縮圖與人工中文字幕",
+        "use": "長片 CH4 頒獎季女團私下反差補充",
+        "risk": "SM 官方（中高）"
+      },
+      {
+        "type": "原創數據卡（card.py 自製）",
+        "what": "①2026 MAMA Chapter 1（11-20 大阪）重點得獎名單卡（Artist of the Year: BTS｜Fans' Choice of the Year: ENHYPEN｜Best Female Group: IVE｜Fans' Choice Female Top 10: LE SSERAFIM、ILLIT、BABYMONSTER、TWICE、(G)I-DLE、NMIXX 等）；②MAMA『最佳女團』評分比重拆解卡（音源 15% ＋ 專輯銷量 30% ＋ 全球評審 15% ＋ 評審團 40%＝為什麼引發事前預測 vs 最終結果論戰）；③IVE 11 月魔鬼 6 天行程卡（11-15 首爾 MMA 年度歌曲 → 11-16 香港迪士尼亮燈 → 11-20 大阪 MAMA 最佳女團）",
+        "use": "Shorts M1 與長片核心原創畫面"
+      }
+    ],
+    "long_video": {
+      "title_idea": "2026 MAMA 首日戰況：IVE 奪最佳女團為何吵翻韓網？LE SSERAFIM 台北夜市巧遇粉絲到大阪奪獎！",
+      "length": "8–10 分鐘",
+      "chapters": [
+        "黃金前 30 秒鉤子：MAMA 大阪首日開獎！事前數據預測第一不是她，最後抱走『最佳女團』的卻是 IVE？關鍵就在那神祕的 40%！",
+        "CH1（0:30–2:45）一張圖看懂 2026 MAMA Chapter 1 得獎名單與『40% 評審分』爭議：音源 15%、銷量 30%、全球 15%、評審 40% 怎麼算？兩派網友觀點客觀並陳（不偏袒、不引戰）",
+        "CH2（2:45–4:45）張員瑛與 IVE 的魔鬼 6 天：首爾 MMA 年度歌曲落淚 → 香港迪士尼亮燈甜喊廣東話 → 大阪 MAMA 最佳女團感言『努力帶來正面影響力』",
+        "CH3（4:45–7:00）LE SSERAFIM 從台北到大阪：睽違三年重返 MAMA 奪 Fans' Choice Top 10！回顧幾天前在台北逛夜市巧遇粉絲、Vogue Taiwan 犀利拷問『恩採警告不要找我小帳』",
+        "CH4（7:00–8:30）Chapter 2 預告與 11 月女團大戰：aespa、IVE、LE SSERAFIM 年末舞台與見面會行程總整理",
+        "CTA（8:30–9:00）：你覺得頒獎典禮該看純數據還是評審分？留言告訴我們＋12 秒片尾宣傳"
+      ]
+    },
+    "transform": [
+      "旁白解說與數據視覺化：M1 不做單純的得獎畫面搬運，而是用 card.py 把 MAMA 官方計分比例（15%／30%／15%／40%）畫成圖表，理性解釋為什麼事前預測（看音源銷量）跟最終結果（含 40% 評審分）不同，極具資訊價值。",
+      "跨場合時間軸串聯：把 IVE 11-15 首爾 MMA、11-16 香港迪士尼、11-20 大阪 MAMA 串成『6 天飛三國』的高密度敘事。",
+      "完全避開音樂版權地雷：不用 Mnet 官方舞台唱歌畫面，全部採用飯拍感言（純講話）、港台媒體活動／專訪與自製數據卡。",
+      "合規把關：排除一切身材描寫（不用港媒標題的『九頭身、露肩』字眼），爭議話題保持中立雙邊呈現，不攻擊任何團體。"
+    ]
+  },
+  "items": [
+    {
+      "id": "M1",
+      "priority": 1,
+      "topic": "IVE 奪 2026 MAMA 最佳女團卻引發論戰？關鍵在『40% 評審分』與魔鬼 6 天行程！",
+      "angle": "熱點爭議＋行程反差：11-20 昨晚在大阪舉行的 2026 MAMA 首日，IVE 拿下份量極重的『最佳女團（Best Female Group）』！但為什麼韓網與歐美論壇卻吵翻天？因為事前數據預測領先的是 LE SSERAFIM 等團，而 MAMA 有高達 40% 的評審團分數！一邊是數據派質疑透明度，一邊是支持派拿出 IVE 百萬銷量與〈BANG BANG〉成績力挺；更驚人的是張員瑛從 11-15 首爾 MMA、11-16 香港迪士尼亮燈到 11-20 大阪 MAMA，6 天飛三地的鐵人行程！",
+      "why_now": "11-20 晚間剛頒出、11-21 正在進行 Chapter 2，MAMA 是本週末全亞洲搜尋量最高的娛樂關鍵字！飯拍得獎感言 tstehANJQs8 不到半天破 2.3 萬觀看，韓媒 MK、Kagit 與 Reddit 熱烈討論中。",
+      "latest_upload": "2026-11-21 22:00（趁 MAMA Chapter 2 典禮熱度最高峰上架）",
+      "domain": "entertainment",
+      "first_frame": "IVE 在 2026 MAMA 舞台拿獎盃發表感言（tstehANJQs8 飯拍畫面，或張員瑛香港迪士尼亮燈 PBJCt03B6Ig 特寫）＋大字『奪MAMA最佳女團卻吵翻？』",
+      "no_context": "是：『拿下大獎卻引發兩派吵翻，原因出在 40% 的神祕評審分』，就算不追星的路人也會好奇這 40% 是怎麼算的。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=tstehANJQs8",
+          "channel": "Luz Liz",
+          "what": "261120 IVE Best Female Group 得獎感言 4K 飯拍（114 秒，純講話無打歌）",
+          "ranges": [],
+          "subs": "無；剪輯前請先 peek 挑拿獎盃講話的 2–3 段畫面（每段 ≤5 秒）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1RiMEaUEmlU",
+          "channel": "ruda",
+          "what": "261120 IVE Best Female Group 完整得獎感言飯拍（226 秒，備用）",
+          "ranges": [],
+          "subs": "無"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PBJCt03B6Ig",
+          "channel": "星島娛樂",
+          "what": "11-16 張員瑛香港迪士尼聖誕樹亮燈現場（266 秒）",
+          "ranges": [],
+          "subs": "11-19 已用 listen.py 確認無清晰說話聲，純當『4 天前還在香港迪士尼』的視覺過場（≤6 秒）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=j8uFrtp3OWk",
+          "channel": "Viu1 HK",
+          "what": "11-16 張員瑛香港迪士尼現場直擊（備用）",
+          "ranges": [],
+          "subs": "無"
+        }
+      ],
+      "facts": [
+        "【官方】2026 MAMA Awards Chapter 1 於 2026-11-20 在日本大阪京瓷巨蛋（Kyocera Dome Osaka）舉行，IVE 奪得『Best Female Group（最佳女子團體）』獎（Soompi 2026-11-20 https://www.soompi.com/article/1889291wpp/winners-of-2026-mama-awards-chapter-1 ）。",
+        "【報導】IVE 在得獎感言中表示：『我們會努力成為能帶來正面影響力的團體（We'll strive to have a positive influence）』（韓國每日經濟 MK 2026-11-20 報導）。",
+        "【報導】關於最佳女團的評分標準與爭議：該獎項由 15% 音源成績、30% 專輯銷量、15% 全球評審與 **40% 評審團分數**組成。典禮前社群媒體的數據追蹤預測以計分期內發片量領先的 LE SSERAFIM 呼聲最高（同場競爭者還有 BABYMONSTER、ILLIT、Hearts2Hearts、aespa 等），最終 IVE 憑藉 40% 評審團高分勝出；質疑網友認為 40% 評審標準未公開不夠透明，支持網友則指出 IVE 實體專輯破百萬銷量、熱門曲〈BANG BANG〉打入排行榜前十並完成世界巡演，獲獎實至名歸（Kagit 2026-11-20 報導與 Reddit 討論整理）。",
+        "【報導】IVE 與張員瑛的 6 天跨國行程：11-15 在首爾高尺巨蛋 MMA 2026 奪年度歌曲 → 11-16 張員瑛旋風出席香港迪士尼聖誕樹亮燈儀式並以廣東話『大家好，我係員瑛！』打招呼（U Lifestyle、HK01 報導）→ 11-20 在日本大阪奪 MAMA 最佳女團。"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "elegant（或 classic）",
+        "length": "48–55 秒",
+        "note": "旁白務必保持客觀中立：先講 11-20 奪獎事實与 6 天飛首爾→香港→大阪的鐵人行程，再亮出 card.py『15%＋30%＋15%＋40% 評分比例卡』說明兩派網友爭論點，最後以感言『努力帶來正面影響力』與問句『你覺得大獎該看純數據還是評審分？』收尾接回開頭。"
+      },
+      "transform": "我們加的原創價值：把單純的頒獎典禮新聞轉化為『6 天 3 國行程線＋MAMA 40% 評審分機制圖解』，不播任何受版權保護的打歌音源，資訊清晰且能引發留言討論。",
+      "risk": "版權：飯拍講話段（中）、港媒新聞畫面（中高，單段 ≤6 秒）。合規與粉絲敏感度：絕對不偏袒任何一團、不說『黑箱』或『作票』，只客觀陳述『事前數據預測 vs 40% 評審比重』以及支持與質疑雙方的理由；不提港媒標題的身材字眼。"
+    },
+    {
+      "id": "M2",
+      "priority": 1,
+      "topic": "LE SSERAFIM 重返 MAMA 奪 Top 10！幾天前在台灣專訪自爆：恩採警告『別找我小帳！』",
+      "angle": "MAMA 時效＋台灣在地反差笑點：LE SSERAFIM 在 11-20 2026 MAMA 首日拿下『Fans' Choice Female Top 10』並於睽違三年後重返 MAMA 舞台！而就在飛往大阪前幾天，她們剛在台北林口開完 1.7 萬人演唱會、偷逛夜市被粉絲認出，還在 Vogue Taiwan《犀利拷問》專訪裡毫無偶包大爆料：Kazuha 手機居然沒有未讀訊息、Sakura 轉扭蛋失心瘋、允真被問裝病翹排練、老么恩採更對鏡頭警告『不要去找我的小帳！』",
+      "why_now": "11-20 MAMA Chapter 1 剛拿 Fans' Choice Top 10、11-21 Chapter 2 今晚登台表演！結合台灣觀眾最有親切感的台北場與 Vogue Taiwan 專訪（5.4 萬觀看），完美避開 MAMA 舞台音樂 Content ID，又有當日話題熱度！",
+      "latest_upload": "2026-11-21 22:00（趁 11-21 MAMA Chapter 2 演出當晚）",
+      "domain": "entertainment",
+      "first_frame": "Vogue Taiwan 專訪（rOg5XHKgxMk）中恩採或成員接受『犀利拷問』的爆笑表情＋大字『恩採警告：別找我小帳！』",
+      "no_context": "是：『偶像在專訪被犀利拷問：誰手機零未讀？誰有神祕小帳？』本身就是超強的快問快答鉤子，不認識韓團的人也會想看她們怎麼接招。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=rOg5XHKgxMk",
+          "channel": "VOGUE Taiwan",
+          "what": "LE SSERAFIM 挑戰犀利拷問專訪（15 分鐘，韓語原音＋繁中字幕）",
+          "ranges": [],
+          "subs": "有自動字幕與畫面內嵌繁中字幕；剪輯前請先跑 peek.py 或 listen.py 找出標題四大拷問（Kazuha 未讀訊息、Sakura 扭蛋、允真翹排練、恩採小帳）中的 3 段精華（每段 8–12 秒）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uL0wLzx5qnw",
+          "channel": "（台北場飯拍）",
+          "what": "261114 LE SSERAFIM 台北林口演唱會 MENT 講話段（290 秒，備用）",
+          "ranges": [],
+          "subs": "無"
+        }
+      ],
+      "facts": [
+        "【官方】LE SSERAFIM 於 2026-11-20 在日本大阪舉行的 2026 MAMA Awards Chapter 1 榮獲『Fans' Choice Female Top 10』（本賞），並於 11-21 Chapter 2 登台演出，這是她們睽違三年重返 MAMA 舞台（Soompi 2026-11-20 https://www.soompi.com/article/1889291wpp/winners-of-2026-mama-awards-chapter-1 ；Korea JoongAng Daily）。",
+        "【官方】飛往大阪前，LE SSERAFIM 於 2026-11-14／15 在台北林口體育館舉辦兩場《2026 TOUR 'PUREFLOW' IN TAIPEI》演唱會，吸引約 1.7 萬人；成員許允真在台上透露與金采源趁空檔逛台北夜市巧遇粉絲，並約好『明天演出見』（鏡週刊轉三立新聞 2026-11-15 https://www.mirrormedia.mg/external/setn_1939443 ）。",
+        "【官方】Vogue Taiwan 於 2026-11-14 發布專訪影片《LE SSERAFIM挑戰犀利拷問》（`rOg5XHKgxMk`），片中快問快答亮點包含：KAZUHA 手機沒有未讀訊息、SAKURA 轉扭蛋失心瘋、允真被問裝病翹排練、以及恩採警告『不要去找我的小帳！』。"
+      ],
+      "suggest": {
+        "mode": "highlight（保留成員韓語爆笑原音＋我們加開頭/結尾快節奏旁白或純字卡推進）",
+        "look": "classic（本週 pop 與 meme 額度緊張，用 classic 最穩）",
+        "length": "45–55 秒",
+        "note": "開頭前 3 秒直接丟恩採『不要找我小帳！』或拷問最爆笑一格 → 第 4–10 秒用一張 card.py 字卡交代『剛在台北開完 1.7 萬人演唱會、昨晚（11-20）又在大阪 MAMA 奪下 Fans' Choice Top 10 的 LE SSERAFIM，在台灣專訪被犀利拷問！』→ 中段連放 3 個拷問反差瞬間 → 結尾接回開頭。"
+      },
+      "transform": "我們加的原創價值：把 15 分鐘的台灣媒體長專訪，提煉出 3 個最有反差感的快問快答瞬間，並結合剛出爐的『11-20 大阪 MAMA 奪獎＋台北夜市巧遇』時間軸字卡，濃縮成 50 秒高密度短片。",
+      "risk": "版權：Vogue Taiwan 商業媒體專訪（中高，單段 ≤10 秒、全片用 3–4 段跳剪並加上我們的時間軸字卡與吐槽跳字）。畫面注意：Vogue 原片下方有內嵌繁中字幕，我們的跳字（callouts）一律設在上方 y=0.15–0.25，避免雙層字幕重疊（遵守 CLAUDE.md 成品標準第 6 條）。"
+    }
+  ]
+}

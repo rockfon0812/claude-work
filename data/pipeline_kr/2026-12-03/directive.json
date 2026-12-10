@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-03",
+  "for_upload": "2026-12-04 起（12-03 製作；新流程第一天）",
+  "based_on": [
+    "2026-12-03 10:07 快照（snapshots/2026-12-03.json，64 支、總觀看 430,406、訂閱 58、近 17.5h +45,458 觀看/+2 訂、Subs/10K=0.44、7 日 Subs/10K=1.47；本日無 Studio 數據）",
+    "eByMUW_xDtg 55,534（+20,656，46.3x 中位數 1,200，讚率 0.89%，Zeus 穿 T1 西裝首播）＋外部 T1 官方《2027 T1 발표식 비하인드》（udLyFMK6jpQ）1 天 509,991 觀看",
+    "iTkIoAb7FQk 50,272（+6,740）與 S_LgITUc2A4 Oner 畫畫 6,413（+3,913，讚率 0.87%、留言 0）與 m2ivexeDpdc 29s 20,570（+1,614）→ T1 實況笑點仍是最強流量底盤，但留言極低需補轉換",
+    "6MFQVIqc4Wo HLE 跳傘官宣 Kiin 47,027（+3,559，留言 43、留言率 0.091% 全頻道最高）＋新片 HoEkEdQZkDA Diable 傳接 Viper 1,300（<48h 破千）→ LCK 轉會／戰力爭議留言轉換最強",
+    "bRqJIm3AeZ0 LCK 奢侈稅 19,473（+3,521）＋對標頻道 LOL联盟赛讯频道同題《Faker＋Zeus＋奢侈稅》（eLxG073OHIc）日均 4,790；自家長片 Vsz2fNrdR58 單日 +55（42→97）"
+  ],
+  "boost": [
+    {
+      "topic": "T1 2027 發表會幕後／新五人（ZOFPK）實況爆笑瞬間",
+      "series": "t1_live",
+      "weight": 3,
+      "people": [
+        "Zeus",
+        "Faker",
+        "Oner",
+        "Peyz",
+        "Keria"
+      ],
+      "why": "自家實況 Top3 近 17.5h 合計 +31,309（eByMUW_xDtg +20,656、iTkIoAb7FQk +6,740、S_LgITUc2A4 +3,913）；外部 T1 官方 1 天前發表會幕後 udLyFMK6jpQ 衝出 509,991 觀看，題材正處爆發高峰。切單一爆笑點做 E2 A 組 25–35 秒"
+    },
+    {
+      "topic": "LCK 2027 豪門陣容對比／T1 主角紅牛盃賽前焦點（待 12-04 19:00 KRX 發表前不硬炒無新事實的 Viper 傳聞）",
+      "series": "lck_news",
+      "weight": 2,
+      "people": [
+        "T1",
+        "Faker",
+        "HLE",
+        "GEN",
+        "KRX",
+        "Viper"
+      ],
+      "why": "6MFQVIqc4Wo 累計 47,027（+3,559）且留言率 0.091% 為實況片 15 倍，RzybQZCmW4s T1 紅牛盃 17,067（+597），新片 HoEkEdQZkDA 48h 內破 1,300；多隊骨牌對比最能引發留言論戰與導流"
+    },
+    {
+      "topic": "LCK 薪資規則／T1 選手冷知識與合約內幕（esports_lore 科普）",
+      "series": "esports_lore",
+      "weight": 2,
+      "people": [
+        "Faker",
+        "Zeus",
+        "T1",
+        "LCK"
+      ],
+      "why": "bRqJIm3AeZ0 奢侈稅 Short 近 17.5h 再漲 +3,521（累計 19,473），外部對標頻道同題（Zeus 回歸＋奢侈稅）日均 4,790；本週已排 2 支 t1_live＋1 支 lck_news、尚未排 esports_lore，補齊 20% 比例並直接導流既有長片"
+    }
+  ],
+  "avoid": [
+    {
+      "topic": "純歐洲隊（非 T1／LCK 主角）紅牛盃話題",
+      "why": "對照組 zJzrnTgprGk（G2 紅牛盃 2 人名單）僅 888（+43），對比 T1 紅牛盃 RzybQZCmW4s 17,067 差 19 倍"
+    },
+    {
+      "topic": "無新官方事實的單一按讚／弱張力轉會傳聞",
+      "why": "對照組 VHle7S2rsSY（Viper 按讚新聞）僅 207（+26），對比有高視覺張力／反轉的 AL 老闆爆氣 5,400 與 Diable 五殺反轉 1,300 明顯落後；12-04 19:00 KRX 發表前先保留火力，官宣即插隊"
+    },
+    {
+      "topic": "單局戰報／無背景操作片段／非 LoL 雜項（財經、GTA6、K-pop、Toyz、寵物）",
+      "why": "LoL 以外雜項中位數 16–1,096 且破壞主頻道純度；30 天內主頻道維持 100% LCK／T1"
+    }
+  ],
+  "format": {
+    "length": "t1_live（E2 A 組）25–35 秒（單一爆笑瞬間＋原聲循環）；lck_news 與 esports_lore 46–56 秒；含賽事轉播或音樂一律 ≤58 秒",
+    "title_patterns": [
+      "主角＋反差／驚嘆句（含！，勝率 1.33x）",
+      "疑問懸念句（含？，勝率 1.17x）",
+      "具體數字／直接引用選手原話＋#Shorts（前 26 字講完誰＋發生什麼，少用冒號豎線分段 0.41x）"
+    ],
+    "first_frame": "高張力人物表情或事件本體（避開靜態名單卡與平靜連線畫面）",
+    "cover": "每支必做 cover.py 設計封面，左上角色標照 series.json（t1_live 綠 #22C55E『T1實況』／lck_news 紅 #E11D48『LCK快報』／esports_lore 藍 #3B82F6『電競科普』），每行 ≤7 字不壓臉",
+    "diversity": "同批 3 支輪替 look、配樂、開頭句型與敘事結構，避免重複內容政策"
+  },
+  "sequels": [
+    "接續 5.55 萬爆款 eByMUW_xDtg（Zeus 西裝首播）：從 T1 官方新片《2027 T1 발표식 비하인드》（udLyFMK6jpQ，1 天 51 萬播）挑 1 個 25–35 秒新五人幕後爆笑互動（t1_live，E2 A 組）",
+    "接續 1.95 萬長尾爆款 bRqJIm3AeZ0（LCK 奢侈稅）：拆解 T1 簽回 Zeus 到 2029 與五人組薪資／條款冷知識（esports_lore，須有官方或具名報導依據），直接導流長片 f6IOyW-OdvM 或 Vsz2fNrdR58",
+    "時效插隊預備：12-04 19:00 KRX 若官宣 Viper，2 小時內產出《Viper 官宣回 LCK》官宣版（lck_news），接續 Diable（HoEkEdQZkDA）與 2027 四強戰力對比"
+  ],
+  "quota": {
+    "kr_lol": 2,
+    "_note": "今天實際剪 2 支（t1_live、esports_lore）；lck_news 保留給 12-04 KRX 時效插隊"
+  },
+  "series_slots": {
+    "t1_live": 1,
+    "lck_news": 1,
+    "esports_lore": 1,
+    "_rationale": "累計 12-02（t1_live 1）＋12-03（lck_news 1、t1_live 1）＋本批（1/1/1）＝6 支為 t1_live 3（50%）/ lck_news 2（33%）/ esports_lore 1（17%），貼合 30 天目標 45% / 35% / 20%。每日上架上限 2 支（間隔 ≥6 小時），第 3 支留 12-05 或作備用。"
+  },
+  "related_long_video": {
+    "id": "Vsz2fNrdR58",
+    "title": "T1 Zeus鎩羽而歸，明年誓言為LCK討回顏面!",
+    "suggested_title_after_fix": "回家了！Zeus 離開 T1 的兩年完整始末：從 MSI 冠軍到重返 2029 合約",
+    "why": "取自 data/growth/related_map.json；近 17.5h 觀看 42→97（+55）為全頻道成長最快長片，與 T1／Zeus 主力流量池 100% 對口（提醒使用者先修正『鎩羽而歸』標題以對齊縮圖『回家了』）。",
+    "by_series_map": {
+      "t1_live": "Vsz2fNrdR58（Zeus 主角）或 1DsmJmlKfG8（Faker 主角）",
+      "lck_news": "1AXm7_ubuRU（2027 LCK 五大豪門戰力總體檢）",
+      "esports_lore": "f6IOyW-OdvM（LCK 奢侈稅與 Faker 條款長片，目前僅 10 觀看亟需導流）或 Vsz2fNrdR58"
+    }
+  },
+  "community_poll_topic": "12-03（KRX/Viper 預測）與 12-04（紅牛盃戰績預測）投票文案已由 Growth Ops 完成於 conversion_2026-12-02.md；建議為 12-05（19:00–21:00）預備投票：『2027 T1 新五人（ZOFPK）陣容合體，你最期待哪個看點？』（選項：Zeus＋Oner 上野默契／Faker＋Peyz 中下新連線／新五人實況爆笑互動／正面硬剛 HLE 超級戰艦）；若 12-04 19:00 KRX 官宣 Viper，則改問『2027 LCK 四大戰艦 T1／HLE／GEN／KRX 誰最具冠軍相？』",
+  "ab": {
+    "E1": "正式啟動（12-03 批皆為規則前 B）：12-04 上架第 1 支 PASS 片用 A（65–75% 高潮點 2 秒角落跳字或倒數第 2 句提熊博士＋下集鉤子，≤14 字、不壓臉、不破循環），第 2 支 PASS 片用 B（零頻道名與訂閱提示）；第 3 支若排 12-05 上架，依『隔天反過來』規則 12-05 第 1 支用 B",
+    "E2": "t1_live 構想標 length_class: A（25–35 秒，單一爆笑瞬間＋原聲收尾循環；前兩支 t1_live 皆為 51–53s 規則前 B）",
+    "E3": "依上架日奇偶：預計 12-04（偶數日）上架的 2 支用 B（單純開放式問句，作對照組，不加選項編號與長片指路）；預計 12-05（奇數日）上架的第 3 支用 A（選項投票＋長片指路）"
+  },
+  "longform_feed": {
+    "schedule_today": false,
+    "active_longform": "data/growth/longform/2026-W49_方案書.md（12/5 巴塞隆納紅牛盃 T1 完整復盤，賽前 v3b 有條件通過，預計 12/06 19:00 上架）",
+    "note": "W49 導流 Shorts S1–S3 排 12-06～12-08，今天（12-03）不排。"
+  },
+  "note": "12-03 上架進度：Diable（HoEkEdQZkDA）已上架並破 1,300 觀看（請 Growth Ops 回填 experiments.json 的 yt_id），Keria B v3 預計 12-03 晚上架。12-04 19:00 KRX 發表若官宣 Viper，優先 2 小時內時效插隊（不拘每日 2 支上限）；本日無 Studio 數據，週日再整併評估。",
+  "leader_gate": {
+    "by": "Claude Code 2026-12-03 方向關：通過，附 3 點調整",
+    "1_lck_news": "lck_news 名額改『保留給 12-04 19:00 KRX 官宣』：今天 Scout 先備好時效素材包（Viper 2026 名場面、KRX 隊史與 12-04 預告圖、Diable 片已上架可導流），不交成片；KRX 若未官宣，改做 12-04 當天最新官方新聞。不要再做『2027 豪門陣容對比』（和 JzosZWeIUm8、dCya-bvE0co 重複）",
+    "2_esports_lore": "薪資／合約冷知識只能用官方或具名媒體報導（附網址與等級），金額傳聞不寫；沒有足夠報導就改其他官方冷知識（例：T1 發表會幕後的官方規則、LCK 官方制度）",
+    "3_t1_live": "新五人發表會幕後（udLyFMK6jpQ）直播／官方片：原聲切點一律聲音定位；E2 A 組 25–35 秒"
+  }
+}

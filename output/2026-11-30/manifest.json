@@ -1,0 +1,271 @@
+[
+  {
+    "name": "01_LPL大清洗_上集",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-30\\gaming\\01_LPL大清洗_上集\\short.mp4",
+    "seconds": 46,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Killers",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "https://www.youtube.com/watch?v=WiKZvGc-dPw"
+      ],
+      [
+        "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "https://www.youtube.com/watch?v=TTkpozb7Fuw"
+      ],
+      [
+        "2026 LPL 第一賽段｜NLF賽事精華",
+        "https://www.youtube.com/watch?v=5vueEiSpPM0"
+      ]
+    ],
+    "chapters": [],
+    "start": 709,
+    "auto_window": false,
+    "title": "LPL大清洗|上集",
+    "credit": "2026 LPL 第一賽段｜呆梦demo／NLF賽事精華",
+    "url": "https://www.youtube.com/watch?v=WiKZvGc-dPw",
+    "id": "youtube:WiKZvGc-dPw@708",
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.55,
+    "look": "news",
+    "avg_seg": 3.0,
+    "callouts": 7,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 247,
+    "first_say": "出大事了！LPL轉會期才開打，兩支豪門直接大清洗！"
+  },
+  {
+    "name": "02_LPL自由市場_下集",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-30\\gaming\\02_LPL自由市場_下集\\short.mp4",
+    "seconds": 52,
+    "segments": 19,
+    "mode": "narrated",
+    "bgm": "Volatile Reaction",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "2026 世界賽決賽｜LoL Esports",
+        "https://www.youtube.com/watch?v=c5ZgeZ0QdDI"
+      ],
+      [
+        "2026 LPL 第三賽段決賽｜呆梦demo",
+        "https://www.youtube.com/watch?v=lasvi7iK_gE"
+      ],
+      [
+        "2026 世界賽決賽｜YouTube @바이퍼 Viper",
+        "https://www.youtube.com/watch?v=C0Ej-hkfgIk"
+      ],
+      [
+        "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "https://www.youtube.com/watch?v=WiKZvGc-dPw"
+      ],
+      [
+        "2026 LPL 第一賽段｜NLF賽事精華",
+        "https://www.youtube.com/watch?v=5vueEiSpPM0"
+      ],
+      [
+        "2026 世界賽八強｜Onivia Highlights",
+        "https://www.youtube.com/watch?v=oGUAMDgVRGU"
+      ]
+    ],
+    "chapters": [],
+    "start": 12621,
+    "auto_window": false,
+    "title": "LPL自由市場|下集",
+    "credit": "2026 世界賽／LPL｜LoL Esports／바이퍼 Viper／Onivia／呆梦demo",
+    "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+    "id": "youtube:c5ZgeZ0QdDI@12621",
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "classic",
+    "avg_seg": 2.7,
+    "callouts": 9,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 307,
+    "first_say": "上集講完大清洗，這集看自由市場！第一張骨牌，竟然是冠軍下路Viper。"
+  },
+  {
+    "name": "02_Viper之爭_下集",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-30\\gaming\\02_Viper之爭_下集\\short.mp4",
+    "seconds": 52,
+    "segments": 13,
+    "mode": "narrated",
+    "bgm": "Inspired",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "2026 BLG 冠軍分享會｜LPL TV",
+        "https://www.youtube.com/watch?v=yykZIlkAjC8"
+      ],
+      [
+        "2026 世界賽決賽｜LoL Esports",
+        "https://www.youtube.com/watch?v=c5ZgeZ0QdDI"
+      ],
+      [
+        "2026-11-27 Viper 直播｜魄羅大聯盟",
+        "https://www.youtube.com/watch?v=NgVcuThm97E"
+      ],
+      [
+        "2026 世界賽決賽｜YouTube @바이퍼 Viper",
+        "https://www.youtube.com/watch?v=C0Ej-hkfgIk"
+      ],
+      [
+        "2026 LPL 第三賽段決賽｜呆梦demo",
+        "https://www.youtube.com/watch?v=lasvi7iK_gE"
+      ],
+      [
+        "2026-11-27 ON 直播｜魄羅大聯盟",
+        "https://www.youtube.com/watch?v=NgVcuThm97E"
+      ]
+    ],
+    "chapters": [],
+    "start": 251,
+    "auto_window": false,
+    "title": "Viper之爭|下集",
+    "credit": "2026 BLG 冠軍分享會｜LPL TV",
+    "url": "https://www.youtube.com/watch?v=yykZIlkAjC8",
+    "id": "youtube:yykZIlkAjC8@250.8_v2",
+    "yt_title": "Viper親口談初見ON「帶我打世界冠軍，這成功了！」ON直播停在粉絲留言 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.65,
+    "look": "classic",
+    "avg_seg": 4.0,
+    "callouts": 8,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 176,
+    "first_say": "Viper說，ON第一次見面就說要帶他拿世界冠軍，11月14日BLG真的做到了。"
+  },
+  {
+    "name": "01_AL老闆直播爆氣_上集",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-30\\gaming\\01_AL老闆直播爆氣_上集\\short.mp4",
+    "seconds": 50,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Killers",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "2026-11-12 菲姐直播｜魄羅大聯盟",
+        "https://www.youtube.com/watch?v=aUKVJwdKEhk"
+      ],
+      [
+        "2026 LPL 第三賽段決賽｜呆梦demo",
+        "https://www.youtube.com/watch?v=lasvi7iK_gE"
+      ],
+      [
+        "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "https://www.youtube.com/watch?v=WiKZvGc-dPw"
+      ],
+      [
+        "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "https://www.youtube.com/watch?v=TTkpozb7Fuw"
+      ],
+      [
+        "2026 LPL 第一賽段｜NLF賽事精華",
+        "https://www.youtube.com/watch?v=5vueEiSpPM0"
+      ]
+    ],
+    "chapters": [],
+    "start": 194,
+    "auto_window": false,
+    "title": "AL老闆直播爆氣|上集",
+    "credit": "2026-11-12 菲姐直播｜魄羅大聯盟",
+    "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+    "id": "youtube:aUKVJwdKEhk@193.6_v2",
+    "yt_title": "AL老闆直播爆氣「不要罵我，我是給錢的人！」放話想買Elk，WBG真的送走了 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.65,
+    "look": "news",
+    "avg_seg": 3.6,
+    "callouts": 8,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 138,
+    "first_say": "AL是LPL冠軍，世界賽卻一局沒贏，老闆直播直接爆氣。"
+  },
+  {
+    "name": "02_Viper回韓國_下集",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-30\\gaming\\02_Viper回韓國_下集\\short.mp4",
+    "seconds": 56,
+    "segments": 12,
+    "mode": "narrated",
+    "bgm": "Inspired",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "2026 BLG 冠軍分享會｜LPL TV",
+        "https://www.youtube.com/watch?v=yykZIlkAjC8"
+      ],
+      [
+        "2026 世界賽決賽｜LoL Esports",
+        "https://www.youtube.com/watch?v=c5ZgeZ0QdDI"
+      ],
+      [
+        "2026 世界賽決賽｜YouTube @바이퍼 Viper",
+        "https://www.youtube.com/watch?v=C0Ej-hkfgIk"
+      ],
+      [
+        "2026-11-27 韓媒報導整理｜YouTube 붐바야",
+        "https://www.youtube.com/watch?v=99qTpnrM5GU"
+      ],
+      [
+        "2026-11-27 Viper 直播｜魄羅大聯盟",
+        "https://www.youtube.com/watch?v=NgVcuThm97E"
+      ],
+      [
+        "2026-11-27 ON 直播｜魄羅大聯盟",
+        "https://www.youtube.com/watch?v=NgVcuThm97E"
+      ]
+    ],
+    "chapters": [],
+    "start": 251,
+    "auto_window": false,
+    "title": "Viper回韓國｜下集",
+    "credit": "2026 BLG 冠軍分享會｜LPL TV",
+    "url": "https://www.youtube.com/watch?v=yykZIlkAjC8",
+    "id": "youtube:yykZIlkAjC8@250.8_v2",
+    "yt_title": "Viper確定回韓國？親手按讚轉隊新聞，KRX預告12/4公布！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.65,
+    "look": "classic",
+    "avg_seg": 4.7,
+    "callouts": 10,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 242,
+    "first_say": "ON第一次見面就說要帶Viper拿世界冠軍，11月14日他們真的做到了！"
+  }
+]

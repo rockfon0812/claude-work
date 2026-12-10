@@ -1,0 +1,42 @@
+# 金鑰與帳號（絕不上傳）
+.env
+.env.*
+secrets/
+*.pem
+*token*.json
+client_secret*.json
+credentials*.json
+.claude/settings.local.json
+
+# 環境與模型
+.venv/
+models/
+__pycache__/
+*.pyc
+
+# 媒體與暫存（太大，留在本機）
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.ttf
+*.otf
+data/cache/
+data/peek/
+data/pipeline_runs/
+data/backup/
+data/work/**/*.part
+*.log
+data/info/
+*.db
+*.srt

@@ -1,0 +1,41 @@
+【YouTube Shorts】
+標題：巴塞隆納全場幫 Peyz 驚喜慶生！角落 Oner 舉機狂拍，Caedrel 笑虧「像 50 歲老爸」？ #Shorts
+說明：
+2026 巴塞隆納紅牛盃（2026-12-05）場間超暖彩蛋：主持人宣布前一天是 Peyz 的生日，突襲號召全場巴塞隆納觀眾一起合唱生日快樂歌，並送上大蛋糕！Peyz 害羞笑說完全沒想過會在舞台上收到蛋糕，這份回憶會記一輩子。
+
+結果鏡頭往舞台右後方一掃，Caedrel 瞬間抓包躲在角落的 Oner 舉著相機全程專注拍 Peyz，當場伸手模仿大笑「他拍 Vlog 的樣子超像 50 歲老爸，簡直在看自己兒子過生日」！
+
+註：僅開頭 1 句前提為 AI 語音（zh-TW-HsiaoChenNeural），主體全程保留舞台現場與 Caedrel 原聲並配忠實繁中字幕；「前一天生日」照主持人現場原話。
+素材來源：
+・Caedrel Clips 官方精華：https://www.youtube.com/watch?v=Kqh_jk9lK4U
+
+延伸看：W49 巴塞隆納紅牛盃 T1 爆笑全紀錄長片（預計 12-07 19:00 上架，上架後補綁）
+訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！
+原出處：Caedrel Clips / Red Bull Esports
+https://www.youtube.com/watch?v=Kqh_jk9lK4U
+音樂：Carefree — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#Shorts #英雄聯盟 #LOL #LCK #T1 #Peyz #Oner #Caedrel #紅牛盃 #T1實況 #電競
+
+【TikTok】
+文案：
+巴塞隆納全場幫 Peyz 驚喜慶生！角落 Oner 舉機狂拍，Caedrel 笑虧「像 50 歲老爸」？ #Shorts #英雄聯盟 #LOL #LCK #T1 #Peyz #Oner #Caedrel #紅牛盃 #T1實況 #電競
+（來源：Caedrel Clips / Red Bull Esports｜音樂：Carefree — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：53 秒｜片段數：4｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】（fix1 重算，依 fix_redbull_1.md 放大 c4 Oner 並改紅圈）
+- 修改內容：
+  1. 以 `data/work/2026-12-06_rb04/build_c4_zoom.py` 重製 c4（`c4_rb04.mp4`，原片 Kqh_jk9lK4U 158.0–171.8s，嚴格 1.0x 原速、無鏡像）：前 2.1s 保留舞台原始全景，2.1–3.3s 平順推近至 Oner 所在區域（crop 560px vs 原 1250px，**放大 2.23 倍** ≥1.8x），3.5–13.8s 動態追蹤舉著手持相機拍 Vlog 的 Oner，臉部與手持相機清晰可見；原黃框改為放大後的醒目紅圈（#FF2020＋黑邊）。
+  2. 下方 Caedrel 模仿 50 歲老爸舉機鏡頭、旁白、字幕、配樂與封面 `cover.jpg` 皆完整保留未改。
+- 技術指標：52.7s（t1_live E2=B 46–56s；4 段：14.9s／12.0s／12.0s／13.8s，皆 ≥8s 且 ≤15s 轉播紅線）、gap_check=0、audio_check 0 死寂段／片尾 2s -24.9 dB、ebur128 I=-14.4 LUFS／LRA=9.2 LU／Peak=-1.4 dBFS、無進度條、無片尾、白閃 3 次（14.9s／26.9s／38.9s）。
+- 語音與原聲對照（listen.py --file short.mp4，small zh 0–3.0s＋en 38.9–52.7s 與 42.5–52.7s）：
+  1. 0.0–2.0s（TTS HsiaoChen +10%）：實聽「全場幫佩茲驚喜慶生」↔ 字幕「全場幫Peyz驚喜慶生！」✅
+  2. 1.5–38.9s（c1–c3 未變動）：主持人宣布前一天為 Peyz 生日、萬人合唱生日歌、翻譯轉述這份回憶會記一輩子 ✅
+  3. 38.9–52.7s（c4_rb04.mp4，原音 1:1 保留）：實聽 42.5–48.0s「Look at Oner vlogging. He's vlogging like a 50 year old dad. He's like this. It's like watching his son have a birthday」↔ 繁中字幕吻合，放大紅圈 Oner 舉機畫面精準同步 ✅
+- 畫面與轉換元素：已從新版 short.mp4 重抽 53 格 sheet.jpg＋check.jpg＋cover.jpg（封面不動，T1實況 #22C55E、「全場幫Peyz慶生｜Oner拍得像老爸」）逐格目視確認 0:39–0:41 全景→0:42–0:52 Oner 放大 2.23x 與紅圈全程清楚套住舉機 Oner、無聊天室殘邊、無壓臉無疊字；E1=B、說明欄延伸看／訂閱兩行＋CC BY 授權＋原片網址均齊全；未動🔒鎖定念法。
+- 版權風險：高（含 Red Bull 現場舞台與 Caedrel 實況反應，≤58s，未做鏡像／變調／改速／遮浮水印）。

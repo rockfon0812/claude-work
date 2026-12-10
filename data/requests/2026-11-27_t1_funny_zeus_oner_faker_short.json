@@ -1,0 +1,381 @@
+{
+  "project_id": "proj_20261127_t1_funny_zeus_oner_faker",
+  "job_id": "job_20261127_t1_funny_zeus_oner_faker",
+  "title": "01_Zeus回歸T1最崩潰的是Faker_上野雙活寶實況尖叫逼瘋李哥名場面",
+  "category": "gaming",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 47000,
+  "style": "esports_funny_stream_short",
+  "language": "zh-TW",
+  "audience": "台灣英雄聯盟與 T1 電競觀眾",
+  "bgm_path": "assets/bgm/funny/Fluffing a Duck.mp3",
+  "bgm_volume": 0.14,
+  "assets": [
+    {
+      "asset_id": "t1f_cover",
+      "path": "data/cards/2026-11-27/t1f_cover.jpg"
+    },
+    {
+      "asset_id": "t1f_faker_raw",
+      "path": "data/cache/t1_funny_2026/faker_tired_oner_zeus.mp4"
+    },
+    {
+      "asset_id": "t1f_duo_a",
+      "path": "data/cache/t1_funny_2026/faker_tired_oner_zeus.mp4"
+    },
+    {
+      "asset_id": "t1f_duo_b",
+      "path": "data/cache/t1_funny_2026/faker_tired_oner_zeus.mp4"
+    },
+    {
+      "asset_id": "t1f_duo_c",
+      "path": "data/cache/t1_funny_2026/faker_tired_oner_zeus.mp4"
+    },
+    {
+      "asset_id": "t1f_cta_a",
+      "path": "data/cards/2026-11-27/t1f_cta.jpg"
+    },
+    {
+      "asset_id": "t1f_cta_b",
+      "path": "data/cards/2026-11-27/t1f_cta.jpg"
+    }
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261127_t1_funny_zeus_oner_faker",
+      "job_id": "job_20261127_t1_funny_zeus_oner_faker",
+      "title": "01_Zeus回歸T1最崩潰的是Faker_上野雙活寶實況尖叫逼瘋李哥名場面",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 47000,
+      "style": "esports_funny_stream_short",
+      "audience": "台灣英雄聯盟與 T1 電競觀眾"
+    },
+    "assets": [
+      {
+        "asset_id": "t1f_cover",
+        "path": "data/cards/2026-11-27/t1f_cover.jpg",
+        "media_type": "image",
+        "credit": "T1 Stream Highlights"
+      },
+      {
+        "asset_id": "t1f_faker_raw",
+        "path": "data/cache/t1_funny_2026/faker_tired_oner_zeus.mp4",
+        "media_type": "video",
+        "credit": "T1 Stream: Faker / Oner / Zeus"
+      },
+      {
+        "asset_id": "t1f_duo_a",
+        "path": "data/cache/t1_funny_2026/faker_tired_oner_zeus.mp4",
+        "media_type": "video",
+        "credit": "T1 Stream: Oner & Zeus Super Bunny Man"
+      },
+      {
+        "asset_id": "t1f_duo_b",
+        "path": "data/cache/t1_funny_2026/faker_tired_oner_zeus.mp4",
+        "media_type": "video",
+        "credit": "T1 Stream: Oner & Zeus Super Bunny Man"
+      },
+      {
+        "asset_id": "t1f_duo_c",
+        "path": "data/cache/t1_funny_2026/faker_tired_oner_zeus.mp4",
+        "media_type": "video",
+        "credit": "T1 Stream: Oner & Zeus Super Bunny Man"
+      },
+      {
+        "asset_id": "t1f_cta_a",
+        "path": "data/cards/2026-11-27/t1f_cta.jpg",
+        "media_type": "image",
+        "credit": "T1 2027-2029 ZOFK + Peyz"
+      },
+      {
+        "asset_id": "t1f_cta_b",
+        "path": "data/cards/2026-11-27/t1f_cta.jpg",
+        "media_type": "image",
+        "credit": "T1 2027-2029 ZOFK + Peyz"
+      },
+      {
+        "asset_id": "bgm_funny",
+        "path": "assets/bgm/funny/Fluffing a Duck.mp3",
+        "media_type": "audio",
+        "credit": "Kevin MacLeod (CC BY 4.0)"
+      }
+    ],
+    "timeline": {
+      "duration_ms": 47000,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": [
+        "video_main",
+        "audio_main",
+        "audio_bgm",
+        "subtitle_main"
+      ]
+    },
+    "clips": [
+      {
+        "clip_id": "c01_t1f_cover",
+        "asset_id": "t1f_cover",
+        "source_in_ms": 0,
+        "source_out_ms": 7144,
+        "timeline_start_ms": 0,
+        "track": "video_main",
+        "purpose": "hook",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin",
+          "flash_hit"
+        ],
+        "note": "Cover hook"
+      },
+      {
+        "clip_id": "c02_t1f_faker_raw",
+        "asset_id": "t1f_faker_raw",
+        "source_in_ms": 0,
+        "source_out_ms": 7800,
+        "timeline_start_ms": 7144,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 1.0,
+        "mute": false,
+        "effects": [],
+        "note": "RAW: Faker hearing screams behind him"
+      },
+      {
+        "clip_id": "c03_t1f_duo_a",
+        "asset_id": "t1f_duo_a",
+        "source_in_ms": 22000,
+        "source_out_ms": 30000,
+        "timeline_start_ms": 14944,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.96,
+        "mute": false,
+        "effects": [],
+        "note": "RAW: Oner & Zeus screaming Bunny Man pt1"
+      },
+      {
+        "clip_id": "c04_t1f_duo_b",
+        "asset_id": "t1f_duo_b",
+        "source_in_ms": 30000,
+        "source_out_ms": 38000,
+        "timeline_start_ms": 22944,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.96,
+        "mute": false,
+        "effects": [],
+        "note": "RAW: Oner & Zeus wheeze laughing pt2"
+      },
+      {
+        "clip_id": "c05_t1f_duo_c",
+        "asset_id": "t1f_duo_c",
+        "source_in_ms": 38000,
+        "source_out_ms": 45500,
+        "timeline_start_ms": 30944,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.96,
+        "mute": false,
+        "effects": [],
+        "note": "RAW: Clutch portal clear + queue pop pt3"
+      },
+      {
+        "clip_id": "c06_t1f_cta_a",
+        "asset_id": "t1f_cta_a",
+        "source_in_ms": 0,
+        "source_out_ms": 4278,
+        "timeline_start_ms": 38444,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "2029 CTA card pt1"
+      },
+      {
+        "clip_id": "c07_t1f_cta_b",
+        "asset_id": "t1f_cta_b",
+        "source_in_ms": 0,
+        "source_out_ms": 4278,
+        "timeline_start_ms": 42722,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "2029 CTA card pt2"
+      }
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "t1f_00_hook",
+        "text": "t1f_00_hook",
+        "timeline_start_ms": 80,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/29d88b3ef275230f3e3354c3.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "t1f_01_outro",
+        "text": "t1f_01_outro",
+        "timeline_start_ms": 38544,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/3d9cc4464bd1866d9e0bf51b.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 15,
+      "entries": [
+        {
+          "index": 1,
+          "start_ms": 80,
+          "end_ms": 4964,
+          "text": "Zeus 正式回歸 T1，但最崩潰的竟然是 Faker？"
+        },
+        {
+          "index": 2,
+          "start_ms": 5014,
+          "end_ms": 6894,
+          "text": "直接聽李哥實況原音！"
+        },
+        {
+          "index": 3,
+          "start_ms": 7444,
+          "end_ms": 9744,
+          "text": "[隔壁傳來不明慘叫] 喔喔喔！！啊啊啊！！"
+        },
+        {
+          "index": 4,
+          "start_ms": 9844,
+          "end_ms": 12144,
+          "text": "Faker（淡定補刀）：「這什麼聲音啊……」"
+        },
+        {
+          "index": 5,
+          "start_ms": 12244,
+          "end_ms": 14744,
+          "text": "Faker：「是誰在辦生日派對嗎？」"
+        },
+        {
+          "index": 6,
+          "start_ms": 15144,
+          "end_ms": 18344,
+          "text": "【真相揭曉】其實是 Oner 跟 Zeus 在玩兔子人！"
+        },
+        {
+          "index": 7,
+          "start_ms": 22144,
+          "end_ms": 25944,
+          "text": "上野雙活寶笑到缺氧：「怎麼辦啊啊啊！！」"
+        },
+        {
+          "index": 8,
+          "start_ms": 31144,
+          "end_ms": 34544,
+          "text": "「衝啊！！」極限通關＋排位剛好跳出來！"
+        },
+        {
+          "index": 9,
+          "start_ms": 34744,
+          "end_ms": 38144,
+          "text": "Faker 的耳朵直到 2029 都別想安靜了！"
+        },
+        {
+          "index": 10,
+          "start_ms": 38544,
+          "end_ms": 42322,
+          "text": "這對上野雙活寶又要合體到 2029 了！"
+        },
+        {
+          "index": 11,
+          "start_ms": 42372,
+          "end_ms": 46150,
+          "text": "你覺得誰會先被搞崩潰？留言告訴熊博士！"
+        }
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bed_hook_funny",
+        "asset_id": "bgm_funny",
+        "source_in_ms": 0,
+        "source_out_ms": 7144,
+        "timeline_start_ms": 0,
+        "volume": 0.14,
+        "fade_in_ms": 200,
+        "fade_out_ms": 380,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_outro_funny",
+        "asset_id": "bgm_funny",
+        "source_in_ms": 7144,
+        "source_out_ms": 15700,
+        "timeline_start_ms": 38444,
+        "volume": 0.14,
+        "fade_in_ms": 300,
+        "fade_out_ms": 650,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {
+        "from_clip_id": "c01_t1f_cover",
+        "to_clip_id": "c02_t1f_faker_raw",
+        "type": "flash",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c02_t1f_faker_raw",
+        "to_clip_id": "c03_t1f_duo_a",
+        "type": "flash",
+        "duration_ms": 200
+      },
+      {
+        "from_clip_id": "c05_t1f_duo_c",
+        "to_clip_id": "c06_t1f_cta_a",
+        "type": "fade",
+        "duration_ms": 240
+      }
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261127_t1_funny_zeus_oner_faker/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261127_t1_funny_zeus_oner_faker/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 19,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

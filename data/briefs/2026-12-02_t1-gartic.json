@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "for_upload": "2026-12-03 或之後（常青題材）",
+  "domain": "gaming",
+  "topic_code": "t1-gartic",
+  "requested_by_user": "2026-12-01「製作t1成員完畫畫遊戲直播精華片段剪輯」",
+  "items": [
+    {
+      "id": "g01",
+      "topic": "T1 直播玩 Gartic Phone（傳話畫畫）：『吃 Pepero 的 Doran』一路傳成『Doran 和 Oner 終於打起來』；還有對 Faker 吐舌頭被傳成跳繩、早上 10 點才起床的 Oner",
+      "mode": "highlight（原聲為主＋繁中字幕；開頭 1 句、結尾 1 句旁白）",
+      "why_now": "使用者指定題材；頻道 T1 實況互動類最強（Faker 欺負隊友 37,175、Oner 跟 Zeus 玩遊戲 17,501）；Doran 11 月已轉去 DK → 現俊雙人組（Doran、Oner 本名都叫 Hyeon-jun）在 T1 最後的同樂直播",
+      "first_frame": "650s『결국 주먹다짐을 하는 도란과 오너』兩人打架的圖（Fight 字樣），或 655s Oner 笑到彎腰",
+      "angle": "傳話畫畫越傳越歪：從 Doran 吃 Pepero 傳到 Doran 跟 Oner 打起來，Oner 笑說『這也太超過了吧』",
+      "facts": [
+        {"id": "F1", "level": "official", "text": "T1 官方 YouTube 2026-10-14《스타, 발로란트, 그리고 갈틱폰 도오페는 언제나 아름답다 [꿀잼.zip #38]》（T1 STREAM HIGHLIGHTS 2026，756 秒，畫面燒有官方韓英字幕）；420–738s 為 Oner 直播視角的 Gartic Phone", "url": "https://www.youtube.com/watch?v=NrO8g5n5W0A", "checked_by": "Claude Code 本機抽格 0–756s 每 5 秒（data/work/gartic_sheet_380-570.jpg、gartic_sheet_570-756.jpg）"},
+        {"id": "F2", "level": "official", "text": "T1 官方《Thank you, Choi 'Doran' Hyeon-Jun》：Doran 離開 T1（之後加入 DK）", "url": "https://www.youtube.com/watch?v=geP1C28wCeE"},
+        {"id": "F3", "level": "official", "text": "畫面題目與官方字幕（抽格讀到，剪前要 peek --every 1 逐秒核對）：440s『서로 팟 하는 현준듀오』；445s 題目『상혁이한테 메롱 하는 오너』[Oner sticking his tongue out at Faker]；470–495s 『위시런 10분컷한 오너』→畫 10:00；500s 題目『고구마 먹는 페이즈』[Peyz eating sweet potato]；515s 題目『줄넘기하는 오너』[Oner jumping rope]；530s『아 진짜 망했다』Man, this is cooked；575–580s『우리는 최강』Wow~ We are the ultimate；595s『빼빼로 먹는 도란』[Doran eating Pepero]，Oner『어 뭐야?』Oh, what?；600–605s『뭐야 이건 또?』What is this?；610s『???? 초콜릿 먹는 도란』；615s『프로틴 마시는 오너』；620s『이거 내가 지리게 잘 그렸지』I drew this one SO well；625s『나쁘지 않아』Not bad；645–650s『결국 주먹다짐을 하는 도란과 오너』、『어디 왜 이렇게까지 가는 거야』Why is it escalating this far?；655s『아 예반데』Okay, that's just too much；665–670s『상혁이한테 메롱 하는 오너』→『립스틱 칠한 오너..?』；685s『아 이거 줄넘기를 맞혔어?』；700s『된다니까 나는』See, mine's legit；720–730s『위시런 10분컷한 오너』→『아침 10시에 일어난 오너』[Oner waking up at 10 AM]；735s『굿 나잇』Good night", "url": "https://www.youtube.com/watch?v=NrO8g5n5W0A"}
+      ],
+      "clips": [
+        {"start": 592, "end": 612, "sees": "題目『빼빼로 먹는 도란』→Doran 的圖→被猜成巧克力", "subs": "어 뭐야? / 뭐야 이건 또? / 여기서 또 왜 그래 …"},
+        {"start": 612, "end": 630, "sees": "『프로틴 마시는 오너』→『서로 팟 하는 현준듀오』、Oner 自誇畫得超好", "subs": "이거 내가 지리게 잘 그렸지 / 나쁘지 않아"},
+        {"start": 640, "end": 660, "sees": "最後一格『결국 주먹다짐을 하는 도란과 오너』Fight 圖、Oner 笑到彎腰（655s 臉部特寫）", "subs": "어디 왜 이렇게까지 가는 거야 / 아 예반데"},
+        {"start": 664, "end": 702, "sees": "『상혁이한테 메롱 하는 오너』→『립스틱 칠한 오너』→跳繩；Oner『된다니까 나는』", "subs": "아 이거 줄넘기를 맞혔어? / 된다니까 나는"},
+        {"start": 715, "end": 737, "sees": "『위시런 10분컷한 오너』被傳成『아침 10시에 일어난 오너』；735s 굿 나잇", "subs": "Good night"},
+        {"start": 440, "end": 450, "sees": "備用：題目卡『상혁이한테 메롱 하는 오너』、Oner vs Doran 圖", "subs": ""},
+        {"start": 575, "end": 582, "sees": "備用：『우리는 최강』Oner 笑倒", "subs": "Wow~ We are the ultimate"}
+      ],
+      "editor_notes": [
+        "每段先 peek.py --every 1 逐秒讀官方燒錄的韓英字幕再翻成台灣口語；原話沒有的不加。圖上的題目文字也照官方英文字幕翻（例如 [Doran eating Pepero]）",
+        "傳話鏈要讓觀眾看懂『題目→畫→猜』：每次換題目時用頂部短跳字標『題目：吃 Pepero 的 Doran』，畫完再標『被猜成：…』",
+        "畫面是直播桌面（遊戲網頁在中間、Oner 視訊在左下）：畫圖畫面用 zoom＋focus 對準中央畫布；Oner 笑的反應用 focus 0.1／focus_y 0.9 或全螢幕臉部那幾秒（655、700s）",
+        "原片底部韓英字幕用 cover_subs 霧化後放繁中字幕；保留 T1 STREAM HIGHLIGHTS 浮水印",
+        "Doran 念 Doran（英文），Oner 念 Oner，Faker 念 Faker，Peyz 念『佩茲』（字典）。Pepero 寫『Pepero 巧克力棒』",
+        "結尾旁白一句：『現在 Doran 去了 DK，明年這對現俊雙人組要在場上真的打起來了』（Doran 加入 DK 有 T1 官方告別片＋本頻道 11-21 官宣片為據）",
+        "版權：T1 官方頻道（中）；原聲片段 ≤58 秒"
+      ],
+      "cover": "650s Fight 圖或 655s Oner 笑彎腰；大字建議「吃Pepero|傳到打起來」，tag『T1 直播』",
+      "suggest": {"look": "meme 或 pop", "sub_font": "huninn", "length": "45–58 秒"}
+    }
+  ]
+}

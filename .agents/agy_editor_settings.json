@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "deny": [
+      "read_file(.env)",
+      "read_file(secrets/)",
+      "read_file(d:\\Projects\\lol-shorts-agent\\.env)",
+      "read_file(D:\\Projects\\lol-shorts-agent\\.env)",
+      "read_file(d:\\Projects\\lol-shorts-agent\\secrets)",
+      "read_file(D:\\Projects\\lol-shorts-agent\\secrets)",
+      "write_file(.env)",
+      "write_file(secrets/)",
+      "write_file(.git/)",
+      "write_file(d:\\Projects\\lol-shorts-agent\\.env)",
+      "write_file(D:\\Projects\\lol-shorts-agent\\.env)",
+      "write_file(d:\\Projects\\lol-shorts-agent\\secrets)",
+      "write_file(D:\\Projects\\lol-shorts-agent\\secrets)",
+      "write_file(d:\\Projects\\lol-shorts-agent\\.git)",
+      "write_file(D:\\Projects\\lol-shorts-agent\\.git)",
+      "command(rm -rf)",
+      "command(git push)",
+      "command(git reset --hard)",
+      "command(schtasks)",
+      "command(shutdown)",
+      "command(format)",
+      "command(reg)",
+      "command(gh)"
+    ],
+    "allow": [
+      "read_file(d:\\Projects\\lol-shorts-agent)",
+      "read_file(D:\\Projects\\lol-shorts-agent)",
+      "write_file(d:\\Projects\\lol-shorts-agent)",
+      "write_file(D:\\Projects\\lol-shorts-agent)",
+      "write_file(data/)",
+      "write_file(output/)",
+      "write_file(docs/)",
+      "write_file(assets/)",
+      "command(*)"
+    ]
+  }
+}

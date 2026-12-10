@@ -1,0 +1,881 @@
+[
+  {
+    "style": "gaming",
+    "mode": "highlight",
+    "look": "news",
+    "id": "youtube:8fXw3nQ-5PE@3884",
+    "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+    "credit": "LoL Esports 官方轉播／YouTube：Cielo-聯盟精華",
+    "title": "Xun 夜曲搶下巴龍|BLG 一波打穿奪冠",
+    "design": "風格設計：news（紅色橫幅＋深色底）當成賽事快報；節奏是「結果先講→倒帶→慢動作→一路推到主堡」，前 4 秒就是主播喊拿到巴龍；亮點手法是搶龍瞬間 0.5 倍慢動作推近重播，結尾從比賽畫面硬切成滿版擁抱。",
+    "layout": "zoom",
+    "zoom": 1.43,
+    "bgm": "epic/Volatile Reaction",
+    "segments": [
+      {
+        "start": 3884.4,
+        "end": 3888.2,
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.8
+          }
+        ],
+        "note": "鉤子：巴龍坑內雙方技能炸開，畫面上方跳出遊戲訊息「Blue team has stolen Baron Nashor!」（BLG 是藍方），左上角出現 BLG 的 BARON POWERPLAY；遊戲時間 41:52–41:56，計分板 BLG 17：GEN 11。",
+        "source_text": "主播：「先進場…夜曲！夜曲拿到了巴龍」（本機語音辨識聽寫）"
+      },
+      {
+        "start": 3879.4,
+        "end": 3884.4,
+        "transition": "flash",
+        "callout": {
+          "text": "GEN.G 開巴龍",
+          "at": 0.3,
+          "dur": 1.8
+        },
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 2.4
+          }
+        ],
+        "note": "倒帶：GEN 的 Canyon、Ruler、Duro、Kiin 圍在巴龍旁邊打，巴龍頭上的血量數字從 8 千多掉到 3 千多；BLG 五人站在龍坑下方。遊戲時間 41:47–41:52。",
+        "source_text": "主播：「再吃再吃…（打）到一半左右了…那可以拉掉了耶…先進場」（聽寫，部分字不確定，沒上字幕）"
+      },
+      {
+        "start": 3884.6,
+        "end": 3886.6,
+        "speed": 0.5,
+        "mute": true,
+        "transition": "flash",
+        "fx": "zoomin",
+        "callout": {
+          "text": "慢動作重播",
+          "at": 0.2,
+          "dur": 1.4
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 1.3
+          }
+        ],
+        "note": "慢動作重播搶龍瞬間（2 秒放慢成 4 秒）：巴龍血量見底，畫面上方跳出「Blue team has stolen Baron Nashor!」。",
+        "source_text": "靜音（慢動作）"
+      },
+      {
+        "start": 3888.1,
+        "end": 3890.6,
+        "transition": "cut",
+        "note": "搶到龍之後 BLG 直接開團：上方擊殺訊息「BLG Bin has slain GEN Canyon!」，擊殺數變 18：11；左上角 BARON POWERPLAY。",
+        "source_text": "主播：「那這一波 GEN.G 他們要怎麼去處理呢」（聽寫）"
+      },
+      {
+        "start": 3895.0,
+        "end": 3900.4,
+        "transition": "cut",
+        "note": "龍坑下方的團戰：上方擊殺訊息「BLG Xun has slain GEN Chovy!」，擊殺數 19：11。",
+        "source_text": "主播：「接下來先處理到的 Chovy…BLG 的這個團戰打得太好了吧」（聽寫）"
+      },
+      {
+        "start": 3943.0,
+        "end": 3947.8,
+        "transition": "flash",
+        "callout": {
+          "text": "拆掉主堡",
+          "at": 3.4,
+          "dur": 1.3
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 4.1
+          }
+        ],
+        "note": "BLG 帶著巴龍增益打進 GEN 基地：門牙塔倒（Red turret destroyed!），3947 秒主堡爆炸、擊殺數 21：11、遊戲時間 42:56；下方選手鏡頭裡 BLG 選手站起來互抱。",
+        "source_text": "主播：「BLG 選擇直進…下來拚一波…點塔就贏了…BLG 獲得了…」（聽寫）"
+      },
+      {
+        "start": 3947.8,
+        "end": 3949.4,
+        "transition": "cut",
+        "layout": "fit",
+        "note": "官方的 WORLDS 26 轉場畫面：左上是 BLG 選手擁抱的子畫面、右下是主堡爆炸的小畫面；用完整畫面（fit）避免 WORLDS 字樣被裁掉。",
+        "source_text": "主播：「…世界冠軍！」（同一句，聲音連續）"
+      },
+      {
+        "start": 3949.4,
+        "end": 3953.6,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.42,
+        "note": "BLG 選手在選手席抱成一團（背上看得到 KNIGHT），背景是滿場觀眾的燈海。",
+        "source_text": "主播：「（BLG 獲得了）世界冠軍！…終於」（聽寫）"
+      },
+      {
+        "start": 4026.5,
+        "end": 4029.0,
+        "transition": "flash",
+        "mute": true,
+        "layout": "fit",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "note": "官方結算畫面：BLG WIN 21｜42:58 GAMETIME｜11 LOSS GEN；GOLD 89.7K：79.8K、BARONS 2：1。",
+        "source_text": "靜音（結算畫面）"
+      }
+    ],
+    "subs": [
+      [
+        3886.1,
+        3888.1,
+        "夜曲！夜曲拿到了巴龍！"
+      ],
+      [
+        3898.2,
+        3900.4,
+        "BLG 這個團戰打得太好了吧"
+      ],
+      [
+        3947.0,
+        3947.8,
+        "BLG 獲得了世界冠軍！"
+      ],
+      [
+        3947.8,
+        3949.4,
+        "BLG 獲得了世界冠軍！"
+      ],
+      [
+        3949.4,
+        3951.5,
+        "BLG 獲得了世界冠軍！"
+      ]
+    ],
+    "emphasis": [
+      "巴龍",
+      "世界冠軍"
+    ],
+    "facts": [
+      "2026 世界賽決賽 BLG 3–1 GEN.G（先輸第一局、再連贏三局）；這是第四局。出處：選題單（keengamer 報導、魚丸影片 568 秒官方字卡 IN 3-1 WIN VS GEN）。",
+      "這顆巴龍是「搶」：我親眼看 Cielo 影片 3873–3884 秒，GEN 四人圍著巴龍打、巴龍血量數字一路下降；3885 秒遊戲訊息是「Blue team has stolen Baron Nashor!」（BLG 是藍方、增益圖示出現在 BLG 一側）；主播 3900–3903 秒說「這個重擊為什麼這樣又能搶到」、3916–3920 秒說「這 Xun 太強了，他這個重擊太強了」（聽寫）。",
+      "搶到巴龍的是 Xun 的夜曲：主播 3886 秒「夜曲拿到了巴龍」（聽寫）；第四局 Xun 用夜曲（選題單，出處 keengamer）。",
+      "搶龍後的擊殺：BLG Bin has slain GEN Canyon（3888 秒）、BLG Xun has slain GEN Chovy（3895 秒），都是畫面上的遊戲訊息。",
+      "第四局 BLG 21–11、遊戲時間 42:58、巴龍 2–1。出處：Cielo 影片 4026 秒官方結算畫面。",
+      "搶龍在遊戲時間 41:52、主堡在 42:56–42:58 倒下（畫面計時），前後約 65 秒。"
+    ],
+    "yt_title": "Xun 夜曲搶下 GEN.G 的巴龍，BLG 一波打穿主堡奪下世界冠軍｜2026 世界賽決賽第四局",
+    "description": "2026 世界賽決賽 BLG vs GEN.G 第四局：41 分鐘 GEN.G 開巴龍，Xun 的夜曲進場把巴龍搶走，BLG 接著贏下團戰、帶著巴龍增益一路拆到主堡，21–11 拿下這一局，系列賽 3–1 奪冠。畫面取自 LoL Esports 官方中文轉播。",
+    "hashtags": [
+      "英雄聯盟",
+      "LOL",
+      "BLG",
+      "Xun",
+      "GENG",
+      "世界賽",
+      "Worlds2026",
+      "決賽",
+      "LPL",
+      "聯盟精華"
+    ],
+    "zoom_note": "zoom 用 1.43 而不是 1.2–1.3：這支來源左下角有贊助商字卡（0–15% 寬）、右下角有小地圖（85–100% 寬），1.25 會把兩者各裁掉一半；1.43 剛好切在字卡與選手鏡頭之間，計分板（27–73% 寬）與兩側選手鏡頭都完整。"
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "id": "youtube:8fXw3nQ-5PE@3954",
+    "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+    "credit": "LoL Esports 官方轉播／YouTube：Cielo-聯盟精華",
+    "title": "BLG 隊史第一冠|擊敗四支韓國隊",
+    "design": "風格設計：impact（滿版直式＋黃底大標＋逐詞大字幕），全片是人物與場館鏡頭，用滿版放大情緒；節奏是 1.5 秒主堡爆炸硬切到擁抱，之後一句旁白配兩個鏡頭；亮點手法是舉盃特寫 0.5 倍慢動作＋boom，全景鏡頭逐段切回 zoom 版面避免裁掉大螢幕。",
+    "layout": "fill",
+    "focus": 0.45,
+    "orig_volume": 0.15,
+    "bgm": "epic/Heroic Age",
+    "segments": [
+      {
+        "start": 3946.2,
+        "end": 3947.7,
+        "transition": "cut",
+        "layout": "fill",
+        "say": "主堡爆了！BLG 拿下世界冠軍",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.9
+          }
+        ],
+        "note": "鉤子：GEN 主堡被 BLG 圍攻、3947 秒爆炸，擊殺數 21：11、遊戲時間 42:56；畫面下方五格選手鏡頭裡 BLG 選手已經站起來互抱。 滿版只留中間三分之一：主堡在正中、下方是 KNIGHT 那一格選手鏡頭。",
+        "source_text": "主播：「點塔就贏了…BLG 獲得了世界冠軍」（聽寫；原音壓低）",
+        "focus": 0.49
+      },
+      {
+        "start": 3954.0,
+        "end": 3957.4,
+        "transition": "cut",
+        "focus": 0.38,
+        "note": "BLG 五人在選手席抱成一圈的近景，後方是滿場觀眾燈海。",
+        "source_text": "主播：「升起的太陽，劃破了 LPL…的長夜」（聽寫，中間兩個字不確定；原音壓低）"
+      },
+      {
+        "start": 3963.6,
+        "end": 3966.6,
+        "transition": "cut",
+        "focus": 0.42,
+        "say": "這是他們隊史第一座世界冠軍",
+        "callout": {
+          "text": "隊史第一冠",
+          "at": 0.9,
+          "dur": 1.8
+        },
+        "note": "另一個角度的擁抱：背對鏡頭的選手外套上寫 KNIGHT，有人高舉雙手；接著看得到背號 ON。",
+        "source_text": "現場歡呼（原音壓低）"
+      },
+      {
+        "start": 3969.4,
+        "end": 3971.2,
+        "transition": "cut",
+        "focus": 0.5,
+        "note": "台下觀眾歡呼，有人舉著手寫的「BLG」紙牌（官方轉播鏡頭，只用不到 2 秒）。",
+        "source_text": "現場歡呼"
+      },
+      {
+        "start": 3957.8,
+        "end": 3962.4,
+        "transition": "flash",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "fx": "zoomout",
+        "say": "也是2021年EDG之後，LPL第一冠",
+        "note": "場館全景：環形大螢幕打出「VICTORY」與 BLG 隊徽，舞台噴出煙火；最後一秒螢幕換成「BILIBILI GAMING」。",
+        "source_text": "現場歡呼"
+      },
+      {
+        "start": 3976.8,
+        "end": 3981.2,
+        "transition": "flash",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.42,
+        "say": "而且這一屆，他們擊敗了四支韓國隊伍",
+        "callout": {
+          "text": "擊敗 4 支 LCK",
+          "at": 1.6,
+          "dur": 1.8
+        },
+        "note": "GEN 選手站在選手席，外套背面看得到 CANYON、CHOVY、RULER、KIIN；BLG 選手走過去和他們握手、擁抱。",
+        "source_text": "現場歡呼"
+      },
+      {
+        "start": 3997.6,
+        "end": 4002.9,
+        "transition": "flash",
+        "focus": 0.47,
+        "say": "2024年決賽輸給T1，這次換他們走向獎盃",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 2.6
+          }
+        ],
+        "note": "Knight 的背影（外套寫 KNIGHT）→ 五人背對鏡頭往舞台中央走，背上是 KNIGHT、XUN、BIN、VIPER → Viper 向觀眾揮手。",
+        "source_text": "現場歡呼"
+      },
+      {
+        "start": 4010.4,
+        "end": 4013.4,
+        "transition": "flash",
+        "focus": 0.5,
+        "say": "三比一擊敗GEN.G，冠軍獎盃，舉起來了",
+        "note": "五人圍著台座上的召喚師獎盃，一起把手放上去；背後大螢幕是 BILIBILI GAMING。",
+        "source_text": "現場歡呼"
+      },
+      {
+        "start": 4015.6,
+        "end": 4017.6,
+        "speed": 0.5,
+        "transition": "cut",
+        "focus": 0.46,
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.3
+          }
+        ],
+        "note": "慢動作：獎盃被舉過頭頂的特寫，背景是觀眾席的燈。",
+        "source_text": "慢動作（原音壓低）"
+      },
+      {
+        "start": 4020.2,
+        "end": 4023.1,
+        "transition": "cut",
+        "focus": 0.5,
+        "note": "五人高舉獎盃 → 俯瞰舞台，四周噴出煙火，地面螢幕是 BILIBILI GAMING／CHAMPIONS。",
+        "source_text": "現場歡呼與煙火",
+        "say": "BLG，世界冠軍"
+      }
+    ],
+    "emphasis": [
+      "世界冠軍",
+      "第一座",
+      "第一冠",
+      "四支",
+      "獎盃"
+    ],
+    "facts": [
+      "BLG 3–1 GEN.G 奪冠，是 BLG 隊史第一座世界賽冠軍，也是 LPL 自 2021 年 EDG 之後第一座。出處：選題單（keengamer 報導）。",
+      "BLG 本屆擊敗 HLE、DK、T1、GEN.G 四支 LCK 隊伍。出處：選題單（keengamer；esports.gg 報導標題 defeating all four LCK teams）。",
+      "BLG 在 2024 世界賽決賽 2–3 輸給 T1。出處：選題單（keengamer）。",
+      "主堡爆炸、擁抱、GEN 選手外套上的名字、BLG 選手走向獎盃與舉盃：我親眼看 Cielo 影片 3944–4024 秒的畫面。",
+      "3976–3981 秒的畫面是 BLG 選手走到 GEN 選手席握手擁抱，不是「GEN 離席」；旁白沒有描述 GEN 選手的動作。",
+      "沒有使用：讓二追三、Reverse Sweep、韓國 13 年壟斷、Bin 衝向獎盃。"
+    ],
+    "yt_title": "BLG 拆掉 GEN.G 主堡奪下隊史第一座世界冠軍，一屆擊敗四支 LCK 隊伍｜2026 世界賽決賽",
+    "description": "2026 世界賽決賽 BLG 3–1 擊敗 GEN.G：BLG 隊史第一座世界冠軍，也是 2021 年 EDG 之後 LPL 的第一座。這一屆 BLG 擊敗了 HLE、DK、T1、GEN.G 四支 LCK 隊伍；2024 年他們在決賽輸給 T1。畫面取自 LoL Esports 官方中文轉播，旁白為 AI 語音。",
+    "hashtags": [
+      "英雄聯盟",
+      "LOL",
+      "BLG",
+      "Knight",
+      "Bin",
+      "世界賽",
+      "Worlds2026",
+      "決賽",
+      "LPL",
+      "奪冠"
+    ]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "elegant",
+    "id": "youtube:pG9enddIzHg@543",
+    "url": "https://www.youtube.com/watch?v=pG9enddIzHg",
+    "credit": "LoL Esports 官方轉播／YouTube：魚丸Yuwan",
+    "title": "Knight 拿下 FMVP|開口就提到 Chovy",
+    "design": "風格設計：elegant（深色底＋襯線米金標題）做成人物語錄；節奏是旁白一句→Knight 原音一句交錯，原音段不蓋旁白；亮點手法是開頭對著臉緩慢推近，以及近景滿版／舞台全景 zoom 逐段切換，數據字卡出現時配 boom。",
+    "layout": "fill",
+    "focus": 0.53,
+    "orig_volume": 1.0,
+    "bgm": "epic/Five Armies",
+    "segments": [
+      {
+        "start": 543.2,
+        "end": 547.4,
+        "mute": true,
+        "transition": "cut",
+        "fx": "zoomin",
+        "focus": 0.53,
+        "say": "剛拿下FMVP，Knight一開口就提到Chovy",
+        "note": "鉤子：Knight 的臉部近景，手上拿著 FMVP 獎座，兩旁隊友在笑；右下角 OPPO MVP 標誌與右上角魚丸的實況視窗都在滿版裁切範圍外。",
+        "source_text": "主持人：「恭喜你獲得了 OPPO FMVP，恭喜 Knight 選手」（聽寫；這段靜音）"
+      },
+      {
+        "start": 556.7,
+        "end": 559.9,
+        "transition": "flash",
+        "focus": 0.52,
+        "note": "舞台全景（主持人、獎盃、BLG 選手）→ 場館環形大螢幕上是正在講話的 Knight，螢幕下方字樣 KNIGHT。",
+        "source_text": "Knight 原音：「其實賽前很多人都不看好我能打過 Chovy」"
+      },
+      {
+        "start": 537.2,
+        "end": 541.2,
+        "mute": true,
+        "transition": "flash",
+        "layout": "zoom",
+        "zoom": 1.25,
+        "focus": 0.2,
+        "say": "他說，大家也不覺得BLG贏得了GEN.G",
+        "note": "頒獎舞台全景：LED 牆打出 KNIGHT 字樣，兩位主持人、獎盃、BLG 選手站成一排。",
+        "source_text": "靜音（主持人英文串場）。旁白是轉述 Knight 556–562 秒回答的第二句，這句原音聽不清楚，沒有上字幕。"
+      },
+      {
+        "start": 561.9,
+        "end": 565.6,
+        "transition": "flash",
+        "focus": 0.54,
+        "note": "場館大螢幕上的 Knight → 切到 Knight 拿麥克風講話的近景，隊友在旁邊笑。",
+        "source_text": "Knight 原音：「現在我就證明了」（有上字幕）；後面還有一句約 2 秒，五次語音辨識結果不一致，沒有上字幕。"
+      },
+      {
+        "start": 565.7,
+        "end": 569.6,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.2,
+        "focus": 0.0,
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 2.3
+          }
+        ],
+        "note": "Knight 講完後的表情近景；568 秒下緣出現官方字卡：BLG KNIGHT｜13/6/41 K/D/A｜393.8 GD@14｜84.4 KP%｜IN 3-1 WIN VS GEN｜WORLDS 2026 OPPO FINALS MVP。",
+        "source_text": "魚丸（實況主）反應：「哇靠 Bin 的那個傲氣／跑到 Knight 身上了啊」（魚丸影片的人工字幕軌原文）"
+      },
+      {
+        "start": 569.6,
+        "end": 573.9,
+        "mute": true,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.2,
+        "focus": 0.0,
+        "say": "決賽四局，13殺6死41助攻",
+        "note": "同一張官方數據字卡持續顯示，Knight 與隊友的近景；最後半秒切回舞台全景，字卡還在。",
+        "source_text": "靜音（魚丸繼續評論）"
+      },
+      {
+        "start": 548.0,
+        "end": 549.7,
+        "mute": true,
+        "transition": "flash",
+        "focus": 0.52,
+        "say": "三比一奪冠",
+        "note": "Knight 拿著 FMVP 獎座的近景，轉頭看旁邊。",
+        "source_text": "靜音"
+      },
+      {
+        "start": 532.9,
+        "end": 536.9,
+        "mute": true,
+        "transition": "cut",
+        "focus": 0.53,
+        "say": "他說賽前不被看好，現在FMVP是他",
+        "note": "收尾：Knight 拿著 FMVP 獎座站在隊友中間，大家在笑（統籌 peek 532–536 秒確認同一個鏡頭；531 秒以前是場館全景）。旁白結尾「FMVP是他」接回開頭「剛拿下FMVP」形成循環。",
+        "source_text": "靜音"
+      }
+    ],
+    "subs": [
+      [
+        556.9,
+        559.8,
+        "其實賽前很多人都不看好我能打過 Chovy"
+      ],
+      [
+        562.1,
+        563.2,
+        "現在我就證明了"
+      ],
+      [
+        566.0,
+        568.0,
+        "魚丸：哇靠 Bin 的那個傲氣"
+      ],
+      [
+        568.0,
+        569.4,
+        "跑到 Knight 身上了啊"
+      ]
+    ],
+    "emphasis": [
+      "Chovy",
+      "FMVP",
+      "證明"
+    ],
+    "facts": [
+      "Knight 是 2026 世界賽決賽 FMVP，13/6/41，BLG 3–1 勝 GEN。出處：魚丸影片 568–573 秒官方字卡（親眼看到）。",
+      "Knight 原音第一句「其實賽前很多人都不看好我能打過 Chovy」：我用 listen.py 聽了 4 次（small×1、medium×3），結果都是「其實賽前很多人都不看我能打過＋辨識不出的人名」，沒有辨識出「好」字與「Chovy」；素材部門的聽寫有「好」；英文媒體 keengamer 引述為 They think I can't win against Chovy。字幕採用派工單核可的寫法，請統籌或使用者聽一次確認。",
+      "Knight 原音「現在我就證明了」：4 次辨識結果一致。",
+      "Knight 第二句（559.8–561.9 秒）「然後大家也不覺得我們…」後半辨識不出來；旁白轉述依據是 keengamer 的英文引述 BLG can't win against Gen.G。沒有上字幕。",
+      "Knight 最後一句（563.2–565.3 秒）：medium 兩次聽成「我就是比他強，我們 BLG 就是最強的」，small 聽成「我覺得比他強…最強的」，用字不一致，所以沒有上字幕、旁白也沒有轉述；成品保留這段原音。",
+      "魚丸的反應字幕照魚丸影片人工字幕軌：「哇靠Bin的那個傲氣」「跑到Knight身上了啊」（他口頭說的是 Knight 的暱稱，字幕軌寫 Knight）。",
+      "沒有使用：韓國 13 年壟斷、第幾次世界賽。"
+    ],
+    "yt_title": "Knight 拿下世界賽決賽 FMVP，在台上說很多人不看好他能打過 Chovy｜2026 世界賽決賽 BLG vs GEN.G",
+    "description": "2026 世界賽決賽 BLG 3–1 擊敗 GEN.G，Knight 拿下 FMVP（13/6/41）。主持人請他對粉絲說幾句話，他說賽前很多人不看好他能打過 Chovy，現在他證明了。畫面取自 LoL Esports 官方頒獎轉播（魚丸Yuwan 觀賽實況），含魚丸當下的反應；旁白為 AI 語音。",
+    "hashtags": [
+      "英雄聯盟",
+      "LOL",
+      "Knight",
+      "BLG",
+      "Chovy",
+      "FMVP",
+      "世界賽",
+      "Worlds2026",
+      "決賽",
+      "LPL"
+    ],
+    "bgm_volume": 0.9,
+    "review_note": "統籌 11-16：bgm_volume 0.65→0.9（實測旁白空檔配樂約比旁白低 24 dB，太小）；最後一段加旁白，修正結尾 1.4 秒全靜音（工具在最後一句旁白之後配樂會斷掉）並做出循環。"
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "meme",
+    "id": "youtube:8fXw3nQ-5PE@2195",
+    "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+    "credit": "LoL Esports 官方轉播／YouTube：Cielo-聯盟精華",
+    "title": "決賽第二局打了 53 分鐘|BLG 扳成 1–1",
+    "design": "風格設計：meme（黑底＋白色橫幅黑字）當成戰報卡，和第 1 支的紅色快報區隔；節奏是前半旁白快速交代三個轉折（遠古龍、擊殺、巴龍），後半把聲音交還給主播的收尾台詞；亮點手法是打巴龍那段 1.5 倍快轉，以及最後 10 秒保留主播原音配字幕。",
+    "layout": "zoom",
+    "zoom": 1.43,
+    "orig_volume": 1.0,
+    "bgm_volume": 0.7,
+    "bgm": "epic/Killers",
+    "segments": [
+      {
+        "start": 2195.6,
+        "end": 2199.8,
+        "mute": true,
+        "transition": "cut",
+        "say": "已經0比1落後，遠古龍還被GEN.G拿走",
+        "callout": {
+          "text": "0–1 落後",
+          "at": 0.3,
+          "dur": 1.6
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 2.4
+          }
+        ],
+        "note": "鉤子：小龍坑裡雙方圍著遠古龍混戰，2198 秒畫面上方跳出「Blue team has slain the Elder Dragon!」（第二局 GEN 是藍方），遊戲時間 48:03，擊殺數 GEN 14：BLG 15。",
+        "source_text": "主播：「…Canyon 直接在 BLG 所有人的面前，把遠古巨龍搶了下來」（聽寫；這段靜音）"
+      },
+      {
+        "start": 2200.4,
+        "end": 2203.0,
+        "mute": true,
+        "transition": "cut",
+        "say": "但BLG馬上擊殺Canyon",
+        "note": "遠古龍倒下後 4 秒：上方擊殺訊息「BLG Viper has slain GEN Canyon!」，擊殺數 14：16，遊戲時間 48:07。",
+        "source_text": "主播：「好狠喔，這就是科加斯嗎」（聽寫；靜音）"
+      },
+      {
+        "start": 2216.0,
+        "end": 2222.6,
+        "speed": 1.5,
+        "mute": true,
+        "transition": "flash",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 3.2
+          }
+        ],
+        "note": "1.5 倍快轉：BLG 在巴龍坑打巴龍，2221 秒跳出「Red team has slain Baron Nashor!」（BLG 是紅方），遊戲時間 48:20。",
+        "source_text": "主播在分析陣容（靜音）",
+        "say": "轉頭拿下巴龍"
+      },
+      {
+        "start": 2236.2,
+        "end": 2240.4,
+        "mute": true,
+        "transition": "flash",
+        "say": "52分鐘，BLG兵臨主堡，卻攻不下來",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 1.6
+          }
+        ],
+        "note": "遊戲時間 52:26 起，雙方在 GEN 基地的主堡塔前來回拉扯，擊殺數 14：16 沒有變。",
+        "source_text": "主播：「他們只剩主堡了，但是主堡拿不下來，還是得再壓」（聽寫；靜音）"
+      },
+      {
+        "start": 2265.8,
+        "end": 2268.4,
+        "mute": true,
+        "transition": "cut",
+        "say": "直到ON先擊殺Duro",
+        "note": "上方擊殺訊息「BLG ON has slain GEN Duro!」，擊殺數 14：17，遊戲時間 52:56。",
+        "source_text": "主播：「…Duro 先倒了」（聽寫；靜音）"
+      },
+      {
+        "start": 2277.6,
+        "end": 2281.2,
+        "mute": true,
+        "transition": "cut",
+        "layout": "fit",
+        "say": "Bin再擊殺Chovy，主堡守不住了",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.9
+          }
+        ],
+        "note": "主堡前的團戰：上方擊殺訊息「BLG Bin has slain GEN Chovy!」，擊殺數 14：18，遊戲時間 53:08–53:10；畫面下方是 BLG 五位選手的鏡頭（BIN、XUN、KNIGHT、VIPER、ON），用完整畫面避免裁掉兩側。",
+        "source_text": "主播在報技能（靜音）"
+      },
+      {
+        "start": 2281.2,
+        "end": 2285.6,
+        "transition": "cut",
+        "layout": "fit",
+        "note": "BLG 圍攻主堡（遊戲時間 53:12，跳出 BLG Xun is on a rampage!）→ 官方 WORLDS 26 轉場，BLG 選手笑著站起來。",
+        "source_text": "主播原音：「…最終 53 分鐘，還是拿下了遊戲」（聽寫；句首兩個字聽不清楚，字幕從「最終」開始）"
+      },
+      {
+        "start": 2286.0,
+        "end": 2287.3,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 1.0,
+        "note": "XUN、KNIGHT 的背影走下選手席（背號在畫面右側，所以裁切靠右）。",
+        "source_text": "主播原音：「九牛二虎之力」（聽寫）"
+      },
+      {
+        "start": 2287.3,
+        "end": 2291.6,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.0,
+        "note": "台下觀眾歡呼，左下角官方字卡「BLG VICTORY! GEN 1-1 BLG」（裁切靠左，字卡完整）。",
+        "source_text": "主播原音：「千辛萬苦，比分來到了平手，真的不容易」（聽寫）"
+      },
+      {
+        "start": 2292.2,
+        "end": 2296.0,
+        "mute": true,
+        "transition": "flash",
+        "layout": "fit",
+        "say": "53分16秒，BLG扳成1比1",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "note": "官方結算畫面：GEN LOSS 14｜53:16 GAMETIME｜19 WIN BLG；ELDER DRAGONS 1：0、BARONS 1：3、GOLD 94.2K：99.5K。",
+        "source_text": "靜音（結算畫面）"
+      }
+    ],
+    "subs": [
+      [
+        2281.4,
+        2283.0,
+        "最終 53 分鐘"
+      ],
+      [
+        2283.0,
+        2285.2,
+        "還是拿下了遊戲"
+      ],
+      [
+        2286.0,
+        2287.3,
+        "九牛二虎之力"
+      ],
+      [
+        2287.3,
+        2288.0,
+        "九牛二虎之力"
+      ],
+      [
+        2288.0,
+        2289.2,
+        "千辛萬苦"
+      ],
+      [
+        2289.2,
+        2291.2,
+        "比分來到了平手"
+      ]
+    ],
+    "emphasis": [
+      "遠古龍",
+      "巴龍",
+      "53",
+      "平手",
+      "1比1"
+    ],
+    "facts": [
+      "決賽第一局 GEN 勝，所以第二局開打時 BLG 0–1 落後；第二局 BLG 勝，比數 1–1。出處：選題單（keengamer）；Cielo 影片 2288 秒官方字卡「BLG VICTORY! GEN 1-1 BLG」（親眼看到）。",
+      "遠古龍是 GEN 拿的：2198 秒遊戲訊息「Blue team has slain the Elder Dragon!」（是 slain 不是 stolen），結算畫面 ELDER DRAGONS GEN 1：BLG 0。主播說是 Canyon「搶了下來」（聽寫），但遊戲訊息不是 stolen，所以旁白只說「被 GEN.G 拿走」，沒有寫 Canyon 搶龍。",
+      "2201 秒 BLG Viper has slain GEN Canyon；2221 秒 Red team has slain Baron Nashor（BLG 紅方）；2266 秒 BLG ON has slain GEN Duro；2278 秒 BLG Bin has slain GEN Chovy。都是畫面上的遊戲訊息。",
+      "遊戲時間 53:16、擊殺 19–14。出處：Cielo 影片 2292 秒官方結算畫面。",
+      "「本屆世界賽最長的一局」只有 keengamer 一個出處（選題單），我沒有另外查證。",
+      "「兵臨主堡卻攻不下來」依據：2234–2260 秒畫面（BLG 在 GEN 主堡塔前、擊殺數沒變）與主播「主堡拿不下來，還是得再壓」（聽寫）。",
+      "統籌 11-16：「本屆最長的一局」網路查不到第二個出處，旁白不再使用；說明欄保留時要寫明出處 keengamer。"
+    ],
+    "yt_title": "決賽第二局打了 53 分鐘：GEN.G 拿下遠古龍，BLG 還是贏下來把比數扳成 1–1｜2026 世界賽決賽",
+    "description": "2026 世界賽決賽 BLG vs GEN.G 第二局：BLG 0–1 落後，48 分鐘遠古龍被 GEN.G 拿走，BLG 隨即擊殺 Canyon、拿下巴龍，53 分 16 秒結束比賽，比數扳成 1–1。畫面取自 LoL Esports 官方中文轉播，旁白為 AI 語音。",
+    "hashtags": [
+      "英雄聯盟",
+      "LOL",
+      "BLG",
+      "GENG",
+      "世界賽",
+      "Worlds2026",
+      "決賽",
+      "LPL",
+      "LCK",
+      "聯盟精華"
+    ],
+    "review_note": "統籌 11-16：最後一句旁白原為「本屆世界賽最長的一局」，只有 keengamer 單一出處、統籌另查找不到第二來源，改成已查證的「BLG扳成1比1」，同時接回開頭「已經0比1落後」形成循環。"
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "id": "youtube:Is09CMsS068@18",
+    "url": "https://www.youtube.com/watch?v=Is09CMsS068",
+    "credit": "Kukinews 記者會／LoL Esports 官方轉播（Cielo-聯盟精華）",
+    "title": "Chovy 賽後記者會|自認打得太急",
+    "design": "風格設計：news（紅色橫幅）對應記者會題材，是這批第二支 news；和其他幾支相反走慢節奏、冷色調，配樂換成 calm；結構是旁白轉述→Chovy 韓文原音配中文字幕交錯；亮點手法是兩段原音都用緩慢推近，中間插官方轉播的 GEN 選手背影與六人全景換景。",
+    "orig_volume": 1.0,
+    "bgm_volume": 0.9,
+    "review_note": "統籌 11-16：credit 改成不含韓文（畫面上的韓文會變成方框）；bgm_volume 0.6→0.9（旁白空檔配樂比旁白低約 24 dB）；最後加一段旁白收尾，修正最後 8 秒原音段配樂消失（工具在最後一句旁白後配樂斷掉）並做出循環。",
+    "bgm": "calm/Deliberate Thought",
+    "segments": [
+      {
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.6,
+        "cover_subs": 0.22,
+        "start": 18.2,
+        "end": 22.4,
+        "mute": true,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "輸掉決賽後，Chovy說，是自己打得太急",
+        "note": "鉤子：記者會上回答問題的 GEN 選手近景（白色 GEN.G 外套、戴耳機、對著麥克風），依前一題記者點名「쵸비 선수에게 질문입니다」判定是 Chovy；左下角媒體字卡「젠지 선수단 기자회견」用下緣霧化蓋掉，右上角媒體標誌在裁切範圍外。",
+        "source_text": "Chovy 韓文原音（靜音）：「이번에 월즈 결승 진행하면서 개인적으로…」"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3977.0,
+        "end": 3980.8,
+        "mute": true,
+        "transition": "flash",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.42,
+        "say": "世界賽決賽，GEN.G 1比3輸給BLG",
+        "callout": {
+          "text": "GEN.G 1–3",
+          "at": 0.5,
+          "dur": 1.8
+        },
+        "note": "官方轉播：決賽結束後 GEN 選手站在選手席，外套背面看得到 CANYON、CHOVY、RULER、KIIN；BLG 選手走過來握手。",
+        "source_text": "現場歡呼（靜音）"
+      },
+      {
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.6,
+        "cover_subs": 0.22,
+        "start": 24.0,
+        "end": 26.8,
+        "mute": true,
+        "transition": "flash",
+        "say": "賽後記者會上，他說陣容拖到後期不利，一直想多拿優勢",
+        "note": "同一位選手的近景，低頭對著麥克風講話。",
+        "source_text": "Chovy 韓文原音（靜音）：「…게임이 후반으로 갔을 때 불리해질 것 같은 조합이다라고 판단돼서 계속 이득을 더 봐야 될 것 같다라는 생각에」"
+      },
+      {
+        "start": 45.0,
+        "end": 48.0,
+        "mute": true,
+        "transition": "cut",
+        "layout": "fit",
+        "note": "記者會全景：GEN 六人坐成一排（五位穿白色隊服外套），背板 THIS IS OUR MOMENT／WORLDS 26；左下角媒體字卡與右上角標誌完整保留。",
+        "source_text": "另一題的回答（靜音）"
+      },
+      {
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.6,
+        "cover_subs": 0.22,
+        "start": 31.8,
+        "end": 36.3,
+        "transition": "flash",
+        "fx": "zoomin",
+        "note": "同一位選手近景，講到這句時視線往下。",
+        "source_text": "Chovy 韓文原音：「조급한 플레이가 나온 것 같고 아쉬운 결과까지 이어진 것 같아요.」"
+      },
+      {
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.6,
+        "cover_subs": 0.22,
+        "start": 425.0,
+        "end": 428.6,
+        "mute": true,
+        "transition": "flash",
+        "say": "談到這次失利，他說當然可惜",
+        "note": "第二題的回答，同一位選手近景。",
+        "source_text": "Chovy 韓文原音（靜音）：「일단 당연히 아쉽기는 하지만…」"
+      },
+      {
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.6,
+        "cover_subs": 0.22,
+        "start": 449.2,
+        "end": 457.5,
+        "transition": "cut",
+        "fx": "zoomin",
+        "note": "同一位選手近景，講完後抬頭看前方。",
+        "source_text": "Chovy 韓文原音：「잘할 수 있다는 자신감이 사라지지는 않아서 좋게 생각하고 잘 할 수 있을 것 같습니다」"
+      },
+      {
+        "start": 458.6,
+        "end": 462.3,
+        "mute": true,
+        "transition": "cut",
+        "layout": "fit",
+        "fx": "zoomout",
+        "say": "GEN.G的2026世界賽，停在了決賽",
+        "note": "收尾（統籌 peek 456–464 秒確認）：458 秒起切成記者會全景，GEN 六人坐成一排，背板 THIS IS OUR MOMENT／WORLDS 26；左下角媒體字卡完整保留。拉遠當結尾，旁白「停在了決賽」接回開頭「輸掉決賽後」形成循環。",
+        "source_text": "下一題之前的空檔（靜音）"
+      }
+    ],
+    "subs": [
+      [
+        31.9,
+        36.1,
+        "打得太急躁，才有這個遺憾的結果"
+      ],
+      [
+        449.3,
+        454.3,
+        "能打好的自信，並沒有消失"
+      ],
+      [
+        454.3,
+        457.3,
+        "我會往好的方面想，可以打好的"
+      ]
+    ],
+    "emphasis": [
+      "太急",
+      "太急躁",
+      "1比3",
+      "自信",
+      "可惜"
+    ],
+    "facts": [
+      "決賽 GEN.G 1–3 BLG。出處：選題單（keengamer；魚丸影片 568 秒官方字卡 IN 3-1 WIN VS GEN）。",
+      "說話的人是 Chovy 的依據：記者會影片 0–14 秒記者說「네, 쵸비 선수에게 질문입니다…」（我用 listen.py --lang ko medium 聽到），接著就是這位選手回答；影片標題也寫 Chovy；畫面上沒有名牌，我沒有從名牌確認。",
+      "Chovy 原話一（我用 listen.py --lang ko medium 重聽 14–42 秒，與素材部門的自動字幕一致）：「이번에 월즈 결승 진행하면서 개인적으로 게임이 후반으로 갔을 때 불리해질 것 같은 조합이다라고 판단돼서 계속 이득을 더 봐야 될 것 같다라는 생각에 조급한 플레이가 나온 것 같고 아쉬운 결과까지 이어진 것 같아요.」",
+      "Chovy 原話二（重聽 423–461 秒）：「일단 당연히 아쉽기는 하지만…다른 방향성을 좀 더 찾았으면 좋았을까 라는 아쉬움이 남는 것 같아요. 그리고 앞으로 또 경기를 할 때 잘할 수 있다는 자신감이 사라지지는 않아서 좋게 생각하고 잘 할 수 있을 것 같습니다」",
+      "中文字幕是我的翻譯（不是逐字）；旁白是轉述，沒有寫「甩鍋陣容」之類的評價，也沒有寫 Chovy 第幾次決賽、GEN 第幾次決賽。",
+      "來源是新聞媒體拍的記者會：使用者 2026-11-16 中午放寬「任何來源片段都可以做剪輯」（docs/orders.md）。"
+    ],
+    "yt_title": "Chovy 世界賽決賽輸給 BLG 後在記者會說自己打得太急，但自信沒有消失｜2026 世界賽決賽 GEN.G",
+    "description": "2026 世界賽決賽 GEN.G 1–3 輸給 BLG。賽後記者會上 Chovy 說，他判斷陣容拖到後期會不利，一直想多拿優勢，結果打得太急躁；但之後能打好的自信並沒有消失。中文字幕為翻譯，旁白為 AI 語音轉述。記者會畫面：쿠키뉴스 게임（쿡깸）；賽事畫面：LoL Esports 官方轉播。",
+    "hashtags": [
+      "英雄聯盟",
+      "LOL",
+      "Chovy",
+      "GENG",
+      "BLG",
+      "世界賽",
+      "Worlds2026",
+      "決賽",
+      "LCK",
+      "記者會"
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "aspect": "16:9",
+    "max_seconds": 360,
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+10%",
+    "id": "youtube:YE5k59U0FOA@luxury_tax_long",
+    "url": "https://www.youtube.com/watch?v=YE5k59U0FOA",
+    "credit": "LCK／LoL Esports／Onivia／Caedrel Clips／CN SoloMid／핑찍어",
+    "title": "80億只算28億|LCK奢侈稅與Faker條款全解析",
+    "design": "全新深度規則科普長片（非轉會流水帳）：一步步拆解 LCK SFR 均衡支出制度的 40 億基準線、25% 至 50%+ 累進豪華稅試算、30% 忠誠條款＋50% 星級條款（俗稱 Faker 條款）乘法疊加 65% 減免公式，以及 2026 年新規星級名額上限與祖父條款。全部使用全新高對比 16:9 算式資訊卡與全新未使用實戰畫面，片尾串接 8 秒熊博士動動熊熊片尾。",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.40,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=ICxw5WTa2pg",
+        "start": 10.0,
+        "end": 20.5,
+        "transition": "cut",
+        "credit": "LCK（YouTube @Caedrel Clips）",
+        "mute": true,
+        "chapter": "開場：為什麼 80 億年薪竟然只算 28 億？",
+        "say": "你知道在LCK裡面，有一條超狂的隱藏規則，能讓一位年薪高達八十億韓元的超級巨星，在薪資帽裡竟然只算二十八億韓元嗎？",
+        "callout": {"text": "80億年薪只算28億？", "at": 0.4, "dur": 2.8, "y": 0.72},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.4}],
+        "note": "全新 Faker + Peyz 2v4 守巴龍實戰開場"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=HjdJVfd7x3o",
+        "start": 18.0,
+        "end": 32.2,
+        "transition": "cut",
+        "credit": "LCK（YouTube @Caedrel Clips）",
+        "mute": true,
+        "say": "每年休賽期大家都在聊薪資帽跟奢侈稅，但稅率到底怎麼跳、折扣怎麼疊加？今天熊博士不講流水帳，直接把LCK奢侈稅跟傳說中的Faker條款，一條一條算給你看！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "全新 T1 賽事高光畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/tax_baseline.png",
+        "seconds": 31.8,
+        "transition": "cut",
+        "bgm": "calm/Deliberate Thought",
+        "chapter": "第1章：先看懂 40 億基準線與累進奢侈稅",
+        "say": "首先，LCK的薪資帽叫做均衡支出制度，簡稱SFR。它不是硬性禁止花錢，而是設了一條軟性基準線：隊上薪水最高的前五名選手加起來，基準線是四十億韓元。只要超過這條線，超出的部分就會被課徵奢侈稅，第一級從百分之二十五起跳，超過八十億以上還會一路累進到百分之三十五、甚至五十以上！而且這些罰金不是聯盟自己收走，而是按比例全部分給沒有超標的中小戰隊。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "16:9 算式卡：40 億基準線與累進稅率"
+      },
+      {
+        "image": "data/cards/2026-11-22/tax_example.png",
+        "seconds": 27.8,
+        "transition": "cut",
+        "chapter": "第2章：實戰試算！花 60 億跟 90 億有多痛？",
+        "say": "直接套數字最清楚！假設一支豪門五人總薪資六十億韓元，超標二十億，乘上百分之二十五的稅率，就要多繳五億韓元的奢侈稅；如果總薪拉到八十億，超標四十億，光稅金就要繳十億！更誇張的是，一旦突破八十億進入高稅率級距，後面每多花一塊錢，稅金幾乎是翻倍跳。這等於豪門不只自己燒大錢，還要被迫發紅包養同聯盟的對手！",
+        "sfx": [{"name": "ding", "at": 0.3}],
+        "note": "16:9 算式卡：60 億與 90 億實戰試算"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=N7e3JtZMcsY",
+        "start": 90.0,
+        "end": 101.2,
+        "transition": "cut",
+        "credit": "LCK 2026（YouTube @呆夢demo）",
+        "mute": true,
+        "bgm": "epic/Heroic Age",
+        "chapter": "第3章：兩大省稅神技！忠誠條款＋Faker 條款",
+        "say": "那問題來了！既然奢侈稅這麼痛，為什麼有些頂級豪門還是能把陣容留住？關鍵就在LCK規章裡最重要的兩張省稅王牌！",
+        "callout": {"text": "兩大省稅王牌！", "at": 0.5, "dur": 2.6, "y": 0.72},
+        "sfx": [{"name": "boom", "at": 0.5}],
+        "note": "全新 GEN vs HLE 季後賽團戰畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/tax_discounts.png",
+        "seconds": 28.0,
+        "transition": "cut",
+        "say": "第一張王牌叫忠誠條款：只要選手在同一支戰隊連續效力滿三個賽季以上，他的薪資計入薪資帽時直接打七折，減免百分之三十！第二張王牌更猛，叫優秀選手條款，只要累積足夠的LCK與國際賽冠軍榮譽，直接砍半、減免百分之五十！因為Faker拿遍世界冠軍又從沒轉隊，完全就是為他量身打造，所以粉絲都直接叫它Faker條款。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "16:9 算式卡：忠誠條款＋Faker 條款"
+      },
+      {
+        "image": "data/cards/2026-11-22/tax_stack.png",
+        "seconds": 27.0,
+        "transition": "cut",
+        "bgm": "epic/Volatile Reaction",
+        "chapter": "第4章：最狂乘法疊加！80 億為什麼只算 28 億？",
+        "say": "最神奇的地方來了！這兩張卡是可以疊加的，而且是用乘法計算！我們拿八十億韓元來當試算範例：第一步，先套用百分之五十的星級條款，八十億直接砍半剩下四十億；第二步，再套用百分之三十的忠誠條款，四十億乘以零點七，最後竟然只剩二十八億！算下來等於高達百分之六十五的超高減免，真正計入薪資帽的只有百分之三十五！",
+        "sfx": [{"name": "boom", "at": 0.5}],
+        "note": "16:9 算式卡：65% 疊加公式"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 120.0,
+        "end": 134.5,
+        "transition": "cut",
+        "credit": "YouTube @CN SoloMid（T1 實況畫面）",
+        "mute": true,
+        "say": "這也是為什麼自己從青訓養起來、又有冠軍榮譽的核心陣容，在LCK薪資帽下擁有絕對的結構優勢；反觀靠市場高價挖角拼裝的銀河戰艦，每一塊錢都要實打實算進稅基裡！",
+        "sfx": [{"name": "ding", "at": 0.5}],
+        "note": "全新 T1 隊員實況對決畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/tax_2026_limit.png",
+        "seconds": 26.0,
+        "transition": "cut",
+        "bgm": "epic/Crossing the Chasm",
+        "chapter": "第5章：2026 新規收緊！名額上限與祖父條款",
+        "say": "不過這套制度也不是永遠沒限制！隨著規則進一步收緊，單一戰隊能使用百分之五十星級減免的名額開始設下上限，最多只能套用在兩名選手身上；但在新規上路前就已經簽妥的長約，則會受到祖父條款保障，不會溯及既往。這也迫使許多沒有老將折扣的豪門，必須在頂薪巨星與便宜高潛力的二軍新秀之間做出取捨。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "16:9 算式卡：2026 新規與祖父條款"
+      },
+      {
+        "image": "data/cards/2026-11-22/tax_outro_q.png",
+        "seconds": 18.4,
+        "transition": "cut",
+        "chapter": "結尾互動：你支持 LCK 奢侈稅制度嗎？",
+        "say": "看完這套完整的數學公式，你支持LCK推行奢侈稅制度嗎？你是覺得它能讓聯盟更公平，還是覺得拆散太多神仙陣容太可惜？趕快在留言區告訴熊博士，下一集還想看什麼英雄聯盟冷知識或規則揭密也歡迎點菜！",
+        "sfx": [{"name": "ding", "at": 0.4}],
+        "note": "互動結尾卡（後面無縫串接 8 秒熊博士動動熊熊片尾）"
+      }
+    ],
+    "emphasis": ["80億", "28億", "奢侈稅", "40億", "Faker條款", "65%", "祖父條款"],
+    "facts": [
+      "LCK SFR 均衡支出制度基準線為隊內前五高薪 40 億韓元，超額採累進豪華稅（25% 起跳，高階上看 35%–50%+）並重新分配給未超標戰隊。",
+      "3 年忠誠條款減免 30%、星級優秀選手條款（俗稱 Faker 條款）減免 50%，乘法疊加後總減免 65%（僅計 35%：80 億 x 50% x 70% = 28 億）。",
+      "新規收緊單隊星級減免名額上限（2 人）並搭配祖父條款保護既有長約。"
+    ],
+    "yt_title": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！65% 超扯減免公式全解析",
+    "description": "每年 LCK 休賽期大家都在講薪資帽與奢侈稅，但稅金到底怎麼算、折扣怎麼疊加？今天熊博士用最白話的數學公式，一步步拆解 LCK SFR（均衡支出制度）的 40 億基準線、25%–50%+ 累進豪華稅、30% 忠誠條款與 50% 優秀選手條款（俗稱 Faker 條款），以及 2026 新規名額上限與祖父條款！\n\n本片旁白為 AI 語音合成；公式卡片為本頻道自製示意試算，實際核定以 LCK 官方年度規章為準。\n畫面來源：LCK／YouTube @Caedrel Clips、YouTube @呆夢demo、YouTube @CN SoloMid。",
+    "hashtags": ["英雄聯盟", "LOL", "LCK", "Faker", "T1", "奢侈稅", "薪資帽", "電競科普"]
+  }
+]

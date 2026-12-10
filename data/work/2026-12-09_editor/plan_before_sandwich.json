@@ -1,0 +1,729 @@
+[
+  {
+    "id": "youtube:wr9h36dv3Mo@183.0",
+    "series": "t1_live",
+    "length_class": "A",
+    "ab": {
+      "E1": "A",
+      "E2": "A",
+      "E3": "A"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "elegant",
+    "layout": "fill",
+    "zoom": 1.0,
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "orig_volume": 1.0,
+    "bgm": "upbeat/Carefree",
+    "bgm_volume": 0.55,
+    "auto_sfx": false,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "sub_font": "huninn",
+    "sub_size": 62,
+    "sub_margin": 640,
+    "title_y": 0.03,
+    "title_anim": false,
+    "credit_y": 0.855,
+    "title": "Oner找原唱學唱歌",
+    "url": "data/work/2026-12-09_editor/kr01_clips/k1_01_hook.mp4",
+    "source_url": "https://www.youtube.com/watch?v=wr9h36dv3Mo",
+    "credit": "Comehere_ONER（Oner 官方 YouTube，2026-12-07）",
+    "yt_title": "世界冠軍也有社死時刻？Oner 在原唱 Bumjin 面前聽自己唱歌害羞摀耳，竟被用「搶巴龍拼重擊」教節拍！ #Shorts",
+    "description": "Oner 個人官方 YouTube 頻道 Comehere_ONER 2026 年 12 月 7 日新片幕後笑點！\n\nOner 找來曾在 T1CON 翻唱歌曲〈인사〉的原唱歌手 Bumjin 教唱歌，兩人一起回看 Oner 翻唱影片時，Oner 說自己先不聽、直接雙手摀耳趴在桌上，還被原唱笑問「你是不是有點在模仿我？」讓他害羞到耳朵發紅！更爆笑的是，Bumjin 自稱是鑽石段位 T1 粉，抓到 Oner 節拍差了半拍後，直接用英雄聯盟比喻「開團重擊沒了、巴龍被搶了，就像拼重擊一樣」，Oner 一聽立刻點頭「時機很重要」！\n\n延伸看：這真的是職業比賽嗎？T1 紅牛盃 2 勝 1 敗笑點全紀錄（點左下角相關影片）\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+    "hashtags": [
+      "Shorts",
+      "T1",
+      "Oner",
+      "Bumjin",
+      "LCK",
+      "英雄聯盟",
+      "T1實況",
+      "ComehereONER"
+    ],
+    "emphasis": [
+      "Oner",
+      "Bumjin",
+      "音量調到最大",
+      "模仿我",
+      "太害羞",
+      "差了半拍",
+      "重擊",
+      "巴龍",
+      "時機"
+    ],
+    "cover": {
+      "image": "data/cards/2026-12-09_kr-lol/kr01_cover_src.png",
+      "text": "Oner害羞趴桌！|用搶巴龍教節拍",
+      "tag": "T1實況",
+      "tag_color": "22C55E",
+      "focus": 0.48,
+      "lift": 0.04,
+      "cover_subs": 0.14
+    },
+    "design": "2026-12-09 Short #1（kr01，t1_live，E1=A／E2=A 31.6s／E3=A）：elegant 米金單行大標＋huninn 粉圓整句白字黑框無黑底置於影片下方乾淨霧化區（sub_margin=640 零殘句零壓臉零蓋韓字）；單一大畫幅完整保留左上 Comehere_ONER 頻道標與右下 T1 出處；開頭 3.4s 靜音 Oner 摀耳畫面配台灣女聲旁白＋完全避開 182.5-189.8s 播歌段（0 秒歌曲 Content ID 風險）；遵守事實關：不用自造中文譯名、寫原唱/Bumjin、반박에 들어갔 翻成差了半拍；65-75% 處放 E1=A 2.2s 訂閱跳字。",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "Oner 個人官方 YouTube 頻道 Comehere_ONER 於 2026-12-07 上傳《[ENG] T1 콘서트 때 그 ‘인사’, 원곡자 앞에서 다시 불렀습니다》（wr9h36dv3Mo）：Oner 邀請〈인사〉原唱歌手 Bumjin 教唱歌；Bumjin 自稱是 T1 粉絲且英雄聯盟曾打到鑽石段位。",
+        "url": "https://www.youtube.com/watch?v=wr9h36dv3Mo"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "同支官方影片（wr9h36dv3Mo）實測核對：168-172s Oner 說先不聽、原唱把音量調到最大；183-201s Oner 雙手摀耳趴桌，原唱問「你是不是有點在模仿我？」，Oner 直呼「啊太害羞了，原來是這種感覺」；349-353s Oner 說「發不出聲音怎麼辦」，原唱說「就放輕鬆」；555-568.5s Oner 問「啊有點短嗎？」，原唱回「對，差了半拍……」並以開團重擊沒了、巴龍被搶、拼重擊比喻時機，Oner 點頭回「時機很重要」。",
+        "url": "https://www.youtube.com/watch?v=wr9h36dv3Mo"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-09_editor/kr01_clips/k1_01_hook.mp4",
+        "start": 0.0,
+        "end": 3.4,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "pop",
+        "callout": {
+          "text": "原唱現場驗收",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "22C55E",
+          "y": 0.14
+        },
+        "say": "Oner找原唱學唱歌，害羞趴桌摀耳！",
+        "note": "3.4s 開頭動態首格（Oner 摀耳趴桌，靜音配女聲旁白，完全避開原片播歌版權風險）",
+        "source_text": "熊博士開場前提旁白"
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr01_clips/k1_02_maxvol.mp4",
+        "start": 0.0,
+        "end": 4.2,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.15,
+        "note": "4.2s 原聲（orig 168.0-172.2s）：雙人同框，Oner 說先不聽、原唱把音量調到最大",
+        "source_text": "（Oner）저는 그냥 안 듣고 있겠습니다 （原唱）소리 최대로 올리겠습니다",
+        "subs": [
+          [
+            0.0,
+            2.5,
+            "（Oner）我就先……不聽好了"
+          ],
+          [
+            2.5,
+            4.1,
+            "（原唱）我把音量調到最大"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr01_clips/k1_03_imitate.mp4",
+        "start": 0.0,
+        "end": 3.6,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "3.6s 原聲（orig 189.95-193.55s，歌曲結束後進場）：原唱笑問是不是在模仿自己",
+        "source_text": "（原唱）저를 약간 흉내 내신 건가요?",
+        "subs": [
+          [
+            0.05,
+            2.3,
+            "（原唱）你是不是有點在模仿我？"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr01_clips/k1_04_shy.mp4",
+        "start": 0.0,
+        "end": 3.6,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "3.6s 原聲（orig 197.8-201.4s）：Oner 抬頭搓手臉紅喊太害羞",
+        "source_text": "（Oner）아 너무 부끄럽다 아 이런 기분이구나",
+        "subs": [
+          [
+            0.0,
+            1.6,
+            "（Oner）啊太害羞了"
+          ],
+          [
+            1.6,
+            3.5,
+            "（Oner）啊原來是這種感覺"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr01_clips/k1_05_nervous.mp4",
+        "start": 0.0,
+        "end": 3.4,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.15,
+        "sfx": "whoosh",
+        "note": "3.4s 原聲（orig 349.3-352.7s）：雙人同框，試唱前 Oner 慌張發不出聲音",
+        "source_text": "（Oner）와 근데 이거 안 나온다 어떻게 하지? （原唱）그냥 편하게",
+        "subs": [
+          [
+            0.0,
+            1.9,
+            "（Oner）哇但是發不出聲音怎麼辦？"
+          ],
+          [
+            1.9,
+            3.3,
+            "（原唱）就放輕鬆"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr01_clips/k1_06_smite.mp4",
+        "start": 0.0,
+        "end": 13.4,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "callout": {
+          "text": "訂閱追T1爆笑日常",
+          "at": 5.6,
+          "dur": 2.2,
+          "color": "22C55E",
+          "y": 0.74
+        },
+        "note": "13.4s 原聲高潮（orig 555.1-568.5s）：差了半拍→用開團重擊沒了、巴龍被搶教時機；1.0-2.4s 單切 Oner 臉時不標說話者標籤；at 5.6s（成品 23.8s=75%）放 E1=A 訂閱鉤子",
+        "source_text": "（Oner）아 좀 짧아요? / 네 너무 반박에 들어갔… （原唱）한타 하자고 했는데 지금 강타 써버렸어요 지금 뺏겼어요 바론 뺏겼어요 바론도 타이밍이 중요하잖아요 （Oner）타이밍 중요하죠 （原唱）강타 싸움 하듯이",
+        "subs": [
+          [
+            0.0,
+            1.0,
+            "（Oner）啊有點短嗎？"
+          ],
+          [
+            1.0,
+            2.4,
+            "對，差了半拍……"
+          ],
+          [
+            2.4,
+            3.6,
+            "（原唱）說好要開團"
+          ],
+          [
+            3.6,
+            6.2,
+            "（原唱）結果現在重擊沒了"
+          ],
+          [
+            6.5,
+            8.3,
+            "（原唱）現在被搶了"
+          ],
+          [
+            8.3,
+            9.4,
+            "（原唱）巴龍被搶了！"
+          ],
+          [
+            9.4,
+            11.1,
+            "（原唱）巴龍也很講究時機對吧？"
+          ],
+          [
+            11.1,
+            12.1,
+            "（Oner）時機很重要"
+          ],
+          [
+            12.1,
+            13.35,
+            "（原唱）對，就像拼重擊一樣"
+          ]
+        ]
+      }
+    ],
+    "callouts": [
+      [
+        21.4,
+        23.4,
+        "開團重擊沒了",
+        "FFE000",
+        0.13
+      ]
+    ]
+  },
+  {
+    "id": "youtube:YHHzLYWUFTA@95.8",
+    "series": "t1_live",
+    "length_class": "B",
+    "ab": {
+      "E1": "B",
+      "E2": "B",
+      "E3": "A"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "meme",
+    "layout": "fill",
+    "zoom": 1.0,
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "orig_volume": 1.0,
+    "bgm": "funny/Sneaky Snitch",
+    "bgm_volume": 0.62,
+    "auto_sfx": false,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "sub_font": "rounded",
+    "sub_size": 58,
+    "sub_margin": 838,
+    "title_y": 0.02,
+    "title_anim": false,
+    "credit_y": 0.875,
+    "title": "Oner單排狂虧Peyz",
+    "url": "data/work/2026-12-09_editor/kr02_clips/k2_01_hook.mp4",
+    "source_url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+    "credit": "T1 官方 YouTube（2026-12-03）",
+    "yt_title": "單排撞對面！Peyz 一秒猜中 Oner 位置，被狂問「你還好嗎」 #Shorts",
+    "description": "T1 官方 YouTube 2026 年 12 月 3 日《수환아 괜찮아? 형은 괜찮아?》實況精華。\n\nOner（姬亞娜）和新隊友 Peyz（克黎思妲）在韓服單排排到敵對兩邊，開著語音互相嘴砲：Oner 才問「你覺得我現在在哪？」，Peyz 馬上猜中「買了長劍現在在打藍霸符吧」，Oner 當場笑出來。之後 Oner 一路狂問「你還好嗎」「在那邊回城還好嗎」，自己不在團戰裡還喊「這波出事了」。最後擊殺數 34 比 14（Oner 6/2/8、Peyz 6/9/3），Oner 還笑著再問一次「你還好嗎？」\n\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+    "hashtags": [
+      "Shorts",
+      "T1",
+      "Oner",
+      "Peyz",
+      "LCK",
+      "英雄聯盟",
+      "T1實況",
+      "單排"
+    ],
+    "emphasis": [
+      "Oner",
+      "Peyz",
+      "長劍",
+      "藍霸符",
+      "你還好嗎",
+      "別鬧了",
+      "出事了",
+      "34 比 14"
+    ],
+    "cover": {
+      "image": "data/cards/2026-12-09_kr-lol/kr02_cover_src.png",
+      "text": "單排撞對面！|你還好嗎？",
+      "tag": "T1實況",
+      "tag_color": "22C55E"
+    },
+    "design": "2026-12-09 Short #2 v2（Claude Code 依審片 M1–M9 修）：meme＋rounded 58 白字黑框無黑底＋funny/Sneaky Snitch；19 段約 47 秒。版型三種輪替：上下分割（遊戲＋說話者臉框）／全臉（裁切從 x=40 起，左上 T1 STREAM HIGHLIGHTS 完整入鏡）／遊戲＋局部放大（鏡頭外的人說話時，不放任何臉）。字幕一律對齊原片燒錄字幕出現時間（誤差 ≤0.3 秒），不寫勝負，原片燒錄字幕不霧化。",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-12-03 上傳《수환아 괜찮아? 형은 괜찮아?》（YHHzLYWUFTA）：Oner（姬亞娜打野）與新隊友 Peyz（克黎思妲下路）在韓服單排排到敵對兩邊，開著語音互相嘴砲。",
+        "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "同片實測核實：96.1-103.5s Oner 問自己在哪，Peyz 答「買了長劍現在在打藍霸符吧」，Oner 笑；387.5-391.8s Peyz 問「怎麼這麼慢」、Oner 回「你們可不能太快」「你還好嗎」；401.8-411.3s 與 423.4-446.0s Oner 連問「你還好嗎」「在那邊回城還好嗎」，Peyz 回「啊別鬧了」「明明沒人啊」「好像沒事啊」，Oner 喊「啊這波出事了」「我又不在」；491-496s Oner 被終結後大笑；508.5s Oner 笑問「你還好嗎？」，Peyz 回「凱爾好強」；510.6s 計分板擊殺 34 比 14（Oner 6/2/8、Peyz 6/9/3，親眼核對）。511.0-511.5s 紅方主堡血量剩一小格，原片沒拍到爆炸，也沒有勝利畫面，勝負不寫。",
+        "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_01_hook.mp4",
+        "start": 0.0,
+        "end": 3.4,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "pop",
+        "callout": {
+          "text": "單排撞敵隊",
+          "at": 0.2,
+          "dur": 2.0,
+          "color": "22C55E",
+          "y": 0.14
+        },
+        "say": "單排撞對面？Peyz秒猜Oner！",
+        "note": "3.4s 開頭（orig 392.0-395.4）：上方河道交戰＋下方 ONER 框（Oner 表情平淡，非燦笑；靜音配女聲旁白鉤子）",
+        "source_text": "熊博士開場疑問鉤子"
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_02_where.mp4",
+        "start": 0.0,
+        "end": 1.45,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.15,
+        "note": "Oner 全臉（orig 96.18-97.63；原片字幕 96.14-97.64）；左上 T1 STREAM HIGHLIGHTS 完整入鏡",
+        "source_text": "（Oner）내가 어디 있을 것 같아?",
+        "subs": [
+          [
+            0.0,
+            1.42,
+            "（Oner）你覺得我現在在哪？"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_03_blue.mp4",
+        "start": 0.0,
+        "end": 1.84,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "Peyz 全臉（orig 97.68-99.52；原片字幕 97.67-99.53）",
+        "source_text": "（Peyz）롱소드 사고 이제 블루 치고 있겠지",
+        "subs": [
+          [
+            0.0,
+            1.8,
+            "（Peyz）買了長劍現在在打藍霸符吧"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_04a_busted.mp4",
+        "start": 0.0,
+        "end": 1.77,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "callout": {
+          "text": "一秒被抓包",
+          "at": 0.2,
+          "dur": 1.5,
+          "color": "FFE000",
+          "y": 0.44
+        },
+        "note": "上遊戲打藍霸符＋下 ONER 框笑（orig 99.58-101.35；原片字幕 99.56-101.37）",
+        "source_text": "（Oner）아 어떻게 알았냐 진짜ㅋㅋㅋ",
+        "subs": [
+          [
+            0.0,
+            1.74,
+            "（Oner）啊你到底怎麼知道的哈哈"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_04b_path.mp4",
+        "start": 0.0,
+        "end": 2.03,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "Oner 全臉（orig 101.42-103.45；原片字幕 101.40-103.47）",
+        "source_text": "（Oner）근데 그런 뻔한 동선을 내가 썼을까?",
+        "subs": [
+          [
+            0.0,
+            2.0,
+            "（Oner）但我會走那麼好猜的路線嗎？"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_05a_slow.mp4",
+        "start": 0.0,
+        "end": 1.33,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.15,
+        "sfx": "whoosh",
+        "note": "M1-B 新增：Peyz 全臉（orig 387.50-388.83；原片字幕隨 Peyz 臉 387.46-388.85）",
+        "source_text": "（Peyz）왜 이렇게 느리냐 근데?",
+        "subs": [
+          [
+            0.0,
+            1.3,
+            "（Peyz）話說怎麼這麼慢啊？"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_05b_fast.mp4",
+        "start": 0.0,
+        "end": 1.67,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "Oner 全臉（orig 388.90-390.57；原片字幕 388.87-390.58），不再含 Peyz 臉",
+        "source_text": "（Oner）너네 빠르면 안 되지",
+        "subs": [
+          [
+            0.0,
+            1.64,
+            "（Oner）你們可不能太快啊"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_05c_uok.mp4",
+        "start": 0.0,
+        "end": 1.17,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "上遊戲＋下 ONER 框（orig 390.63-391.80；原片字幕 390.9 出現）",
+        "source_text": "（Oner）괜찮아 너?",
+        "subs": [
+          [
+            0.27,
+            1.15,
+            "（Oner）你還好嗎？"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_06_uok.mp4",
+        "start": 0.0,
+        "end": 1.52,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "上遊戲＋下 ONER 框（orig 401.45-402.97；原片字幕 401.8-403.0；403.0 換 Peyz 視角前收）",
+        "source_text": "（Oner）넌 괜찮네",
+        "subs": [
+          [
+            0.35,
+            1.5,
+            "（Oner）你還挺沒事的嘛"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_07a_oner_off.mp4",
+        "start": 0.0,
+        "end": 1.2,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.2,
+        "note": "Peyz 視角、鏡頭外 Oner（orig 408.0-409.2；綠字 408.3 出現）：只放遊戲＋局部放大，不放任何臉框",
+        "source_text": "（Oner 鏡頭外）괜찮아?",
+        "subs": [
+          [
+            0.3,
+            1.18,
+            "（Oner）你還好嗎？"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_07b_peyz_stop.mp4",
+        "start": 0.0,
+        "end": 1.25,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.2,
+        "note": "上遊戲＋下 PEYZ 框（orig 409.2-410.45；白字 409.3-410.5）",
+        "source_text": "（Peyz）아 하지 마",
+        "subs": [
+          [
+            0.1,
+            1.22,
+            "（Peyz）啊別鬧了"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_07c_oner_off2.mp4",
+        "start": 0.0,
+        "end": 1.0,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.2,
+        "note": "鏡頭外 Oner（orig 410.45-411.45；綠字 410.6-411.3）：只放遊戲＋局部放大",
+        "source_text": "（Oner 鏡頭外）진짜 너네 괜찮아?",
+        "subs": [
+          [
+            0.15,
+            0.98,
+            "（Oner）你們真的還好嗎？"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_08_recall.mp4",
+        "start": 0.0,
+        "end": 5.93,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.2,
+        "note": "回城心理戰（orig 423.37-429.30，Peyz 視角）：上遊戲＋下放大克黎思妲回城位置；原片字幕 423.35-425.1／426.2-426.9／427.0-428.3／428.4-429.4",
+        "source_text": "（Oner）너 괜찮아 근데? 거기서 집 가는 거? （Peyz）안 괜찮은 거야? （Oner）너 괜찮아 근데? 거기 있는 거? （Peyz）아무도 없잖아~",
+        "subs": [
+          [
+            0.0,
+            1.73,
+            "（Oner）但你在那裡回城還好嗎？"
+          ],
+          [
+            2.83,
+            3.53,
+            "（Peyz）不好嗎？"
+          ],
+          [
+            3.63,
+            4.93,
+            "（Oner）待在那裡還好嗎？"
+          ],
+          [
+            5.03,
+            5.9,
+            "（Peyz）明明沒人啊"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_09a_still.mp4",
+        "start": 0.0,
+        "end": 6.85,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.2,
+        "note": "河道會戰前（orig 434.75-441.60）：上遊戲＋下放大戰況；原片綠字 434.8-437.0／437.2-438.9；4.3–6.7s 原片無對白（438.9–442.2），補跳字「Oner 不在這波」（依 Oner 原話「나 진짜 없는데」）",
+        "source_text": "（Oner）아직도 그렇게 생각해? / 야 근데 나 진짜 없는데 괜찮나?",
+        "subs": [
+          [
+            0.05,
+            2.25,
+            "（Oner）現在還這麼覺得嗎？"
+          ],
+          [
+            2.45,
+            4.15,
+            "（Oner）欸但我真的不在場，沒事吧？"
+          ]
+        ],
+        "callout": {
+          "text": "Oner 不在這波",
+          "at": 4.3,
+          "dur": 2.4,
+          "color": "FFE000",
+          "y": 0.62
+        }
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_09b_uhoh.mp4",
+        "start": 0.0,
+        "end": 4.5,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.2,
+        "callout": {
+          "text": "這波出事了",
+          "at": 2.6,
+          "dur": 1.8,
+          "color": "FF6B6B",
+          "y": 0.62
+        },
+        "note": "團戰（orig 441.60-446.10）：下框放大團戰中心；原片字幕 Peyz 白字 442.2-443.0、Oner 綠字 444.2-445.2／445.4-446.0；終點落在「나 없는데」句尾後的靜音（445.95-446.15）",
+        "source_text": "（Peyz）괜찮은 거 같은데? （Oner）아 사고 났다 이거 / 나 없는데",
+        "subs": [
+          [
+            0.6,
+            1.4,
+            "（Peyz）好像沒事啊？"
+          ],
+          [
+            2.6,
+            3.6,
+            "（Oner）啊這波出事了"
+          ],
+          [
+            3.8,
+            4.45,
+            "（Oner）我又不在"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_10_laugh.mp4",
+        "start": 0.0,
+        "end": 5.4,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.2,
+        "sfx": "pop",
+        "note": "上遊戲＋下 ONER 框大笑（orig 490.8-496.2；原片字幕 491.1-492.5／492.6-494.4／494.6-496.2）",
+        "source_text": "（Oner）어! / 진짜로? / 와하하ㅋㅋㅋ 잠깐만",
+        "subs": [
+          [
+            0.3,
+            1.7,
+            "（Oner）呃！"
+          ],
+          [
+            1.8,
+            3.65,
+            "（Oner）真的假的？"
+          ],
+          [
+            3.8,
+            5.35,
+            "（Oner）哇哈哈，等一下"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_11a_uok_end.mp4",
+        "start": 0.0,
+        "end": 0.94,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.25,
+        "note": "Oner 全臉側臉笑（orig 508.48-509.42；原片字幕隨臉 508.45-509.43）",
+        "source_text": "（Oner）괜찮아?",
+        "subs": [
+          [
+            0.0,
+            0.92,
+            "（Oner）你還好嗎？"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_11b_kayle.mp4",
+        "start": 0.0,
+        "end": 0.79,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.25,
+        "note": "Peyz 全臉（orig 509.47-510.26；原片字幕 509.44-510.28）",
+        "source_text": "（Peyz）케일 세다",
+        "subs": [
+          [
+            0.0,
+            0.77,
+            "（Peyz）凱爾好強"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-09_editor/kr02_clips/k2_11c_nexus.mp4",
+        "start": 0.0,
+        "end": 2.95,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.25,
+        "sfx": "ding",
+        "callout": {
+          "text": "擊殺 34 比 14",
+          "at": 0.2,
+          "dur": 2.5,
+          "color": "FFE000",
+          "y": 0.44
+        },
+        "note": "上方 Oner 視角計分板 34:14 → 隊友打對面主堡（剩一小格血，原片沒有爆炸畫面）→ 回自家基地 → 下方 ONER 框摀臉（orig 510.32-513.27）",
+        "source_text": "計分板擊殺 34 比 14（Oner 6/2/8、Peyz 6/9/3）"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "out": "data/cards/2026-12-02_kr02/c1_diable_timeline.png",
+    "title": "",
+    "size": "1080x1920",
+    "bg": "0E1116",
+    "inline": true,
+    "scale": 0.92,
+    "rows": [
+      ["2026.03", "First Stand五殺", "00C853"],
+      ["2026.04", "下放二軍→轉NS", "8A94A6"],
+      ["2026.11", "約滿離開 NS", "8A94A6"],
+      ["報導", "傳簽BLG一年約", "report"]
+    ]
+  }
+]

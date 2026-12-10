@@ -1,0 +1,16 @@
+[
+  {
+    "out": "data/cards/2026-12-01_kr02/c1_t1_redbull_record.png",
+    "size": "1080x1920",
+    "bg": "0E1116",
+    "title": "",
+    "inline": true,
+    "scale": 0.9,
+    "rows": [
+      ["2023", "柏林 4勝1敗", "official"],
+      ["2024", "巴黎 2勝3敗", "report"],
+      ["2025", "慕尼黑 1勝2敗", "rumor"],
+      ["2026", "對 KC・G2・KOI", "38BDF8"]
+    ]
+  }
+]

@@ -1,0 +1,472 @@
+{
+  "title": "熊博士 demo：索羅斯開場",
+  "_note": "示範用。圖表數字是示意（非真實資料），等研究部門交正式數據再換；畫面上標「示意圖」。character: plush（真實絨毛熊）／cartoon（卡通備案）。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "+0%",
+  "bgm": {
+    "mood": "calm",
+    "name": "Deliberate Thought"
+  },
+  "bgm_volume": 0.14,
+  "scenes": [
+    {
+      "id": "hello",
+      "background": "study",
+      "say": "大家好，我是熊博士。歡迎來到熊博士的金融故事。",
+      "say_delay": 0.6,
+      "tail": 0.9,
+      "camera": {
+        "zoom": [
+          1.0,
+          1.05
+        ],
+        "center": [
+          [
+            0.45,
+            0.5
+          ],
+          [
+            0.4,
+            0.5
+          ]
+        ],
+        "vertical": {
+          "zoom": [
+            1.0,
+            1.04
+          ],
+          "center": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "bear": {
+        "x": 0.2,
+        "y": 0.86,
+        "height": 0.78,
+        "enter": "slide_left",
+        "enter_seconds": 0.7,
+        "poses": [
+          {
+            "t": 0,
+            "pose": "wave",
+            "brows": "raised"
+          },
+          {
+            "t": 2.4,
+            "pose": "explain",
+            "brows": "neutral"
+          }
+        ],
+        "vertical": {
+          "x": 0.5,
+          "y": 0.86,
+          "height": 0.42
+        },
+        "plush": {
+          "x": 0.22,
+          "y": 0.8,
+          "height": 0.76,
+          "vertical": {
+            "x": 0.5,
+            "y": 0.86,
+            "height": 0.48
+          }
+        }
+      },
+      "elements": [
+        {
+          "type": "title",
+          "start": 0.5,
+          "box": "board",
+          "text": "熊博士的金融故事",
+          "sub": "第 1 集　索羅斯",
+          "size": 0.1,
+          "sfx": "pop",
+          "style": "chalk"
+        }
+      ]
+    },
+    {
+      "id": "hook",
+      "background": "study",
+      "transition": "fade",
+      "transition_seconds": 0.5,
+      "say": "今天要講一個人，他在一個晚上，讓英國央行投降。一九九二年九月，英鎊對德國馬克大跌，英國被迫退出歐洲匯率機制。",
+      "say_delay": 0.3,
+      "tail": 1.2,
+      "camera": {
+        "zoom": [
+          1.0,
+          1.06
+        ],
+        "center": [
+          [
+            0.5,
+            0.45
+          ],
+          [
+            0.62,
+            0.4
+          ]
+        ],
+        "vertical": {
+          "zoom": [
+            1.0,
+            1.05
+          ],
+          "center": [
+            [
+              0.5,
+              0.35
+            ],
+            [
+              0.5,
+              0.3
+            ]
+          ]
+        }
+      },
+      "bear": {
+        "x": 0.2,
+        "y": 0.86,
+        "height": 0.78,
+        "poses": [
+          {
+            "t": 0,
+            "pose": "explain",
+            "brows": "neutral"
+          },
+          {
+            "t": 1.6,
+            "pose": "point",
+            "brows": "raised"
+          },
+          {
+            "t": 5.2,
+            "pose": "look",
+            "brows": "serious"
+          },
+          {
+            "t": 8.4,
+            "pose": "think",
+            "brows": "serious"
+          }
+        ],
+        "vertical": {
+          "x": 0.32,
+          "y": 0.86,
+          "height": 0.42
+        },
+        "plush": {
+          "x": 0.22,
+          "y": 0.8,
+          "height": 0.76,
+          "vertical": {
+            "x": 0.5,
+            "y": 0.86,
+            "height": 0.48
+          }
+        }
+      },
+      "elements": [
+        {
+          "type": "linechart",
+          "start": 0.4,
+          "box": "board",
+          "style": "chalk",
+          "title": "英鎊兌馬克 GBP/DEM",
+          "data": [
+            [
+              "8/03",
+              2.85
+            ],
+            [
+              "8/10",
+              2.84
+            ],
+            [
+              "8/17",
+              2.83
+            ],
+            [
+              "8/24",
+              2.81
+            ],
+            [
+              "8/31",
+              2.8
+            ],
+            [
+              "9/07",
+              2.79
+            ],
+            [
+              "9/14",
+              2.78
+            ],
+            [
+              "9/16",
+              2.77
+            ],
+            [
+              "9/17",
+              2.7
+            ],
+            [
+              "9/21",
+              2.62
+            ],
+            [
+              "9/28",
+              2.56
+            ],
+            [
+              "10/05",
+              2.51
+            ],
+            [
+              "10/12",
+              2.47
+            ],
+            [
+              "10/19",
+              2.43
+            ],
+            [
+              "10/26",
+              2.4
+            ]
+          ],
+          "x_ticks": [
+            0,
+            4,
+            7,
+            11,
+            14
+          ],
+          "decimals": 2,
+          "draw_delay": 0.8,
+          "draw_seconds": 6.5,
+          "annotations": [
+            {
+              "i": 7,
+              "text": "1992/9/16",
+              "pos": "above"
+            }
+          ],
+          "sfx": "whoosh",
+          "sfx_offset": 0.6,
+          "vertical": {
+            "title": "英鎊兌馬克 GBP/DEM",
+            "unit": "",
+            "title_size": 0.045
+          },
+          "flags": [
+            "UK",
+            "DE"
+          ]
+        },
+        {
+          "type": "tag",
+          "start": 0.8,
+          "text": "示意圖・非真實數據",
+          "box": [
+            0.42,
+            0.112,
+            0.5,
+            0.05
+          ],
+          "anchor": "topright",
+          "bg": [
+            180,
+            40,
+            40
+          ],
+          "opacity": 0.85,
+          "vertical": {
+            "box": [
+              0.08,
+              0.122,
+              0.84,
+              0.05
+            ],
+            "anchor": "topright"
+          }
+        }
+      ]
+    },
+    {
+      "id": "billion",
+      "background": "trading",
+      "transition": "slide_left",
+      "transition_seconds": 0.6,
+      "say": "據報導，他這一戰賺進大約十億美元。這個人，就是索羅斯。",
+      "say_delay": 0.4,
+      "tail": 1.4,
+      "camera": {
+        "zoom": [
+          1.04,
+          1.0
+        ],
+        "center": [
+          0.5,
+          0.5
+        ]
+      },
+      "bear": {
+        "x": 0.2,
+        "y": 0.88,
+        "height": 0.74,
+        "poses": [
+          {
+            "t": 0,
+            "pose": "think",
+            "brows": "serious"
+          },
+          {
+            "t": 2.0,
+            "pose": "explain",
+            "brows": "raised"
+          },
+          {
+            "t": 4.3,
+            "pose": "point",
+            "brows": "neutral"
+          }
+        ],
+        "vertical": {
+          "x": 0.5,
+          "y": 0.9,
+          "height": 0.4
+        },
+        "plush": {
+          "x": 0.22,
+          "y": 0.8,
+          "height": 0.76,
+          "vertical": {
+            "x": 0.5,
+            "y": 0.88,
+            "height": 0.5
+          }
+        }
+      },
+      "elements": [
+        {
+          "type": "ticker",
+          "start": 0,
+          "box": [
+            0,
+            0.7,
+            1,
+            0.055
+          ],
+          "speed": 0.16,
+          "items": [
+            "GBP/DEM ▼",
+            "英格蘭銀行 宣布升息",
+            "GBP/USD ▼",
+            "DEM/USD ▲",
+            "示意行情"
+          ],
+          "vertical": {
+            "box": [
+              0,
+              0.745,
+              1,
+              0.055
+            ]
+          }
+        },
+        {
+          "type": "counter",
+          "start": 0.6,
+          "box": [
+            0.4,
+            0.16,
+            0.54,
+            0.42
+          ],
+          "style": "dark",
+          "value": 10,
+          "suffix": "億美元",
+          "label": "據報導獲利約",
+          "count_seconds": 2.2,
+          "size": 0.24,
+          "sfx": "ding",
+          "sfx_offset": 2.2,
+          "sfx_volume": 0.45,
+          "vertical": {
+            "box": [
+              0.06,
+              0.14,
+              0.88,
+              0.26
+            ],
+            "size": 0.26
+          }
+        },
+        {
+          "type": "tag",
+          "start": 0.8,
+          "text": "示意圖",
+          "box": [
+            0.4,
+            0.13,
+            0.54,
+            0.05
+          ],
+          "anchor": "topright",
+          "bg": [
+            180,
+            40,
+            40
+          ],
+          "opacity": 0.85,
+          "vertical": {
+            "box": [
+              0.06,
+              0.105,
+              0.88,
+              0.05
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "start": 4.3,
+          "in": "up",
+          "box": [
+            0.4,
+            0.6,
+            0.54,
+            0.08
+          ],
+          "text": "喬治・索羅斯 George Soros",
+          "size": 0.06,
+          "align": "center",
+          "style": "plain",
+          "sfx": "pop",
+          "sfx_volume": 0.35,
+          "vertical": {
+            "box": [
+              0.04,
+              0.415,
+              0.92,
+              0.06
+            ],
+            "size": 0.06
+          }
+        }
+      ],
+      "bgm": {
+        "mood": "epic",
+        "name": "Crossing the Chasm"
+      }
+    }
+  ],
+  "character": "plush",
+  "glasses": false,
+  "loudness": -14
+}

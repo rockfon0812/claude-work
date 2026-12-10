@@ -1,0 +1,296 @@
+{
+  "m14": {
+    "slot_offset": 0.0,
+    "dur": 3.6,
+    "orig_start": 1519.6,
+    "orig_end": 1523.2,
+    "speech_in_file": [
+      1.0,
+      1.8
+    ],
+    "speech_in_pack": [
+      1.0,
+      1.8
+    ],
+    "source_file": "data/work/keria_pacify/stack/m14.mp4"
+  },
+  "m01": {
+    "slot_offset": 15.0,
+    "dur": 4.2,
+    "orig_start": 573.8,
+    "orig_end": 578.0,
+    "speech_in_file": [
+      0.9,
+      3.45
+    ],
+    "speech_in_pack": [
+      15.9,
+      18.45
+    ],
+    "source_file": "data/work/keria_pacify/stack/m01.mp4"
+  },
+  "m02": {
+    "slot_offset": 30.0,
+    "dur": 4.9,
+    "orig_start": 580.8,
+    "orig_end": 585.7,
+    "speech_in_file": [
+      0.9,
+      3.9
+    ],
+    "speech_in_pack": [
+      30.9,
+      33.9
+    ],
+    "source_file": "data/work/keria_pacify/stack/m02.mp4"
+  },
+  "m03": {
+    "slot_offset": 45.0,
+    "dur": 6.7,
+    "orig_start": 584.6,
+    "orig_end": 591.3,
+    "speech_in_file": [
+      0.9,
+      5.95
+    ],
+    "speech_in_pack": [
+      45.9,
+      50.95
+    ],
+    "source_file": "data/work/keria_pacify/stack/m03.mp4"
+  },
+  "m04": {
+    "slot_offset": 60.0,
+    "dur": 3.1,
+    "orig_start": 609.5,
+    "orig_end": 612.6,
+    "speech_in_file": [
+      0.85,
+      2.4
+    ],
+    "speech_in_pack": [
+      60.85,
+      62.4
+    ],
+    "source_file": "data/work/keria_pacify/stack/m04.mp4"
+  },
+  "m05": {
+    "slot_offset": 75.0,
+    "dur": 3.3,
+    "orig_start": 622.3,
+    "orig_end": 625.6,
+    "speech_in_file": [
+      0.85,
+      2.5
+    ],
+    "speech_in_pack": [
+      75.85,
+      77.5
+    ],
+    "source_file": "data/work/keria_pacify/stack/m05.mp4"
+  },
+  "m06": {
+    "slot_offset": 90.0,
+    "dur": 5.8,
+    "orig_start": 627.1,
+    "orig_end": 632.9,
+    "speech_in_file": [
+      0.9,
+      4.7
+    ],
+    "speech_in_pack": [
+      90.9,
+      94.7
+    ],
+    "source_file": "data/work/keria_pacify/stack/m06.mp4"
+  },
+  "m07": {
+    "slot_offset": 105.0,
+    "dur": 3.8,
+    "orig_start": 1052.0,
+    "orig_end": 1055.8,
+    "speech_in_file": [
+      0.95,
+      2.85
+    ],
+    "speech_in_pack": [
+      105.95,
+      107.85
+    ],
+    "source_file": "data/work/keria_pacify/stack/m07.mp4"
+  },
+  "m08": {
+    "slot_offset": 120.0,
+    "dur": 10.4,
+    "orig_start": 1148.8,
+    "orig_end": 1159.2,
+    "speech_in_file": [
+      0.85,
+      2.2
+    ],
+    "speech_in_pack": [
+      120.85,
+      122.2
+    ],
+    "source_file": "data/work/keria_pacify/stack/m08.mp4"
+  },
+  "m09": {
+    "slot_offset": 135.0,
+    "dur": 3.9,
+    "orig_start": 1382.3,
+    "orig_end": 1386.2,
+    "speech_in_file": [
+      0.95,
+      3.0
+    ],
+    "speech_in_pack": [
+      135.95,
+      138.0
+    ],
+    "source_file": "data/work/keria_pacify/stack/m09.mp4"
+  },
+  "m10": {
+    "slot_offset": 150.0,
+    "dur": 6.6,
+    "orig_start": 1389.8,
+    "orig_end": 1396.4,
+    "speech_in_file": [
+      1.1,
+      5.85
+    ],
+    "speech_in_pack": [
+      151.1,
+      155.85
+    ],
+    "source_file": "data/work/keria_pacify/stack/m10.mp4"
+  },
+  "m11": {
+    "slot_offset": 165.0,
+    "dur": 2.9,
+    "orig_start": 1406.4,
+    "orig_end": 1409.3,
+    "speech_in_file": [
+      0.85,
+      2.05
+    ],
+    "speech_in_pack": [
+      165.85,
+      167.05
+    ],
+    "source_file": "data/work/keria_pacify/stack/m11.mp4"
+  },
+  "m12": {
+    "slot_offset": 180.0,
+    "dur": 3.2,
+    "orig_start": 1467.3,
+    "orig_end": 1470.5,
+    "speech_in_file": [
+      0.7,
+      2.5
+    ],
+    "speech_in_pack": [
+      180.7,
+      182.5
+    ],
+    "source_file": "data/work/keria_pacify/stack/m12.mp4"
+  },
+  "m15": {
+    "slot_offset": 195.0,
+    "dur": 4.9,
+    "orig_start": 2574.7,
+    "orig_end": 2579.6,
+    "speech_in_file": [
+      0.8,
+      2.3
+    ],
+    "speech_in_pack": [
+      195.8,
+      197.3
+    ],
+    "source_file": "data/work/keria_pacify/stack/m15.mp4"
+  },
+  "m16": {
+    "slot_offset": 210.0,
+    "dur": 2.8,
+    "orig_start": 2652.6,
+    "orig_end": 2655.4,
+    "speech_in_file": [
+      0.7,
+      2.0
+    ],
+    "speech_in_pack": [
+      210.7,
+      212.0
+    ],
+    "source_file": "data/work/keria_pacify/stack/m16.mp4"
+  },
+  "m17": {
+    "slot_offset": 225.0,
+    "dur": 6.7,
+    "orig_start": 2722.7,
+    "orig_end": 2729.4,
+    "speech_in_file": [
+      0.9,
+      5.75
+    ],
+    "speech_in_pack": [
+      225.9,
+      230.75
+    ],
+    "source_file": "data/work/keria_pacify/stack/m17.mp4"
+  },
+  "m18": {
+    "slot_offset": 240.0,
+    "dur": 2.9,
+    "orig_start": 2756.3,
+    "orig_end": 2759.2,
+    "speech_in_file": [
+      0.95,
+      2.0
+    ],
+    "speech_in_pack": [
+      240.95,
+      242.0
+    ],
+    "source_file": "data/work/keria_pacify/stack/m18.mp4"
+  },
+  "m19": {
+    "slot_offset": 255.0,
+    "dur": 4.4,
+    "orig_start": 2767.5,
+    "orig_end": 2771.9,
+    "speech_in_file": [
+      0.9,
+      3.5
+    ],
+    "speech_in_pack": [
+      255.9,
+      258.5
+    ],
+    "source_file": "data/work/keria_pacify/stack/m19.mp4"
+  },
+  "m20": {
+    "slot_offset": 270.0,
+    "dur": 3.2,
+    "orig_start": 2773.6,
+    "orig_end": 2776.8,
+    "speech_in_file": [
+      0.9,
+      1.85
+    ],
+    "speech_in_pack": [
+      270.9,
+      271.85
+    ],
+    "source_file": "data/work/keria_pacify/stack/m20.mp4"
+  },
+  "cover_1518": {
+    "slot_offset": 285.0,
+    "dur": 6.8,
+    "orig_start": 1516.0,
+    "orig_end": 1522.8,
+    "speech_in_file": null,
+    "speech_in_pack": null,
+    "source_file": "data/work/keria_pacify/stack/cover_1518.mp4"
+  }
+}

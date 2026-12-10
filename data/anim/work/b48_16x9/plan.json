@@ -1,0 +1,142 @@
+{
+ "W": 1920,
+ "H": 1080,
+ "fps": 30,
+ "aspect": "16:9",
+ "total": 27.672666666666668,
+ "frames": 830,
+ "bgm": null,
+ "title": "b48",
+ "character": "plush",
+ "glasses": false,
+ "scenes": [
+  {
+   "background": "gradient",
+   "realistic_bg": false,
+   "say": "熊博士觀點，一樣直接講：Keria 不用再證明自己有多強，數字已經說完了。2022 年，是 Deft 說 Keria 答應過他；2026 年，換 Keria 對 Peyz 說抱歉。我的推論是：四年前，他是被期待的人；現在，他是想替搭檔兌現的人。那座還沒拿到的 MSI，大概就是他下一個要兌現的東西。",
+   "say_delay": 0.15,
+   "tail": 0.6,
+   "transition": "cut",
+   "subtitles": false,
+   "bear": {
+    "plush": {
+     "x": 0.83,
+     "y": 0.84,
+     "height": 0.62
+    },
+    "x": 0.83,
+    "y": 0.9,
+    "height": 0.6,
+    "facing": "left",
+    "enter": "slide_right",
+    "poses": [
+     {
+      "t": 0,
+      "pose": "explain"
+     },
+     {
+      "t": 10,
+      "pose": "point"
+     },
+     {
+      "t": 22,
+      "pose": "think"
+     }
+    ]
+   },
+   "elements": [
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/bear_desk.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0,
+     "in": "none",
+     "layer": "world"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b48_frame.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0.3,
+     "in": "fade",
+     "layer": "overlay",
+     "sfx": "notebook/page_flip"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b48_clip1.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 7.7625,
+     "in": "left",
+     "layer": "overlay",
+     "sfx": "whoosh"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b48_clip2.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 11.15,
+     "in": "left",
+     "layer": "overlay",
+     "sfx": "whoosh"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b48_arrow.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 15.262500000000001,
+     "in": "wipe",
+     "layer": "overlay",
+     "sfx": "notebook/pen_write"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b48_check.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 22.662499999999998,
+     "in": "pop",
+     "layer": "overlay",
+     "sfx": "ding"
+    }
+   ],
+   "_start": 0.0,
+   "_dur": 27.672666666666668,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 0,
+   "_cues": [],
+   "_char": "plush",
+   "_glasses": false
+  }
+ ]
+}

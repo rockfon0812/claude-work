@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "for_upload": "2026-12-03",
+  "made_at": "2026-12-01 18:30（提前做）",
+  "based_on": [
+    "12-01 00:31 → 17:46 公開觀看增量（snapshots/2026-12-01_1746.json）",
+    "Faker 欺負隊友 +3,695（37,175）；Oner 跟 Zeus 玩遊戲 +2,335（17,501）；T1 含水猜英雄 +1,548（4,848）→ T1 選手直播互動仍最強",
+    "LPL 上集 AL老闆直播爆氣（新）不到一天 2,200 → 『直播勁爆發言』在 LPL 題材也有效",
+    "LPL 下集 Viper 回韓國（新）138（剛上架，3 天後再看）"
+  ],
+  "boost": [
+    {"topic": "T1 選手直播互動", "weight": 3, "people": ["Keria", "Zeus", "Peyz"], "why": "實況互動三支 17 小時合計 +7,578；Zeus 回歸後新組合第一次一起開台玩遊戲"},
+    {"topic": "Viper／BLG 轉會續集", "weight": 2, "people": ["Diable", "Viper"], "why": "LPL 上集 1 天 2,200；Inven 11-30 報導 Diable 接替 Viper（report），可接 12-04 KRX 發表前的熱度"}
+  ],
+  "avoid": [{"topic": "非 T1／非 LCK 主角的紅牛題材", "why": "G2 片 229"}],
+  "format": {"length": "45–58 秒", "title_patterns": ["直接引用選手原話", "具體數字", "反轉句（曾經…如今…）"], "first_frame": "最有張力的一格（鬼臉、五殺字樣）", "cover": "每支都要設計封面（cover 欄位）"},
+  "quota": {"kr_lol": 2},
+  "note": "12-04 19:00 KRX 若官宣 Viper，2 小時內插隊做官宣版"
+}

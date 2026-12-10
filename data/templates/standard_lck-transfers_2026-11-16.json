@@ -1,0 +1,416 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "pop",
+    "voice": "zh-TW-YunJheNeural",
+    "id": "youtube:vfkLAOq-bxA@99",
+    "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+    "credit": "Sheep Esports／THIRD／Lolmin Ilbo／LCK／Cielo-聯盟精華",
+    "title": "合約最後一晚|明早 8 點開市",
+    "design": "風格設計：pop（滿版直式＋桃紅底白字開場大標＋逐詞彈跳大字幕），頻道最近 5 支是 news／impact／elegant／meme／news，pop 從沒用過；熱血語氣配男聲旁白與逐詞彈字，節奏是『一人一鏡點名』：每 3–4 秒換一位選手或換版面（滿版臉→轉播寬景→滿版臉），每條消息先跳等級字卡（報導／傳聞／官方）再講內容；轉折點是 ShowMaker 8 秒韓文原音（全片唯一不蓋旁白的地方），收尾『到期≠離隊』＋提問，最後一格是 Zeus 的臉，接回第一格 ZEUS 10 背影形成循環。音效全部手動排：只在換隊伍時 whoosh、等級字卡 ding、開頭與轉折 boom、原音前 riser。",
+    "layout": "fill",
+    "focus": 0.5,
+    "orig_volume": 1.0,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.9,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 100.0,
+        "end": 103.0,
+        "mute": true,
+        "transition": "cut",
+        "focus": 0.5,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "say": "Zeus的合約，只剩最後一晚！",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          },
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "鉤子：Zeus 背影，白色外套背面金字 ZEUS 10，舉手向觀眾席揮手，前方是滿場燈海與舉 HLE 牌子的粉絲（peek 99、101、102 秒）。下緣 THIRD 韓文字幕條「2026 시즌을 끝으로 HLE과 계약이 만료되는 제우스 선수」用 cover_subs 霧化；左上 THIRD 標誌與「제우스 거취」標籤在滿版裁切範圍外。",
+        "source_text": "THIRD 旁白（靜音）：「2026 시즌을 끝으로 HLE과 계약이 만료되는 제우스 선수」（2026 賽季結束與 HLE 合約到期的 Zeus）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3954.0,
+        "end": 3956.6,
+        "mute": true,
+        "transition": "cut",
+        "focus": 0.38,
+        "say": "世界賽才剛結束，韓媒報導，明早8點自由市場開門",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "世界賽決賽後 BLG 五人在選手席抱成一圈的近景，後方滿場燈海（worlds-final 第 2 支已用同一段、check.jpg 看過）。",
+        "source_text": "現場歡呼（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3958.0,
+        "end": 3960.4,
+        "mute": true,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "fx": "zoomout",
+        "callout": {
+          "text": "明早 08:00 開市",
+          "at": 0.15,
+          "dur": 2.0
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ],
+        "note": "場館全景：環形大螢幕打出 VICTORY 與 BLG 隊徽，舞台噴出煙火（worlds-final 第 2 支已用 3957.8–3962.4）。拉遠＋跳字當時間卡。",
+        "source_text": "現場歡呼（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 40.0,
+        "end": 44.0,
+        "mute": true,
+        "transition": "flash",
+        "focus": 0.6,
+        "fx": "zoomin",
+        "say": "Inven報導，Zeus賽前拒絕提前續約",
+        "callout": {
+          "text": "報導｜Inven",
+          "at": 0.1,
+          "dur": 1.9,
+          "color": "report"
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.1
+          }
+        ],
+        "note": "Zeus 淘汰後採訪正面中景（HLE 白外套、戴眼鏡、拿麥克風），背板是 WORLDS 贊助商牆；右上 Sheep Esports 浮水印在滿版範圍外（peek 40–44 秒）。人名依影片 5–12 秒主持人介紹（選題單）。",
+        "source_text": "Zeus 韓文原音（靜音）：講還無法接受淘汰、感到責任（選題單 19–52 秒摘要）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 26.0,
+        "end": 29.2,
+        "mute": true,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 2.0,
+        "focus": 0.55,
+        "fx": "zoomout",
+        "say": "HLE則說，還在持續協商",
+        "note": "同一場採訪改成半身寬景（zoom 版面，保留 0.27–0.78 寬，右上 Sheep Esports 浮水印在外），Zeus 拿麥克風講話（peek 26、28 秒）。",
+        "source_text": "Zeus 韓文原音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 104.2,
+        "end": 107.8,
+        "mute": true,
+        "transition": "cut",
+        "focus": 0.72,
+        "cover_subs": 0.18,
+        "say": "傳聞說他回T1，但三方都還沒表態",
+        "callout": {
+          "text": "傳聞",
+          "at": 0.1,
+          "dur": 1.6,
+          "color": "rumor"
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.1
+          }
+        ],
+        "note": "Zeus 坐在比賽席，HLE 白外套、戴耳機與眼鏡，雙手抵著嘴，紅色燈光（peek 104、105、107 秒；THIRD『제우스 거취』段落，下一句字幕「제우스 선수에 대해서는 정말 수많은 소문이 나오고 있죠」）。下緣字幕條霧化。",
+        "source_text": "THIRD 旁白（靜音）：「이미 다들 보셨겠지만／제우스 선수에 대해서는 정말 수많은 소문이 나오고 있죠」（關於 Zeus 真的有很多傳聞）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=EZC69nAoOMs",
+        "start": 603.8,
+        "end": 607.0,
+        "mute": true,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 2.0,
+        "focus": 0.0,
+        "say": "T1這邊，四強1比3輸給BLG",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "LCK 官方轉播：四強第四局結束，左下官方字卡「BLG VICTORY!｜LPL #2 BLG 3-1 T1 LCK #3」，BLG 選手在選手席擁抱（peek 604、606 秒）。版面靠左裁，字卡完整。",
+        "source_text": "現場聲音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 17.2,
+        "end": 20.6,
+        "mute": true,
+        "transition": "cut",
+        "focus": 0.55,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "say": "只有上路Doran到期，其他四人都有約",
+        "callout": {
+          "text": "報導｜4 人未到期",
+          "at": 1.5,
+          "dur": 1.6,
+          "color": "report"
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 1.5
+          }
+        ],
+        "note": "Doran 正面近景（T1 白外套、Red Bull 與 Samsung Odyssey 贊助、戴耳機），背板 WORLDS（peek 17、19、20 秒；THIRD 字幕「첫 번째, 이별을 암시하는 듯한 도란 선수의 인터뷰입니다」在下緣被霧化——『暗示離別』是 THIRD 的解讀，我們不採用）。左上 THIRD 標誌與標籤在裁切外。",
+        "source_text": "THIRD 旁白（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=BpO1u-s2JUg",
+        "start": 24.0,
+        "end": 27.4,
+        "mute": true,
+        "transition": "flash",
+        "focus": 0.64,
+        "say": "亞軍GEN.G，上路Kiin",
+        "callout": {
+          "text": "報導｜到期名單",
+          "at": 0.15,
+          "dur": 1.7,
+          "color": "report"
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ],
+        "note": "Kiin 正面近景（GEN 白外套、胸前 GEN 標誌），四強贏 IG 後的採訪；左上章節字卡（到 0.41 寬）與右上 롤민일보 浮水印（0.85 寬起）都在裁切範圍 0.44–0.75 之外（peek 24–28 秒）。人名依標題「GEN 기인 인터뷰」。",
+        "source_text": "Kiin 韓文原音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3979.6,
+        "end": 3982.4,
+        "mute": true,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.25,
+        "say": "和打野Canyon，同時到期",
+        "callout": {
+          "text": "上野同時到期",
+          "at": 0.9,
+          "dur": 1.7
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.9
+          }
+        ],
+        "note": "決賽後 GEN 選手站在選手席，外套背面看得到 KIIN、CANYON、CHOVY、RULER，BLG 選手過來握手、擁抱（peek 3979、3980、3982 秒）。",
+        "source_text": "現場歡呼（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+        "start": 2083.0,
+        "end": 2086.4,
+        "mute": true,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 2.0,
+        "focus": 1.0,
+        "say": "HLE打野Kanavi，也一樣到期",
+        "callout": {
+          "text": "KANAVI",
+          "at": 0.3,
+          "dur": 1.6
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ],
+        "note": "LCK 官方轉播 BLG vs HLE 瑞士輪團戰；右下選手鏡頭名牌 KANAVI（peek 2083、2084、2086 秒；2087 秒換成 ZEUS 所以 2086.4 截止）。版面靠右裁。",
+        "source_text": "賽評（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "start": 356.0,
+        "end": 359.6,
+        "mute": true,
+        "transition": "cut",
+        "layout": "fit",
+        "focus": 0.5,
+        "say": "DK的ShowMaker也到期，淘汰後他說",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "riser",
+            "at": 1.0
+          }
+        ],
+        "note": "ShowMaker 正面近景（DK 薄荷綠與黑色外套、KIA 標誌），八強輸 BLG 後的採訪；用完整畫面（fit）當寬景：章節字卡與浮水印完整保留不被裁半，也讓下一段原音切成滿版臉部時有『推進』感，避免連續三段同構圖（peek 356、358 秒）。",
+        "source_text": "ShowMaker 韓文原音（靜音）：「저희의 1년이 이렇게 끝나게 됐는데 / 오늘 정말 이길 수 있다고 생각했는데…」"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "start": 366.45,
+        "end": 370.3,
+        "transition": "cut",
+        "focus": 0.5,
+        "callout": {
+          "text": "ShowMaker 原話",
+          "at": 0.1,
+          "dur": 1.6
+        },
+        "note": "同一場採訪，ShowMaker 說話（peek 366、368、370 秒），保留韓文原音。",
+        "source_text": "ShowMaker 原音（人工韓文字幕軌 366.4–370.6）：「내년에도 제가 월즈에 진출하거나 LCK를 뛸 수 있다면」"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "start": 370.3,
+        "end": 374.2,
+        "transition": "cut",
+        "focus": 0.5,
+        "fx": "zoomin",
+        "note": "同一鏡頭緩慢推近（跳接＋推近），ShowMaker 講完這句（peek 370、372、374 秒）。",
+        "source_text": "ShowMaker 原音（370.6–374.1）：「그때 또 좋은 모습 보여드릴 테니까 많이 응원해 주시면 감사하겠습니다」"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 97.0,
+        "end": 99.6,
+        "mute": true,
+        "transition": "flash",
+        "layout": "zoom",
+        "zoom": 2.0,
+        "focus": 0.55,
+        "fx": "zoomout",
+        "say": "到期不代表會走。",
+        "callout": {
+          "text": "到期≠離隊",
+          "at": 0.2,
+          "dur": 2.0
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.2
+          }
+        ],
+        "note": "反轉：Zeus 半身寬景（zoom 版面，右上 Sheep Esports 浮水印在外），站著沒有說話（peek 97、99 秒），緩慢拉遠。",
+        "source_text": "無對白（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 99.6,
+        "end": 102.8,
+        "mute": true,
+        "transition": "cut",
+        "focus": 0.6,
+        "fx": "zoomin",
+        "say": "明早8點，你最想等誰的答案？",
+        "note": "收尾：同一場採訪切回滿版臉部、緩慢推近，Zeus 看著前方（peek 99、100、102、103 秒）；最後一格接回第一格的 ZEUS 10 背影形成循環。",
+        "source_text": "無對白（靜音）"
+      }
+    ],
+    "subs": [
+      [
+        366.5,
+        370.5,
+        "如果明年，我還能打世界賽或 LCK"
+      ],
+      [
+        370.6,
+        372.6,
+        "到時候，會再讓大家看到好表現"
+      ],
+      [
+        372.6,
+        374.1,
+        "請大家多多支持"
+      ]
+    ],
+    "emphasis": [
+      "Zeus",
+      "最後一晚",
+      "8點",
+      "報導",
+      "傳聞",
+      "Doran",
+      "Kiin",
+      "Canyon",
+      "Kanavi",
+      "ShowMaker",
+      "到期"
+    ],
+    "facts": [
+      "時間（N1，etoday 2026-11-13 記者 노희주，引用 Riot《2026 全球規章》）：全球合約到期基準 11-16 23:59 UTC（＝台灣 11-17 07:59）；LCK 自由市場 11-17 00:00 UTC＝韓國 09:00＝台灣 08:00 開啟。所以旁白說『只剩最後一晚』『明早 8 點自由市場開門』，沒有說『今晚 23:59』（那是 UTC，不是台灣時間）。",
+      "到期名單（N2，etoday 引 Riot 全球合約資料庫的公開統計；esportstransfer、fmkorea 一致）：Zeus、Kanavi（HLE）、Doran（T1）、Kiin、Canyon（GEN）、ShowMaker（DK）。報導註明到期不等於一定進自由市場——旁白『到期不代表會走』。",
+      "Zeus 世界賽前拒絕 HLE 提前續約、HLE 稱持續協商（N3，Inven 2026-11-02 記者 이두현）。",
+      "Zeus 回 T1：社群傳聞，T1／HLE／選手方都沒有發表正式立場（N4，뉴스워커 2026-11-11）；截至 11-16 沒查到任何官方公告（選題單 not_found）。",
+      "T1 其餘四人：Faker、Keria 到 2029（過去官方公告，多家媒體轉述）；Oner、Peyz 到 2028（只有 dor.gg 與 fmkorea 整理）（N5）→ 跳字標『報導｜4 人未到期』，不標官方。",
+      "T1 四強 1–3 輸 BLG：LCK 官方轉播 604 秒字卡 BLG 3-1 T1（親眼看到）。GEN.G 是世界賽亞軍（決賽 1–3 BLG，worlds-final 選題單）。",
+      "ShowMaker 原話：롤민일보 NvhFJnGucak 人工韓文字幕軌 366.4–374.1 秒（transcript.py 讀到）；中文字幕是我的翻譯。前一句『明年會怎樣我不知道』沒有剪進來；這段話沒有提到離隊，旁白也沒說他要走。",
+      "畫面裡的人：ZEUS 10 背影（外套字）、Zeus 採訪（Sheep Esports，主持人介紹）、Zeus 比賽席（THIRD『제우스 거취』段落、同一張臉與 HLE 外套，未見名牌）、Doran（THIRD『도란』段落、T1 外套）、Kiin（影片標題）、KIIN／CANYON（外套背面字）、KANAVI（轉播名牌）、ShowMaker（影片標題、DK 外套）。",
+      "沒有使用 do_not_use 任何一條；沒有說誰會走、誰已確定；DK 欠薪與出售這支沒講（留給長片第 5 章）。"
+    ],
+    "yt_title": "LCK 合約只剩最後一晚！明早 8 點自由市場開門：Zeus、Doran、Kiin、Canyon、ShowMaker 到期",
+    "description": "2026 年選手合約到期基準是 11 月 16 日 23:59（UTC），LCK 自由市場在台灣時間 11 月 17 日上午 8 點（韓國 9 點）開啟（韓媒 etoday 2026-11-13 報導，引用 Riot 全球規章）。\n合約到期的主要一軍選手包括 HLE 的 Zeus、Kanavi，T1 的 Doran，GEN.G 的 Kiin、Canyon，DK 的 ShowMaker（etoday 依 Riot 全球合約資料庫整理）——到期不代表一定離隊，續約公告隨時可能出來。\n【報導】韓媒 Inven（2026-11-02）：Zeus 在世界賽前拒絕 HLE 的提前續約提案，HLE 表示仍在協商。\n【傳聞】Zeus 回 T1：只有社群討論，T1、HLE、選手方都沒有發表正式立場（뉴스워커 2026-11-11）。\nT1 其餘四人這次沒有到期：Faker、Keria 到 2029（T1 過去的官方公告，經多家媒體轉述），Oner、Peyz 到 2028（媒體與社群整理）。\nShowMaker 原話取自 롤민일보 八強賽後採訪，中文字幕為翻譯。\n畫面：Sheep Esports（Zeus 採訪）、THIRD[롤 백과사전]（新聞頻道）、롤민일보（Kiin、ShowMaker 採訪）、LoL Esports 官方轉播（LCK 頻道、Cielo-聯盟精華）。旁白為 AI 語音。資訊截至台灣時間 2026-11-16 晚間。",
+    "hashtags": [
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "轉會",
+      "Zeus",
+      "Doran",
+      "ShowMaker",
+      "Kiin",
+      "Canyon",
+      "HLE"
+    ],
+    "review_note": "統籌 2026-11-16 晚第 1 輪修改：①T1 跳字「官方｜4 人已鎖約」改「報導｜4 人未到期」（N5 caveat：Oner、Peyz 到 2028 只有 dor.gg 與 fmkorea 整理，T1 官方貼文沒開，不能整句標官方）；②Kiin 段跳字「亞軍 GEN.G」與字幕同字重疊，改成等級標籤「報導｜到期名單」（Kiin、Canyon、Kanavi、ShowMaker 到期都是 etoday 報導）；③等級跳字上色：報導黃、傳聞紅；④ShowMaker 引言『他這樣說』改『淘汰後他說』，交代這是八強淘汰後談明年的話，不是談合約。"
+  }
+]

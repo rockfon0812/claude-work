@@ -1,0 +1,8 @@
+[
+  {"out": "data/cards/2026-11-20/d2_1121.png", "size": "1080x1920", "title": "隔天答案揭曉", "scale": 0.56,
+   "rows": [["官方", "T1 送別 Doran", "official"], ["官方", "DK 簽 Doran+Kanavi", "official"], ["報導", "T1 上路 Zeus", "report"]], "note": ""},
+  {"out": "data/cards/2026-11-20/m2_1121.png", "size": "1080x1920", "title": "DK 2027 陣容", "scale": 0.52,
+   "rows": [["官方", "ShowMaker 續約", "official"], ["官方", "Doran 加入", "official"], ["官方", "Kanavi 加入", "official"], ["官方", "Smash／cvMax 續約", "official"]], "note": ""},
+  {"out": "data/cards/2026-11-20/t2_1121.png", "size": "1080x1920", "title": "只差一則公告", "scale": 0.6,
+   "rows": [["官方", "HLE 送走 Zeus", "official"], ["官方", "Doran 已去 DK", "official"], ["未公告", "T1：Zeus 加入", "none"]], "note": ""}
+]

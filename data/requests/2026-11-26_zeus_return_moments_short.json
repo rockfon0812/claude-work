@@ -1,0 +1,490 @@
+{
+  "project_id": "proj_20261126_zeus_return_moments",
+  "job_id": "job_20261126_zeus_return_moments_v2_epic",
+  "title": "01_Zeus回歸T1後最新實拍全紀錄_記者會與隊友互動彩蛋",
+  "category": "gaming",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 57336,
+  "style": "esports_cinematic_epic_short",
+  "language": "zh-TW",
+  "audience": "台灣英雄聯盟與 T1 電競觀眾",
+  "bgm_path": "assets/bgm/epic/Heroic Age.mp3",
+  "bgm_volume": 0.14,
+  "assets": [
+    {
+      "asset_id": "v2_cover",
+      "path": "data/cards/2026-11-26/zeus_v2_cover.jpg"
+    },
+    {
+      "asset_id": "v2_press_wide",
+      "path": "data/cache/t1_zeus_2026/zeus_press_conf_h264.mp4"
+    },
+    {
+      "asset_id": "v2_press_mic",
+      "path": "data/cache/t1_zeus_2026/zeus_press_speaking_h264.mp4"
+    },
+    {
+      "asset_id": "v2_teammates",
+      "path": "data/cards/2026-11-26/zeus_v2_teammates.jpg"
+    },
+    {
+      "asset_id": "v2_throne_wide",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "v2_throne_rings",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "v2_raw_a",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "v2_raw_b",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "v2_raw_c",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "v2_cta_a",
+      "path": "data/cards/2026-11-26/zeus_v2_cta.jpg"
+    },
+    {
+      "asset_id": "v2_cta_b",
+      "path": "data/cards/2026-11-26/zeus_v2_cta.jpg"
+    }
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261126_zeus_return_moments",
+      "job_id": "job_20261126_zeus_return_moments_v2_epic",
+      "title": "01_Zeus回歸T1後最新實拍全紀錄_記者會與隊友互動彩蛋",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 57336,
+      "style": "esports_cinematic_epic_short",
+      "audience": "台灣英雄聯盟與 T1 電競觀眾"
+    },
+    "assets": [
+      {
+        "asset_id": "v2_cover",
+        "path": "data/cards/2026-11-26/zeus_v2_cover.jpg",
+        "media_type": "image",
+        "credit": "T1 2026-11-25 Press Conf & Official Film"
+      },
+      {
+        "asset_id": "v2_press_wide",
+        "path": "data/cache/t1_zeus_2026/zeus_press_conf_h264.mp4",
+        "media_type": "video",
+        "credit": "KukiNews Game 11/25 T1 Press Conference"
+      },
+      {
+        "asset_id": "v2_press_mic",
+        "path": "data/cache/t1_zeus_2026/zeus_press_speaking_h264.mp4",
+        "media_type": "video",
+        "credit": "KukiNews Game 11/25 T1 Press Conference"
+      },
+      {
+        "asset_id": "v2_teammates",
+        "path": "data/cards/2026-11-26/zeus_v2_teammates.jpg",
+        "media_type": "image",
+        "credit": "T1 Squad Post-Event Dinner Highlights"
+      },
+      {
+        "asset_id": "v2_throne_wide",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "v2_throne_rings",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "v2_raw_a",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "v2_raw_b",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "v2_raw_c",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "v2_cta_a",
+        "path": "data/cards/2026-11-26/zeus_v2_cta.jpg",
+        "media_type": "image",
+        "credit": "T1 2027 ZOFK + Peyz Squad"
+      },
+      {
+        "asset_id": "v2_cta_b",
+        "path": "data/cards/2026-11-26/zeus_v2_cta.jpg",
+        "media_type": "image",
+        "credit": "T1 2027 ZOFK + Peyz Squad"
+      },
+      {
+        "asset_id": "bgm_heroic",
+        "path": "assets/bgm/epic/Heroic Age.mp3",
+        "media_type": "audio",
+        "credit": "Kevin MacLeod (CC BY 4.0)"
+      }
+    ],
+    "timeline": {
+      "duration_ms": 57336,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": [
+        "video_main",
+        "audio_main",
+        "audio_bgm",
+        "subtitle_main"
+      ]
+    },
+    "clips": [
+      {
+        "clip_id": "c01_v2_cover",
+        "asset_id": "v2_cover",
+        "source_in_ms": 0,
+        "source_out_ms": 2800,
+        "timeline_start_ms": 0,
+        "track": "video_main",
+        "purpose": "hook",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin",
+          "flash_hit"
+        ],
+        "note": "Cover hook"
+      },
+      {
+        "clip_id": "c02_v2_press_wide",
+        "asset_id": "v2_press_wide",
+        "source_in_ms": 10000,
+        "source_out_ms": 13305,
+        "timeline_start_ms": 2800,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Press conf wide"
+      },
+      {
+        "clip_id": "c03_v2_press_mic",
+        "asset_id": "v2_press_mic",
+        "source_in_ms": 10000,
+        "source_out_ms": 13305,
+        "timeline_start_ms": 6105,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Zeus speaking on mic"
+      },
+      {
+        "clip_id": "c04_v2_teammates",
+        "asset_id": "v2_teammates",
+        "source_in_ms": 0,
+        "source_out_ms": 3306,
+        "timeline_start_ms": 9410,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "Teammates dinner card"
+      },
+      {
+        "clip_id": "c05_v2_throne_wide",
+        "asset_id": "v2_throne_wide",
+        "source_in_ms": 19000,
+        "source_out_ms": 24282,
+        "timeline_start_ms": 12716,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Zeus facing red leather throne"
+      },
+      {
+        "clip_id": "c06_v2_throne_rings",
+        "asset_id": "v2_throne_rings",
+        "source_in_ms": 28500,
+        "source_out_ms": 33782,
+        "timeline_start_ms": 17998,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Faker-signed throne + 2 Worlds rings"
+      },
+      {
+        "clip_id": "c07_v2_raw_a",
+        "asset_id": "v2_raw_a",
+        "source_in_ms": 58000,
+        "source_out_ms": 65500,
+        "timeline_start_ms": 23280,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.96,
+        "mute": false,
+        "effects": [],
+        "note": "RAW OFFICIAL: Zeus white jersey + T1 hand sign"
+      },
+      {
+        "clip_id": "c08_v2_raw_b",
+        "asset_id": "v2_raw_b",
+        "source_in_ms": 65500,
+        "source_out_ms": 73500,
+        "timeline_start_ms": 30780,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.96,
+        "mute": false,
+        "effects": [],
+        "note": "RAW OFFICIAL: 2027->2029 contract lightning"
+      },
+      {
+        "clip_id": "c09_v2_raw_c",
+        "asset_id": "v2_raw_c",
+        "source_in_ms": 73500,
+        "source_out_ms": 81500,
+        "timeline_start_ms": 38780,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.96,
+        "mute": false,
+        "effects": [],
+        "note": "RAW OFFICIAL: WELCOME BACK HOME ZEUS climax"
+      },
+      {
+        "clip_id": "c10_v2_cta_a",
+        "asset_id": "v2_cta_a",
+        "source_in_ms": 0,
+        "source_out_ms": 5278,
+        "timeline_start_ms": 46780,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "ZOFK + Peyz 2029 CTA (part 1)"
+      },
+      {
+        "clip_id": "c11_v2_cta_b",
+        "asset_id": "v2_cta_b",
+        "source_in_ms": 0,
+        "source_out_ms": 5278,
+        "timeline_start_ms": 52058,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "ZOFK + Peyz 2029 CTA (part 2)"
+      }
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "zv2_00_intro",
+        "text": "zv2_00_intro",
+        "timeline_start_ms": 80,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/9e80516f77e4e7d039d6feb1.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "zv2_01_leadin",
+        "text": "zv2_01_leadin",
+        "timeline_start_ms": 12796,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/ab9937efce5bb405ece7d4c6.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "zv2_02_outro",
+        "text": "zv2_02_outro",
+        "timeline_start_ms": 46900,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/0335d8e102ad8f4ace6e67b7.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 15,
+      "entries": [
+        {
+          "index": 1,
+          "start_ms": 80,
+          "end_ms": 3050,
+          "text": "Zeus 正式回歸 T1 簽到 2029！"
+        },
+        {
+          "index": 2,
+          "start_ms": 3100,
+          "end_ms": 7579,
+          "text": "江南記者會黑西裝別紅玫瑰，感性直言稍微長大後回家了，"
+        },
+        {
+          "index": 3,
+          "start_ms": 7629,
+          "end_ms": 12486,
+          "text": "會後更立刻被 Oner、Peyz 跟 Keria 催著去聚餐！"
+        },
+        {
+          "index": 4,
+          "start_ms": 12796,
+          "end_ms": 17858,
+          "text": "更神的是官方片裡的紅皮王座，竟藏著 Faker 親筆簽名！"
+        },
+        {
+          "index": 5,
+          "start_ms": 17908,
+          "end_ms": 22970,
+          "text": "話不多說，直接原音感受神王重新披上 T1 戰袍的霸氣瞬間！"
+        },
+        {
+          "index": 6,
+          "start_ms": 23580,
+          "end_ms": 27080,
+          "text": "[T1 官方原音] Welcome Back Home, Zeus"
+        },
+        {
+          "index": 7,
+          "start_ms": 46900,
+          "end_ms": 50428,
+          "text": "雙冠少年正式回家鎖到 2029！"
+        },
+        {
+          "index": 8,
+          "start_ms": 50478,
+          "end_ms": 56306,
+          "text": "這波回歸你給幾分？最期待他跟誰雙排？留言告訴熊博士！"
+        }
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bed_intro_epic",
+        "asset_id": "bgm_heroic",
+        "source_in_ms": 0,
+        "source_out_ms": 23280,
+        "timeline_start_ms": 0,
+        "volume": 0.14,
+        "fade_in_ms": 250,
+        "fade_out_ms": 480,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_outro_epic",
+        "asset_id": "bgm_heroic",
+        "source_in_ms": 23280,
+        "source_out_ms": 33836,
+        "timeline_start_ms": 46780,
+        "volume": 0.14,
+        "fade_in_ms": 350,
+        "fade_out_ms": 750,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {
+        "from_clip_id": "c01_v2_cover",
+        "to_clip_id": "c02_v2_press_wide",
+        "type": "flash",
+        "duration_ms": 280
+      },
+      {
+        "from_clip_id": "c02_v2_press_wide",
+        "to_clip_id": "c03_v2_press_mic",
+        "type": "fade",
+        "duration_ms": 180
+      },
+      {
+        "from_clip_id": "c03_v2_press_mic",
+        "to_clip_id": "c04_v2_teammates",
+        "type": "fade",
+        "duration_ms": 180
+      },
+      {
+        "from_clip_id": "c04_v2_teammates",
+        "to_clip_id": "c05_v2_throne_wide",
+        "type": "fade",
+        "duration_ms": 200
+      },
+      {
+        "from_clip_id": "c05_v2_throne_wide",
+        "to_clip_id": "c06_v2_throne_rings",
+        "type": "fade",
+        "duration_ms": 180
+      },
+      {
+        "from_clip_id": "c06_v2_throne_rings",
+        "to_clip_id": "c07_v2_raw_a",
+        "type": "flash",
+        "duration_ms": 260
+      },
+      {
+        "from_clip_id": "c09_v2_raw_c",
+        "to_clip_id": "c10_v2_cta_a",
+        "type": "fade",
+        "duration_ms": 260
+      }
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261126_zeus_return_moments_v2_epic/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261126_zeus_return_moments_v2_epic/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 19,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

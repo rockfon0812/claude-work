@@ -1,0 +1,346 @@
+{
+  "market": "zh-TW",
+  "channel_id": "UCzOBTTTM4AdVt3Qvih3AijQ",
+  "channel_url": "https://www.youtube.com/channel/UCzOBTTTM4AdVt3Qvih3AijQ",
+  "research_hashtags": [
+    "英雄聯盟",
+    "聯盟精華",
+    "lol精華",
+    "leagueoflegends"
+  ],
+  "research_keywords": [
+    "英雄聯盟 精華",
+    "LCK 精華",
+    "Faker",
+    "英雄聯盟 搞笑",
+    "英雄聯盟 極限反殺",
+    "英雄聯盟 實況主"
+  ],
+  "clip_keywords": [
+    "英雄聯盟 精華",
+    "英雄聯盟 五殺",
+    "英雄聯盟 極限反殺",
+    "LOL 實況 精華",
+    "league of legends outplay"
+  ],
+  "twitch_channels": [
+    "faker",
+    "caedrel"
+  ],
+  "twitch_range": "7d",
+  "max_source_seconds": 600,
+  "short_max_seconds": 58,
+  "short_min_seconds": 12,
+  "layout": "zoom",
+  "zoom": 1.45,
+  "font_bold": "C:/Windows/Fonts/msjhbd.ttc",
+  "default_hashtags": [
+    "英雄聯盟",
+    "LOL",
+    "聯盟精華",
+    "LeagueOfLegends",
+    "Shorts"
+  ],
+  "long_min_seconds": 240,
+  "long_max_seconds": 5400,
+  "blocked_channels": [
+    "新聞",
+    "news",
+    "TVBS",
+    "三立",
+    "民視",
+    "東森",
+    "中天",
+    "年代",
+    "中視",
+    "華視",
+    "台視",
+    "公視",
+    "戰情室",
+    "CNN",
+    "BBC"
+  ],
+  "blocked_title_words": [
+    "候選人",
+    "選舉",
+    "市長",
+    "總統",
+    "立委",
+    "政黨",
+    "民進黨",
+    "國民黨",
+    "民眾黨",
+    "罷免",
+    "MV",
+    "official video",
+    "預告",
+    "trailer",
+    "直播完整版",
+    "full movie",
+    "電影完整版"
+  ],
+  "categories": {
+    "gaming": {
+      "name": "英雄聯盟：中韓明星選手的比賽與實況",
+      "agent": "shorts-gaming",
+      "min_seconds": 45,
+      "keywords": [
+        "Faker 實況 精華",
+        "Faker 精華",
+        "T1 精華",
+        "LCK 精華",
+        "LPL 精華",
+        "Chovy 精華",
+        "Keria 精華",
+        "Gumayusi 精華",
+        "ShowMaker 實況",
+        "Knight 精華",
+        "Bin 精華",
+        "TheShy 直播 精華",
+        "Uzi 直播 精華",
+        "Toyz 直播",
+        "Toyz 精華",
+        "Ruler 精華",
+        "Zeus 精華",
+        "世界賽 精華 英雄聯盟"
+      ],
+      "style": {
+        "layout": "zoom",
+        "zoom": 1.45,
+        "bgm": "epic",
+        "transition": "flash",
+        "auto_motion": false
+      },
+      "hashtags": [
+        "英雄聯盟",
+        "LOL",
+        "LCK",
+        "LPL",
+        "聯盟精華"
+      ],
+      "reference_hashtags": [
+        "英雄聯盟",
+        "聯盟精華",
+        "LCK",
+        "faker"
+      ],
+      "relevance": [
+        "英雄聯盟",
+        "英雄联盟",
+        "聯盟",
+        "lol",
+        "lck",
+        "lpl",
+        "faker",
+        "t1",
+        "世界賽",
+        "league of legends"
+      ]
+    },
+    "travel": {
+      "name": "旅遊",
+      "agent": "shorts-travel",
+      "keywords": [
+        "旅遊 vlog",
+        "日本 旅遊 vlog",
+        "韓國 旅遊 vlog",
+        "泰國 旅遊 vlog",
+        "歐洲 自由行",
+        "台灣 景點 vlog",
+        "旅遊 美食 必吃",
+        "開箱 飯店"
+      ],
+      "style": {
+        "layout": "zoom",
+        "zoom": 1.2,
+        "bgm": "upbeat",
+        "transition": "flash",
+        "auto_motion": true
+      },
+      "hashtags": [
+        "旅遊",
+        "旅行",
+        "vlog",
+        "自由行"
+      ],
+      "reference_hashtags": [
+        "旅遊",
+        "自由行",
+        "日本旅遊",
+        "旅遊vlog"
+      ],
+      "relevance": []
+    },
+    "pets": {
+      "name": "寵物",
+      "agent": "shorts-pets",
+      "keywords": [
+        "貓咪 日常 台灣",
+        "貓奴 日常",
+        "黃阿瑪的後宮生活",
+        "好味小姐",
+        "豆漿 SoybeanMilk",
+        "柴犬 日常 台灣",
+        "黃金獵犬 日常",
+        "哈士奇 日常",
+        "柯基 日常",
+        "法鬥 日常",
+        "狗狗 日常 vlog",
+        "領養 貓"
+      ],
+      "style": {
+        "layout": "zoom",
+        "zoom": 1.6,
+        "bgm": "cute",
+        "transition": "flash",
+        "auto_motion": false
+      },
+      "hashtags": [
+        "寵物",
+        "貓咪",
+        "狗狗",
+        "毛小孩"
+      ],
+      "reference_hashtags": [
+        "貓咪",
+        "狗狗",
+        "毛小孩",
+        "寵物日常"
+      ],
+      "relevance": []
+    },
+    "knowledge": {
+      "name": "知識科普",
+      "agent": "shorts-knowledge",
+      "keywords": [
+        "科普",
+        "冷知識",
+        "歷史 解說",
+        "科技 解說",
+        "財經 解說",
+        "一次看懂"
+      ],
+      "style": {
+        "layout": "zoom",
+        "zoom": 1.3,
+        "bgm": "calm",
+        "transition": "dip",
+        "auto_motion": true
+      },
+      "hashtags": [
+        "知識",
+        "科普",
+        "冷知識"
+      ],
+      "reference_hashtags": [
+        "科普",
+        "冷知識",
+        "知識"
+      ],
+      "relevance": []
+    },
+    "entertainment": {
+      "name": "搞笑與綜藝",
+      "agent": "shorts-entertainment",
+      "keywords": [
+        "搞笑",
+        "整人",
+        "挑戰",
+        "開箱",
+        "街訪",
+        "反應 影片"
+      ],
+      "style": {
+        "layout": "zoom",
+        "zoom": 1.6,
+        "bgm": "funny",
+        "transition": "flash",
+        "auto_motion": false
+      },
+      "hashtags": [
+        "搞笑",
+        "有趣",
+        "日常"
+      ],
+      "reference_hashtags": [
+        "搞笑",
+        "搞笑影片",
+        "整人"
+      ],
+      "relevance": []
+    },
+    "asmr": {
+      "name": "ASMR（火紅長片剪短）",
+      "agent": "shorts-editor",
+      "keywords": [
+        "ASMR",
+        "ASMR 咀嚼音",
+        "吃播 ASMR",
+        "ASMR mukbang",
+        "ASMR 敲擊",
+        "ASMR 切 肥皂",
+        "ASMR 耳語",
+        "ASMR 烹飪"
+      ],
+      "style": {
+        "layout": "fill",
+        "zoom": 1.0,
+        "bgm": "none",
+        "transition": "cut",
+        "auto_motion": false
+      },
+      "hashtags": [
+        "ASMR",
+        "療癒",
+        "紓壓"
+      ],
+      "reference_hashtags": [
+        "ASMR",
+        "asmrsounds",
+        "咀嚼音"
+      ],
+      "relevance": ["asmr"]
+    },
+    "humor": {
+      "name": "詼諧長片剪短",
+      "agent": "shorts-editor",
+      "keywords": [
+        "爆笑",
+        "搞笑 合集",
+        "綜藝 爆笑",
+        "脫口秀",
+        "喜劇 短劇",
+        "綜藝 爆笑 名場面",
+        "喜剧之王单口季",
+        "SNL sketch",
+        "런닝맨 레전드",
+        "funny moments"
+      ],
+      "style": {
+        "layout": "zoom",
+        "zoom": 1.3,
+        "bgm": "funny",
+        "transition": "cut",
+        "auto_motion": false
+      },
+      "hashtags": [
+        "搞笑",
+        "爆笑",
+        "笑死"
+      ],
+      "reference_hashtags": [
+        "搞笑",
+        "爆笑",
+        "脫口秀"
+      ],
+      "relevance": []
+    }
+  },
+  "tts_voice": "zh-TW-HsiaoChenNeural",
+  "tts_rate": "+8%",
+  "progress_bar": false,
+  "default_bgm": "upbeat",
+  "my_channels": [
+    "https://www.youtube.com/@rockfon-kai"
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  {"out": "data/cards/2026-11-18/teaser_r4.png", "title": "Zeus 回 T1：是哪一級？", "rows": [["官方", "？", "official"], ["報導", "？", "report"], ["傳聞", "？", "rumor"]], "note": "答案在本片揭曉（資料截至台灣時間 11/20 上午）"},
+  {"out": "data/cards/2026-11-18/count_2_r4.png", "title": "開市頭兩天（11/17–18）", "rows": [["加盟", "明星選手「加盟」官方公告：0 條", "none"]], "note": "統計到台灣時間 11/18（各隊官方 X）"},
+  {"out": "data/cards/2026-11-18/t1_r4.png", "title": "T1：開市後的官方公告", "scale": 0.9, "rows": [["官方", "11/17　二軍 3 人：合約結束", "official"], ["官方", "11/19　送別 Doran", "official"], ["未公告", "Doran 去向、Zeus 加入", "none"]], "note": "出處：T1 官方 X（截至台灣時間 11/20 上午）"},
+  {"out": "data/cards/2026-11-18/t1_roster_r4.png", "title": "T1 2027：Sheep 報導的陣容", "scale": 0.82, "rows": [["報導", "上 Zeus／野 Oner／中 Faker／下 Peyz／輔 Keria", "report"], ["官方", "Doran：T1 11/19 已送別，去向未公告", "official"], ["報導", "Faker、Keria 合約到 2029", "report"]], "note": "出處：Sheep Esports（11/19，引述消息來源）、etoday 11/13；T1 官方 X（截至 11/20 上午）"},
+  {"out": "data/cards/2026-11-18/board_r4.png", "title": "到期看板（截至 11/20 上午）", "scale": 0.8, "rows": [["官方", "Zeus：HLE 送走（報導：回 T1）", "official"], ["官方", "Kanavi：HLE 送走", "official"], ["官方", "Kiin、Canyon：GEN 送走（報導：去 HLE）", "official"], ["官方", "Doran：T1 送別，去向未公告", "official"], ["官方", "ShowMaker：續約 DK 到 2027", "official"]], "note": "官方＝隊伍官方 X（ShowMaker 經 Sheep 轉述 DK 公告）；報導＝Sheep、國民日報 11/19"}
+]

@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-09",
+  "batch": "今日加開（kr01、kr02 已取消：kr01＝已上架 PHqMW_ZCdZI；kr02 與 XBVSBXjeGzo 段落重疊）",
+  "based_on": "data/pipeline_kr/2026-12-09/directive.json＋領導者 12-09 追加指令（4 個構想、dup_check、優先直播錄影、禁用 YHHzLYWUFTA 384–430／490–497、wr9h36dv3Mo、idea5zqo020）",
+  "checked_at_tw": "2026-12-09 09:10",
+  "author": "shorts-scout（Claude Code 子代理）",
+  "format_rule": "docs/template.md「營利優先：解說三明治」：①前提旁白 1 句 ≤4 秒 ②原聲笑點不插旁白 ③≥2 張資訊字卡（facts 附網址）④結尾觀點；旁白＋字卡＋定格解說 ≥ 全片 25%；plan 寫 original_value",
+  "voice": "zh-TW-HsiaoChenNeural +10%（Shorts）；🔒 鎖定念法不改",
+  "live_vod_check": {
+    "result": "這批 4 個構想都沒有可用的直播錄影，只能用官方剪輯版（4c 第 1 點不適用，照第 2 點避開官方配樂段）",
+    "detail": [
+      "T1 選手直播都在 SOOP（nWI3nocEdDg 說明欄列出 Zeus／Oner／Faker／Peyz／Keria 的 SOOP 台）。yt-dlp 列得出 VOD 清單，但 Peyz（214022321、213964335、213936093）、Keria（214013169…）、Faker（214059007…）、Zeus（213582741…）最新 VOD 全部回「This VOD is for subscribers only」，只限訂閱者看。我們不登入、不繞過。",
+      "唯一公開的 Oner VOD 214024619（2026-11-30 17:58 台灣時間開播，2:53:26）：peek 1209–1249s 是 Oner 穿黑外套玩別款遊戲（畫面左上角『Keria』記分、SK telecom 標），跟 nWI3nocEdDg 的訂餐場次（Oner 穿黑 T、和 Peyz 同一間房）不是同一場，所以不能拿來當直播錄影版。",
+      "HLE（GBE3qEF2OTM）和 Kiin（2Sks8K9oEAM）本來就是拍攝剪輯的內容，沒有直播版。"
+    ]
+  },
+  "dup_check_method": "逐一比對 ①data/analytics/channel_report_2026-12-09.json all_videos 99 支標題 ②data/used.json ③data/plans/*.json 所有來源網址（09:05 用 grep 查過，nWI3nocEdDg、GBE3qEF2OTM、2Sks8K9oEAM 三個來源在 used.json、plans、briefs 都沒有出現）",
+  "ab_batch_plan": {
+    "E2": "x01＝B（46–56 秒多段串聯）、x02＝A（25–35 秒單一瞬間）",
+    "E3": "2026-12-09 奇數日 → A（明確選項投票＋長片指路）"
+  },
+  "pairing_note": "x01 和 x02 出自同一支 T1 影片的同一場直播（訂餐事件）。兩支的段落秒數完全沒有重疊，設計成上下集：x01 講「訂餐」，x02 講「外送到了但走不了」。不要同一天上架；只選一支的話選 x01。如果領導者要 2 支不同事件的 Shorts，建議 x01＋x03。",
+  "ideas": [
+    {
+      "id": "x01",
+      "priority": 1,
+      "urgent": true,
+      "series": "t1_live",
+      "length_class": "B",
+      "ab": {"E2": "B（46–56 秒多段串聯）", "E3": "A"},
+      "topic": "學長叫 Peyz 幫忙訂餐，Peyz 真的訂了，學長卻不相信：「是誰害我變得不相信人？」",
+      "angle": "鉤子是一個不用前情也看得懂的反差：學長自己說「幫我訂」，學弟真的訂好了，學長卻一直追問「你真的訂了？」。開頭先放排隊的小陷阱：學長拜託 Peyz 按拒絕，Peyz 照做之後反被罵，學長學弟互坑的關係一秒就成立。",
+      "why_now": "T1 官方 2026-12-08 上傳《도련님 비ㅡ상(飛上)》（nWI3nocEdDg），到 12-09 09:05 是 439,408 觀看、176 則留言（公開數字，含重播），上架約 1 天，是 T1 官方頻道 48 小時內唯一一支新影片。本頻道 Oner×Peyz 題材的實績：XBVSBXjeGzo 22.7 萬、CKu2wsIb0Lg 1.3 萬。最晚上架時間：2026-12-10 23:59（事件後 48 小時內）。",
+      "first_frame": "32s：Peyz 的遊戲畫面跳出「找到對戰！」，滑鼠停在「거절（拒絕）」按鈕上（peek 27932 32s 格）。接著 38s 學長側臉說「欸你拒絕排隊怎麼辦」",
+      "no_context": "是。「叫你按拒絕，按了又罵你」和「叫你訂餐，訂了又不信」兩個笑點都不需要知道誰是誰。開頭前提旁白補一句身分就夠。",
+      "dup_check": {
+        "closest_uploaded": [
+          {"title": "為什麼買兩台車？T1 Oner 聽完 Peyz 回答直接當機，排位撞車還狂嘴他笑翻！", "id": "XBVSBXjeGzo"},
+          {"title": "T1靈魂拷問，Oner&peyz老實人秒選karina&yuna，放生keria一個人", "id": "CKu2wsIb0Lg"}
+        ],
+        "why_not_duplicate": "人物一樣是 Oner＋Peyz，但核心事件不同：已上架的是「買兩台車」和「排位撞到對面」（來源 YHHzLYWUFTA），還有「選偶像」。這支是另一場直播裡的訂餐與拒絕排隊，來源 nWI3nocEdDg 從沒被用過（used.json、plans、briefs 都查過）。這支也不碰 YHHzLYWUFTA 任何段落。"
+      },
+      "sandwich": {
+        "premise": "這兩位是 T1 現役隊友：戴眼鏡的是打野 Oner，白 T 的是今年才加入的下路 Peyz（約 3 秒）。說話者照下面 clips 的規則標，不確定的不標名字",
+        "info_cards": [
+          {"text": "Peyz 2026 年才加入 T1", "fact": "F2"},
+          {"text": "Peyz 補的是 Gumayusi 的位置", "fact": "F2"},
+          {"text": "兩人合約都到 2028", "fact": "F3"},
+          {"text": "這場直播在 SOOP 播出", "fact": "F4"}
+        ],
+        "ending_views": [
+          "觀點 A：在 T1，學弟真的照學長的話做，反而最可疑——這就是隊內互坑的日常。",
+          "觀點 B：新隊友加入第一年就被學長這樣「試探」，看得出來兩人已經熟到可以互虧了。"
+        ],
+        "original_value": [
+          "前提：兩人的身分與位置（原片沒有講）",
+          "字卡：Peyz 2026 年加入 T1、接 Gumayusi 的位置（Inven Global）",
+          "字卡：Oner、Peyz 合約到 2028（Strafe）",
+          "定格解說：32s「拒絕」按鈕放大紅框，說明排隊被拒絕的意思",
+          "觀點：結尾一句頻道看法"
+        ]
+      },
+      "facts": [
+        {"id": "F1", "level": "official", "text": "T1 官方 YouTube 2026-12-08 上傳《도련님 비ㅡ상(飛上)》（英文標題 Young Master's Emergency Takeoff，8:08），12-09 09:05 時 439,408 觀看、176 則留言。片頭字卡註明「Oner, Peyz & Keria queuing up on Discord」（26s）。", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "time_tw": "2026-12-09 09:05"},
+        {"id": "F2", "level": "report", "text": "Inven Global 2025-11-19 報導 T1 簽下前 Gen.G 下路 Peyz，接替 Gumayusi，成為 Keria 的新下路搭檔；Peyz 2023 年在 Gen.G 出道，拿過 3 座 LCK 冠軍，2025 年效力 JDG。（統籌 12-09 更正：Peyz 是 2026 球季加入，不是 2027）", "url": "https://www.invenglobal.com/articles/19914/t1-signs-former-geng-ad-carry-peyz-as-kerias-new-bot-lane-partner", "time_tw": "2026-12-09 09:00"},
+        {"id": "F3", "level": "report", "text": "Strafe 2026-11-25 報導 T1 2027 陣容：Zeus、Faker、Keria 合約到 2029；Oner、Peyz 合約到 2028。", "url": "https://www.strafe.com/news/read/t1-officially-announces-zeus-return-for-2027-lck-season/", "time_tw": "2026-12-09 08:50"},
+        {"id": "F4", "level": "official", "text": "nWI3nocEdDg 說明欄列出 Zeus／Oner／Faker／Peyz／Keria 的 SOOP 直播台網址（例：Peyz https://www.sooplive.co.kr/station/rlantnghks）。", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "time_tw": "2026-12-09 08:30"}
+      ],
+      "clips": [
+        {
+          "id": "c1", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "start": 28.2, "end": 46.5,
+          "sees": "（peek 27932 32s、38s、44s）32s Peyz 遊戲畫面「게임을 찾았습니다!」，游標停在「거절」；38s 黑 T 側臉（Secret Lab 椅、#T1WIN）說「欸你拒絕排隊怎麼辦」；44s 白 T（PEYZ）低頭扶額說「是哥叫我這樣做的」",
+          "cam_face": "32s 遊戲畫面；38s 黑 T 側臉（沒有名牌）；44s 白 T 正臉",
+          "speaker_on_audio": "28.2–33.8 拜託按拒絕的人：不確定（聲音和畫面都看不出是誰）；37.9–43.7 黑 T：推定 Oner，但沒有名牌，算不確定；44.0–47.5 白 T Peyz（320s ONER 名牌框裡的 Oner 穿黑 T 戴眼鏡，白 T 從頭到尾都在 PEYZ 名牌框）",
+          "speaker_rule_note": "38s 這句不要標（Oner），也不要放大成誰的臉；44–47s 可以標（Peyz）。燒錄字幕的時間以韓文自動字幕的起訖秒為準",
+          "says_ko": "（不確定）한번만 진짜 제발. 자 거절 한번만 / （不確定）아니 수아 너 진짜 거절했어? （Peyz）하라며. （黑 T，不確定）야 나 큐 거절하면 어떡해. 다른 사람들 기다리고 있는데 （Peyz）형이 하라며 했지.",
+          "says_zh": "（不確定）拜託就一次，按拒絕一次就好 /（不確定）你真的按拒絕了？（Peyz）你叫我按的啊 （黑 T）欸你拒絕排隊怎麼辦，別人都在等耶 （Peyz）是哥叫我按的啊",
+          "source_text_check": "transcript.py 韓文自動字幕 28.2–47.5s；畫面燒錄字幕 38s「야 근데 큐 거절하면 어떡해／Hey, you can't just decline a queue」、44s「형이 하라 했는데／Hyung told me to」",
+          "burned_subs": true,
+          "watermark": "左上 T1 STREAM HIGHLIGHTS 2026、右上 T1 標，保留不遮",
+          "credit": "T1 官方 YouTube（2026-12-08）"
+        },
+        {
+          "id": "c2", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "start": 100.1, "end": 112.9,
+          "sees": "（peek 27932 104s、110s）104s 左黑 T 眼鏡、右白 T 同框，右邊白 T 字幕「어 시켜줄게／Yeah, I'll order it for you」；110s 黑 T 眼鏡單人特寫「아 그럼 찜닭 좀 시켜줘／Then just order me the braised chicken」",
+          "cam_face": "雙人同框（左黑 T 眼鏡、右白 T Peyz）→110s 黑 T 眼鏡單人",
+          "speaker_on_audio": "100.1–104.8 黑 T 眼鏡（要人幫訂餐）、104.8 白 T Peyz「我幫你訂」、110s 黑 T 眼鏡「那幫我訂燉雞」",
+          "speaker_rule_note": "黑 T 眼鏡在 320s 的 ONER 名牌框出現過（同一件黑 T、同一副眼鏡），可以標（Oner）。注意 c1 38s 的黑 T 是側臉，那句仍然不標",
+          "says_ko": "（Oner）야 밥 좀 시켜 줘라. 밥 좀 시켜 줄 사람 （Peyz）어 시켜 줄게 … （Oner）아 그럼 찜닭 좀 시켜 줘",
+          "says_zh": "（Oner）欸誰幫我叫個飯 （Peyz）我幫你叫 （Oner）那幫我叫燉雞",
+          "source_text_check": "transcript.py 100.1–112.9s；燒錄字幕 104s、110s",
+          "burned_subs": true,
+          "watermark": "同 c1",
+          "credit": "T1 官方 YouTube（2026-12-08）"
+        },
+        {
+          "id": "c3", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "start": 137.5, "end": 150.3,
+          "sees": "（peek 27932 140s、146s）140s 左黑 T 眼鏡笑「나 진짜 진지해／I'm dead serious」、右白 T「어 나 진짜 시켰어／Yeah, I actually ordered it」；146s 黑 T 眼鏡「너 안 먹는다며／You said you weren't eating」，白 T 抓頭",
+          "cam_face": "雙人同框",
+          "speaker_on_audio": "Oner 與 Peyz 交替，字幕位置對到嘴",
+          "speaker_rule_note": "雙人同框，照燒錄字幕的位置（左＝Oner、右＝Peyz）標",
+          "says_ko": "（Oner）시켰어? （Peyz）시켰어. （Oner）아 진짜야 진짜지? （Peyz）…2단계 순살에 공깃밥 두 개 시켰어. （Oner）공깃밥 두 개? 너 안 먹는다며 （Peyz）어 나 좀만 먹을게",
+          "says_zh": "（Oner）訂了嗎？（Peyz）訂了 （Oner）真的？真的嗎？（Peyz）……2 辣無骨，加兩碗白飯 （Oner）兩碗飯？你不是說你不吃？（Peyz）喔我吃一點點",
+          "source_text_check": "transcript.py 137.5–150.3s；燒錄字幕 140s、146s。「하만 칩 칩」自動字幕聽不清，字幕不要翻這段",
+          "burned_subs": true,
+          "watermark": "同 c1",
+          "credit": "T1 官方 YouTube（2026-12-08）"
+        },
+        {
+          "id": "c4", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "start": 207.2, "end": 222.7,
+          "sees": "（peek 22308 212s、218s）212s 雙人同框，黑 T 眼鏡大笑「아 진짜야 뭐야~／Wait, are you serious?!」；218s 黑 T 眼鏡皺眉「아 왜 이러지?／Ugh, why am I like this?」，白 T 低頭",
+          "cam_face": "雙人同框",
+          "speaker_on_audio": "Oner（207.2、212.5、215.7–222.7）、Peyz（210.9「진짜 시켰다니까」、214.4）",
+          "speaker_rule_note": "這段是全片笑點的收尾，原聲連續 10–15 秒，中間不插旁白",
+          "says_ko": "（Oner）야 소환아. 진짜 시킨 거야? （Peyz）진짜 시켰다니까. （Oner）아 진짜 뭐야. （Peyz）나 진짜 시켰어. （Oner）진짜? 아 왜 이러지? 누구 때문일까 사람을 못 믿게",
+          "says_zh": "（Oner）欸秀煥，你真的訂了？（Peyz）就說真的訂了 （Oner）啊到底怎樣 （Peyz）我真的訂了 （Oner）真的？……我是怎麼了？到底是誰害我變得不相信人？",
+          "source_text_check": "transcript.py 207.2–224.9s；燒錄字幕 212s、218s。「누구 때문일까 사람을 못 믿게」只有自動字幕，剪輯部要用 listen.py 再確認一次，聽不清就只翻到「我是怎麼了？」",
+          "burned_subs": true,
+          "watermark": "同 c1",
+          "credit": "T1 官方 YouTube（2026-12-08）"
+        }
+      ],
+      "music_avoid": "listen.py 聽 380–414s 只認出雜音，判斷是遊戲音或 T1 另外加的配樂。86–92s 有人哼「밥만 잘 먹더라」（是選手在唱，不是官方配樂，但別用）。遊戲蒙太奇段（150–200、224–310、332–400、423–467s）都可能有 T1 加的配樂，這支一律不用。用到的 4 段都是對話段",
+      "poll_question": "學長叫你幫忙訂餐，你會？A. 真的幫他訂 B. 假裝訂了先騙他 C. 叫他自己訂",
+      "next_hook": "下集（x02）：燉雞外送到了，但 Peyz 正在打排位走不了。或指路長片 bXIuDeGhwLQ《這真的是職業比賽嗎？T1 紅牛盃笑點全紀錄》",
+      "copyright_risk": "中偏高：T1 官方剪輯版（T1 有開 Content ID）。只取對話段，避開官方配樂段，保留浮水印，照解說三明治加值 ≥25%。上架前私人上傳等「檢查」跑完",
+      "titles": [
+        "叫學弟幫訂餐，他真的訂了，學長卻不信？T1 Oner 被 Peyz 搞到懷疑人生",
+        "「你不是說不吃？」Peyz 幫 Oner 叫燉雞還加兩碗飯，學長當場傻眼"
+      ],
+      "suggest": {"mode": "highlight", "length": "48–54 秒", "look": "pop", "sub_font": "huninn", "bgm": "funny（輕快、別和 x03 撞曲）", "intro_vo": "前提 1 句 ≤4 秒，HsiaoChen +10%"}
+    },
+    {
+      "id": "x02",
+      "priority": 3,
+      "urgent": false,
+      "series": "t1_live",
+      "length_class": "A",
+      "ab": {"E2": "A（25–35 秒單一瞬間）", "E3": "A"},
+      "topic": "燉雞外送到了，Peyz 卻卡在排位走不了：「不能走、不能走、不能走」",
+      "angle": "單一瞬間的「外送到了 vs 排位還沒打完」，每個玩家都經歷過。是 x01 的下集，也可以單獨看。",
+      "why_now": "同 x01（nWI3nocEdDg，12-08 上傳，439,408 觀看）。最晚上架時間：2026-12-11 23:59（當 x01 的下集，至少隔 1 天）",
+      "first_frame": "402s：雙人同框，白 T 的 Peyz 抬頭「어? 왔나 봐 형／Oh? Think it's here, hyung」，黑 T 眼鏡托腮轉頭（peek 7216 402s 格）",
+      "no_context": "是。「外送到了，但遊戲還沒打完」第一秒就懂。",
+      "dup_check": {
+        "closest_uploaded": [
+          {"title": "為什麼買兩台車？T1 Oner 聽完 Peyz 回答直接當機，排位撞車還狂嘴他笑翻！", "id": "XBVSBXjeGzo"},
+          {"title": "T1有多愛海底撈？！從2016吃到變官方聯名…", "id": "KuG36Ib2yYs"}
+        ],
+        "why_not_duplicate": "頻道上沒有這場訂餐直播。和 XBVSBXjeGzo 人物相同但事件不同；和海底撈那支都跟「吃」有關，但那支是官方聯名的歷史，這支是直播當下的外送。和 x01 是同一事件的上下集，段落不重疊（x01 用 28–223s，x02 用 314–331s、396–423s、465–474s），不要同一天上架。"
+      },
+      "sandwich": {
+        "premise": "前一集 Peyz 幫 Oner 訂了燉雞，現在外送到了（約 3 秒）",
+        "info_cards": [
+          {"text": "Peyz 這場玩的是剎雅", "fact": "F5"},
+          {"text": "Peyz 2026 年加入 T1", "fact": "F2"},
+          {"text": "T1 選手在 SOOP 直播", "fact": "F4"}
+        ],
+        "ending_views": [
+          "觀點 A：職業選手也逃不過「飯到了但這局還沒打完」，這一點跟我們完全一樣。",
+          "觀點 B：寧可讓燉雞變涼也要把排位打完，這大概就是職業下路的優先順序。"
+        ],
+        "original_value": [
+          "前提：接上集的訂餐（原片這段沒有交代）",
+          "字卡：英雄是剎雅（原片標題 #자야 註記）",
+          "字卡：Peyz 2026 年加入 T1",
+          "觀點：結尾一句頻道看法"
+        ]
+      },
+      "facts": [
+        {"id": "F1", "level": "official", "text": "同 x01 F1", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "time_tw": "2026-12-09 09:05"},
+        {"id": "F2", "level": "report", "text": "同 x01 F2（Peyz 2026 球季加入 T1，2025-11-19 報導）", "url": "https://www.invenglobal.com/articles/19914/t1-signs-former-geng-ad-carry-peyz-as-kerias-new-bot-lane-partner", "time_tw": "2026-12-09 09:00"},
+        {"id": "F4", "level": "official", "text": "同 x01 F4（SOOP 台網址列在說明欄）", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "time_tw": "2026-12-09 08:30"},
+        {"id": "F5", "level": "official", "text": "nWI3nocEdDg 說明欄 hashtag「#T1 #페이즈 #자야」，peek 畫面也看到 Peyz 操作剎雅（例：182s、230s 技能羽毛）。英雄名照台灣官方中文寫「剎雅」", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "time_tw": "2026-12-09 08:30"}
+      ],
+      "clips": [
+        {
+          "id": "c1", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "start": 314.0, "end": 331.1,
+          "sees": "（peek 22308 314s、320s、326s）314s 記分板特寫，字幕「진짜 잘 컸구나 조이／Zoe got SO fed」；320s Discord 語音畫面＋左下 ONER 名牌框（黑 T 眼鏡在笑），字幕「꺼드럭 수환이 지리네／Cocky Peyz's aura is insane」；326s 雙人同框，黑 T 眼鏡「5분?／5 minutes?」",
+          "cam_face": "314s 記分板；320s ONER 名牌框；326s 雙人同框",
+          "speaker_on_audio": "314s：不確定；320s：不確定（字幕蓋在 Discord 的『Keria Str…』標籤上，ONER 框裡的人在笑，看不出是誰說的）；322–328.6s Oner 問「수환아 언제 와?」、Peyz 答「한 5분 남았대」",
+          "speaker_rule_note": "320s 這句不標名字，也不要放大 Oner 的臉配這句；326s 起才可以標（Oner）",
+          "says_ko": "（不確定）진짜 잘 컸구나 조이 / 꺼드럭 수환이 지리네 （Oner）수환아 언제 와? （Peyz）한 5분 남았대. （Oner）5분?",
+          "says_zh": "（不確定）這隻極靈真的養肥了 / 囂張秀煥氣場好強 （Oner）秀煥，飯什麼時候到？（Peyz）說還要 5 分鐘 （Oner）5 分鐘？",
+          "source_text_check": "transcript.py 312.1–331.1s；燒錄字幕 314s、320s、326s",
+          "burned_subs": true,
+          "watermark": "同 x01",
+          "credit": "T1 官方 YouTube（2026-12-08）"
+        },
+        {
+          "id": "c2", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "start": 398.5, "end": 408.1,
+          "sees": "（peek 7216 399s、402s、405s）399s 記分板＋Peyz 字幕「살기 힘들다／It's hard to survive」；402s 雙人同框，白 T 抬頭「어? 왔나 봐 형」；405s 黑 T 眼鏡摸耳機「알았으／Gotcha」、白 T「그런 듯?／I think so?」",
+          "cam_face": "399s 遊戲＋PEYZ 框；402–405s 雙人同框",
+          "speaker_on_audio": "Peyz（399、402、405 右）、Oner（405 左）",
+          "speaker_rule_note": "402s 白 T 在畫面右邊，頭頂入鏡，字幕放在中間；照字幕標（Peyz）",
+          "says_ko": "（Peyz）살기 힘들다 … 어? 왔나 봐 형 （Oner）알았으 （Peyz）그런 듯?",
+          "says_zh": "（Peyz）活著好難…… 咦？好像到了，哥 （Oner）知道了 （Peyz）應該是吧？",
+          "source_text_check": "燒錄字幕 399、402、405s；自動字幕 401.5–408.1s「아, 왔나 봐요. 왔어? 왔는데? 알았어」。listen.py 380–430s 辨識失敗（只出現雜訊），所以原話以燒錄字幕為準",
+          "burned_subs": true,
+          "watermark": "同 x01",
+          "credit": "T1 官方 YouTube（2026-12-08）"
+        },
+        {
+          "id": "c3", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "start": 416.0, "end": 423.0,
+          "sees": "（peek 7216 417s、420s）全螢幕白 T Peyz 盯螢幕「안 왔어?／It's not here yet?」，右側圓形頭像綠字「밥 먹자／Let's eat」→420s「밥 먹자!」",
+          "cam_face": "全螢幕 Peyz；右側圓形頭像＝鏡頭外的人",
+          "speaker_on_audio": "Peyz（안 왔어?、못 가）、圓形頭像（밥 먹자）：不確定是誰（頭像沒有名牌）",
+          "speaker_rule_note": "【新規 1】「밥 먹자」是鏡頭外的人說的，不可以標在 Peyz 臉上，也不要寫成 Oner。可以標（鏡頭外）或不標",
+          "says_ko": "（Peyz）안 왔어? （鏡頭外）밥 먹자! （Peyz）못 가. 못 가. 못 가.",
+          "says_zh": "（Peyz）還沒到嗎？（鏡頭外）吃飯啦！（Peyz）走不了、走不了、走不了",
+          "source_text_check": "燒錄字幕 417s、420s；自動字幕 416.7–422.7s「알았어? 못 가. 어? 못 가. 못 가.」",
+          "burned_subs": true,
+          "watermark": "同 x01",
+          "credit": "T1 官方 YouTube（2026-12-08）"
+        },
+        {
+          "id": "c4", "url": "https://www.youtube.com/watch?v=nWI3nocEdDg", "start": 465.5, "end": 474.0,
+          "sees": "（peek 15904 467s、472s）467s 結算記分板；472s Peyz 起身離座「11시에 올게요／I'll be back at 11 PM」，477s 開始是官方 NEXT UP 片尾（不要用）",
+          "cam_face": "472s Peyz 起身（半身）",
+          "speaker_on_audio": "Peyz",
+          "speaker_rule_note": "切點停在 474.0s 前，不要進到 477s 的官方片尾",
+          "says_ko": "（Peyz）다 먹자. … 11시에 올게요 / 다 드시고 올게요(?)",
+          "says_zh": "（Peyz）11 點回來（去吃飯了）",
+          "source_text_check": "燒錄字幕 472s；自動字幕 465.9「다 먹자」、470.0–472.8「다 드시고 올게요」。後面那句說話者和意思不確定，字幕不要翻",
+          "burned_subs": true,
+          "watermark": "同 x01",
+          "credit": "T1 官方 YouTube（2026-12-08）"
+        }
+      ],
+      "music_avoid": "380–398s、408–416s、423–465s 是遊戲蒙太奇，可能有 T1 加的配樂（listen.py 辨識不出人聲），不用。c2 從 398.5s 開始，前面那段跳過",
+      "poll_question": "外送到了但排位還沒打完，你會？A. 打完再吃 B. 先去拿 C. 直接投降",
+      "next_hook": "回指上集 x01（訂餐篇）；或長片 bXIuDeGhwLQ",
+      "copyright_risk": "中偏高：T1 官方剪輯版。避開遊戲蒙太奇的配樂段，保留浮水印，加值 ≥25%",
+      "titles": [
+        "燉雞外送到了，Peyz 卻卡在排位走不了！連喊三次「不能走」",
+        "飯到了但這局還沒打完？T1 Peyz 的選擇是……"
+      ],
+      "suggest": {"mode": "highlight", "length": "28–34 秒", "look": "meme", "sub_font": "rounded", "bgm": "funny（和 x01 不同曲）", "intro_vo": "前提 1 句 ≤3 秒"}
+    },
+    {
+      "id": "x03",
+      "priority": 2,
+      "urgent": true,
+      "series": "lck_news",
+      "length_class": "std",
+      "ab": {"E2": null, "E3": "A"},
+      "topic": "前 T1 下路 Gumayusi 到 HLE 新陣容第一天就遲到一個半小時，還拎著「限量品」當賄賂：「Gumayusi 就是 Gumayusi」",
+      "angle": "T1 粉絲最關心的前隊員，在新隊伍第一天就遲到。隊友吐槽「比隊伍還偉大的選手」，他還把伴手禮叫成「遲到賄賂」。不用懂 LCK 也看得懂「新同事第一天遲到 1.5 小時」，懂的人還能看到 HLE 新超級陣容的化學反應。",
+      "why_now": "HLE 官方 2026-12-07 上傳《기캐제구커라는게 숨긴다고 되는 것도 아니고｜2027 캠프원 돌아보기》（GBE3qEF2OTM），12-09 09:05 是 598,607 觀看、1,100 則留言、7,623 讚（公開數字）。find_videos 週排第 6，日均約 29.8 萬，爆款比 1.41（HLE 有 42.4 萬訂閱）。留言數是這批最高。最晚上架時間：2026-12-09 23:59（事件後 48 小時）",
+      "first_frame": "149s：Gumayusi 穿寶藍色帽 T、抱著白色盒子對鏡頭笑，名牌字卡「Gumayusi / 이민형 오리지널 한정선 Owner」（peek 16848 149s 格）",
+      "no_context": "是。「新同事遲到 1.5 小時，還拎伴手禮進門」本身就成立。前提旁白補一句「前 T1 下路、現在 HLE」給 LoL 觀眾。",
+      "dup_check": {
+        "closest_uploaded": [
+          {"title": "出大事了！HLE竟直接高空跳傘官宣Kiin！打包Gen.G冠軍上野組超級戰艦硬剛T1，2027誰能奪冠？", "id": "6MFQVIqc4Wo"},
+          {"title": "HLE 和 GEN 互換上野？Kiin、Canyon 報導簽 HLE", "id": "yHz008XCgGE"}
+        ],
+        "why_not_duplicate": "已上架的是 HLE 官宣 Kiin（跳傘影片）和轉會報導，屬於「簽約」事件。這支是 12-07 新影片裡五人第一次在 Camp One 集合（遲到、參觀戰利品室），是新的事件。來源 GBE3qEF2OTM 從沒被用過。頻道上也沒有任何以 Gumayusi 為主角的片。"
+      },
+      "sandwich": {
+        "premise": "去年還在 T1 的 Gumayusi，現在是 HLE 下路。這是 HLE 2027 新陣容第一次全員到齊（約 4 秒）",
+        "info_cards": [
+          {"text": "Gumayusi 在 T1 拿 3 座世界冠軍", "fact": "F3"},
+          {"text": "2025 年 11 月轉到 HLE", "fact": "F3"},
+          {"text": "HLE 2027：Kiin、Canyon、Zeka、Gumayusi、Career", "fact": "F2", "note": "超過 14 字，剪輯部可拆成兩張或只放 ID"},
+          {"text": "HLE 拿下 MSI 2026 冠軍", "fact": "F4"}
+        ],
+        "ending_views": [
+          "觀點 A：上野是 Gen.G 冠軍組合，下路是 T1 三冠 AD，HLE 這套「超級戰艦」最大的變數可能不是實力，而是誰管得住 Gumayusi。",
+          "觀點 B：遲到還敢帶賄賂進門、被吐槽也笑嘻嘻，Gumayusi 換了隊伍，個性一點都沒變。"
+        ],
+        "original_value": [
+          "前提：Gumayusi 從 T1 轉到 HLE 的背景（原片沒有講）",
+          "字卡：在 T1 三冠、2025-11 轉隊（Inven Global）",
+          "字卡：HLE 2027 五人名單（Strafe）",
+          "字卡：MSI 2026 冠軍，解釋戰利品室「MSI 獎盃還在做複製品」那段（Dot Esports）",
+          "觀點：結尾一句頻道看法"
+        ]
+      },
+      "facts": [
+        {"id": "F1", "level": "official", "text": "HLE 官方 YouTube 2026-12-07 上傳《기캐제구커라는게 숨긴다고 되는 것도 아니고｜2027 캠프원 돌아보기》（11:41，人工字幕 ko／en／vi／zh-Hans），12-09 09:05 時 598,607 觀看、1,100 則留言。影片字卡標示：Career「2026 EWC 챔피언」、Canyon、Zeka、Sonstar「새로 오신 코치님」、Kiin、Mowgli「이제는 감독님」、Gumayusi。", "url": "https://www.youtube.com/watch?v=GBE3qEF2OTM", "time_tw": "2026-12-09 09:05"},
+        {"id": "F2", "level": "report", "text": "Strafe 2026-11-28 報導 HLE 簽下 Career，補齊 2027 陣容：Kiin（上）、Canyon（野）、Zeka（中）、Gumayusi（下）、Career（輔）；總教練 Mowgli，教練 Sonstar、Life。Career 2026 年隨 DK 拿下 EWC 冠軍。", "url": "https://www.strafe.com/news/read/hanwha-life-esports-signs-career-to-complete-2027-lck-roster/", "time_tw": "2026-12-09 08:55"},
+        {"id": "F3", "level": "report", "text": "Inven Global 報導 Gumayusi 在 T1 體系待了 7 年、拿下世界賽三連霸後離隊；合約 11-17 到期，HLE 11-23 正式宣布簽下（2025 年）。", "url": "https://www.invenglobal.com/articles/19929/gumayusi-joins-hanwha-life-esports", "time_tw": "2026-12-09 09:00"},
+        {"id": "F4", "level": "report", "text": "HLE 在 2026-07-12 大田 MSI 決賽以 3:2 擊敗 BLG，拿下隊史第一座 MSI 冠軍，Zeus 獲決賽 MVP。", "url": "https://dotesports.com/league-of-legends/news/hanwha-life-esports-win-msi-2026", "time_tw": "2026-12-09 09:00"},
+        {"id": "F5", "level": "official", "text": "同支影片：Zeka 說「지각 한 시간 반 한 것도 담아주세요」（181s，遲到一個半小時也拍進去）；Gumayusi 說冰箱裡的限量品是「오늘 지각 뇌물 같은 느낌?」（628s 黃字，說話者沒標名，見 clips）。「한정선」是什麼品項，影片沒講清楚，未查證，字幕只寫「限量品」。", "url": "https://www.youtube.com/watch?v=GBE3qEF2OTM", "time_tw": "2026-12-09 09:05"}
+      ],
+      "clips": [
+        {
+          "id": "c1", "url": "https://www.youtube.com/watch?v=GBE3qEF2OTM", "start": 147.9, "end": 158.8,
+          "sees": "（peek 16848 149s、152s、155s、158s）149s Gumayusi 寶藍帽 T 抱白盒、名牌字卡；152s 背影走進門，字卡「숨막히는 만남 3초 전」；155s「Gumayusi : 안녕하십니까」；158s「Gumayusi : 안녕하세요」",
+          "cam_face": "Gumayusi（正面→背影）",
+          "speaker_on_audio": "Gumayusi（154.1–158.8）；150.5–152.4「몇 명 있대요?／다 있어 너 빼고」說話者沒有名牌，不確定",
+          "speaker_rule_note": "HLE 燒錄字幕的規則：「名字 :」＝說話者；黃字沒有名字＝工作人員或鏡頭外的人。黃字不標選手名",
+          "says_ko": "（不確定）몇 명 있대요? （不確定）다 있어 너 빼고 … （Gumayusi）안녕하십니까 … 안녕하세요",
+          "says_zh": "（不確定）說有幾個人到了？（不確定）全都到了，除了你 …（Gumayusi）大家好（敬語）…你好",
+          "source_text_check": "transcript.py 人工韓文字幕 147.9–158.8s＋燒錄字幕",
+          "burned_subs": true,
+          "watermark": "右上 HLE 標，保留",
+          "credit": "Hanwha Life Esports 官方 YouTube（2026-12-07）"
+        },
+        {
+          "id": "c2", "url": "https://www.youtube.com/watch?v=GBE3qEF2OTM", "start": 163.6, "end": 177.0,
+          "sees": "（peek 16848 164s、167s、170s、173s、176s）164s「Mowgli : 왜 늦었어」；167s「Gumayusi : 나? 비가 와서 차가 너무 막히던데?」；170s 字卡「기강 잡기」＋「Zeka : 지금 몇 시지?」（畫面是 Zeka 黑帽 T 背影）；173s「Mowgli : 서울에서 파는 거?」，Gumayusi 拿盒子笑；176s「Gumayusi : 판교. 백화점. 정품.」",
+          "cam_face": "164s Gumayusi 背影、Mowgli 在畫面右後方；167s Gumayusi 背影；170s Zeka；173–176s Gumayusi 正面",
+          "speaker_on_audio": "Mowgli（163.6）、Gumayusi（165.1、168.3、170.9、174.0）、Zeka（169.9）、Mowgli（172.8）",
+          "speaker_rule_note": "173s 字幕標 Mowgli，但畫面大臉是 Gumayusi。這一格不要把 Gumayusi 的臉放大配 Mowgli 的話，保持原構圖",
+          "says_ko": "（Mowgli）왜 늦었어 （Gumayusi）나? 비가 와서 차가 너무 막히던데? （Zeka）지금 몇 시지? （Gumayusi）한정선을 구해왔어.. （Mowgli）서울에서 파는 거? （Gumayusi）판교. 백화점. 정품.",
+          "says_zh": "（Mowgli）怎麼遲到了？（Gumayusi）我嗎？下雨塞車塞超久 （Zeka）現在幾點了？（Gumayusi）我買到限量品了… （Mowgli）首爾有賣的那個？（Gumayusi）板橋。百貨公司。正品。",
+          "source_text_check": "transcript.py 人工韓文字幕 163.6–176.9s＋燒錄字幕。「板橋」指京畿道板橋（판교），不是台灣的板橋，字幕可寫「板橋（京畿道）」或「판교百貨」",
+          "burned_subs": true,
+          "watermark": "右上 HLE 標",
+          "credit": "Hanwha Life Esports 官方 YouTube（2026-12-07）"
+        },
+        {
+          "id": "c3", "url": "https://www.youtube.com/watch?v=GBE3qEF2OTM", "start": 180.6, "end": 185.9,
+          "sees": "（peek 21264 181–183s、16848 182s、185s）181s「Zeka : 지각 한 시간 반 한 것도 담아주세요」（Zeka 黑帽 T 背影、Gumayusi 摸電腦）；182s「Zeka : 구마유시는 구마유시다」（畫面是 Gumayusi 笑著捲袖）；183s Zeka 回頭笑；185s「Zeka : 팀보다 위대한 선수」（Gumayusi 大笑）",
+          "cam_face": "181s Zeka 背影＋Gumayusi；182s Gumayusi 正面；183s Zeka 正面；185s Gumayusi 正面",
+          "speaker_on_audio": "Zeka（整段）",
+          "speaker_rule_note": "【新規 1】182s、185s 是 Zeka 在說話，大臉卻是 Gumayusi。不要放大 Gumayusi 的臉配（Zeka），字幕的說話者照原片標「Zeka：」，畫面維持原構圖；183s 可以放大 Zeka",
+          "says_ko": "（Zeka）지각 한 시간 반 한 것도 담아주세요 / 구마유시는 구마유시다 / 팀보다 위대한 선수",
+          "says_zh": "（Zeka）遲到一個半小時也幫我拍進去 / Gumayusi 就是 Gumayusi / 比隊伍還偉大的選手",
+          "source_text_check": "transcript.py 人工韓文字幕 180.6–185.9s＋燒錄字幕（親眼看過 181、182、185s 名牌）",
+          "burned_subs": true,
+          "watermark": "右上 HLE 標",
+          "credit": "Hanwha Life Esports 官方 YouTube（2026-12-07）"
+        },
+        {
+          "id": "c4", "url": "https://www.youtube.com/watch?v=GBE3qEF2OTM", "start": 296.1, "end": 312.6,
+          "sees": "（peek 28556 297s、301s、305s、309s）戰利品室玻璃櫃前，297s 黃字「그거는 이제 레플리카로 제작해서」；301s「Zeka : 진열장이 4개가 비긴 하네」；305s「Gumayusi : 작년에 보고 MSI랑 월즈로 채운다고 그랬나?」；309s「Gumayusi : LCK랑 퍼탠 있으니까?」",
+          "cam_face": "多人同框（Gumayusi 寶藍帽 T 站中間）",
+          "speaker_on_audio": "工作人員或鏡頭外的人（296–300，黃字，不確定是誰）、Zeka（301）、Gumayusi（304–310）",
+          "speaker_rule_note": "黃字不標名字。「LCK랑 퍼탠 있으니까」講的是 HLE 已經有 LCK 和 First Stand 獎盃，這點這次沒查證，字幕照翻但不要做成資訊字卡",
+          "says_ko": "（不確定）MSI 트로피는 제작 중이야 / 그거는 이제 레플리카로 제작해서 시간이 좀 걸려서 올 거야 （Zeka）진열장이 4개가 비긴 하네 （Gumayusi）작년에 보고 MSI랑 월즈로 채운다고 그랬나? LCK랑 퍼탠 있으니까? （不確定）MSI는 채워놨으니까 이제 월즈만..",
+          "says_zh": "（不確定）MSI 獎盃還在做，要做複製品，會晚一點到 （Zeka）展示櫃空了 4 格耶 （Gumayusi）去年不是說要用 MSI 跟世界賽填滿？LCK 跟 First Stand 已經有了嘛？（不確定）MSI 填上了，現在只差世界賽…",
+          "source_text_check": "transcript.py 人工韓文字幕 296.1–312.6s＋燒錄字幕",
+          "burned_subs": true,
+          "watermark": "右上 HLE 標",
+          "credit": "Hanwha Life Esports 官方 YouTube（2026-12-07）"
+        },
+        {
+          "id": "c5", "url": "https://www.youtube.com/watch?v=GBE3qEF2OTM", "start": 624.1, "end": 633.9,
+          "sees": "（peek 8480 624–632s）Gumayusi 打開冰箱「Gumayusi : 그리고 제가 구해온 한정선도 이렇게」；628s 黃字「오늘 지각 뇌물 같은 느낌?」；630s「Gumayusi : 혼자 9개 먹을 수 있었는데」，兩位隊友在旁邊笑；632s 黃字「9개 먹고 온 거 아니야?」",
+          "cam_face": "Gumayusi 正面（624、630s）、冰箱特寫（626、628s）",
+          "speaker_on_audio": "Gumayusi（624.1、630.0）、黃字（627.8、632.7）不確定是誰",
+          "speaker_rule_note": "「遲到賄賂」那句是黃字，不能寫成 Gumayusi 說的（F5 和旁白都要照這個寫）",
+          "says_ko": "（Gumayusi）그리고 제가 구해온 한정선도 이렇게 （不確定）오늘 지각 뇌물 같은 느낌? （Gumayusi）혼자 9개 먹을 수 있었는데 （不確定）9개 먹고 온 거 아니야?",
+          "says_zh": "（Gumayusi）還有我買來的限量品也放這 （不確定）算今天的遲到賄賂？（Gumayusi）我一個人能吃 9 個的說 （不確定）你該不會先吃 9 個才來吧？",
+          "source_text_check": "transcript.py 人工韓文字幕 624.1–633.9s＋燒錄字幕",
+          "burned_subs": true,
+          "watermark": "右上 HLE 標",
+          "credit": "Hanwha Life Esports 官方 YouTube（2026-12-07）"
+        }
+      ],
+      "music_avoid": "HLE 官方剪輯版很可能全片都有官方配樂（聽不到，無法確認）。剪輯部要用 listen.py 或人耳確認，配樂明顯的段落把原片音量壓低，只留人聲段；不要用 634–638s 的大字轉場段（「땅울림이 약해진 반돈생명」）",
+      "poll_question": "2027 誰的下路比較強？A. T1 Peyz B. HLE Gumayusi C. 其他隊",
+      "next_hook": "長片 1AXm7_ubuRU《2027 LCK 五大豪門戰力總體檢》（已上架）；或預告「HLE Camp One 第 2 集 Q&A」（原片 666s 字卡寫「2부에서 계속」）",
+      "copyright_risk": "中偏高：HLE 戰隊官方剪輯版，可能有 Content ID 和授權配樂。只取對話段，保留 HLE 浮水印，加值 ≥25%，私人上傳等「檢查」跑完才公開",
+      "titles": [
+        "新隊第一天遲到 1.5 小時？前 T1 Gumayusi 拎「限量品」進門，隊友：比隊伍還偉大",
+        "Gumayusi 就是 Gumayusi！HLE 超級戰艦集合日，他晚到一個半小時"
+      ],
+      "suggest": {"mode": "highlight", "length": "48–54 秒", "look": "news", "sub_font": "wenkai", "bgm": "upbeat（和 x01 不同曲）", "intro_vo": "前提 1 句 ≤4 秒；結尾觀點 1 句"}
+    },
+    {
+      "id": "x04",
+      "priority": 3,
+      "urgent": false,
+      "series": "esports_lore",
+      "length_class": "std",
+      "ab": {"E2": null, "E3": "A"},
+      "topic": "Kiin 到首爾大學演講被問「考上首爾大學和打上菲獎，哪個難？」，他回：「菲獎我已經打上了，所以首爾大學比較難」",
+      "angle": "一句自信又好笑的回答當鉤子，接著帶出他職業生涯低潮時的真心話（隊友互不信任、靠休息走出來），最後回到目標：「先拿冠軍」。人物誌，不是戰報。",
+      "why_now": "Kiin 官方頻道 2026-12-07 上傳《기인의 서울대학교 강연 스케치 | INTO FUTURE (with 엄티)》（2Sks8K9oEAM，5:20），12-09 09:05 是 223,634 觀看、131 則留言。頻道約 2.75 萬訂閱，爆款比約 8.1，日均約 11.1 萬（find_videos 週排第 4）。演講是 2026-11-23，影片 12-07 上架。最晚上架時間：2026-12-09 23:59",
+      "first_frame": "51s：Kiin 拿麥克風笑著說「저는 사실 챌린저는 이미 해 봤으니까」，下方字卡「서울대 입학 VS 챌린저 달성, 더 어려운 것은?」（peek 30908 51s 格）",
+      "no_context": "是。「首爾大學 vs 菲獎哪個難」這個問題本身就懂，不用知道 Kiin 是誰。前提旁白補一句身分。",
+      "dup_check": {
+        "closest_uploaded": [
+          {"title": "Zeus 回 T1、Kiin 接管 HLE，2027 誰才是 LCK 第一上路？", "id": "modVWBpYCVs"},
+          {"title": "出大事了！HLE竟直接高空跳傘官宣Kiin！…", "id": "6MFQVIqc4Wo"}
+        ],
+        "why_not_duplicate": "已上架的 Kiin 相關片都是轉會和比較。這支是首爾大學演講（11-23 的活動、12-07 上片），是新的事件。來源 2Sks8K9oEAM 從沒被用過。"
+      },
+      "sandwich": {
+        "premise": "這位是剛從 Gen.G 轉到 HLE 的上路 Kiin，受邀到首爾大學演講（約 4 秒）",
+        "info_cards": [
+          {"text": "Kiin 在 Gen.G 拿 2 座 MSI", "fact": "F2"},
+          {"text": "2026 世界賽決賽輸給 BLG", "fact": "F2"},
+          {"text": "2027 轉戰 HLE", "fact": "F3"},
+          {"text": "同台的 Umti 是 T1 教練", "fact": "F4"}
+        ],
+        "ending_views": [
+          "觀點 A：拿過兩座 MSI 還說「第一個目標是冠軍」，他指的應該是那座還沒拿到的世界賽獎盃。",
+          "觀點 B：比起「再努力一點」，他給學生的建議是「卡住就先休息」。這種話從職業選手嘴裡說出來，比較有說服力。"
+        ],
+        "original_value": [
+          "前提：Kiin 的身分和轉隊（原片沒有講 HLE）",
+          "字卡：Gen.G 時期兩座 MSI、世界賽決賽輸 BLG（Strafe）",
+          "字卡：同台 Umti 是 2027 T1 教練（Strafe）",
+          "觀點：結尾一句頻道看法"
+        ]
+      },
+      "facts": [
+        {"id": "F1", "level": "official", "text": "Kiin 官方頻道 2026-12-07 上傳演講紀錄（2Sks8K9oEAM），說明欄寫：2026-11-23 Kiin 和 Umti 參加首爾大學尖端融合學部 INTO FUTURE 演講，主題「늦게 피어도 꽃은 핀다：정체기를 지나 성장하는 법」。12-09 09:05 是 223,634 觀看。", "url": "https://www.youtube.com/watch?v=2Sks8K9oEAM", "time_tw": "2026-12-09 09:05"},
+        {"id": "F2", "level": "report", "text": "Strafe 2026-11-26：Kiin 2023-11-29 加入 Gen.G，效力 3 年，拿下 2024 LCK 春季賽、2024 與 2025 MSI 冠軍，打進 2026 世界賽決賽輸給 BLG；Gen.G 始終沒拿過世界賽冠軍。", "url": "https://www.strafe.com/news/read/kiin-joins-hanwha-life-esports-for-the-2027-lck-season/", "time_tw": "2026-12-09 09:00"},
+        {"id": "F3", "level": "report", "text": "Strafe 2026-11-28：HLE 2027 陣容 Kiin、Canyon、Zeka、Gumayusi、Career。", "url": "https://www.strafe.com/news/read/hanwha-life-esports-signs-career-to-complete-2027-lck-roster/", "time_tw": "2026-12-09 08:55"},
+        {"id": "F4", "level": "report", "text": "Strafe 2026-11-25 T1 2027 名單：教練 Eom 'UmTi' Seong-hyeon（嚴成玄）。注意：演講是 11-23，T1 官宣在 11-25，所以演講當時他的 T1 教練身分可能還沒公布。字卡要寫「現任／2027 T1 教練」，不要寫「T1 教練到場」。", "url": "https://www.strafe.com/news/read/t1-officially-announces-zeus-return-for-2027-lck-season/", "time_tw": "2026-12-09 08:50"},
+        {"id": "F5", "level": "official", "text": "影片 91.8s 起 Kiin 說「2017 年那時候，職業電競的觀感還不太好」，父母和老師都要他就算當職業選手也要把學業完成（人工英文字幕）。", "url": "https://www.youtube.com/watch?v=2Sks8K9oEAM", "time_tw": "2026-12-09 08:45"}
+      ],
+      "clips": [
+        {
+          "id": "c1", "url": "https://www.youtube.com/watch?v=2Sks8K9oEAM", "start": 48.4, "end": 58.2,
+          "sees": "（peek 30908 48、51、54、57s）兩人坐在台上，左邊海軍藍麻花毛衣戴眼鏡（18s 自我介紹「저는 프로게이머 기인이라고 하고요」的人＝Kiin）拿麥克風，右邊開襟毛衣襯衫（Umti）；字卡「서울대 입학 VS 챌린저 달성, 더 어려운 것은?」，51s「저는 사실 챌린저는 이미 해 봤으니까」、54s「서울대가 좀 더 어렵지 않을까」、57s「이게 아닌가?」",
+          "cam_face": "雙人同框，Kiin 在左",
+          "speaker_on_audio": "Kiin",
+          "speaker_rule_note": "Kiin 是 18s 自我介紹的人，坐左邊，從頭到尾都是同一個座位",
+          "says_ko": "（Kiin）뭐 굳이 꼽자면 저는 사실 챌린저는 이미 해 봤으니까 서울대가 좀 더 어렵지 않을까 … 이게 아닌가?",
+          "says_zh": "（Kiin）硬要選的話……菲獎我其實已經打上過了，所以首爾大學應該比較難吧……不是嗎？",
+          "source_text_check": "transcript.py 人工英文字幕 48.4–58.2s＋燒錄韓文字幕（peek）",
+          "burned_subs": true,
+          "watermark": "無浮水印；有燒錄韓文字幕與題目字卡",
+          "credit": "Kiin 김기인 official YouTube（2026-12-07）"
+        },
+        {
+          "id": "c2", "url": "https://www.youtube.com/watch?v=2Sks8K9oEAM", "start": 29.0, "end": 45.4,
+          "sees": "（peek 30908 30–45s）字卡「3라인 우세 VS 50분 역전승」，Kiin 說 50 分鐘逆轉的快感「그 도파민은 진짜 말이 안 되는 것 같습니다」（39s）；42s 換右邊 Umti 拿麥克風「3라인 우세로 게임을 많이 하다 보니까」；45s Kiin 摸脖子害羞笑",
+          "cam_face": "雙人同框（39s 以前 Kiin 說話；42s Umti 說話；45s Kiin 特寫）",
+          "speaker_on_audio": "Kiin（29.0–41.2）、Umti（41.2–45.4）",
+          "speaker_rule_note": "42s 是 Umti 在說話，45s 特寫是 Kiin 的反應。字幕標（Umti）的時候不要放大 Kiin 的臉",
+          "says_ko": "（Kiin）3라인 우세로 시작하는 게임은 … 근데 50분 게임을 했는데 50분 내내 불리하다가 … 그 도파민은 진짜 말이 안 되는 것 같습니다 （Umti）3라인 우세로 게임을 많이 하다 보니까 …",
+          "says_zh": "（Kiin）三路都領先的比賽……但打 50 分鐘、整場都落後，最後一波團戰翻盤，那種多巴胺真的扯 （Umti）他三路領先的比賽打太多了，大概已經習慣了",
+          "source_text_check": "transcript.py 人工英文字幕 29.0–45.4s＋燒錄韓文字幕",
+          "burned_subs": true,
+          "watermark": "無",
+          "credit": "Kiin 김기인 official YouTube（2026-12-07）"
+        },
+        {
+          "id": "c3", "url": "https://www.youtube.com/watch?v=2Sks8K9oEAM", "start": 154.1, "end": 176.7,
+          "sees": "未 peek（章節 2:34 When Winning Was Out of Reach）。剪輯部開剪前要 peek 確認說話的是 Kiin",
+          "cam_face": "待確認",
+          "speaker_on_audio": "依字幕是 Kiin（待 peek）",
+          "speaker_rule_note": "沒 peek 過的段落不能直接用，這段當備用",
+          "says_en": "I've had a lot of tough times as a pro. The mood on the team was pretty bad back then, and our results weren't good either. We gradually started losing trust in each other. Some players even switched roles.",
+          "says_zh": "職業生涯有很多難熬的時候。那時隊上氣氛很差，成績也不好，大家慢慢不再信任彼此，甚至有人換了位置。",
+          "source_text_check": "transcript.py 人工英文字幕 154.1–176.7s",
+          "burned_subs": true,
+          "watermark": "無",
+          "credit": "Kiin 김기인 official YouTube（2026-12-07）"
+        },
+        {
+          "id": "c4", "url": "https://www.youtube.com/watch?v=2Sks8K9oEAM", "start": 294.5, "end": 304.5,
+          "sees": "（peek 29636 295s、299s）Kiin 低頭寫字，手寫字卡「일단 우승이 첫 번째 목표인 것 같고」、299s「'후회 없이 열심히 했나?'」",
+          "cam_face": "Kiin 側臉特寫（寫字）",
+          "speaker_on_audio": "Kiin（旁白式訪談音）",
+          "speaker_rule_note": "原片手寫字卡位置在畫面中間，我們的字幕不要蓋住",
+          "says_en": "I think my first goal is to win a title. When I look back on the year, and ask myself, 'Did I give it my all, with no regrets?' I want to be able to say, 'Yes.'",
+          "says_zh": "第一個目標應該是先拿冠軍。年底回頭問自己「有沒有毫無遺憾地拚盡全力？」的時候，我希望能說「有」。",
+          "source_text_check": "transcript.py 人工英文字幕 294.5–304.5s＋手寫字卡",
+          "burned_subs": true,
+          "watermark": "無",
+          "credit": "Kiin 김기인 official YouTube（2026-12-07）"
+        }
+      ],
+      "music_avoid": "選手個人頻道的剪輯版，可能有配樂（聽不到，無法確認）。剪輯部用 listen.py 或人耳確認；287s 以後的學生合照段（291s 全場學生入鏡）不要用，避免路人肖像",
+      "poll_question": "考上首爾大學和打上菲獎，哪個比較難？A. 首爾大學 B. 菲獎 C. 一樣難",
+      "next_hook": "x03（HLE Camp One 集合日，Kiin 也在）；或長片 1AXm7_ubuRU《2027 LCK 五大豪門戰力總體檢》",
+      "copyright_risk": "中：選手本人官方頻道的剪輯版。有學生入鏡，避開觀眾特寫段（24s、263s、283s、291s、303s）",
+      "titles": [
+        "首爾大學和菲獎哪個難？Kiin：菲獎我打上了，所以首爾大學比較難",
+        "兩座 MSI 冠軍在首爾大學說真心話：卡住的時候，先休息也沒關係"
+      ],
+      "suggest": {"mode": "highlight", "length": "46–52 秒", "look": "elegant", "sub_font": "kai", "bgm": "calm／inspiring（和 x01、x03 不同情緒）", "intro_vo": "前提 1 句 ≤4 秒"}
+    }
+  ],
+  "fact_gate_notes_for_leader": [
+    "Peyz 加入時間：統籌更正為 2026 球季（Inven Global 2025-11-19）。x01、x02 字卡都照這個寫。",
+    "合約年限：Strafe 11-25 寫 Oner、Peyz 到 2028，Zeus、Faker、Keria 到 2029。頻道已上架的 KI6fmOoNqno 標題寫「Zeus 重返 T1 聯手 Faker、Peyz、Oner、Keria 鎖到 2029」，可能有誤，請領導者查證後決定要不要改標題。",
+    "x03「한정선」是什麼品項沒有查證，字幕只寫「限量品」。「遲到賄賂」是黃字（工作人員或鏡頭外的人），不是 Gumayusi 說的。",
+    "x03 的「LCK跟First Stand已經有了」是 Gumayusi 的原話，HLE 的 LCK 和 First Stand 冠軍年份這次沒查證，不要做成字卡。",
+    "x04：Umti 演講時（11-23）的 T1 教練身分可能還沒公布（T1 11-25 才官宣），字卡寫「2027 T1 教練」。",
+    "x01 38s 和 c1 開頭拜託按拒絕的人，說話者不確定；x02 320s「囂張秀煥」那句說話者也不確定。依新規不標名字。"
+  ]
+}

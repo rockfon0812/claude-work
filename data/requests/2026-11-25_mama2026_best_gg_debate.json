@@ -1,0 +1,434 @@
+{
+  "project_id": "proj_20261125_mama2026_best_gg_debate",
+  "job_id": "job_20261125_mama2026_best_gg_debate_v2",
+  "title": "01_2026_MAMA最佳女團爆冷爭議盤點",
+  "category": "entertainment",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 58020,
+  "style": "kpop_debate_editorial_short",
+  "language": "zh-TW",
+  "audience": "K-Pop 與台灣娛樂觀眾",
+  "bgm_path": "assets/bgm/calm/Inspired.mp3",
+  "bgm_volume": 0.11,
+  "assets": [
+    {
+      "asset_id": "card_00_cover",
+      "path": "data/cards/2026-11-25/mama2026_gg_00.jpg"
+    },
+    {
+      "asset_id": "card_01_nominees",
+      "path": "data/cards/2026-11-25/mama2026_gg_01.jpg"
+    },
+    {
+      "asset_id": "card_02_controversy",
+      "path": "data/cards/2026-11-25/mama2026_gg_02.jpg"
+    },
+    {
+      "asset_id": "card_03_criteria",
+      "path": "data/cards/2026-11-25/mama2026_gg_03.jpg"
+    },
+    {
+      "asset_id": "card_04_ive_win",
+      "path": "data/cards/2026-11-25/mama2026_gg_04.jpg"
+    },
+    {
+      "asset_id": "card_05_cta",
+      "path": "data/cards/2026-11-25/mama2026_gg_05.jpg"
+    }
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261125_mama2026_best_gg_debate",
+      "job_id": "job_20261125_mama2026_best_gg_debate_v2",
+      "title": "01_2026_MAMA最佳女團爆冷爭議盤點",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 58020,
+      "style": "kpop_debate_editorial_short",
+      "audience": "K-Pop 與台灣娛樂觀眾"
+    },
+    "assets": [
+      {
+        "asset_id": "card_00_cover",
+        "path": "data/cards/2026-11-25/mama2026_gg_00.jpg",
+        "media_type": "image",
+        "credit": "2026 MAMA Editorial Card"
+      },
+      {
+        "asset_id": "card_01_nominees",
+        "path": "data/cards/2026-11-25/mama2026_gg_01.jpg",
+        "media_type": "image",
+        "credit": "2026 MAMA Editorial Card"
+      },
+      {
+        "asset_id": "card_02_controversy",
+        "path": "data/cards/2026-11-25/mama2026_gg_02.jpg",
+        "media_type": "image",
+        "credit": "2026 MAMA Editorial Card"
+      },
+      {
+        "asset_id": "card_03_criteria",
+        "path": "data/cards/2026-11-25/mama2026_gg_03.jpg",
+        "media_type": "image",
+        "credit": "2026 MAMA Editorial Card"
+      },
+      {
+        "asset_id": "card_04_ive_win",
+        "path": "data/cards/2026-11-25/mama2026_gg_04.jpg",
+        "media_type": "image",
+        "credit": "2026 MAMA Editorial Card"
+      },
+      {
+        "asset_id": "card_05_cta",
+        "path": "data/cards/2026-11-25/mama2026_gg_05.jpg",
+        "media_type": "image",
+        "credit": "2026 MAMA Editorial Card"
+      },
+      {
+        "asset_id": "bgm_inspired",
+        "path": "assets/bgm/calm/Inspired.mp3",
+        "media_type": "audio",
+        "credit": "Kevin MacLeod (CC BY 4.0)"
+      }
+    ],
+    "timeline": {
+      "duration_ms": 58020,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": [
+        "video_main",
+        "audio_main",
+        "audio_bgm",
+        "subtitle_main"
+      ]
+    },
+    "clips": [
+      {
+        "clip_id": "c00_gg_00_hook",
+        "asset_id": "card_00_cover",
+        "source_in_ms": 0,
+        "source_out_ms": 7376,
+        "timeline_start_ms": 0,
+        "track": "video_main",
+        "purpose": "hook",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin",
+          "flash_hit"
+        ],
+        "note": "Opening cover hook"
+      },
+      {
+        "clip_id": "c01_gg_01_nominees",
+        "asset_id": "card_01_nominees",
+        "source_in_ms": 0,
+        "source_out_ms": 10052,
+        "timeline_start_ms": 7376,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "Deathmatch 5 nominees roster"
+      },
+      {
+        "clip_id": "c02_gg_02_controversy",
+        "asset_id": "card_02_controversy",
+        "source_in_ms": 0,
+        "source_out_ms": 9212,
+        "timeline_start_ms": 17428,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "Why fans debated upset"
+      },
+      {
+        "clip_id": "c03_gg_03_criteria",
+        "asset_id": "card_03_criteria",
+        "source_in_ms": 0,
+        "source_out_ms": 13672,
+        "timeline_start_ms": 26640,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin",
+          "flash_hit"
+        ],
+        "note": "Official MAMA 40/30/15/15 scoring breakdown"
+      },
+      {
+        "clip_id": "c04_gg_04_ive_win",
+        "asset_id": "card_04_ive_win",
+        "source_in_ms": 0,
+        "source_out_ms": 8948,
+        "timeline_start_ms": 40312,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "Why IVE won with BANG BANG + Jury"
+      },
+      {
+        "clip_id": "c05_gg_05_cta",
+        "asset_id": "card_05_cta",
+        "source_in_ms": 0,
+        "source_out_ms": 8760,
+        "timeline_start_ms": 49260,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "Interactive debate CTA"
+      }
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "gg_00_hook",
+        "text": "gg_00_hook",
+        "timeline_start_ms": 90,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/32642d8bf90d64d90442c31a.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "gg_01_nominees",
+        "text": "gg_01_nominees",
+        "timeline_start_ms": 7466,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/e3402b0db731561739a9043e.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "gg_02_controversy",
+        "text": "gg_02_controversy",
+        "timeline_start_ms": 17518,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/46bffac6c07f05461c9627fd.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "gg_03_criteria",
+        "text": "gg_03_criteria",
+        "timeline_start_ms": 26730,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/78e51d1ac257493a56cf9a90.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "gg_04_ive_win",
+        "text": "gg_04_ive_win",
+        "timeline_start_ms": 40402,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/0a2fdca2592cb42e932d053d.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "gg_05_cta",
+        "text": "gg_05_cta",
+        "timeline_start_ms": 49350,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/bc8cfd55e0a1f3358f3289be.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 15,
+      "entries": [
+        {
+          "index": 1,
+          "start_ms": 90,
+          "end_ms": 3227,
+          "text": "2026 MAMA 最佳女團爆冷？"
+        },
+        {
+          "index": 2,
+          "start_ms": 3277,
+          "end_ms": 7096,
+          "text": "IVE 力壓三大頂流奪獎，全網徹底吵翻！"
+        },
+        {
+          "index": 3,
+          "start_ms": 7466,
+          "end_ms": 9687,
+          "text": "今年入圍名單堪稱史上最狂死亡之組，"
+        },
+        {
+          "index": 4,
+          "start_ms": 9737,
+          "end_ms": 13802,
+          "text": "包含 BLACKPINK、aespa、LE SSERAFIM、"
+        },
+        {
+          "index": 5,
+          "start_ms": 13852,
+          "end_ms": 17208,
+          "text": "怪物新人 BABYMONSTER 以及 IVE 同場廝殺！"
+        },
+        {
+          "index": 6,
+          "start_ms": 17518,
+          "end_ms": 19574,
+          "text": "韓網跟海外論壇之所以炸鍋，"
+        },
+        {
+          "index": 7,
+          "start_ms": 19624,
+          "end_ms": 23787,
+          "text": "是因為典禮前多項銷量預測看好 LE SSERAFIM，"
+        },
+        {
+          "index": 8,
+          "start_ms": 23837,
+          "end_ms": 26420,
+          "text": "結果多組熱門女團到場卻空手而歸！"
+        },
+        {
+          "index": 9,
+          "start_ms": 26730,
+          "end_ms": 30819,
+          "text": "熊博士拆解 2026 MAMA 評分公式！"
+        },
+        {
+          "index": 10,
+          "start_ms": 30869,
+          "end_ms": 35689,
+          "text": "實體銷量 30%，韓國音源跟全球串流各 15%，"
+        },
+        {
+          "index": 11,
+          "start_ms": 35739,
+          "end_ms": 40072,
+          "text": "不計粉絲投票，專業評審團竟然高達 40%！"
+        },
+        {
+          "index": 12,
+          "start_ms": 40402,
+          "end_ms": 44213,
+          "text": "IVE 憑神曲《BANG BANG》橫掃韓國音源，"
+        },
+        {
+          "index": 13,
+          "start_ms": 44263,
+          "end_ms": 46337,
+          "text": "強勢入選年度歌曲前十名，"
+        },
+        {
+          "index": 14,
+          "start_ms": 46387,
+          "end_ms": 49040,
+          "text": "再靠 40% 評審團高分逆轉登頂！"
+        },
+        {
+          "index": 15,
+          "start_ms": 49350,
+          "end_ms": 52881,
+          "text": "你覺得 IVE 實至名歸，還是另有遺珠？"
+        },
+        {
+          "index": 16,
+          "start_ms": 52931,
+          "end_ms": 57580,
+          "text": "留言寫下你心中的 2026 最佳女團告訴熊博士！"
+        }
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bed_main",
+        "asset_id": "bgm_inspired",
+        "source_in_ms": 0,
+        "source_out_ms": 58020,
+        "timeline_start_ms": 0,
+        "volume": 0.11,
+        "fade_in_ms": 250,
+        "fade_out_ms": 700,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {
+        "from_clip_id": "c00_gg_00_hook",
+        "to_clip_id": "c01_gg_01_nominees",
+        "type": "flash",
+        "duration_ms": 340
+      },
+      {
+        "from_clip_id": "c01_gg_01_nominees",
+        "to_clip_id": "c02_gg_02_controversy",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c02_gg_02_controversy",
+        "to_clip_id": "c03_gg_03_criteria",
+        "type": "flash",
+        "duration_ms": 280
+      },
+      {
+        "from_clip_id": "c03_gg_03_criteria",
+        "to_clip_id": "c04_gg_04_ive_win",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c04_gg_04_ive_win",
+        "to_clip_id": "c05_gg_05_cta",
+        "type": "fade",
+        "duration_ms": 220
+      }
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261125_mama2026_best_gg_debate_v2/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261125_mama2026_best_gg_debate_v2/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 19,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

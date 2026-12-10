@@ -1,0 +1,160 @@
+{
+ "W": 1920,
+ "H": 1080,
+ "fps": 30,
+ "aspect": "16:9",
+ "total": 25.8658125,
+ "frames": 776,
+ "bgm": null,
+ "title": "b30",
+ "character": "plush",
+ "glasses": false,
+ "scenes": [
+  {
+   "background": "gradient",
+   "realistic_bg": false,
+   "say": "熊博士觀點，直接講結論：2022 年這場輸，不是 T1 的結尾，是新篇章的第一頁。Faker 在 2017 年決賽輸掉，到下一次舉起世界賽獎盃，等了 6 年；Keria 只等了 1 年。隔年他們一起舉盃，一連拿了三屆。我的推論是：那一場的懷疑，就是王朝的第一塊磚。",
+   "say_delay": 0.15,
+   "tail": 0.6,
+   "transition": "cut",
+   "subtitles": false,
+   "bear": {
+    "plush": {
+     "x": 0.17,
+     "y": 0.84,
+     "height": 0.62
+    },
+    "x": 0.17,
+    "y": 0.9,
+    "height": 0.6,
+    "facing": "right",
+    "enter": "slide_left",
+    "poses": [
+     {
+      "t": 0,
+      "pose": "think"
+     },
+     {
+      "t": 8,
+      "pose": "point"
+     },
+     {
+      "t": 18,
+      "pose": "explain"
+     },
+     {
+      "t": 25,
+      "pose": "rest"
+     }
+    ]
+   },
+   "elements": [
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/bear_desk.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0,
+     "in": "none",
+     "layer": "world"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b30_frame.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0.3,
+     "in": "fade",
+     "layer": "overlay",
+     "sfx": "notebook/page_flip"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b30_faker.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 8.8375,
+     "in": "wipe",
+     "layer": "overlay",
+     "sfx": "notebook/pen_write"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b30_keria.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 14.8125,
+     "in": "wipe",
+     "layer": "overlay",
+     "sfx": "ding"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b30_s1.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 17.0875,
+     "in": "pop",
+     "layer": "overlay",
+     "sfx": "notebook/stamp"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b30_s2.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 19.1875,
+     "in": "pop",
+     "layer": "overlay",
+     "sfx": "notebook/stamp"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b30_s3.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 19.6875,
+     "in": "pop",
+     "layer": "overlay",
+     "sfx": "notebook/stamp"
+    }
+   ],
+   "_start": 0.0,
+   "_dur": 25.8658125,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 0,
+   "_cues": [],
+   "_char": "plush",
+   "_glasses": false
+  }
+ ]
+}

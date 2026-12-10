@@ -1,0 +1,1059 @@
+[
+  {
+    "style": "entertainment",
+    "mode": "narrated",
+    "look": "classic",
+    "title_anim": false,
+    "sub_size": 72,
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+10%",
+    "id": "youtube:4oAA6esif9E@244",
+    "url": "https://www.youtube.com/watch?v=4oAA6esif9E",
+    "credit": "YouTube @aespa（SM 官方）",
+    "title": "第一次進鬼屋|說了不哭 沒說不怕",
+    "design": "風格設計：classic（霧化背景＋全程白黃描邊大標）——K1 主體在畫面中上、臉多，impact／pop 的開場大標會壓臉；配樂 funny/Sneaky Snitch（躡手躡腳的鬼祟感＝鬼屋）。冷開場＝鬼屋紅光下的驚嚇臉＋boom，白閃接一句旁白交代場合，然後照原片時間『嘴硬（當然不會哭）→ 腿軟（真的好可怕）→ 第二關恐怖電車 → 和殺人魔合照後『全都好討厭』』，最後一格接回第一格的驚嚇臉。亮點：慢動作重播驚嚇瞬間、zoom 1.5／1.9／滿版輪替、吐槽跳字。白閃 2 次（旁白、換第二關）。",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "focus": 0.5,
+    "orig_volume": 1.0,
+    "cover_subs": 0.18,
+    "bgm": "funny/Sneaky Snitch",
+    "bgm_volume": 0.35,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "start": 244.8,
+        "end": 247.9,
+        "transition": "cut",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          }
+        ],
+        "note": "冷開場：鬼屋紅光，Karina 張嘴驚嚇（peek 245、247）；下緣韓文說明字用 cover_subs 霧化。",
+        "source_text": "驚叫（原片字幕：[嚇得整張臉都不受控制]）"
+      },
+      {
+        "start": 212.9,
+        "end": 216.3,
+        "mute": true,
+        "transition": "flash",
+        "say": "aespa隊長Karina，第一次進鬼屋",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "排隊入口，她背影走進隊伍 → 215 回頭的緊張臉（peek 213、215）。",
+        "source_text": "原片字幕：第一次去鬼屋居然是在 LA?!（靜音，改旁白）"
+      },
+      {
+        "start": 220.3,
+        "end": 222.4,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.58,
+        "note": "滿版：她說話結巴（peek 221 臉在 0.55）。",
+        "source_text": "我…我真的第一次來鬼屋…"
+      },
+      {
+        "start": 226.9,
+        "end": 230.7,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.9,
+        "focus": 0.52,
+        "fx": "zoomin",
+        "callout": {
+          "text": "嘴硬",
+          "at": 2.0,
+          "dur": 1.6,
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 2.0
+          }
+        ],
+        "note": "推近：被問有沒有信心不哭（peek 227、229）。",
+        "source_text": "有信心不哭嗎？／當然不會哭啦！"
+      },
+      {
+        "start": 232.9,
+        "end": 235.3,
+        "transition": "cut",
+        "callout": {
+          "text": "自信驗票",
+          "at": 0.3,
+          "dur": 1.8,
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ],
+        "note": "背影走進入口（peek 233）。",
+        "source_text": "無對白（原片字幕：[自信滿滿地驗票]）"
+      },
+      {
+        "start": 241.2,
+        "end": 244.6,
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "callout": {
+          "text": "沒說不怕",
+          "at": 1.2,
+          "dur": 2.0,
+          "y": 0.33
+        },
+        "note": "鬼屋內紅光、她尖叫（peek 241、243）；原片花字『說了不哭，又沒說不怕』用我們的跳字重講。",
+        "source_text": "啊啊啊"
+      },
+      {
+        "start": 245.0,
+        "end": 247.0,
+        "speed": 0.6,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.9,
+        "focus": 0.5,
+        "callout": {
+          "text": "重播",
+          "at": 0.2,
+          "dur": 1.4,
+          "y": 0.33
+        },
+        "note": "慢動作重播驚嚇臉（peek 245、247）。",
+        "source_text": "無對白"
+      },
+      {
+        "start": 256.6,
+        "end": 259.1,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.47,
+        "note": "滿版：紅光走廊轉身逃（peek 257）。",
+        "source_text": "無對白（原片花字：快逃）"
+      },
+      {
+        "start": 262.3,
+        "end": 265.7,
+        "transition": "cut",
+        "note": "黑暗中、出口藍光（peek 263、265）。",
+        "source_text": "姐姐 我頭好暈"
+      },
+      {
+        "start": 268.2,
+        "end": 271.2,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.9,
+        "note": "滿版：出口藍光，她在畫面右側（peek 269、271）。",
+        "source_text": "好累／魂都嚇飛了？"
+      },
+      {
+        "start": 271.2,
+        "end": 276.1,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.75,
+        "fx": "zoomin",
+        "callout": {
+          "text": "腿軟中",
+          "at": 1.0,
+          "dur": 1.8,
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 1.0
+          }
+        ],
+        "note": "藍光下她抱著包，臉在右 0.7–0.85（peek 271–275）。",
+        "source_text": "真的好可怕…／哇…真的好可怕…"
+      },
+      {
+        "start": 282.9,
+        "end": 286.1,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.45,
+        "note": "滿版：走出鬼屋到白天，撥頭髮（peek 283、285）。",
+        "source_text": "哇 真的好嚇人…"
+      },
+      {
+        "start": 524.6,
+        "end": 528.6,
+        "transition": "flash",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "callout": {
+          "text": "第二關",
+          "at": 0.2,
+          "dur": 1.6,
+          "y": 0.33
+        },
+        "note": "恐怖電車區，回頭張嘴（peek 525、528）。",
+        "source_text": "無對白（原片字幕：[電鋸殺人狂闖入]）"
+      },
+      {
+        "start": 528.6,
+        "end": 532.4,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.5,
+        "note": "滿版：縮肩發抖（peek 528、531）。",
+        "source_text": "欸喔"
+      },
+      {
+        "start": 581.8,
+        "end": 584.5,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.55,
+        "note": "拍照區排隊，她笑著走（peek 582）。",
+        "source_text": "我也想跟大叔拍照"
+      },
+      {
+        "start": 607.3,
+        "end": 612.85,
+        "transition": "cut",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 4.2
+          }
+        ],
+        "callout": {
+          "text": "和殺人魔合照",
+          "at": 0.2,
+          "dur": 2.0,
+          "y": 0.33
+        },
+        "note": "和殺人魔演員合照完，她笑著跑開→回頭特寫（peek 609、612）；原片花字『全都好討厭TT』在下方，結尾接回開頭的驚嚇臉。",
+        "source_text": "嗚嗚／全都好討厭 TT"
+      }
+    ],
+    "subs": [
+      [
+        220.55,
+        222.2,
+        "我…我真的是第一次來鬼屋…"
+      ],
+      [
+        227.0,
+        228.7,
+        "有信心不哭嗎？"
+      ],
+      [
+        228.7,
+        230.6,
+        "當然不會哭啦！"
+      ],
+      [
+        241.3,
+        242.5,
+        "啊啊啊"
+      ],
+      [
+        262.47,
+        265.6,
+        "姐姐 我頭好暈"
+      ],
+      [
+        268.05,
+        269.3,
+        "好累"
+      ],
+      [
+        269.3,
+        271.15,
+        "魂都嚇飛了？"
+      ],
+      [
+        271.25,
+        274.05,
+        "真的好可怕…"
+      ],
+      [
+        274.1,
+        276.0,
+        "哇…真的好可怕…"
+      ],
+      [
+        282.95,
+        286.0,
+        "哇 真的好嚇人…"
+      ],
+      [
+        530.1,
+        531.3,
+        "欸喔"
+      ],
+      [
+        581.9,
+        584.4,
+        "我也想跟大叔拍照"
+      ],
+      [
+        607.45,
+        608.7,
+        "嗚嗚"
+      ],
+      [
+        611.5,
+        612.8,
+        "全都好討厭 TT"
+      ]
+    ],
+    "emphasis": [
+      "第一次",
+      "不會哭",
+      "好可怕",
+      "好嚇人",
+      "好討厭"
+    ],
+    "facts": [
+      "影片：aespa 官方頻道 4oAA6esif9E（2026-11-16 上傳，標題『왜요 제가 좀 신나 보여요?』），地點好萊塢環球影城（原片 0–3 秒字幕）。",
+      "對白全部對照原片官方人工中文字幕（簡體）改寫成繁中：220.5『我…我真的第一次來鬼屋…』、227–230.6『有信心不哭嗎？／當然不會哭啦！』、262.5『姐姐 我頭好暈』、271–276『真的好可怕』、283『哇 真的好嚇人』、582『我也想和大叔拍照』、611.5『全都好討厭 TT』。",
+      "『說了不哭，又沒說不怕』『快逃』『和殺人魔合照』『被背叛的感覺』是原片花字（242.5、256、603、609 秒）；我們的跳字『沒說不怕』『和殺人魔合照後』照原片花字重講。",
+      "旁白『aespa 隊長 Karina，第一次進鬼屋』：隊長＝原片花字『KARINA 隊長』（228.7 秒）；第一次＝她本人原話。",
+      "避開：534、540 秒血腥道具與殭屍特寫（合規）、473–480 秒硬搖滾音樂段；603 秒持刀擺拍不用。",
+      "版權風險：SM 官方影片（中高）；vlog 本身有剪輯配樂，可能被 Content ID 認領。人物：Karina 2000 年生（成年）。"
+    ],
+    "yt_title": "aespa Karina 人生第一次進鬼屋：說了不哭，又沒說不怕 #Shorts",
+    "description": "aespa 官方 vlog：Karina 在好萊塢環球影城第一次進鬼屋。入場前說「當然不會哭啦」，出來後「真的好可怕」；最後還跑去和殺人魔合照。\n繁中字幕依官方中文字幕重譯；旁白為 AI 語音。\n原片：https://www.youtube.com/watch?v=4oAA6esif9E（aespa 官方頻道）",
+    "hashtags": [
+      "aespa",
+      "Karina",
+      "카리나",
+      "環球影城",
+      "鬼屋",
+      "Kpop"
+    ]
+  },
+  {
+    "style": "entertainment",
+    "mode": "narrated",
+    "look": "meme",
+    "title_anim": false,
+    "sub_size": 72,
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+10%",
+    "id": "youtube:rr39g9rl4ZU@110",
+    "url": "https://www.youtube.com/watch?v=rr39g9rl4ZU",
+    "credit": "YouTube @aespa（SM 官方）",
+    "title": "新月？首爾之月！|aespa 拍攝 NG",
+    "design": "風格設計：meme（黑底＋白色橫幅黑字標題），和 K1 的 classic 不同、本週 meme 額度剩 1 次；配樂 cute/Pixel Peeker Polka - faster（彈跳感配 NG）。結構是『兩人輪流翻車』的對打：冷開場第 0 秒就是 Winter『還有新月…不是新月…』，白閃接一句旁白交代場合（首爾觀光拍攝），Winter 連喊四次首爾之月終於說對 → 白閃換 Karina：台詞一次背完、超順 → 工作人員『再來一遍…！』『呃呃呃呃呃』收尾，循環回開頭等於真的『再來一遍』。亮點：NG 計數跳字、zoom 1.5／1.9／滿版輪替、ding 對齊每次 NG。",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "focus": 0.4,
+    "orig_volume": 1.0,
+    "cover_subs": 0.28,
+    "bgm": "cute/Pixel Peeker Polka - faster",
+    "bgm_volume": 0.35,
+    "auto_sfx": false,
+    "review_note": "統籌複審修正：① 跳字 y 由 0.25 改為 0.31（避免與 meme 白色橫幅下緣重疊）；② 第 2 段於接點 3.5s 加 pop 音效，消除 7.43 秒處 32.4ms 接點數位靜音空洞。",
+    "segments": [
+      {
+        "start": 110.4,
+        "end": 114.4,
+        "transition": "cut",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 1.9
+          }
+        ],
+        "callout": {
+          "text": "NG 1",
+          "at": 1.9,
+          "dur": 1.5,
+          "y": 0.31
+        },
+        "note": "冷開場：Winter 視訊台詞卡住、笑出來（peek 110、112）；下緣韓文花字用 cover_subs 霧化。",
+        "source_text": "還有新月…不是新月…首爾之月"
+      },
+      {
+        "start": 100.2,
+        "end": 103.8,
+        "mute": true,
+        "transition": "flash",
+        "say": "aespa拍首爾觀光影片，NG全被錄下",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "pop",
+            "at": 3.5
+          }
+        ],
+        "note": "化妝間，Winter 聽導演說明（peek 100、102）。",
+        "source_text": "工作人員說明：『嗨』可以直接說出來（靜音，改旁白）"
+      },
+      {
+        "start": 106.0,
+        "end": 110.4,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.3,
+        "note": "滿版：Winter 對手機揮手開拍（peek 106、108 臉在 0.3–0.4）。",
+        "source_text": "嗨姐姐~我現在正在拍攝呢／待會兒我們去漢江好不好？"
+      },
+      {
+        "start": 114.9,
+        "end": 117.4,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.9,
+        "focus": 0.6,
+        "fx": "zoomin",
+        "callout": {
+          "text": "NG 2",
+          "at": 1.5,
+          "dur": 1.0,
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 1.5
+          }
+        ],
+        "note": "推近：她笑著一字一字念（peek 116）。",
+        "source_text": "等一下哈哈／首.爾.之.月"
+      },
+      {
+        "start": 117.4,
+        "end": 120.5,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.3,
+        "callout": {
+          "text": "NG 3",
+          "at": 1.3,
+          "dur": 1.2,
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 1.3
+          }
+        ],
+        "note": "滿版：比 OK 手勢（peek 118、120）。",
+        "source_text": "首爾之月／野餐／首爾之月"
+      },
+      {
+        "start": 120.5,
+        "end": 123.7,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.45,
+        "callout": {
+          "text": "終於說對",
+          "at": 1.2,
+          "dur": 1.8,
+          "y": 0.31,
+          "color": "official"
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 1.2
+          }
+        ],
+        "note": "說對那句（peek 122）。",
+        "source_text": "還有我／一直很想坐一次首爾之月"
+      },
+      {
+        "start": 123.7,
+        "end": 126.6,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.3,
+        "note": "滿版：比耶說拜拜（peek 124、126）。",
+        "source_text": "那待會兒見~／拜拜"
+      },
+      {
+        "start": 127.8,
+        "end": 129.6,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.9,
+        "focus": 0.6,
+        "note": "推近：聽到卡的表情（peek 128）。",
+        "source_text": "卡！／真的嗎？"
+      },
+      {
+        "start": 238.0,
+        "end": 241.3,
+        "mute": true,
+        "transition": "flash",
+        "say": "換Karina，台詞一次背完",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "攝影棚，Karina 拿手機練習視訊（peek 238、240）。",
+        "source_text": "無對白（原片花字：像真的在視訊通話一樣）"
+      },
+      {
+        "start": 241.4,
+        "end": 246.1,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.35,
+        "note": "和工作人員一起背台詞（peek 242、244 臉在 0.33–0.47）。",
+        "source_text": "去乙支路的露天座位吃炸雞喝啤酒吧／最近這種天氣就得坐露天座位"
+      },
+      {
+        "start": 246.1,
+        "end": 250.4,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.55,
+        "note": "滿版：揮手說待會見、轉身去拍（peek 246、248）。",
+        "source_text": "那我拍完再聯絡妳，待會見／哦，都背下來了？／真的全背下來了，現在就得拍"
+      },
+      {
+        "start": 250.4,
+        "end": 254.5,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.2,
+        "note": "正式拍：她坐著對手機講台詞（peek 250、252 臉在 0.2）。",
+        "source_text": "幹嘛呢？我正在拍攝呢／我們不是說好待會兒見嘛"
+      },
+      {
+        "start": 254.5,
+        "end": 256.4,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.9,
+        "focus": 0.35,
+        "fx": "zoomin",
+        "callout": {
+          "text": "一次過！",
+          "at": 0.9,
+          "dur": 1.0,
+          "y": 0.31,
+          "color": "official"
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.9
+          }
+        ],
+        "note": "推近（peek 254）。",
+        "source_text": "要不要去西巡邏街？"
+      },
+      {
+        "start": 256.4,
+        "end": 258.7,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.55,
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "callout": {
+          "text": "再來一遍",
+          "at": 0.1,
+          "dur": 2.0,
+          "y": 0.31,
+          "color": "rumor"
+        },
+        "note": "滿版：她轉頭、笑（peek 256、258）。",
+        "source_text": "還要再來一遍…！／呃呃呃呃呃"
+      },
+      {
+        "start": 258.7,
+        "end": 260.4,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.85,
+        "note": "她站在右側聽工作人員說（peek 260）；結尾『再來一遍』接回開頭 Winter 的 NG，形成循環。",
+        "source_text": "不是說我做得很好嘛 嗚嗚"
+      }
+    ],
+    "subs": [
+      [
+        110.5,
+        112.4,
+        "還有新月…不是新月…"
+      ],
+      [
+        112.4,
+        114.35,
+        "首爾之月"
+      ],
+      [
+        106.15,
+        109.0,
+        "嗨 姐姐~我現在正在拍攝呢"
+      ],
+      [
+        109.0,
+        110.35,
+        "待會兒我們去漢江好不好？"
+      ],
+      [
+        115.0,
+        116.5,
+        "等一下 哈哈"
+      ],
+      [
+        116.5,
+        117.35,
+        "首．爾．之．月"
+      ],
+      [
+        117.45,
+        118.6,
+        "首爾之月"
+      ],
+      [
+        118.65,
+        120.45,
+        "首爾之月"
+      ],
+      [
+        120.5,
+        121.5,
+        "還有我"
+      ],
+      [
+        121.5,
+        123.65,
+        "一直很想坐一次首爾之月"
+      ],
+      [
+        123.75,
+        125.1,
+        "那待會兒見~"
+      ],
+      [
+        125.1,
+        126.5,
+        "拜拜"
+      ],
+      [
+        127.9,
+        128.4,
+        "卡！"
+      ],
+      [
+        128.6,
+        129.5,
+        "真的嗎？"
+      ],
+      [
+        241.45,
+        244.1,
+        "去乙支路的露天座位吃炸雞喝啤酒吧"
+      ],
+      [
+        244.15,
+        246.05,
+        "最近這種天氣就得坐露天座位"
+      ],
+      [
+        246.15,
+        248.1,
+        "那我拍完再聯絡妳，待會兒見"
+      ],
+      [
+        248.1,
+        248.7,
+        "哦，都背下來了？"
+      ],
+      [
+        248.7,
+        250.35,
+        "真的全背下來了，現在就得拍"
+      ],
+      [
+        250.45,
+        252.75,
+        "幹嘛呢？我正在拍攝呢"
+      ],
+      [
+        252.8,
+        254.45,
+        "我們不是說好待會兒見嘛"
+      ],
+      [
+        254.55,
+        255.6,
+        "要不要去西巡邏街？"
+      ],
+      [
+        256.47,
+        257.4,
+        "還要再來一遍…！"
+      ],
+      [
+        257.8,
+        258.6,
+        "呃呃呃呃呃"
+      ],
+      [
+        258.75,
+        260.35,
+        "不是說我做得很好嘛 嗚嗚"
+      ]
+    ],
+    "emphasis": [
+      "新月",
+      "首爾之月",
+      "再來一遍",
+      "全背下來"
+    ],
+    "facts": [
+      "影片：aespa 官方頻道 rr39g9rl4ZU（ae:scenes，2026-11-13 上傳），首爾觀光財團 SEOUL SYNDROME 拍攝幕後（原片字幕 15–18 秒）。",
+      "Winter 視訊台詞 106–126 秒：『還有新月…不是新月…首爾之月』，之後又念了『首.爾.之.月』『首爾之月』兩次，121.5 秒說出完整句『一直很想坐一次首爾之月』（原片官方人工中文字幕，簡體→繁中）。韓文原詞是 초승달（新月）／서울달（首爾之月）。",
+      "Karina 241–256 秒和工作人員背台詞、一次講完；256.5『還要再來一遍…！』（原片花字：『一次就結束好驕傲』之後）、257.8『呃呃呃呃呃』、259『不是說我做得很好嘛 嗚嗚』；之後工作人員請她加動作重拍（260–270，未剪入）。",
+      "『NG 1–3』是我們的計數跳字（Winter 的三次念錯／重念），『一次過！』指 Karina 背台詞一次講完。",
+      "版權風險：SM 官方影片（中高）；274–277 秒有歌曲律動段，已避開。人物：Karina 2000、Winter 2001 年生（成年）。"
+    ],
+    "yt_title": "Winter 講不出「首爾之月」，Karina 一次背完台詞卻被要求再來一遍 #Shorts",
+    "description": "aespa 官方幕後 ae:scenes：Karina、Winter 拍首爾觀光影片。Winter 的視訊台詞卡在「新月…不是新月…首爾之月」；Karina 台詞一次背完，換來一句「再來一遍」。\n繁中字幕依官方中文字幕重譯；旁白為 AI 語音。\n原片：https://www.youtube.com/watch?v=rr39g9rl4ZU（aespa 官方頻道）",
+    "hashtags": [
+      "aespa",
+      "Winter",
+      "Karina",
+      "윈터",
+      "카리나",
+      "NG",
+      "Kpop"
+    ]
+  },
+  {
+    "style": "entertainment",
+    "mode": "narrated",
+    "look": "elegant",
+    "title_anim": false,
+    "sub_size": 70,
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "id": "youtube:R6snzVYjYF8@1120",
+    "url": "https://www.youtube.com/watch?v=R6snzVYjYF8",
+    "credit": "YouTube SUBUSU NEWS（SBS）",
+    "title": "一進門就哭了|她和 Karina 的友情",
+    "design": "風格設計：elegant（深色背景＋襯線米金標題＋黑底字幕），本批唯一溫暖敘事；女聲 HsiaoChen 交代場合與事件（和 K1／K3 的男聲不同），配樂 upbeat/Carefree 低音量墊底。冷開場第 0 秒就是韓秀雅本人說『一走進玄關、一對上眼，眼淚就掉下來』，白閃接旁白交代是誰、什麼節目；中段全部原音＋繁中字幕（自己從韓語重聽重翻）：Karina 察覺她心情不好→下班直接過來→抱住她→帶了一堆零食→沒問為什麼哭。最後三句旁白交代播出後她被說『蹭熱度』與 Karina 的回應，不評論、不點名，最後一句接回開頭的眼淚。手法：zoom 1.4／滿版／遠景輪替、白閃 2 次（開場、轉到事件）、ding 只對跳字。",
+    "layout": "zoom",
+    "zoom": 1.4,
+    "focus": 0.5,
+    "orig_volume": 1.0,
+    "cover_subs": 0.17,
+    "bgm": "upbeat/Carefree",
+    "bgm_volume": 0.3,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "start": 1119.95,
+        "end": 1125.3,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.45,
+        "fx": "zoomin",
+        "note": "冷開場：韓秀雅（條紋毛衣）單人近景，講到流淚時用手比眼淚（peek 1120、1123）；下緣韓文字幕 cover_subs 霧化。",
+        "source_text": "딱 현관에 들어와서 눈을 마주치자마자 제가 이렇게 눈물이 툭 나는 거예요"
+      },
+      {
+        "start": 1083.3,
+        "end": 1086.6,
+        "mute": true,
+        "transition": "flash",
+        "say": "演員韓秀雅，在節目裡聊她和Karina",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "節目插入的兩人戴口罩自拍照（peek 1084）。",
+        "source_text": "節目字卡（靜音，改旁白）"
+      },
+      {
+        "start": 1110.8,
+        "end": 1115.0,
+        "transition": "cut",
+        "note": "單人近景，右上插入 Karina IG 照片（節目原有，peek 1111、1114）。",
+        "source_text": "지민이가 언니 오늘 기분 안 좋아? 그래서 어떻게 알았지?"
+      },
+      {
+        "start": 1115.6,
+        "end": 1120.0,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.45,
+        "note": "主持人聽著（peek 1117）。",
+        "source_text": "그럼 나 언니 집으로 퇴근할게 해서 / 그래 맛있는 거 먹자 하고"
+      },
+      {
+        "start": 1125.3,
+        "end": 1129.2,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.1,
+        "focus": 0.5,
+        "note": "兩人中景（peek 1126、1129）。",
+        "source_text": "전 저 혼자 있을 때도 안 울어요. 참아요."
+      },
+      {
+        "start": 1134.0,
+        "end": 1138.2,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.45,
+        "fx": "zoomin",
+        "note": "單人近景（peek 1135、1138）。",
+        "source_text": "뭘 바리바리 사 왔어요 또 / 와서 그냥 안아줬어요"
+      },
+      {
+        "start": 1138.2,
+        "end": 1141.2,
+        "transition": "cut",
+        "callout": {
+          "text": "抱住她",
+          "at": 0.3,
+          "dur": 1.6,
+          "y": 0.24
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ],
+        "note": "近景（peek 1138、1141）。",
+        "source_text": "근데 진짜 울었어요 / 엉엉"
+      },
+      {
+        "start": 1149.2,
+        "end": 1156.0,
+        "transition": "cut",
+        "layout": "fill",
+        "focus": 0.5,
+        "callout": {
+          "text": "零食全掃來",
+          "at": 3.0,
+          "dur": 2.0,
+          "y": 0.24
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 3.0
+          }
+        ],
+        "note": "單人近景，用手比『一大堆』（peek 1150、1153）。",
+        "source_text": "제가 기분이 안 좋을까 봐 편의점에 있는 젤리랑 초콜릿, 사탕, 뭐 음료수를 다 털어온 거예요"
+      },
+      {
+        "start": 1161.7,
+        "end": 1164.0,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.5,
+        "note": "推近（peek 1162）。",
+        "source_text": "왜 우냐? 뭐 때문이냐? 물어보지도 않고"
+      },
+      {
+        "start": 1087.3,
+        "end": 1091.1,
+        "mute": true,
+        "transition": "flash",
+        "say": "節目播出後，她卻被留言說蹭Karina熱度",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "遠景：主持人與韓秀雅在書店場景（peek 1087、1090）。",
+        "source_text": "主持人提問（靜音，改旁白）"
+      },
+      {
+        "start": 1091.1,
+        "end": 1094.4,
+        "mute": true,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.6,
+        "say": "Karina轉發節目：為什麼又讓我哭",
+        "note": "同場景（peek 1093）。",
+        "source_text": "主持人提問（靜音，改旁白）"
+      },
+      {
+        "start": 1141.8,
+        "end": 1145.7,
+        "mute": true,
+        "transition": "cut",
+        "layout": "zoom",
+        "zoom": 1.1,
+        "focus": 0.5,
+        "say": "之後她只說：希望沒有人受傷",
+        "note": "兩人中景（peek 1144）；最後一句接回開頭的眼淚。",
+        "source_text": "（靜音，改旁白）"
+      }
+    ],
+    "subs": [
+      [
+        1120.0,
+        1122.4,
+        "一走進玄關、一對上眼"
+      ],
+      [
+        1122.4,
+        1125.25,
+        "我的眼淚就這樣掉下來"
+      ],
+      [
+        1110.85,
+        1113.9,
+        "智敏（Karina）問我：姐姐今天心情不好？"
+      ],
+      [
+        1113.9,
+        1114.95,
+        "她怎麼知道的？"
+      ],
+      [
+        1115.65,
+        1117.4,
+        "「那我下班去姐姐家」"
+      ],
+      [
+        1117.4,
+        1119.95,
+        "「好啊，吃點好吃的」"
+      ],
+      [
+        1125.35,
+        1128.2,
+        "我一個人的時候也不哭"
+      ],
+      [
+        1128.2,
+        1129.15,
+        "會忍住"
+      ],
+      [
+        1134.05,
+        1135.9,
+        "她又帶了一大堆東西來"
+      ],
+      [
+        1135.9,
+        1138.15,
+        "一來就直接抱住我"
+      ],
+      [
+        1138.25,
+        1140.3,
+        "這次我真的哭了"
+      ],
+      [
+        1140.3,
+        1141.1,
+        "嗚嗚"
+      ],
+      [
+        1149.25,
+        1150.6,
+        "她怕我心情不好"
+      ],
+      [
+        1150.6,
+        1153.0,
+        "把便利商店的果凍"
+      ],
+      [
+        1153.0,
+        1155.95,
+        "巧克力、糖果、飲料全掃來了"
+      ],
+      [
+        1161.75,
+        1163.1,
+        "「為什麼哭？為了什麼？」"
+      ],
+      [
+        1163.1,
+        1163.95,
+        "她都沒問"
+      ]
+    ],
+    "emphasis": [
+      "眼淚",
+      "抱住",
+      "沒問"
+    ],
+    "facts": [
+      "節目：SBS 스브스뉴스《우리 사이엔 편지가 있다2》EP.11（R6snzVYjYF8，11-10 上傳）；畫面字卡『한수아를 울린 여자, 유지민』（讓韓秀雅哭的人，柳智敏＝Karina 本名）。",
+      "原話用 listen.py --lang ko 重聽，並對照節目內嵌韓文字幕（peek）：1110.8–1164 秒『智敏問姐姐今天心情不好？』『那我下班去姐姐家』『一進玄關一對上眼眼淚就掉下來』『我一個人時也不哭，會忍住』『來了就直接抱住我』『怕我心情不好，把果凍、巧克力、糖果、飲料全掃來』『沒問為什麼哭』。『便利商店』是辨識結果『편집하면서』的推定（편의점），待人耳確認。",
+      "旁白：播出後她被留言說利用 Karina 博關注（Sports Kyunghyang 11-11）；Karina 11-10 分享節目並寫『為什麼又讓我哭』、之後表態『希望沒有人受傷』，沒有點名（Sports Kyunghyang 11-11 https://sports.khan.co.kr/en/article/202611111729017 、Star News 11-11）。",
+      "不剪：互叫老公老婆、一起洗澡等玩笑段（已被炒作）；不放任何惡評帳號；1164–1175 秒貼鼻貼段（辨識不清）不剪。",
+      "版權：SBS 系網路節目（高）。人物：Karina 2000 年生、韓秀雅（MyDramaList 列 1998 年生），皆成年。"
+    ],
+    "yt_title": "她說 Karina 一進門，眼淚就掉下來｜韓秀雅節目原話 #Shorts",
+    "description": "演員韓秀雅在 SBS 스브스뉴스《우리 사이엔 편지가 있다2》聊到 Karina（柳智敏）：心情不好的那天，Karina 察覺後下班直接過來、帶了一堆零食，沒問她為什麼哭。節目播出後她被留言說蹭熱度；Karina 分享節目寫下「為什麼又讓我哭」，之後只說希望沒有人受傷（Sports Kyunghyang 11-11）。\n繁中字幕由韓語原音重譯；旁白為 AI 語音。\n原片：https://www.youtube.com/watch?v=R6snzVYjYF8",
+    "hashtags": [
+      "Karina",
+      "aespa",
+      "韓秀雅",
+      "한수아",
+      "友情",
+      "Kpop"
+    ]
+  }
+]

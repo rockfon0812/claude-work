@@ -1,0 +1,421 @@
+[
+  {
+    "id": "kr01",
+    "priority": 1,
+    "urgent": true,
+    "topic": "HLE 11/26 高空跳傘官宣 Kiin 加盟，聯手 Canyon、Zeka、Gumayusi 組成 2027 超級戰艦對決 T1",
+    "why_now": "2026-11-26 HLE 官方頻道剛釋出 HLE OFFICIAL #2（跳傘揭曉 Kiin），單日破 42 萬觀看；韓網解析 HLE「Kiin+Canyon+Zeka+Gumayusi」戰力單日破 17.4 萬；Analyst 權重 3",
+    "first_frame": "HLE 官方影片高空跳傘展開橘色巨幅『KIIN WELCOME 2027』畫面（hle_kiin.mp4 111.5–116.5s）",
+    "no_context_ok": true,
+    "angle": "出大事了！HLE 竟然直接從飛機高空跳傘官宣 Kiin！聯手 Canyon、Zeka、Gumayusi，2027 直接硬剛 T1！",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "2026-11-26 Hanwha Life Esports 官方 YouTube 發布《HLE OFFICIAL #2》（#hle #kiin），以高空跳傘展開橘色巨幅「KIIN WELCOME 2027」正式官宣前 Gen.G 上路 Kiin 加盟",
+        "url": "https://www.youtube.com/watch?v=HC1UHGlhjt0",
+        "time_tw": "2026-11-26"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "2026-11-24 Hanwha Life Esports 官方 YouTube 發布《HLE OFFICIAL #1》（#hle #canyon），以鐵匠鍛造刻字長刀與北極熊彩蛋正式官宣前 Gen.G 打野 Canyon 加盟",
+        "url": "https://www.youtube.com/watch?v=N1TUH8nlQYA",
+        "time_tw": "2026-11-24"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "2026-11-20 Gen.G Esports 官方 YouTube 分別發布《Thank You, Kiin》與《Thank You, Canyon》，正式告別這對冠軍上野搭檔",
+        "url": "https://www.youtube.com/watch?v=PbUKlL4CmVc",
+        "time_tw": "2026-11-20"
+      },
+      {
+        "id": "F4",
+        "level": "report",
+        "text": "據 Insider Gaming 與 Strafe 報導，HLE 2027 陣容由新加盟的 Kiin、Canyon 搭檔留隊的 Zeka 與 Gumayusi，輔助位置傳出由前 DK 輔助 Career 接手",
+        "url": "https://insider-gaming.com/kiin-reunites-canyon-hle-lck-2027/",
+        "time_tw": "2026-11-26"
+      },
+      {
+        "id": "F5",
+        "level": "official",
+        "text": "2026-11-25 T1 官方 YouTube 發布《Welcome Back Home, Zeus》正式官宣 Zeus 簽約至 2029 年回歸，聯手 Oner、Faker、Peyz、Keria 迎戰 2027 賽季",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "time_tw": "2026-11-25"
+      }
+    ],
+    "clips": [
+      {
+        "id": "c1",
+        "url": "https://www.youtube.com/watch?v=HC1UHGlhjt0",
+        "local_cache": "data/cache/kr_20261127/hle_kiin.mp4",
+        "start": 100.0,
+        "end": 104.5,
+        "sees": "夕陽高空雙人跳傘展開橘色 TOP LANER 旗幟（已親眼看 hle_kiin_end.jpg 100s–103s）",
+        "says_ko": "無對白（官方配樂）",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Hanwha Life Esports"
+      },
+      {
+        "id": "c2",
+        "url": "https://www.youtube.com/watch?v=HC1UHGlhjt0",
+        "local_cache": "data/cache/kr_20261127/hle_kiin.mp4",
+        "start": 111.5,
+        "end": 116.5,
+        "sees": "空拍鏡頭俯衝特寫地面巨幅橘色布條「KIIN WELCOME 2027」（已親眼看 hle_kiin_end.jpg 112s–115s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Hanwha Life Esports"
+      },
+      {
+        "id": "c3",
+        "url": "https://www.youtube.com/watch?v=HC1UHGlhjt0",
+        "local_cache": "data/cache/kr_20261127/hle_kiin.mp4",
+        "start": 124.0,
+        "end": 128.5,
+        "sees": "Hanwha Life Esports KIIN 熔岩爆裂官宣簽名卡（已親眼看 hle_kiin_end.jpg 124s–127s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Hanwha Life Esports"
+      },
+      {
+        "id": "c4",
+        "url": "https://www.youtube.com/watch?v=N1TUH8nlQYA",
+        "local_cache": "data/cache/kr_20261127/hle_canyon.mp4",
+        "start": 36.5,
+        "end": 41.0,
+        "sees": "鐵匠在鐵砧上鍛造火紅鋼鐵火花四濺（已親眼看 hle_canyon_sheet.jpg 38s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Hanwha Life Esports"
+      },
+      {
+        "id": "c5",
+        "url": "https://www.youtube.com/watch?v=N1TUH8nlQYA",
+        "local_cache": "data/cache/kr_20261127/hle_canyon.mp4",
+        "start": 128.0,
+        "end": 135.5,
+        "sees": "鍛造完成的鋼刀特寫刻上 CANYON 字樣（已親眼看 hle_canyon_end.jpg 128s–134s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Hanwha Life Esports"
+      },
+      {
+        "id": "c6",
+        "url": "https://www.youtube.com/watch?v=N1TUH8nlQYA",
+        "local_cache": "data/cache/kr_20261127/hle_canyon.mp4",
+        "start": 148.0,
+        "end": 151.5,
+        "sees": "Hanwha Life Esports Canyon 爪痕火花官宣簽名（已親眼看 hle_canyon_end.jpg 149s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Hanwha Life Esports"
+      },
+      {
+        "id": "c7",
+        "url": "https://www.youtube.com/watch?v=PbUKlL4CmVc",
+        "local_cache": "data/cache/kr_20261127/geng_kiin.mp4",
+        "start": 17.0,
+        "end": 21.5,
+        "sees": "Kiin 戴耳機專注比賽特寫、無內嵌韓文字幕（已親眼看 geng_kiin_sheet.jpg 18s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Gen.G Esports"
+      },
+      {
+        "id": "c8",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "local_cache": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 60.0,
+        "end": 65.5,
+        "sees": "Zeus 身穿白色 T1 隊服背影轉身比出 T1 手勢（已親眼看 t1_zeus_end.jpg 60s–64s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @T1"
+      }
+    ],
+    "copyright_risk": "中：戰隊官方 YouTube 宣傳片（高度二創解說＋原創對比看板）",
+    "suggest": {
+      "mode": "narrated",
+      "length": "52–56 秒",
+      "look": "classic"
+    }
+  },
+  {
+    "id": "kr02",
+    "priority": 2,
+    "urgent": true,
+    "topic": "倒數 8 天！12/5 巴塞隆納紅牛盃 Red Bull League of Its Own，T1 攜 Zeus 回歸熱潮強碰歐洲 G2、KC、KOI",
+    "why_now": "距 2026-12-05 巴塞隆納開打僅剩 8 天，是 T1 在 11/25 官宣 Zeus 回歸後最快登場的國際大型線下賽；Analyst 權重 3",
+    "first_frame": "Zeus 身穿 T1 白色隊服在紅色 T1 標誌前比出 T1 手勢（t1_zeus_home.mp4 61.0–65.5s）接 Faker 紅牛盃舞台實拍",
+    "no_context_ok": true,
+    "angle": "倒數 8 天！T1 12月5日飛往西班牙巴塞隆納打紅牛盃，一口氣強碰 G2、KC、KOI 三大歐洲豪門！",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "Red Bull 官方活動頁公告，2026 Red Bull League of Its Own 將於 2026 年 12 月 5 日在西班牙巴塞隆納 Olímpic Arena Badalona 舉行，這也是該賽事首度移師西班牙",
+        "url": "https://www.redbull.com/int-en/events/red-bull-league-of-its-own",
+        "time_tw": "2026-11-27"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "2026 紅牛盃參賽四強正式確定：韓國 T1 對決歐洲 LEC 三支勁旅 G2 Esports、Karmine Corp（KC）與地主 Movistar KOI",
+        "url": "https://www.redbull.com/int-en/events/red-bull-league-of-its-own",
+        "time_tw": "2026-11-27"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "T1 於 2026-11-25 官宣 Zeus 簽約三年至 2029 年回歸，2027 新陣容集結 Zeus、Oner、Faker、Peyz、Keria",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "time_tw": "2026-11-25"
+      },
+      {
+        "id": "F4",
+        "level": "report",
+        "text": "據 NOWnews 與 Esport.Vision 報導，12 月 5 日巴塞隆納紅牛盃預計成為 Zeus 回歸 T1 後首個大型國際線下秀舞台，T1 單日將連戰 KC、G2 與地主 KOI 三場表演賽（最終出賽名單以官方當日公告為準）",
+        "url": "https://esport.vision/lol/news/red-bull-league-of-its-own-2026-teams-format-schedule",
+        "time_tw": "2026-11-27"
+      }
+    ],
+    "clips": [
+      {
+        "id": "c1",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "local_cache": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 60.5,
+        "end": 65.5,
+        "sees": "Zeus 穿白色 T1 隊服轉身比出 T1 手勢、後方巨大紅色 T1 Logo（已親眼看 t1_zeus_end.jpg 60s–64s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @T1"
+      },
+      {
+        "id": "c2",
+        "url": "https://www.youtube.com/watch?v=DZDsrh-inWY",
+        "local_cache": "data/cache/kr_20261127/redbull_loio.mp4",
+        "start": 21.5,
+        "end": 25.5,
+        "sees": "Faker 身穿紅牛 T1 戰袍站在藍色主舞台與滿場歐洲觀眾前（已親眼看 redbull_loio_sheet.jpg 22s、rb_stage.jpg 24s）",
+        "says_ko": "現場賽評與觀眾歡呼",
+        "says_zh": "無需引述原話",
+        "burned_subs": false,
+        "credit": "YouTube @Red Bull Esports"
+      },
+      {
+        "id": "c3",
+        "url": "https://www.youtube.com/watch?v=DZDsrh-inWY",
+        "local_cache": "data/cache/kr_20261127/redbull_loio.mp4",
+        "start": 35.5,
+        "end": 39.5,
+        "sees": "紅牛盃官方對戰圖卡「T1 VS G2 ESPORTS」（已親眼看 rb_stage.jpg 36s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Red Bull Esports"
+      },
+      {
+        "id": "c4",
+        "url": "https://www.youtube.com/watch?v=DZDsrh-inWY",
+        "local_cache": "data/cache/kr_20261127/redbull_loio.mp4",
+        "start": 92.0,
+        "end": 100.5,
+        "sees": "紅牛盃 T1 對決 G2 河道與野區團戰實戰畫面（已親眼看 rb_stage.jpg 94s–100s）",
+        "says_ko": "語音精華",
+        "says_zh": "無需引述",
+        "burned_subs": false,
+        "credit": "YouTube @Red Bull Esports"
+      },
+      {
+        "id": "c5",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "local_cache": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 67.5,
+        "end": 73.5,
+        "sees": "T1 官方霓虹紅字 2027 → 2028 → 2029（已親眼看 t1_zeus_end.jpg 68s–72s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @T1"
+      }
+    ],
+    "copyright_risk": "高：含 Red Bull Esports 官方線下賽事轉播／團戰精華畫面（已加註歷屆回顧說明）",
+    "suggest": {
+      "mode": "narrated",
+      "length": "48–52 秒",
+      "look": "news"
+    }
+  },
+  {
+    "id": "kr03",
+    "priority": 3,
+    "urgent": false,
+    "topic": "Zeus 回歸 T1 後首場實況直接狂砍五殺！29 秒極速節奏爆點（≤30 秒短版）",
+    "why_now": "外部韓網 2026-11-26 上傳之 Zeus 回歸 T1 首場五殺片單日破 20,676 觀看；自家頻道 ≤30 秒實況短片中位數 5,523.5（14.9x）",
+    "first_frame": "Zeus 實況五殺進場瞬間（待開剪前精準下載 eH0WE7yr_v8 並逐秒 peek 確認）",
+    "no_context_ok": true,
+    "angle": "剛回 T1 就開殺！Zeus 回歸後實況直接砍下五殺，手感熱到發燙！",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "Zeus 於 2026-11-25 官宣回歸 T1 並展開回歸實況",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "time_tw": "2026-11-25"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "2026-11-26 韓國精華頻道收錄 Zeus 回歸 T1 後的實況五殺與海外賽評反應，單日破 2 萬觀看",
+        "url": "https://www.youtube.com/watch?v=eH0WE7yr_v8",
+        "time_tw": "2026-11-26"
+      }
+    ],
+    "clips": [
+      {
+        "id": "c1",
+        "url": "https://www.youtube.com/watch?v=eH0WE7yr_v8",
+        "start": 0,
+        "end": 30,
+        "sees": "待下一輪排剪前下載並以 1 秒格確認五殺完整起訖點",
+        "says_ko": "待 listen.py 轉錄",
+        "says_zh": "待轉錄",
+        "burned_subs": true,
+        "credit": "YouTube @롤교매누이"
+      }
+    ],
+    "copyright_risk": "中：個人實況精華二次創作",
+    "suggest": {
+      "mode": "highlight",
+      "length": "25–30 秒",
+      "look": "meme"
+    }
+  },
+  {
+    "id": "kr04",
+    "priority": 4,
+    "urgent": false,
+    "topic": "Gen.G 官宣完整 2027 陣容豪賭！送走 Kiin＋Canyon 後，Chovy＋Ruler 帶 Siwoo＋Sharvel＋Cloud 三位超新星",
+    "why_now": "11/24 Gen.G 正式完整官宣新打野 Sharvel 與上路 Siwoo、輔助 Cloud；前作 T83tCg5Qolw 狂衝 15,805 觀看但尚未涵蓋完整五人官宣",
+    "first_frame": "Gen.G 官方告別 Kiin、Canyon 畫面切入 2027 新五虎陣容對比板",
+    "no_context_ok": true,
+    "angle": "Gen.G 真的賭大了！放走 Kiin 跟 Canyon，2027 改讓 Chovy、Ruler 帶三位不到 20 歲超新星！",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "Gen.G 於 2026-11-20 官宣告別 Kiin 與 Canyon",
+        "url": "https://www.youtube.com/watch?v=PbUKlL4CmVc",
+        "time_tw": "2026-11-20"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "據 Insider Gaming、Inven Global 與巴哈姆特報導，Gen.G 於 2026-11-24 官宣完整 2027 陣容：Siwoo（上）、Sharvel（野）、Chovy（中）、Ruler（下）、Cloud（輔）",
+        "url": "https://www.youtube.com/watch?v=Pi-3yCeNFPE",
+        "time_tw": "2026-11-24"
+      }
+    ],
+    "clips": [
+      {
+        "id": "c1",
+        "url": "https://www.youtube.com/watch?v=PbUKlL4CmVc",
+        "local_cache": "data/cache/kr_20261127/geng_kiin.mp4",
+        "start": 17.0,
+        "end": 22.0,
+        "sees": "Kiin 比賽特寫（已親眼看 geng_kiin_sheet.jpg 18s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Gen.G Esports"
+      },
+      {
+        "id": "c2",
+        "url": "https://www.youtube.com/watch?v=n1NwK2DzqDg",
+        "local_cache": "data/cache/kr_20261127/geng_canyon.mp4",
+        "start": 25.0,
+        "end": 30.0,
+        "sees": "Canyon 與 Gen.G 奪冠舉盃畫面（已親眼看 geng_canyon_sheet.jpg 26s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Gen.G Esports"
+      },
+      {
+        "id": "c3",
+        "url": "https://www.youtube.com/watch?v=n1NwK2DzqDg",
+        "local_cache": "data/cache/kr_20261127/geng_canyon.mp4",
+        "start": 33.0,
+        "end": 37.5,
+        "sees": "Canyon 野區實戰擊殺畫面（已親眼看 geng_canyon_sheet.jpg 34s）",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @Gen.G Esports"
+      }
+    ],
+    "copyright_risk": "中：Gen.G 官方 YouTube 片段＋原創數據板",
+    "suggest": {
+      "mode": "narrated",
+      "length": "46–52 秒",
+      "look": "impact"
+    }
+  },
+  {
+    "id": "kr05",
+    "priority": 5,
+    "urgent": false,
+    "topic": "DK「Doran+Kanavi+ShowMaker+Smash+Delight」vs KT「Bdd＋前 BFX 三核」！2027 LCK 兩大黑馬全面對決",
+    "why_now": "DK（11/23 完成 Delight 拼圖、cvMax 執教）與 KT（11/25 官宣 Taeyoon 補齊 Bdd 新陣）雙雙剛完成 2027 名單；Analyst 權重 2",
+    "first_frame": "Doran 加入 DK 宣傳畫面切入 DK vs KT 五路對位板",
+    "no_context_ok": true,
+    "angle": "別只看 T1 跟 HLE！DK 湊齊 Doran＋Kanavi＋ShowMaker，KT 幫 Bdd 買下整套 BFX 核心，2027 誰是最大黑馬？",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "report",
+        "text": "據 Insider Gaming 與韓媒報導，Dplus KIA 2027 陣容已於 11-23 補齊：Doran、Kanavi、ShowMaker、Smash、Delight，總教練 cvMax",
+        "url": "https://www.youtube.com/watch?v=Jr90-8SOzOU",
+        "time_tw": "2026-11-23"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "據 Strafe 與品觀點報導，KT Rolster 於 11-25 官宣下路 Taeyoon，2027 陣容確定為 PerfecT、Raptor、Bdd、Taeyoon、Kellin，總教練 Score",
+        "url": "https://www.youtube.com/watch?v=YlLHmq41Z-o",
+        "time_tw": "2026-11-25"
+      }
+    ],
+    "clips": [
+      {
+        "id": "c1",
+        "url": "https://www.youtube.com/watch?v=8iZj1e4cU0s",
+        "start": 5,
+        "end": 45,
+        "sees": "待排剪前下載並 peek 確認畫面",
+        "says_ko": "無對白",
+        "says_zh": "無對白",
+        "burned_subs": false,
+        "credit": "YouTube @DK Insight"
+      }
+    ],
+    "copyright_risk": "中：官方／媒體整合素材＋原創數據板",
+    "suggest": {
+      "mode": "narrated",
+      "length": "46–52 秒",
+      "look": "pop"
+    }
+  }
+]

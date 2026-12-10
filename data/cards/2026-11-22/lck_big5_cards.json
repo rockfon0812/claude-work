@@ -1,0 +1,97 @@
+[
+  {
+    "out": "data/cards/2026-11-22/lck_intro_cap.png",
+    "title": "2027 LCK 轉會大地震：五大豪門總體檢",
+    "size": "1920x1080",
+    "scale": 0.88,
+    "bg": "0F121A",
+    "rows": [
+      ["開市", "11/17 自由市場開門＋薪資帽豪華稅衝擊", "official"],
+      ["震央", "T1、HLE、DK、GEN、KT 五大豪門全面洗牌", "official"],
+      ["規則", "本片嚴格區分【官方】已公告與【報導】消息", "report"]
+    ],
+    "note": "資料截至 2026-11-22｜依各隊官方 X、Inven、國民日報與 Sheep Esports 整理"
+  },
+  {
+    "out": "data/cards/2026-11-22/lck_t1.png",
+    "title": "第一隊 T1：核心鎖死到 2029 的王者",
+    "size": "1920x1080",
+    "scale": 0.88,
+    "bg": "1C0E10",
+    "rows": [
+      ["官方", "Faker、Keria 長約鎖到 2029", "official"],
+      ["官方", "Oner、Peyz 合約鎖到 2028", "official"],
+      ["官方", "11/19 正式送別上路 Doran", "official"],
+      ["報導", "Zeus 傳簽三年約回歸，靜待最後官宣", "report"]
+    ],
+    "note": "評點：五大豪門中陣容最穩定，只差最後一紙官宣"
+  },
+  {
+    "out": "data/cards/2026-11-22/lck_hle.png",
+    "title": "第二隊 HLE：網羅前 GEN 冠軍上野？",
+    "size": "1920x1080",
+    "scale": 0.88,
+    "bg": "18120B",
+    "rows": [
+      ["官方", "送別 Zeus、Kanavi，Mowgli 升任總教練", "official"],
+      ["留隊", "核心中路 Zeka、前 T1 下路 Gumayusi 留隊", "official"],
+      ["報導", "傳簽前 GEN 冠軍上野 Kiin(1年) + Canyon(1+1)", "report"],
+      ["報導", "輔助傳改簽 Career，Delight 移出先發", "report"]
+    ],
+    "note": "評點：紙面戰力天花板極高，磨合速度將決定上限"
+  },
+  {
+    "out": "data/cards/2026-11-22/lck_dk.png",
+    "title": "第三隊 DK：一日官宣震撼全網的浪漫戰隊",
+    "size": "1920x1080",
+    "scale": 0.88,
+    "bg": "0D171F",
+    "rows": [
+      ["官方", "11/20 官宣簽下前 T1 Doran + 前 HLE Kanavi", "official"],
+      ["官方", "中路 ShowMaker、下路 Smash、監督 cvMax 留隊", "official"],
+      ["彩蛋", "Doran + Kanavi 縮寫剛好是 DK，Griffin 師徒重聚", "official"],
+      ["報導", "最後一塊拼圖輔助傳鎖定前 HLE Delight", "report"]
+    ],
+    "note": "評點：進攻火力拉滿，四大豪門中唯一已官宣新上野"
+  },
+  {
+    "out": "data/cards/2026-11-22/lck_gen.png",
+    "title": "第四隊 GEN：薪資帽壓力下的青春風暴",
+    "size": "1920x1080",
+    "scale": 0.88,
+    "bg": "14120A",
+    "rows": [
+      ["官方", "告別 Kiin、Canyon，核心 Chovy + Ruler 坐鎮", "official"],
+      ["官方", "提拔二軍 MVP 輔助 Cloud、放行原輔助 Duro", "official"],
+      ["報導", "上路傳鎖定 18 歲天才上路 Siwoo（前 DK）", "report"]
+    ],
+    "note": "評點：用雙 C 帶新人賭未來，潛力驚人但容錯率受考驗"
+  },
+  {
+    "out": "data/cards/2026-11-22/lck_kt_ns.png",
+    "title": "黑馬勢力：KT 大補血 × NS 2022 DRX 重聚",
+    "size": "1920x1080",
+    "scale": 0.88,
+    "bg": "12141C",
+    "rows": [
+      ["官方", "KT 官宣簽下 Raptor、Kellin 輔佐中路 Bdd", "official"],
+      ["官方", "NS 官宣退伍 Deft 加盟，合體 Kingen + Pyosik", "official"],
+      ["情懷", "2022 DRX 世界冠軍三人組在農心奇蹟重聚", "official"]
+    ],
+    "note": "評點：中游黑馬實力暴漲，2027 LCK 季後賽競爭更殘酷"
+  },
+  {
+    "out": "data/cards/2026-11-22/lck_vote.png",
+    "title": "2027 LCK 冠軍你最看好哪一隊？",
+    "size": "1920x1080",
+    "scale": 0.9,
+    "bg": "140F18",
+    "rows": [
+      ["T1", "核心鎖死到 2029 + 傳迎回 Zeus", "official"],
+      ["HLE", "Kiin + Canyon + Zeka + Gumayusi（報導）", "report"],
+      ["DK", "官宣 Doran + Kanavi + ShowMaker + Smash", "official"],
+      ["GEN", "Chovy + Ruler 帶 18 歲 Siwoo + Cloud", "report"]
+    ],
+    "note": "留言區投下你的冠軍預測！記得訂閱「熊博士」追最新官宣"
+  }
+]

@@ -1,0 +1,43 @@
+【YouTube Shorts】
+標題：Oner 傳話畫畫越畫越歪，最後畫到戴拳套 #Shorts
+說明：
+T1 官方 10 月 14 日釋出的直播精華裡，打野 Oner 和觀眾玩 Gartic Phone（傳話畫畫），題目全是 T1 隊友，結果一路越傳越歪笑到崩潰！
+
+・題目「吃 Pepero 巧克力棒的 Doran」：先被畫得像抽菸竟然還猜對，最後 Oner 自己看錯猜成「喝蛋白粉的 Oner」
+・題目「互相甩鍋的 Oner 和 Doran」：Oner 自誇畫超好，結果從吵架一路升級成「Doran 和 Oner 大打出手」，連拳擊手套都畫出來，Oner 笑彎腰喊「這也太超過了吧」
+・題目「對 Faker 吐舌頭的 Oner」：被觀眾看成「擦口紅的 Oner」，直接畫成全妝
+・題目「Wish Run 10 分鐘跑完的 Oner」：Oner 畫了 10:00，竟被猜成「早上 10 點才起床的 Oner」
+
+如今 Doran 已轉戰 DK，明年 Oner 和 Doran 真的要在 LCK 賽場上正面對決了！
+
+資料來源：T1 官方 YouTube《스타, 발로란트, 그리고 갈틱폰 도오페는 언제나 아름답다 [꿀잼.zip #38]》（2026-10-14）、T1 官方《Thank you, Choi 'Doran' Hyeon-Jun》、Dplus KIA 官方加盟公告（Inven 報導 2026-11-20）。
+開頭與結尾旁白為 AI 語音，中段保留 T1 官方直播原聲與繁中翻譯字幕。資訊截至 2026-12-01。
+原出處：T1 官方 YouTube（2026-10-14 直播精華）
+https://www.youtube.com/watch?v=NrO8g5n5W0A
+音樂：Monkeys Spinning Monkeys — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+版權風險：中（T1 官方頻道直播精華）
+#Shorts #英雄聯盟 #LOL #LCK #T1 #Oner #Doran #Faker #GarticPhone #傳話畫畫
+
+【TikTok】
+文案：
+Oner 傳話畫畫越畫越歪，最後畫到戴拳套 #Shorts #英雄聯盟 #LOL #LCK #T1 #Oner #Doran #Faker #GarticPhone #傳話畫畫
+（來源：T1 官方 YouTube（2026-10-14 直播精華）｜音樂：Monkeys Spinning Monkeys — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：51 秒｜片段數：16｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】（g01 v3，2026-12-02；剪輯部門 shorts-editor；未審核，待統籌複查。v2 備份 short_v2.mp4、data/plans/2026-12-02_t1-gartic_v2.json）
+v3 依統籌「g01 v2 複審」修改：
+1. c03 起點 611.6→611.8（場景切換偵測在 611.733）：成品 9.233 秒起第一格就是巧克力畫布，沒有瀏覽器縮圖（data/work/gartic_v2/v3_9.2-9.5s.jpg 逐格；9.200 那格是上一段 Pepero 畫布的最後一格）。字幕「可是從 Doran……」改從 611.85 起。
+2. c04（Oner 全螢幕臉）：裁切改 (600,300,752,780) 放大 1.436 倍；原片燒錄韓英字幕從原片 y=885 起整條霧化，我們的字幕落在霧化帶裡、在下巴和手的下方，不壓鼻嘴、不疊兩層。另外場景切換在 619.133，起點改 619.15（原本前 4 格是上一個畫面）。
+3. c10：照 c04 放大到滿寬（50,70,1048,1010），保留左上 T1 STREAM HIGHLIGHTS，燒錄字幕霧化；場景切換在 657.400，起點改 657.42。
+4. c15：視訊框裁切改 (0,770,380,297)，臉完整、不貼框底。名牌「ONER」左半是 T1 剪輯本身推近時切出畫面外的（原片 x=0 就是「ER」），無法補全。
+5. c14 空椅子不動。標題改「Oner 傳話畫畫越畫越歪，最後畫到戴拳套 #Shorts」。
+技術：50.7 秒、16 段、ebur128 -14.4 LUFS（LRA 9.3、峰值 -1.4 dBFS）、silencedetect(-45dB／0.8s) 0 段、gap_check 0、白閃 3 次、無進度條、無片尾、不鏡像不變速；舊合稱 grep 0。
+截圖：data/work/gartic_v2/v3_9.2-9.5s.jpg、v3_13.7s.jpg、v3_14.6s.jpg、v3_15.3s.jpg、v3_29.9s.jpg、v3_46.7s.jpg（v3 片長比 v2 短 0.45 秒，13.7／14.6 是 c04、15.3 已是 c05 開頭、29.9 是 c10、46.7 是 c15）。
+字幕與原聲對齊沿用 v2 的核對（各句切點不變，只有 c03／c04／c10 起點往後、字幕同步平移）。
+無法驗證（要人耳）：Yunxi 念「歐納／多蘭」、原聲與配樂比例。

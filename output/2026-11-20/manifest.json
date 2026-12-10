@@ -1,0 +1,279 @@
+[
+  {
+    "name": "01_T1_送別_Doran_去向未公告",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-20\\gaming\\01_T1_送別_Doran_去向未公告\\short.mp4",
+    "seconds": 45,
+    "segments": 16,
+    "mode": "narrated",
+    "bgm": "Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube THIRD",
+        "https://www.youtube.com/watch?v=vfkLAOq-bxA"
+      ],
+      [
+        "YouTube LCK（官方轉播）",
+        "https://www.youtube.com/watch?v=EZC69nAoOMs"
+      ]
+    ],
+    "chapters": [],
+    "start": 54,
+    "auto_window": false,
+    "title": "T1 送別 Doran|去向未公告",
+    "credit": "THIRD／LCK",
+    "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+    "id": "youtube:vfkLAOq-bxA@53",
+    "yt_title": "T1 官方送別 Doran：告別文提到三連冠，下一站還沒公告 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "elegant",
+    "avg_seg": 2.8,
+    "callouts": 3,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 212,
+    "first_say": "T1官方發文：謝謝你，Doran。"
+  },
+  {
+    "name": "01_GTA6快報_警察會記住你的臉",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-20\\gaming\\01_GTA6快報_警察會記住你的臉\\short.mp4",
+    "seconds": 52,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Volatile Reaction",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @GamingBolt",
+        "https://www.youtube.com/watch?v=_YF0U8_g7AY"
+      ]
+    ],
+    "chapters": [],
+    "start": 418,
+    "auto_window": false,
+    "title": "GTA6快報|警察會記住你的臉",
+    "credit": "YouTube @GamingBolt",
+    "url": "https://www.youtube.com/watch?v=_YF0U8_g7AY",
+    "id": "youtube:_YF0U8_g7AY@418",
+    "yt_title": "GTA6 新手必知：這代警察會記住你的臉 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "impact",
+    "avg_seg": 3.5,
+    "callouts": 7,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 206,
+    "first_say": "GTA6這代，警察會記住你的長相。"
+  },
+  {
+    "name": "03_Deft_加入_NS_同一天的官方潮",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-20\\gaming\\03_Deft_加入_NS_同一天的官方潮\\short.mp4",
+    "seconds": 45,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Five Armies",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube 媒體頻道（2024 記者會畫面）",
+        "https://www.youtube.com/watch?v=FbveTaX6RgE"
+      ],
+      [
+        "YouTube THIRD",
+        "https://www.youtube.com/watch?v=vfkLAOq-bxA"
+      ]
+    ],
+    "chapters": [],
+    "start": 22,
+    "auto_window": false,
+    "title": "Deft 加入 NS|同一天的官方潮",
+    "credit": "媒體頻道／THIRD",
+    "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+    "id": "youtube:FbveTaX6RgE@22",
+    "yt_title": "Deft 加入 NS！11/19 這一天 LCK 官方消息一則接一則 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "classic",
+    "avg_seg": 3.2,
+    "callouts": 5,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 201,
+    "first_say": "11月19號晚上10點05分，NS官方公布：Deft加入。"
+  },
+  {
+    "name": "02_GTA6快報_輕雷_等了13年_卡在降落",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-20\\gaming\\02_GTA6快報_輕雷_等了13年_卡在降落\\short.mp4",
+    "seconds": 58,
+    "segments": 14,
+    "mode": "highlight",
+    "bgm": "Monkeys Spinning Monkeys",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube 褚爺Mr True",
+        "https://www.youtube.com/watch?v=5-8Rwvq9GPQ"
+      ]
+    ],
+    "chapters": [],
+    "start": 172,
+    "auto_window": false,
+    "title": "GTA6快報（輕雷）|等了13年 卡在降落",
+    "credit": "YouTube 褚爺Mr True",
+    "url": "https://www.youtube.com/watch?v=5-8Rwvq9GPQ",
+    "id": "youtube:5-8Rwvq9GPQ@172",
+    "yt_title": "GTA6 等了 13 年，他卡在降落（輕雷）#Shorts",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "elegant",
+    "avg_seg": 4.1,
+    "callouts": 7,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "04_T1_2027_只差一則公告",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-20\\gaming\\04_T1_2027_只差一則公告\\short.mp4",
+    "seconds": 46,
+    "segments": 16,
+    "mode": "narrated",
+    "bgm": "Sneaky Snitch",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube Sheep Esports",
+        "https://www.youtube.com/watch?v=hs1rAgeB-kw"
+      ],
+      [
+        "YouTube THIRD",
+        "https://www.youtube.com/watch?v=vfkLAOq-bxA"
+      ],
+      [
+        "YouTube @T1（官方）",
+        "https://www.youtube.com/watch?v=pVou5L2Fw4Y"
+      ]
+    ],
+    "chapters": [],
+    "start": 108,
+    "auto_window": false,
+    "title": "T1 2027|只差一則公告",
+    "credit": "Sheep Esports／THIRD／T1",
+    "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+    "id": "youtube:hs1rAgeB-kw@109",
+    "yt_title": "T1 2027 陣容只差一則公告：Zeus 回鍋是報導，Doran 已送別 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "meme",
+    "avg_seg": 2.9,
+    "callouts": 5,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 204,
+    "first_say": "T1 2027陣容，只差一則公告。"
+  },
+  {
+    "name": "03_GTA6快報_在GTA裡當守法好市民",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-20\\gaming\\03_GTA6快報_在GTA裡當守法好市民\\short.mp4",
+    "seconds": 39,
+    "segments": 10,
+    "mode": "highlight",
+    "bgm": "Fluffing a Duck",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube AverageBumClips（CaseOh 實況）",
+        "https://www.youtube.com/watch?v=zOqtDs6gf04"
+      ]
+    ],
+    "chapters": [],
+    "start": 648,
+    "auto_window": false,
+    "title": "GTA6快報|在GTA裡當守法好市民",
+    "credit": "YouTube AverageBumClips（CaseOh 實況）",
+    "url": "https://www.youtube.com/watch?v=zOqtDs6gf04",
+    "id": "youtube:zOqtDs6gf04@600",
+    "yt_title": "在 GTA6 裡當守法好市民，他被停車標誌氣瘋 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "meme",
+    "avg_seg": 3.9,
+    "callouts": 7,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "02_ShowMaker_留在_DK",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-20\\gaming\\02_ShowMaker_留在_DK\\short.mp4",
+    "seconds": 45,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Carefree",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube Lolmin Ilbo",
+        "https://www.youtube.com/watch?v=NvhFJnGucak"
+      ],
+      [
+        "YouTube THIRD",
+        "https://www.youtube.com/watch?v=vfkLAOq-bxA"
+      ]
+    ],
+    "chapters": [],
+    "start": 298,
+    "auto_window": false,
+    "title": "ShowMaker|留在 DK",
+    "credit": "Lolmin Ilbo／THIRD",
+    "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+    "id": "youtube:NvhFJnGucak@297",
+    "yt_title": "ShowMaker 留在 DK！隔天官宣 Doran、Kanavi 加入當隊友 #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "impact",
+    "avg_seg": 3.2,
+    "callouts": 5,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 161,
+    "first_say": "ShowMaker留下來了：DK官方宣布，續約到2027。"
+  }
+]

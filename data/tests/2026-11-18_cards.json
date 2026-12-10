@@ -1,0 +1,3 @@
+[{"out": "data/cards/test/expire.png", "title": "合約到期看板（測試卡）",
+  "rows": [["官方","Faker、Keria 合約到 2029","official"],["報導","Zeus 拒絕 HLE 提前續約（Inven）","report"],["傳聞","Zeus 回 T1（三方未表態）","rumor"],["未公告","Kiin、Canyon、Doran","none"]],
+  "note": "測試用卡片，非正式內容"}]

@@ -1,0 +1,97 @@
+{
+ "title": "b50",
+ "character": "plush",
+ "voice": "zh-TW-HsiaoChenNeural",
+ "rate": "+0%",
+ "bgm": false,
+ "loudness": null,
+ "transition_sfx": false,
+ "scenes": [
+  {
+   "background": "gradient",
+   "realistic_bg": false,
+   "say": "換你了。2027 年，Zeus 回來，T1 補得上那座 MSI 嗎？留言告訴熊博士。",
+   "say_delay": 0.15,
+   "tail": 0.6,
+   "transition": "cut",
+   "subtitles": false,
+   "bear": {
+    "plush": {
+     "x": 0.3,
+     "y": 0.82,
+     "height": 0.78
+    },
+    "x": 0.3,
+    "y": 0.88,
+    "height": 0.74,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "explain"
+     },
+     {
+      "t": 6.9125000000000005,
+      "pose": "wave"
+     }
+    ]
+   },
+   "elements": [
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/bear_desk.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0,
+     "in": "none",
+     "layer": "world"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b50_frame.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0.2,
+     "in": "pop",
+     "layer": "overlay",
+     "sfx": "pop"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b50_opt1.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 4.362500000000001,
+     "in": "pop",
+     "layer": "overlay",
+     "sfx": "pop"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b50_opt2.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 4.7125,
+     "in": "pop",
+     "layer": "overlay",
+     "sfx": "pop"
+    }
+   ]
+  }
+ ]
+}

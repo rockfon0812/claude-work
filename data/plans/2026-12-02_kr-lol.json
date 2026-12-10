@@ -1,0 +1,950 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "meme",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "huninn",
+    "sub_size": 78,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "找不到Zeus！|Keria恐怖遊戲崩潰",
+    "title_anim": false,
+    "id": "youtube:DAX2vJ15Fps@1529.25",
+    "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+    "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+    "layout": "zoom",
+    "zoom": 1.38,
+    "focus": 0.45,
+    "cover_subs": 0.3,
+    "bgm": "funny/Sneaky Snitch",
+    "bgm_volume": 0.85,
+    "orig_volume": 1.0,
+    "auto_sfx": false,
+    "yt_title": "找不到 Zeus！世界冠軍 Keria 拉 Zeus、Peyz 玩恐怖遊戲，被鬼貼臉喊「全身汗想去洗澡」 #Shorts",
+    "description": "Zeus 回歸 T1 後的新組合開台啦！2026 年 11 月 30 日世界冠軍輔助 Keria 開直播，透過 Discord 拉 Zeus、Peyz 一起挑戰合作恐怖遊戲《Pacify》。\n\n原本想靠語音壯膽，結果一進屋就狀況連連：Keria 先是懷疑「這真的是 Zeus 嗎？」，逃命時門打不開急著大喊「Zeus 你在哪裡啦！」，衝進閣樓還直接撞死路；好不容易遇到白衣鬼現身、又被鬼臉瞬間貼滿螢幕嚇到縮進椅子裡。最後千辛萬苦終於通關，Keria 卻扶著額頭崩潰問「那我們可以不要再玩了嗎？」，直呼「我流超多汗，真的好想去洗澡……」。\n\n原出處：2026-11-30 Keria 直播｜YouTube 새벽 오브（261130 케리아 방송 PACIFY 풀버전 제우스, 페이즈）\n開頭與結尾旁白為 AI 語音，中段保留直播原聲並依直播原片英文字幕翻譯繁中字幕。資訊截至 2026-12-02。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "Keria",
+      "Zeus",
+      "Peyz",
+      "Pacify",
+      "恐怖遊戲"
+    ],
+    "design": "風格設計：meme 視覺（黑底＋白色橫幅黑字常駐大標，與前日 classic／news 及同批 impact 錯開）＋粉圓體 huninn 78px 白字黑框無黑底字幕，搭 funny/Sneaky Snitch CC BY 4.0 配樂（原聲段 sidechain 壓低，linear loudnorm -14 LUFS）。開頭與結尾各 1 句 Yunxi 短旁白，中段完整保留直播韓文原聲＋依逐秒 peek 英文燒錄字幕忠實口語翻譯；遊戲畫面用 zoom 1.38 + focus 0.45 + cover_subs 0.24 霧化原片英文字幕，Keria 反應鏡頭切 zoom 1.96 + focus 1.0 + focus_y 0.95 放大右下視訊框（cover_subs 0 免誤糊人臉），兩種構圖交替；白閃 3 次，結尾接原聲「想洗澡」循環回開頭鬼臉貼臉。",
+    "cover": {
+      "image": "data/cards/2026-12-02_kr01/cover_src.png",
+      "focus": 0.48,
+      "focus_y": 0.42,
+      "lift": 0.14,
+      "cover_subs": 0.34,
+      "text": "找不到Zeus！|Keria嚇到想洗澡",
+      "tag": "T1 直播",
+      "tag_color": "report"
+    },
+    "emphasis": [
+      "Keria",
+      "Zeus",
+      "Peyz",
+      "Discord",
+      "死路",
+      "鬼",
+      "復活",
+      "不要再玩",
+      "洗澡"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "report",
+        "text": "2026-11-30 Keria 直播 Pacify（合作恐怖遊戲）全程，Zeus、Peyz 透過 Discord 一起玩；YouTube 頻道『새벽 오브』轉載，說明寫『261130 케리아 방송 PACIFY 풀버전 제우스, 페이즈』",
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "直播畫面燒有 Keria 原話英文字幕：Let's just play with Discord（147s）／Is this even Zeus?（160–167s）／Hey, I can't open the door!（585–590s）／Zeus? Where are you?（591–596s）／What? What is that?（597–601s）／It's a dead end!（602–611s）／My hands are sweating so much（626–629s）／Is the ghost there?（1046–1060s）／Huh? Help you? Where are you?（1213–1224s）／You need to give the ghost a colored doll? That's how you resurrect your team?（1524–1552s）／Whoa, that surprised me（1553–1558s）／Can we stop playing then?（2774–2782s）／I'm sweating so much. I really want to take a shower（2783–2795s）",
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "T1 2026-11-25 官宣 Zeus 回歸，2027 名單 Zeus、Oner、Faker、Peyz、Keria",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      }
+    ],
+    "segments": [
+      {
+        "image": "data/cards/2026-12-02_kr01/cover_src.png",
+        "seconds": 1.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.48,
+        "cover_subs": 0.32,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "say": "Keria拉Zeus、Peyz玩恐怖遊戲，結果全場崩潰！",
+        "note": "首格即 1526.4s 完整 1080p 微笑鬼臉貼滿畫面（零黑畫面，cover_subs 0.32 霧化底字）",
+        "source_text": "1526.4s 鬼臉貼臉定格重擊（開頭旁白段靜音）",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 627.6,
+        "end": 630.3,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.96,
+        "focus": 1.0,
+        "focus_y": 0.95,
+        "cover_subs": 0.0,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "629s 白衣鬼突然衝進臥室，右下視訊框 Keria 嚇到猛往後縮（peek 628–629s 確認，承接開頭旁白後半句）",
+        "source_text": "My hands are sweating so much（開頭旁白段靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 147.6,
+        "end": 150.6,
+        "mute": false,
+        "volume": 1.4,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.46,
+        "cover_subs": 0.3,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "雨夜鬼屋門口階梯，隊友爬上走廊準備進屋（147.6s 起避開 Discord 視窗殘影）",
+        "source_text": "Let's just play with Discord",
+        "callout": {
+          "text": "三人組隊進鬼屋",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.27
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 164.6,
+        "end": 167.6,
+        "mute": false,
+        "volume": 1.4,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.45,
+        "cover_subs": 0.3,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "屋外雨夜兩名隊友擠在石牆旁（peek 165–167s 確認，避開 158–163s 左上訂閱通知）",
+        "source_text": "Is this even Zeus?"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 585.5,
+        "end": 589.5,
+        "mute": false,
+        "volume": 0.65,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.45,
+        "cover_subs": 0.3,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "走廊逃竄中門打不開，隊友抱著娃娃衝出來，Keria 急著喊門打不開（peek 586–589s 確認，volume 0.65 拉平尖叫動態）",
+        "source_text": "Hey, I can't open the door!",
+        "callout": {
+          "text": "門打不開！",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "rumor",
+          "y": 0.27
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 593.0,
+        "end": 596.6,
+        "mute": false,
+        "volume": 0.65,
+        "layout": "zoom",
+        "zoom": 1.96,
+        "focus": 1.0,
+        "focus_y": 0.95,
+        "cover_subs": 0.0,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "放大右下 Keria 視訊框，衝上閣樓張嘴大喊 Zeus 你在哪（peek 593–596s 確認）",
+        "source_text": "Zeus? Where are you?",
+        "callout": {
+          "text": "Zeus你在哪？",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.26
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 597.2,
+        "end": 601.0,
+        "mute": false,
+        "volume": 0.65,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.45,
+        "cover_subs": 0.3,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "閣樓陰暗處竄出人影，Keria 緊張狂問那是什麼（peek 597–601s 確認）",
+        "source_text": "What? What is that?"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 602.0,
+        "end": 605.5,
+        "mute": false,
+        "volume": 0.7,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.48,
+        "cover_subs": 0.3,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "兩名隊友衝進閣樓盡頭轉身折返，Keria 喊這裡是死路（peek 602–605s 確認）",
+        "source_text": "It's a dead end!"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 1048.6,
+        "end": 1051.8,
+        "mute": false,
+        "volume": 1.5,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.42,
+        "cover_subs": 0.3,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "1049s 抱娃娃白衣鬼突然出現在左側，1050–1051.8s 白衣鬼沿樓梯走下（避開 1052s 暗畫面）",
+        "source_text": "Is the ghost there?",
+        "callout": {
+          "text": "白衣鬼現身",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "rumor",
+          "y": 0.27
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 1217.5,
+        "end": 1221.5,
+        "mute": false,
+        "volume": 1.5,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.45,
+        "cover_subs": 0.3,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "走廊上隊友急奔求助，Keria 反問救你？你在哪（peek 1218–1221s 確認）",
+        "source_text": "Huh? Help you? Where are you?"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 1534.0,
+        "end": 1537.5,
+        "mute": false,
+        "volume": 1.5,
+        "layout": "zoom",
+        "zoom": 1.42,
+        "focus": 0.5,
+        "cover_subs": 0.3,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "變成小娃娃視角看著白衣女鬼貼身走過走廊，右下 Keria 抱頭（peek 1534–1537s 確認）",
+        "source_text": "You need to give the ghost a colored doll? That's how you resurrect your team?",
+        "callout": {
+          "text": "鬼直接走過去",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "rumor",
+          "y": 0.27
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 1553.0,
+        "end": 1556.5,
+        "mute": false,
+        "volume": 1.5,
+        "layout": "zoom",
+        "zoom": 1.96,
+        "focus": 1.0,
+        "focus_y": 0.95,
+        "cover_subs": 0.0,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "放大右下 Keria 視訊框，一臉驚魂未定往地下室奔去（peek 1553–1556s 確認）",
+        "source_text": "Whoa, that surprised me"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 2725.9,
+        "end": 2729.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.96,
+        "focus": 1.0,
+        "focus_y": 0.95,
+        "cover_subs": 0.0,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "say": "好不容易通關，Keria卻說：可以不要再玩了嗎？",
+        "note": "通關 Room 101 結尾畫面，右下 Keria 雙手扶額頭暈虛脫（peek 2726–2729s 確認，結尾旁白段靜音）",
+        "source_text": "Room 101 通關畫面（結尾旁白段靜音）",
+        "callout": {
+          "text": "終於通關",
+          "at": 0.2,
+          "dur": 2.0,
+          "color": "official",
+          "y": 0.26
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 2774.5,
+        "end": 2778.0,
+        "mute": false,
+        "volume": 2.0,
+        "layout": "zoom",
+        "zoom": 1.96,
+        "focus": 1.0,
+        "focus_y": 0.95,
+        "cover_subs": 0.0,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "Pacify 結算大廳，Keria 揮手求饒後癱回電競椅（peek 2775–2778s 確認，volume 2.0 拉平結尾響度）",
+        "source_text": "Can we stop playing then?"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps",
+        "start": 2784.0,
+        "end": 2788.0,
+        "mute": false,
+        "volume": 2.0,
+        "layout": "zoom",
+        "zoom": 1.96,
+        "focus": 1.0,
+        "focus_y": 0.95,
+        "cover_subs": 0.0,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-30 Keria 直播｜YouTube 轉載",
+        "note": "Pacify 結算大廳，Keria 單手撐頭一臉生無可戀說流超多汗想去洗澡（peek 2784–2788s 確認，原聲收尾接回開頭循環）",
+        "source_text": "I'm sweating so much. I really want to take a shower",
+        "callout": {
+          "text": "全身汗想洗澡",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.26
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      }
+    ],
+    "subs": [
+      [
+        147.8,
+        150.4,
+        "就用Discord語音玩吧"
+      ],
+      [
+        164.8,
+        167.4,
+        "這真的是Zeus嗎？"
+      ],
+      [
+        585.7,
+        589.3,
+        "欸！我門打不開啦！"
+      ],
+      [
+        593.2,
+        596.4,
+        "Zeus？你在哪裡啦！"
+      ],
+      [
+        597.4,
+        600.8,
+        "蛤？那是什麼東西！？"
+      ],
+      [
+        602.2,
+        605.3,
+        "這裡是死路啦！"
+      ],
+      [
+        1048.8,
+        1051.7,
+        "鬼在那裡嗎？"
+      ],
+      [
+        1217.7,
+        1221.3,
+        "蛤？救你？你在哪裡啦？"
+      ],
+      [
+        1534.2,
+        1537.3,
+        "給鬼彩色娃娃能復活隊友？"
+      ],
+      [
+        1553.2,
+        1556.3,
+        "哇，嚇了我一大跳！"
+      ],
+      [
+        2774.7,
+        2777.8,
+        "那我們可以不要再玩了嗎？"
+      ],
+      [
+        2784.2,
+        2787.8,
+        "我流超多汗，好想去洗澡……"
+      ]
+    ]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "rounded",
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "五殺過Viper|傳接他BLG位子",
+    "id": "youtube:CD7_8Iwc2YA@1082.0",
+    "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+    "credit": "2026 First Stand｜LCK 官方",
+    "layout": "zoom",
+    "zoom": 1.65,
+    "focus": 0.5,
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.95,
+    "orig_volume": 0.0,
+    "auto_sfx": false,
+    "yt_title": "在 Viper 面前拿五殺的 19 歲新人，如今傳出簽約世界冠軍 BLG 接替他的位置？ #Shorts",
+    "description": "誰來接替新科世界冠軍 BLG 的下路位置？據韓媒 Inven 2026 年 11 月 30 日報導，多位電競相關人士透露，BLG 已和 19 歲韓國下路 Diable（南大根）簽下 1 年合約，只差球團正式官宣；中國主要媒體亦同步報導。其經紀公司 Shadow Corporation 表示，一開始就考慮 LPL，選手目前在辦公室合宿練習，一個月前已開始學中文。\n\n戲劇性的是，今年 3 月 16 日 First Stand 小組賽首日 BFX 對上 BLG 第 2 局，Diable 用吉茵珂絲當著伊澤瑞爾 Viper 的面拿下五殺（8/3/4），替 BFX 26 分 10 秒扳回一局（該系列賽最終由 BLG 3:2 獲勝）；同一屆賽事 3 月 18 日他對上 Team Secret Whales 又用伊澤瑞爾再拿一次五殺。短短半年內歷經 4 月下放 BFX 二軍、轉隊 NS、11 月約滿，如今竟傳出將接手 Viper 的冠軍席位！\n\n（截至 2026-12-02，BLG 與 KRX 均尚未正式官宣。）\n資料來源：Inven（2026-11-30）、Leaguepedia、LCK 官方 YouTube（2026 First Stand）、LoL Esports（2026 世界賽決賽）、KRX 預告整理。\n旁白為 AI 語音。資訊截至 2026-12-02。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LPL",
+      "LCK",
+      "BLG",
+      "Diable",
+      "Viper",
+      "吉茵珂絲",
+      "轉會期"
+    ],
+    "design": "風格設計：impact 視覺（開頭 3 秒黃底黑字大標＋源泉圓體 rounded 逐詞大字幕，與 kr01 meme 及前日 classic／news 錯開），搭 epic/Volatile Reaction CC BY 4.0 熱血配樂，全片原片靜音避免官方賽事轉播音軌版權風險（linear loudnorm -14 LUFS）。開頭即以 2026 First Stand 吉茵珂絲 QUADRA KILL 接 PENTAKILL 紅框重擊，明確標示「韓媒報導／傳出／只差官宣」與「五殺扳回一局、系列賽 BLG 3:2 勝出」，英雄名一律寫念台灣官方中文（吉茵珂絲、伊澤瑞爾），所有舊畫面於出處與跳字標註年份（2026 First Stand／2026 世界賽決賽），中段插入直式 1080x1920 inline Diable 時間軸卡（title 留空、scale 0.92、報導黃標），結尾帶出 Viper 12/4 19:00 KRX 預告與問句循環回五殺高潮。",
+    "cover": {
+      "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+      "t": 1086.0,
+      "fit": true,
+      "text": "五殺過Viper|如今接他位子",
+      "tag": "轉會傳聞",
+      "tag_color": "report"
+    },
+    "emphasis": [
+      "Viper",
+      "十九歲",
+      "五殺",
+      "韓媒Inven報導",
+      "BLG",
+      "Diable",
+      "一年約",
+      "官宣",
+      "First Stand",
+      "吉茵珂絲",
+      "伊澤瑞爾",
+      "三比二",
+      "下放二軍",
+      "NS",
+      "學中文",
+      "12月4號"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "report",
+        "text": "Inven 2026-11-30：多位電競相關人士指 BLG 已和 Diable（南大根）簽 1 年，接替 Viper，只差球團官宣；中國主要媒體同步報導。經紀公司 Shadow Corporation：『一開始就考慮 LPL，現在在辦公室合宿練習，一個月前開始學中文』",
+        "url": "https://www.inven.co.kr/webzine/news/?news=323996&site=lol"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "Leaguepedia（Pentakills、ScoreboardPlayers，12-01 查）：2026-03-16 First Stand 小組賽第 1 天 BFX vs BLG 第 2 局，Diable 吉茵珂絲五殺（8/3/4），BFX 26 分 10 秒拿下該局；Viper 該局用伊澤瑞爾。整個系列賽 BLG 3:2 勝",
+        "url": "https://lol.fandom.com/wiki/2026_First_Stand"
+      },
+      {
+        "id": "F3",
+        "level": "report",
+        "text": "Leaguepedia：Diable 同一屆 First Stand 3-18 對 Team Secret Whales 再拿一次五殺（伊澤瑞爾）→ 一屆國際賽兩次五殺",
+        "url": "https://lol.fandom.com/wiki/Diable"
+      },
+      {
+        "id": "F4",
+        "level": "report",
+        "text": "Leaguepedia RosterChanges：2026-04-28 從 BFX 一軍下放 BFX 二軍（Youth）；04-30 轉到 Nongshim RedForce（NS）；11-16 離開 NS（約滿）。生日 2007-10-17（現 19 歲）",
+        "url": "https://lol.fandom.com/wiki/Diable"
+      },
+      {
+        "id": "F5",
+        "level": "official",
+        "text": "BLG 為 2026 世界賽冠軍（LoL Esports 決賽轉播頒獎畫面）",
+        "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI"
+      },
+      {
+        "id": "F6",
+        "level": "report",
+        "text": "Viper 回韓國未官宣；KRX 預告 12-04 19:00 發表",
+        "url": "https://www.youtube.com/watch?v=99qTpnrM5GU"
+      }
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 1082.0,
+        "end": 1085.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.65,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "say": "接替Viper的人選曝光！這位十九歲新人，三月才當著Viper的面拿下五殺！",
+        "note": "2026 First Stand BFX vs BLG 第 2 局：1082–1084s QUADRA KILL 緊接 1085s 紅色 PENTAKILL 橫幅（peek 1082–1085s 確認）",
+        "source_text": "韓文主播轉播（靜音）",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 1085.2,
+        "end": 1088.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "note": "1086–1087s 紅色 PENTAKILL 橫幅、左下 Viper 與右下 Diable 選手鏡頭同框（peek 1086–1088s 確認）",
+        "source_text": "韓文主播轉播（靜音）",
+        "callout": {
+          "text": "2026 First Stand",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.25
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 7.0,
+        "end": 10.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "say": "韓媒Inven報導，新科世界冠軍BLG傳出已經和Diable簽下一年約，只差球團官宣！",
+        "note": "2026 First Stand 舞台全景 BFX 對決 BLG，左側大螢幕標 DIABLE、右側標 VIPER（peek 7–10s 確認）",
+        "source_text": "轉播音樂（靜音）",
+        "callout": {
+          "text": "報導｜傳簽BLG",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+        "start": 12620.8,
+        "end": 12624.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 世界賽決賽｜LoL Esports",
+        "note": "BLG 全員於 2026 世界賽決賽舞台高舉召喚師獎盃（peek 12620–12624s 確認）",
+        "source_text": "現場歡呼（靜音）",
+        "callout": {
+          "text": "2026 世界賽決賽",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.25
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 1072.0,
+        "end": 1075.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.48,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "2026 First Stand｜LCK 官方",
+        "say": "今年三月First Stand小組賽，Diable用吉茵珂絲在伊澤瑞爾Viper面前狂拿五殺，替BFX扳回一局！",
+        "note": "Diable 吉茵珂絲擊殺 BLG ON 後拿下 DOUBLE KILL（peek 1072–1075s 確認）",
+        "source_text": "韓文主播轉播（靜音）",
+        "callout": {
+          "text": "吉茵珂絲五殺",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 1078.0,
+        "end": 1081.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "note": "團戰連斬跳出 TRIPLE KILL，Diable 持續追擊（peek 1078–1081s 確認）",
+        "source_text": "韓文主播轉播（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 1122.2,
+        "end": 1125.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.55,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "note": "26 分 10 秒 BFX 推平 BLG 主堡拿下第 2 局，下方五名 BFX 選手鏡頭微笑慶祝（peek 1122–1124s 確認）",
+        "source_text": "韓文主播轉播（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 2824.3,
+        "end": 2828.1,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.42,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "say": "雖然系列賽最後還是BLG三比二帶走勝利，但Diable同一屆還用伊澤瑞爾再拿一次五殺！",
+        "note": "系列賽最後一局 BLG WIN 34:14 結算畫面（2026 First Stand，Claude Code 審片改：結算畫面對上「BLG 3:2」旁白）",
+        "source_text": "韓文主播轉播（靜音）",
+        "callout": {
+          "text": "系列賽 BLG 3:2",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=mfgAc2Guktg",
+        "start": 438.5,
+        "end": 442.3,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "note": "2026-03-18 First Stand TSW 第 1 局 Diable 伊澤瑞爾 Quadra→PENTAKILL（Claude Code 抽格 438–442s 確認）",
+        "source_text": "PENTAKILL（靜音）",
+        "callout": {
+          "text": "伊澤瑞爾五殺",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.25
+        }
+      },
+      {
+        "image": "data/cards/2026-12-02_kr02/c1_diable_timeline.png",
+        "seconds": 4.2,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "",
+        "say": "沒想到一個月後他被下放二軍再轉去NS，十一月約滿，現在竟傳出要接手冠軍下路！",
+        "note": "自製直式 1080x1920 inline 時間軸卡：2026.03 First Stand五殺／2026.04 下放二軍→轉NS／2026.11 約滿離開 NS／報導 傳簽BLG一年約",
+        "source_text": "數據卡（無原音）",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 1114.0,
+        "end": 1117.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.72,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "note": "BFX 推進高地，下方第 4 格 Diable 選手鏡頭特寫（peek 1114–1116s 確認）",
+        "source_text": "韓文主播轉播（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+        "start": 12630.6,
+        "end": 12633.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.55,
+        "focus": 0.45,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 世界賽決賽｜LoL Esports",
+        "say": "經紀公司透露他早就考慮LPL，一個月前已經開始學中文！",
+        "note": "2026 世界賽決賽金色煙火下 Bin、Viper 微笑捧盃特寫（12630.6s 起避開 12630.0s 白光閃耀）",
+        "source_text": "現場歡呼（靜音）",
+        "callout": {
+          "text": "一個月前學中文",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+        "start": 12640.5,
+        "end": 12643.3,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 世界賽決賽｜LoL Esports",
+        "note": "BLG 世界賽頒獎台（取代原本誤放的 26:10 結算畫面）",
+        "source_text": "2026 世界賽決賽 BLG 頒獎"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=99qTpnrM5GU",
+        "start": 55.6,
+        "end": 59.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.9,
+        "focus": 0.1,
+        "cover_subs": 0.16,
+        "fx": "zoomout",
+        "transition": "flash",
+        "credit": "2026-11-27 韓媒報導整理｜YouTube",
+        "say": "而Viper自己，12月4號晚上七點揭曉！十九歲的他，扛得住世界冠軍的下路嗎？",
+        "note": "KRX 官方 12.04 19:00 NEWS 預告圖（zoom 1.9 + focus 0.10 只留藍色海報、避開右側韓字，cover_subs 0.16 霧化底字）",
+        "source_text": "韓文旁白（靜音）",
+        "callout": {
+          "text": "12/4 19:00 揭曉",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+        "start": 1088.8,
+        "end": 1092.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.55,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 First Stand｜LCK 官方",
+        "note": "五殺後 Diable 率隊中路推進，左下 Viper 與右下 Diable 選手鏡頭並排，接回開頭五殺循環（peek 1089–1092s 確認）",
+        "source_text": "韓文主播轉播（靜音）"
+      }
+    ]
+  }
+]

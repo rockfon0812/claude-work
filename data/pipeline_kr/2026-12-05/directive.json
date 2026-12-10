@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-05",
+ "for_upload": "2026-12-05（六）白天：kr01、kr02；2026-12-06（日）：S1＋W49 長片",
+ "based_on": [
+  "2026-12-04 14:56 快照（snapshots/2026-12-05.json，81 支公開片、總觀看 494,008／詳情修正 495,560、訂閱 68；vs 12-03 20:36 約 18.3h 實質 +50,094 觀看/+9 訂、Subs/10K=1.79；7 日 +295,319/+44 訂、Subs/10K=1.49；W1 目標 110–130 訂距下限差 42 訂；YPP 進度 68/500 訂約 75 天、Shorts 90 天推估 347 萬；本日無 Studio 數據）",
+  "eByMUW_xDtg Zeus 西裝首播 80,739（18.3h +19,961、29h +24,933，91.8x 頻道中位 877，讚 838 達 1.04%、留言 17 達 0.021%），爆款仍在高速爬坡→今日必做同一場實況 8aZLkgHa61M 之 Part 2 續集",
+  "XBVSBXjeGzo Oner×Peyz 買兩台車（12-04 08:00 提早上，54s，E1=B／E2=B）僅 7h 衝出 7,847 觀看、517 讚（6.59% 全頻道最高）、7 留言（0.089%）；b_Rwhk3lmws Zeus 發表會 NPC（29s，E1=A／E2=A）22h 衝至 7,172（+6,106）；CwVar-Kl_iQ 膽小上輔（53s）29h 達 3,090（+1,333，讚 1.97%）；modVWBpYCVs Zeus vs Kiin（12-04 12:00 上，52s，E1=A）3h 已達 773（讚 1.55%、留言 0.129%）",
+  "長尾與導流起效：Vsz2fNrdR58《T1 Zeus回家了》長片 18.3h 從 100 跳至 152（+52，+52% 增幅）；9tdQOEO11Vg Keria 長片破百達 100（+6）；1DsmJmlKfG8 Faker 長片 82（+5）；iTkIoAb7FQk 56,888（+5,041）、6MFQVIqc4Wo 50,274（+2,303，43 留言全頻道最高）、dD79zKVYOHk 8,614（+2,572）、RzybQZCmW4s 紅牛盃 17,776（+563）",
+  "外部 24h 熱度實測（find_videos.py）：Red Bull League of Its Own T1（eWqgVDnYntQ）日均暴衝至 16,854（較前日 1,661 漲 10 倍，爆款比 1.01）；T1 Zeus（Z_h6gYsbvHs 日均 19,890、爆款比 10.99；OAqaxYMJb7Q 日均 8,571）；Viper 官方 YouTube 發布 Thank you BLG（gbiwM_t5-Oc）日均 73,761（爆款比 2.87，注意 KRX 未官宣前不寫去哪隊）"
+ ],
+ "new_rules_2026_12_04": {
+  "voice": "配音一律改用台灣男聲 zh-TW-YunJheNeural，Shorts 語速 +10%、長片 +0%（12-04 實測已恢復；若伺服器端異常立即停下回報領導者，不得自行換回 Yunxi）",
+  "monetization_sprint": "依 docs/growth/營利門檻計畫_2026-12.md：紅牛盃期間（12-05～12-08）測試每日 3 支 Shorts（多的第 3 支優先做 t1_live），同步啟動「還在成長的爆款做續集 Part 2」策略，觀察一週 Subs/10K 是否下降",
+  "editor_monetization_qc": "依 03_EDITOR.md 營利審核新規：1) 第 1 格就要有動作和聲音，不淡入、不放靜態標題卡（防有效觀看流失）；2) 每支（特別是 t1_live）都必須有自家加工：前提旁白或解說、≥3 段重組、解說跳字，絕不能只是原片加翻譯字幕（避開 YPP 重複使用內容退件）；3) 結尾無縫接回開頭循環；4) 照實標出處",
+  "kpi_monetization_tracking": "每日 KPI 與日報引用「營利門檻進度」（目前 68/500 訂約 75 天為瓶頸；Shorts 90 天推估 347 萬公開觀看，待使用者週日從 Studio 賺取收益頁校正有效觀看）"
+ },
+ "boost": [
+  {
+   "topic": "【13:00 今天做】Zeus 回歸 T1 首播續集（Part 2）——從同一場官方精華 8aZLkgHa61M 挑 Part 1 未用段落",
+   "series": "t1_live",
+   "weight": 3,
+   "people": [
+    "Zeus",
+    "Peyz",
+    "Untara",
+    "T1"
+   ],
+   "why": "Part 1（eByMUW_xDtg）累計 80,739、18.3h 再衝 +19,961（29h +24,933）仍在高速上升，且外部 T1 Zeus 日均 19,890（爆款比 10.99），帶動同主角長片 Vsz2fNrdR58 18.3h +52 衝上 152。原片 8aZLkgHa61M 全長 494 秒，Part 1 僅用 13 段（24–32s、72–76s、182–189s、233–247s、264–267s、312–330s、452–479s），尚有大段未用（如 34–72s 初識 Peyz 20 分鐘與弟弟感、150–158s 費德提克特效、189–233s 聊 Untara 與兩年變化、267–312s 世界冠軍野心、330–452s 看回歸片吐槽長髮），完全符合營利計畫「爆款做續集」且依 E2 交錯做 A 組 25–35 秒極短高密度版（嚴禁重複 Part 1 秒數）"
+  },
+  {
+   "topic": "【10:00 Standby 賽後導流長片 S1】12/5 巴塞隆納紅牛盃賽後最有張力的一幕（紅線：賽前不寫任何比分或勝負，12-06 早領導者事實關後才派）",
+   "series": "lck_news",
+   "weight": 3,
+   "people": [
+    "Faker",
+    "Oner",
+    "Peyz",
+    "Untara",
+    "Rekkles",
+    "Caps",
+    "T1"
+   ],
+   "why": "12-05 22:00（台灣時間）紅牛盃開打、12-06 19:00 上架 W49 紅牛盃復盤長片；外部 Red Bull T1（eWqgVDnYntQ）24h 日均從 1,661 暴漲 10 倍至 16,854，自家 T1 紅牛盃舊片 RzybQZCmW4s 累計 17,776（+563）。本名額作為 W49 長片導流 S1，今天只定選題方向與骨架（鎖定三戰 KC／G2／KOI 中最具戲劇反差或 Rekkles 碰 Caps／Untara 救火的一幕，46–55 秒、轉播靜音 ≤58 秒），等 12-06 早上賽果出爐由領導者事實關核准後開剪，10:00 上架替 19:00 長片預熱導流"
+  },
+  {
+   "topic": "【16:00 視 18:30 KRX 結果二選一】若 KRX 官宣 Viper → 做 Viper 官宣後續／外網與老戰友反應（lck_news）；若未官宣 → 先做今日備案 T1 實況笑點（t1_live，E2 B 組 46–56s）",
+   "series": "t1_live",
+   "weight": 2,
+   "people": [
+    "Viper",
+    "Faker",
+    "Oner",
+    "Peyz",
+    "Keria",
+    "Zeus"
+   ],
+   "why": "外部 Viper 官方 Thank you BLG（gbiwM_t5-Oc）日均 73,761（爆款比 2.87），若 12-04 18:00 KRX 正式官宣 Viper，後續反應具高留言論戰力（對比 6MFQVIqc4Wo 43 留言）；未官宣前嚴守紅線不寫 Viper 去哪隊。同時自家 t1_live 剛上 7h 的 XBVSBXjeGzo（Oner×Peyz 買兩台車，54s E2 B 組）爆衝 7,847＋6.59% 全頻道最高讚率，且營利計畫規定「日產第 3 支優先做 t1_live」，故今天先做好 t1_live 備案（避開已用過素材，採 E2 B 組 46–56s 與 13:00 的 A 組對照），18:30 後由領導者拍板 16:00 上哪一版"
+  }
+ ],
+ "avoid": [
+  {
+   "topic": "「Zeus、Keria 缺席，Untara、Rekkles 補位」角度（包括賽前預告、補位介紹、少了兩人的標題或封面）",
+   "why": "使用者 12-04 15:20 裁示「話題太重複了」：頻道已有 RzybQZCmW4s、fPgPCYIjAS8、zJzrnTgprGk 三支。紅牛盃只講賽果、團戰、選手賽後反應"
+  },
+  {
+   "topic": "任何預寫或猜測的 12/5 巴塞隆納紅牛盃比分、勝負、G2 未公布名單或 Zeus／Keria 個人行程細節",
+   "why": "紅線禁區：比賽 12-05 22:00 才開打，12-06 早上才有正式賽果，嚴禁預先假設輸贏"
+  },
+  {
+   "topic": "KRX 尚未官宣前把 Viper 寫成已簽約任何特定戰隊，或炒作無新官方事實的單一按讚傳聞",
+   "why": "紅線禁區＋對照組實證：VHle7S2rsSY（Viper 按讚傳聞）滿 75h 僅 246 觀看（+30），對比官宣片差 204 倍"
+  },
+  {
+   "topic": "重複 Part 1 已用過的 Zeus 首播片段（8aZLkgHa61M 之 24–32s、72–76s、182–189s、233–247s、264–267s、312–330s、452–479s），以及已做過的 Zeus 發表會幕後（udLyFMK6jpQ）、Oner×Peyz 買兩台車、Zeus vs Kiin Bo5 7:7、LCK 奢侈稅",
+   "why": "12-01～12-04 已全數製作或上架（b_Rwhk3lmws、XBVSBXjeGzo、modVWBpYCVs、kr02 奢侈稅新規），續集 Part 2 必須嚴格切新段落並有差異化切角"
+  },
+  {
+   "topic": "純歐洲隊（非 T1／LCK 主角）紅牛盃話題",
+   "why": "對照組 zJzrnTgprGk（G2 紅牛盃 2 人名單）滿 89h 僅 930 觀看（+26），對比 T1 紅牛盃 RzybQZCmW4s（17,776）差 19 倍"
+  },
+  {
+   "topic": "原片直切只加翻譯字幕（無自家加工）、第 1 格靜態標題卡或淡入、以及非 LoL 雜項（財經、K-pop、GTA6、寵物、ASMR）",
+   "why": "違反 03_EDITOR.md 營利審核防重複內容與有效觀看規則；非 LoL 題材中位數僅 4.5–81.5 觀看，30 天內主頻道維持 100% LCK／T1"
+  }
+ ],
+ "format": {
+  "voice": "zh-TW-YunJheNeural，Shorts 語速 +10%（長片 +0%）；不碰 assets/tts_pronunciation.json 鎖定念法",
+  "length": "10:00 S1（lck_news）46–55 秒（賽事轉播靜音，一律 ≤58 秒）；13:00 Zeus 首播續集 Part 2（t1_live，E2 A 組）25–35 秒（單一爆笑瞬間高密度直切）；16:00 備案（若 t1_live 採 E2 B 組 46–56 秒多段串聯；若切 KRX Viper 官宣後續 lck_news 亦為 46–55 秒）",
+  "upload_slots": [
+   {
+    "time": "10:00",
+    "slot": "S1 紅牛盃賽後導流長片（lck_news，standby 12-06 早派）"
+   },
+   {
+    "time": "13:00",
+    "slot": "Zeus 首播續集 Part 2（t1_live，E2 A 組 25–35s，今天做）"
+   },
+   {
+    "time": "16:00",
+    "slot": "KRX 官宣 Viper 後續反應 或 t1_live 備案（今天先做 t1_live E2 B 組，18:30 後領導者決定）"
+   },
+   {
+    "time": "19:00",
+    "slot": "W49 紅牛盃復盤長片（18:00 之後禁排任何 Shorts，避免互搶推流）"
+   }
+  ],
+  "monetization_rules": [
+   "第 1 格立刻有動作和聲音（不淡入、不放靜態標題卡），直接拉高有效觀看留存",
+   "每支必有自家加工：開頭前提旁白或中段解說、≥3 段重組剪輯、關鍵跳字解說，禁止原片直搬只加字幕",
+   "原聲段以韓文聲音波形／transcript.py＋listen.py 對齊切點，不得照延遲的燒錄英文字幕切",
+   "結尾無縫接回開頭循環，不加片尾；每段照實標出處，不用任何規避偵測手法"
+  ],
+  "title_patterns": [
+   "主角＋反差／情緒驚嘆句（含！，勝率 1.60x）",
+   "疑問懸念句（含？，勝率 1.37x）",
+   "具體數字（1.25x）＋#Shorts（1.14x）；前 26 字講完誰＋發生什麼反差，少用冒號／豎線分段（0.56x）"
+  ],
+  "first_frame": "第 1 格即動態人物反應／高張力互動本體且帶聲（禁靜態名單卡、禁黑場淡入）",
+  "cover": "每支必做 cover.py 設計封面，左上角色標照 series.json（t1_live 綠 #22C55E『T1實況』／lck_news 紅 #E11D48『LCK快報』／esports_lore 藍 #3B82F6『電競科普』），每行 ≤7 字不壓臉",
+  "diversity": "同批 3 支必須輪替 look、配樂、開頭句型與敘事結構（例如 10:00 news／13:00 pop 或 impact／16:00 classic 或 meme），避免 YouTube 重複內容政策"
+ },
+ "sequels": [
+  "【13:00 今天必做】承接 80,739 爆款 eByMUW_xDtg（18.3h +19,961）：從同一場 Zeus 回歸首播官方精華 8aZLkgHa61M 切出全新未使用段落做 Part 2（t1_live，E2 A 組 25–35s，導流長片 Vsz2fNrdR58）",
+  "【10:00 12-06 早 standby】承接 17,776 爆款 RzybQZCmW4s 與外部日均 16,854 紅牛盃熱度：做 W49 長片導流 Short S1（lck_news，46–55s，長片 19:00 上架後補綁 W49）",
+  "【16:00 備案／18:30 定案】若 12-04 18:00 KRX 官宣 Viper，承接 Viper 官方 Thank you BLG（日均 73,761）與自家 Diable（HoEkEdQZkDA 1,525）做 Viper 後續反應（導流 x3cyx2HiMeg）；若未官宣，承接今日 7h 衝 7,847（6.59% 讚率）的 XBVSBXjeGzo 做另一支 T1 新五人實況笑點（t1_live，E2 B 組 46–56s）"
+ ],
+ "quota": {
+  "kr_lol": 3,
+  "_note": "依營利門檻計畫 12-05～12-08 紅牛盃測試日產 3 支 Shorts（10:00／13:00／16:00，均在 19:00 W49 長片前完成）：今天實際產出 2 支可剪構想（13:00 Zeus Part 2＋16:00 t1_live 備案，並視 18:30 KRX 結果決定 16:00 是否改 KRX Viper 反應），10:00 S1 今天只寫選題方向列 standby，12-06 早上賽果出爐過事實關再派"
+ },
+ "series_slots": {
+  "t1_live": 2,
+  "lck_news": 1,
+  "esports_lore": 0,
+  "_rationale": "配額依派工單與營利計畫調整：10:00 S1（lck_news standby）＋13:00 Zeus Part 2（t1_live）＋16:00 先備 t1_live（日產第 3 支優先給中位數最高的 t1_live，且 XBVSBXjeGzo 剛驗證 7h 7,847／6.59% 讚率）。若 18:30 KRX 官宣 Viper，16:00 改為 lck_news（變成 t1_live 1 / lck_news 2）。12-02 起連同本批累計約 t1_live 50%／lck_news 30%／esports_lore 20%，緊貼 45%／35%／20% 目標（註：esports_lore 剛於 12-04 12:00 上架 modVWBpYCVs，且 12-06 19:00 另有 esports_lore 歸屬的 W49 長片）。"
+ },
+ "related_long_video": {
+  "id": "Vsz2fNrdR58",
+  "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!",
+  "why": "18.3h 內從 100 跳升至 152（+52%，近 8 日成長最快長片），證實 Zeus Shorts 導流已開始起效；13:00 Zeus 首播續集 Part 2 直接綁定 Vsz2fNrdR58。10:00 S1 專綁 12-06 19:00 上架之 W49 紅牛盃復盤長片（上架後才有 ID，上架包明寫「長片上架後補綁」）。",
+  "by_slot_map": {
+   "10:00_S1_紅牛盃賽後": "W49 巴塞隆納紅牛盃 T1 復盤長片（12-06 19:00 上架後才有 ID，上架包寫「長片上架後補綁」；長片上線前可暫留空或先待補）",
+   "13:00_Zeus首播Part2": "Vsz2fNrdR58（《T1 Zeus回家了，明年誓言為LCK討回顏面!》，152 觀看）",
+   "16:00_KRX官宣或t1_live備案": "若 KRX 官宣 Viper → x3cyx2HiMeg（BLG/Viper 長片 156 觀看）；若改 t1_live 備案 → 依主角綁 Vsz2fNrdR58（Zeus）／1DsmJmlKfG8（Faker，82 觀看）／9tdQOEO11Vg（Keria，100 觀看）"
+  }
+ },
+ "community_poll_topic": "12-06（週日）紅牛盃賽後投票已由 Growth Ops 完成於 conversion_2026-12-04.md（切記若 W49 長片 12-06 中午前未 PASS 須刪掉『今晚壓軸上架』句）。請 Growth Ops 順手預寫 12-07（週一 19:00–21:00）社群投票：『Zeus 回歸 T1 後的新五人組（ZOFPK）實況精華，下一支你最想先看誰？』（選項：A. Zeus 西裝首播未播花絮／B. Oner＋Peyz 嘴砲雙排／C. Faker 惡整隊友日常／D. Keria 恐怖遊戲或歌回），既承接 Zeus 8 萬＋Oner×Peyz 7h 7,847 雙爆款，又幫 W51 T1 實況合集長片提前做題材票選。",
+ "ab": {
+  "E1": "依登記簿『隔天反過來』規則（12-05 原定第 1 支 B、第 2 支 A）→ 12-06 反過來：10:00 第 1 支（S1）用 A（65–75% 高潮點 2 秒角落跳字『完整復盤點左下角看長片』或倒數第 2 句提熊博士＋指路長片，≤14 字、不壓臉、不破循環）、13:00 第 2 支（Zeus Part 2）用 B（零頻道名、零訂閱提示，純故事循環）、16:00 第 3 支（KRX/備案）用 A（同 A 規格）。目前 E1 正式組別為 A=2／B=2（含未上奢侈稅），本批配 A/B/A 後平衡推進。",
+  "E2": "依交錯規則（b_Rwhk3lmws 為正式 A 組 29s，XBVSBXjeGzo 為正式 B 組 54s）：13:00 Zeus 首播續集 Part 2（t1_live）標 length_class: A（25–35 秒單一爆笑瞬間）；16:00 若為 t1_live 備案則交錯標 length_class: B（46–56 秒多段串聯＋旁白鋪陳）。",
+  "E3": "12-06 為偶數日 → 當日 3 支 Shorts 一律用 E3=B（置頂留言採單純開放式問句，不放選項投票、不放長片指路句以維持實驗 B 組變因乾淨；S1 導流靠 Studio 相關影片＋E1=A 片內鉤子＋說明欄兩行執行。若領導者希望 S1 置頂也強推 W49 長片，可於方向關裁定 S1 單列排除於 E3）。"
+ },
+ "longform_feed": {
+  "schedule_today": true,
+  "active_longform": "data/growth/longform/2026-W49_方案書.md（12/5 巴塞隆納紅牛盃 T1 完整復盤，預定 12-06 週日 19:00 上架）",
+  "feed_short": {
+   "slot": "10:00（12-06 週日）",
+   "id": "W49_S1",
+   "series": "lck_news",
+   "status": "standby（今只定方向；12-06 早領導者事實關核准賽果與官方素材後派剪）",
+   "direction": "巴塞隆納紅牛盃賽果最有張力的一幕（46–55s、轉播靜音 ≤58s、不預寫勝負），結尾指路 19:00 完整復盤長片",
+   "related_long_video": "W49 紅牛盃復盤長片（長片上架後補綁）"
+  },
+  "note": "12-06 19:00 上 W49 長片，故當日 3 支 Shorts 全排在 10:00／13:00／16:00，18:00 後不排 Shorts。"
+ },
+ "note": "重要實測異常與交辦提醒（供領導者方向關）：1) 12-04 批兩支已由使用者提早於 12-04（偶數日）公開上架——XBVSBXjeGzo（08:00，買兩台車，7h 衝 7,847、讚率 6.59%！）與 modVWBpYCVs（12:00，Zeus vs Kiin，3h 773）；因兩支原排 12-05（奇數日）而用 E3=A 置頂投票，請領導者裁定 E3 歸組標註並派 Growth Ops 回填兩支 yt_id 至 experiments.json 與 related_map.json；2) 12-03 kr02（LCK 奢侈稅新規限 2 人）尚未出現在公開列表，請確認是否排程中或忘上；3) 本次掃描發現 17 支舊非 LoL 影片（3 支長片：MAMA 54、黃仁勳 22、索羅斯 1；14 支 Shorts：貓咪/aespa/索羅斯/ASMR 等，合計 1,970 觀看）重新出現在公開頁（同時 4 支 Toyz/GTA6 轉不公開），請領導者提醒使用者檢查 Studio 是否誤切公開，以免傷害主頻道 LoL 純度與轉換率；4) CwVar-Kl_iQ 使用者已把標題「膽小上野」更正為「膽小上輔」；5) 本日無 Studio 數據，12-01～12-02 影片即將滿 72h，待 12-06 週日報一併彙整 W1 週報與 learn.py track。",
+ "leader_gate": {
+  "time": "2026-12-04 15:40",
+  "by": "Claude Code（方向關）",
+  "verdict": "核准，附 4 點修正",
+  "1_upload_shift": "使用者 12-04 已提前上架 XBVSBXjeGzo（買兩台車）、modVWBpYCVs（Bo5），12-05 空檔。本批今天做的 2 支改成 12-05（六）白天上：Zeus 首播 Part 2 在 12:00；t1_live 備案（或 KRX 版）在 17:00 前，22:00 紅牛盃開打前要上完。12-06 留給紅牛盃賽後 S1（10:00–12:00）和 W49 長片 19:00",
+  "2_kr03b_cancelled": "12-04 批的 kr03b（紅牛盃賽前焦點）取消：主軸是缺席角度，又是第 4 支賽前預告。KRX 今晚沒官宣也不做。kr03a（KRX 官宣 Viper）照舊 standby，18:30 決定",
+  "3_ab": "12-05 是奇數日，Zeus Part 2 和 t1_live 備案都用 E3=A（投票型置頂）。E1：Zeus Part 2=B、t1_live 備案=A。E2 照 analyst（Part 2 標 A、備案標 B）。S1（12-06）不列入 E3，置頂直接指向 W49 長片，E1=A",
+  "4_avoid": "已加上缺席角度禁區（avoid 第 1 條）",
+  "scout_scope": "今天 Scout 只交 2 個構想：kr01 Zeus 首播 Part 2、kr02 t1_live 備案（不要是 Zeus 首播同一場，也不要是買兩台車那場）。另寫 S1 選題方向（standby，不寫比分），12-06 早上領導者事實關後才剪",
+  "reminder": "12-03 批 kr02 奢侈稅新規至今還沒上架（公開清單沒有），上架包要提醒使用者"
+ }
+}

@@ -1,0 +1,10 @@
+[{"aspect": "16:9", "style": "gaming", "mode": "narrated", "look": "classic",
+  "title": "工具測試｜16:9 長片", "credit": "YouTube @LCK", "url": "https://www.youtube.com/watch?v=EZC69nAoOMs",
+  "bgm": "epic/Crossing the Chasm", "auto_sfx": true,
+  "segments": [
+    {"image": "data/cards/test/expire.png", "seconds": 5, "fx": "zoomin", "chapter": "到期看板", "say": "這是工具測試，第一張是我們自己畫的數據卡。"},
+    {"start": 603.8, "end": 609.0, "layout": "fit", "chapter": "比分", "say": "第二段是完整畫面，出處在右上角。"},
+    {"start": 580.0, "end": 585.0, "layout": "zoom", "zoom": 2.0, "focus": 0.1, "focus_y": 0.9, "callout": {"text": "推近左下角", "color": "report"}, "say": "第三段放大兩倍，推近到左下角。"},
+    {"url": "https://www.youtube.com/watch?v=hs1rAgeB-kw", "start": 40.0, "end": 47.0, "credit": "YouTube @Sheep Esports", "bgm": "calm/Deliberate Thought", "chapter": "換曲", "say": "從這段開始換成安靜的配樂，出處也跟著換。"},
+    {"image": "data/cards/test/expire.png", "seconds": 5, "bgm": "epic/Heroic Age", "transition": "dip", "say": "最後再換一首，測試結束。"}
+  ]}]

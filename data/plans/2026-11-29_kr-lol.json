@@ -1,0 +1,1125 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "kai",
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "title": "HLE親手繡夾克|官宣最後拼圖",
+    "title_anim": false,
+    "title_seconds": 2.0,
+    "id": "youtube:M33sXEAWC1Y@114",
+    "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+    "credit": "Hanwha Life Esports 官方 YouTube",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.95,
+    "orig_volume": 0.0,
+    "auto_sfx": false,
+    "design": "11-29 使用者回饋重剪：重點放 Career 官宣片本身（設計→裁布→車縫→電繡→成品揭曉→簽名），整隊只在結尾一張陣容卡帶過；impact、Yunxi、Crossing the Chasm、原片全程靜音。",
+    "emphasis": [
+      "出大事了",
+      "HLE",
+      "Career",
+      "設計師",
+      "電繡",
+      "四十六萬",
+      "五人",
+      "據報導",
+      "2027"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "HLE 官方 X 於 2026-11-28 16:08（台灣時間）官宣 Career（오형석 Oh Hyung-seok）加入，擔任輔助，2027 賽季上場",
+        "url": "https://x.com/HLEofficial/status/2126588934419583250"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "HLE 官方 YouTube 2026-11-28 上傳《HLE OFFICIAL #3》（說明欄 #hle #career），134 秒：裁縫設計、縫製、電繡，最後完成一件背後繡 CAREER 的皮夾克，接簽名與 WELCOME；11-29 查公開觀看 469,144、留言 571",
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "HLE 官方 YouTube 2026-11-26《HLE OFFICIAL #2》（#hle #kiin）高空跳傘展開『KIIN WELCOME 2027』官宣前 Gen.G 上路 Kiin 加入",
+        "url": "https://www.youtube.com/watch?v=HC1UHGlhjt0"
+      },
+      {
+        "id": "F4",
+        "level": "official",
+        "text": "HLE 官方 YouTube 2026-11-24《HLE OFFICIAL #1》（#hle #canyon）鐵匠鍛刀刻 CANYON 官宣前 Gen.G 打野 Canyon 加入",
+        "url": "https://www.youtube.com/watch?v=N1TUH8nlQYA"
+      },
+      {
+        "id": "F5",
+        "level": "official",
+        "text": "HLE 官方 YouTube 2025-11-23《HLE OFFICIAL #5》（#hle #gumayusi）以射擊場子彈在靶紙上打出 Gumayusi 簽名，官宣 Gumayusi 加入（2026 賽季起）",
+        "url": "https://www.youtube.com/watch?v=BnokuoGxgSc"
+      },
+      {
+        "id": "F6",
+        "level": "report",
+        "text": "Leaguepedia 選手資料（cargo Players 表，2026-11-29 查）：Gumayusi、Zeka 的 HLE 合約都到 2027-11-15；Canyon、Kiin、Career 列在 HLE 名下",
+        "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID,Team,Role,Contract&where=Team%3D%27Hanwha%20Life%20Esports%27"
+      },
+      {
+        "id": "F7",
+        "level": "report",
+        "text": "據 Sheep Esports 與 Fragster 報導，Zeka 於 2025 年底與 HLE 續約，Sheep Esports 選手頁列合約至 2027-11-15",
+        "url": "https://www.sheepesports.com/articles/lol-lck-zeka-re-signs-with-hanwha-life-esports/en"
+      },
+      {
+        "id": "F7b",
+        "level": "official",
+        "text": "HLE 官方 X 2025-11-19 宣布 Zeka 續約，原文寫 2026 賽季繼續留在 HLE（未寫 2027），故 2027 合約須以 F7 外媒報導口徑呈現",
+        "url": "https://x.com/HLEofficial/status/1991054668437598542"
+      },
+      {
+        "id": "F8",
+        "level": "report",
+        "text": "11-27 Insider Gaming／Strafe 報導輔助位置「傳出」由前 DK 輔助 Career 接手",
+        "url": "https://insider-gaming.com/kiin-reunites-canyon-hle-lck-2027/"
+      }
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 114.0,
+        "end": 116.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "人台上黑色皮夾克背後白字 CAREER（peek 113s；114s 起裁縫已離開不遮字）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "出大事了！HLE最後一塊拼圖官宣，就是輔助Career！",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 1.0,
+        "end": 4.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "衣架上 HLE 黑橘球衣特寫（peek 1s、5s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "callout": {
+          "text": "11/28 官宣",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.24
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 13.0,
+        "end": 16.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "設計師坐在服裝工作室桌前看紙（peek 13s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "這支官宣片，選手本人完全沒出場，",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 21.0,
+        "end": 24.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "設計師手繪版型、桌上有 HLE 色卡（peek 21s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "而是設計師從畫版型開始，",
+        "callout": {
+          "text": "設計師親手做",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.24
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 25.0,
+        "end": 28.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "手拿橘白配色布標對照夾克設計圖（peek 25s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "挑好HLE的橘色配色，"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 33.0,
+        "end": 35.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "剪刀裁開深色布料（peek 33s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "裁布、",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 44.5,
+        "end": 48.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "縫紉機壓腳車縫布料特寫（peek 45s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "上縫紉機，一針一線縫出皮夾克。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 57.0,
+        "end": 60.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "整排工業電繡機，設計師在機台前（peek 57s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "接著送進一整排電繡機，",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 77.0,
+        "end": 80.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "電繡針頭在黑皮上繡白色字母（peek 77s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "針頭把白線一個字母一個字母繡上去，",
+        "callout": {
+          "text": "電繡名字",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.24
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 93.0,
+        "end": 96.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "橘色繡線沿邊緣繡上（peek 93s、97s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "最後補上HLE的橘色線條。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 101.0,
+        "end": 104.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "設計師在電繡機前高舉完成的夾克（peek 101s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "成品掛上人台，",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 111.0,
+        "end": 114.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "設計師走向人台，CAREER 夾克背面露出（peek 109s、113s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "背後繡的，正是Career的名字！",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 4.0
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 117.0,
+        "end": 121.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "紫色光軌簽名與 Hanwha Life Esports 字樣（peek 117s）",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "影片上線一天，觀看就破四十六萬。",
+        "callout": {
+          "text": "破 46 萬觀看",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.24
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-11-29_kr01/c2_hle_2027_roster.png",
+        "seconds": 5.3,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "HLE官方／外媒資料",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "say": "加上Kiin、Canyon，和據報導合約到2027的Zeka、Gumayusi，",
+        "note": "原創直式陣容卡（card.py inline）：五人位置與官宣日期／合約資料等級",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+        "start": 65.5,
+        "end": 69.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Hanwha Life Esports 官方 YouTube",
+        "note": "電繡機台上的黑色皮夾克（peek 65s）；結尾問句循環回開頭 CAREER 夾克",
+        "source_text": "無對白（官方配樂靜音）",
+        "say": "2027的HLE五人到齊，你打幾分？"
+      }
+    ],
+    "yt_title": "HLE 不放選手照，親手繡一件夾克官宣 Career！2027 五人到齊 #Shorts",
+    "description": "2026 年 11 月 28 日，Hanwha Life Esports（HLE）發布第三支官宣片《HLE OFFICIAL #3》：選手本人沒有出場，而是設計師從手繪版型、裁布、車縫，到電繡機一個字母一個字母繡上名字，最後完成一件背後繡著「CAREER」的皮夾克，正式官宣輔助 Career 加盟 2027 賽季。影片上線一天公開觀看就突破 46 萬。\n\n加上 11 月 24 日官宣的 Canyon、11 月 26 日官宣的 Kiin，以及 Zeka（據外媒報導合約至 2027）與 Gumayusi（據 Leaguepedia 資料合約至 2027），HLE 2027 五人到齊。\n\n資料來源：HLE 官方 X／YouTube、Leaguepedia、Sheep Esports。\n旁白為 AI 語音。資訊截至 2026-11-29。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "HLE",
+      "Career",
+      "Kiin",
+      "Canyon",
+      "Zeka",
+      "Gumayusi"
+    ]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "meme",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "huninn",
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "title": "T1含一口水猜英雄|誰會先笑噴？",
+    "title_anim": false,
+    "id": "youtube:rOtUgt6ay2g@1251",
+    "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+    "credit": "T1 官方 YouTube（2026 世界賽期間）",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "funny/Fluffing a Duck",
+    "bgm_volume": 0.9,
+    "orig_volume": 0.95,
+    "auto_sfx": false,
+    "design": "風格設計：meme 視覺（黑底＋白色橫幅黑字大標＋粉圓體白字黑框無黑底字幕），搭 funny/Fluffing a Duck 與 humor 少旁白骨架（僅開頭交代規則、結尾收尾循環，中段保留 T1 韓文爆笑原音＋忠實繁中字幕）。全程 layout fit 完整呈現 16:9 畫面，絕不裁切或遮蔽左上 미국생존기 與右上 T1 浮水印；跳字置於 y=0.14 避開白條、人臉與字幕。所有英雄名依官方台灣中文寫念（蓋倫、漢默丁格、費德提克），開場明確標註「2026 世界賽期間」說明 Doran 在陣時間背景，並依抽格人眼確認為 Faker 雙手揮舞傳遞動作、Oner 壓軸猜中。（11-29 Claude Code 審片：fit 版面主體太小 → 改 zoom 1.35；「雨刷」字幕不點名，身分以人眼確認為準）",
+    "emphasis": [
+      "T1",
+      "含一口水",
+      "Faker",
+      "Oner",
+      "Peyz",
+      "Keria",
+      "蓋倫",
+      "漢默丁格",
+      "費德提克",
+      "對了"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-11-03 上傳《T1 미국 생존기: 빨간우비 비하인드 가져왔습니다┃T1 at Worlds2026 Ep.1》，23:55，公開觀看 641,014",
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "片中工作人員要求五人每人含一口水再進行遊戲（人工韓／英字幕 1196–1219 秒）",
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "第一題過程中有人喊蓋倫（Garen）、漢默丁格（Heimer），Faker 以隊長身分把 Oner 與 Peyz 對調，讓 Oner 最後一棒猜（字幕 1260–1271 秒）",
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g"
+      },
+      {
+        "id": "F4",
+        "level": "official",
+        "text": "Oner 最後答「費德提克（Fiddlesticks）」，Peyz 說對了，Keria 驚呼「費德提克竟然對了？？？」（字幕 1302–1307.7 秒）",
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g"
+      },
+      {
+        "id": "F5",
+        "level": "official",
+        "text": "拍攝於 2026 世界賽期間，現場 Doran 仍在隊上（11-19 T1 官方已告別 Doran），畫面標「2026 世界賽期間」",
+        "url": "https://www.youtube.com/watch?v=geP1C28wCeE"
+      }
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+        "start": 1251.5,
+        "end": 1256.0,
+        "mute": true,
+        "transition": "cut",
+        "callout": {
+          "text": "2026 世界賽期間",
+          "at": 0.1,
+          "dur": 4.2,
+          "color": "report",
+          "y": 0.06
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "credit": "T1 官方 YouTube（2026 世界賽期間）",
+        "say": "T1五人嘴裡含一口水，比手畫腳猜英雄，誰會先笑噴？",
+        "note": "穿粉紅透明雨衣的 T1 選手排成一列鼓著臉頰含水憋笑（peek 1252s–1256s 確認）；Doran 入鏡故標註 2026 世界賽期間",
+        "source_text": "無對白（開頭旁白段靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+        "start": 1267.5,
+        "end": 1272.0,
+        "mute": false,
+        "volume": 1.2,
+        "transition": "cut",
+        "callout": {
+          "text": "隊長換棒",
+          "at": 0.25,
+          "dur": 2.0,
+          "color": "yellow",
+          "y": 0.06
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "credit": "T1 官方 YouTube（2026 世界賽期間）",
+        "note": "Faker 決定把 Oner 與 Peyz 對調，1270s–1272s 帶到 Oner 含水鼓臉特寫（peek 1268s–1272s 確認）",
+        "source_text": "[Faker] 오너랑 페이즈 바꿀게요（把 Oner 跟 Peyz 對調）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+        "start": 1285.5,
+        "end": 1290.0,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "callout": {
+          "text": "這是雨刷嗎？",
+          "at": 1.8,
+          "dur": 2.2,
+          "color": "cyan",
+          "y": 0.06
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 1.8
+          }
+        ],
+        "credit": "T1 官方 YouTube（2026 世界賽期間）",
+        "note": "Doran 舉水瓶比劃（1286s）接 Faker 雙手張開左右狂揮像稻草人／雨刷（peek 1286s–1290s 人眼確認）",
+        "source_text": "(와이퍼...?)（這是雨刷嗎……？）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+        "start": 1294.5,
+        "end": 1298.5,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "callout": {
+          "text": "他會猜誰？",
+          "at": 1.5,
+          "dur": 2.2,
+          "color": "yellow",
+          "y": 0.06
+        },
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 1.5
+          }
+        ],
+        "credit": "T1 官方 YouTube（2026 世界賽期間）",
+        "note": "Faker 持續張臂揮舞，Oner 轉身捂嘴差點笑噴（peek 1294s–1298s 確認）",
+        "source_text": "(오너의 답변은..?)（Oner 的回答是……？）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+        "start": 1301.4,
+        "end": 1305.4,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "flash",
+        "callout": {
+          "text": "費德提克！",
+          "at": 0.6,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.06
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.6
+          }
+        ],
+        "credit": "T1 官方 YouTube（2026 世界賽期間）",
+        "note": "Oner 正面開口猜出費德提克，身後隊友面面相覷（peek 1302s–1304s 確認）",
+        "source_text": "[Oner] 피들스틱! / [STAFF] 맞나요? / [Keria] 맞아?"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+        "start": 1305.4,
+        "end": 1308.9,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "flash",
+        "callout": {
+          "text": "竟然猜對了",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.06
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "credit": "T1 官方 YouTube（2026 世界賽期間）",
+        "note": "Peyz 喊對了，Keria 瞪大眼驚呼不敢相信，全員拍手爆笑（peek 1306s–1308s 確認）",
+        "source_text": "[Peyz] Right! / [Keria] 피들스틱이 맞다고???"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+        "start": 1259.2,
+        "end": 1263.3,
+        "mute": true,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026 世界賽期間）",
+        "say": "剛剛還猜蓋倫、漢默丁格，這題你猜得到嗎？",
+        "note": "眾人邊猜邊憋笑互動畫面（peek 1260s–1262s 確認）；結尾問句無縫循環回開頭含水列隊",
+        "source_text": "[Peyz] 가렌?（結尾旁白段靜音）"
+      }
+    ],
+    "subs": [
+      [
+        1267.8,
+        1270.3,
+        "Faker：把Oner跟Peyz換一下"
+      ],
+      [
+        1270.4,
+        1271.9,
+        "Oner站到最後一棒"
+      ],
+      [
+        1285.6,
+        1287.9,
+        "全員瘋狂比劃傳動作"
+      ],
+      [
+        1288.0,
+        1289.9,
+        "雙手狂揮像雨刷？"
+      ],
+      [
+        1294.6,
+        1298.4,
+        "Oner捂嘴憋笑快撐不住"
+      ],
+      [
+        1301.8,
+        1303.6,
+        "Oner：費德提克！"
+      ],
+      [
+        1303.7,
+        1305.3,
+        "工作人員：對嗎？／Keria：對喔？"
+      ],
+      [
+        1305.4,
+        1306.4,
+        "Peyz：對！"
+      ],
+      [
+        1306.5,
+        1308.8,
+        "Keria：費德提克竟然對了？？？"
+      ]
+    ],
+    "yt_title": "T1 嘴含一口水猜英雄，誰先噴？Oner 最後一棒竟猜中費德提克！ #Shorts",
+    "description": "T1 官方花絮（2026 世界賽期間拍攝）五人穿上透明雨衣，每人嘴裡含一口水玩比手畫腳猜英雄！\n\n第一題一開始還有人猜蓋倫、漢默丁格，Faker 以隊長身分臨時把 Oner 跟 Peyz 對調，讓 Oner 站最後一棒——看著前面隊友瘋狂甩手比劃，Oner 差點憋笑噴水，最後竟然直接答對「費德提克」，連 Keria 都驚呼不敢相信！\n\n（註：本段拍攝於 2026 世界賽期間，Doran 當時仍在隊上。）\n\n資料來源：T1 官方 YouTube《T1 미국 생존기 Ep.1》。\n開頭與結尾旁白為 AI 語音，中段為 T1 原聲與繁中翻譯字幕。資訊截至 2026-11-29。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "T1",
+      "Faker",
+      "Oner",
+      "Keria",
+      "Peyz",
+      "費德提克"
+    ],
+    "sub_size": 80
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "elegant",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "rounded",
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "title": "G2紅牛盃只寫兩人|老隊友重逢對決",
+    "title_anim": false,
+    "id": "youtube:81lnMlAp_NM@26134",
+    "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+    "credit": "YouTube @Red Bull Esports／@T1",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "focus": 0.5,
+    "bgm": "upbeat/Wallpaper",
+    "bgm_volume": 0.9,
+    "orig_volume": 0.0,
+    "auto_sfx": false,
+    "design": "風格設計：elegant 視覺（深色背景＋襯線米金色常駐大標＋源泉圓體白字黑框無黑底字幕），搭 upbeat/Wallpaper（0 秒即有力）與 zh-CN-YunxiNeural (+16%)，與同批 kr01（impact／kai）和 kr03（meme／huninn）完全區隔。第一格嚴格依指令以 card.py 自製 1080x1920 直式 G2 名單卡（title 留空、layout fill，只寫 Caps 與 Hans Sama，其餘三格標「上路 ？」「打野 ？」「輔助 ？」，出處寫 G2 官方 X），明言不猜測未公布名單；中段用自製隊友關係卡與雙邊陣容對照卡串聯 2021 G2 老隊友 Rekkles vs Caps 重逢看點，並於所有 2023／2024／2025 歷史畫面明確標註年份。全片原片靜音、無進度條、無片尾、白閃 2 次。",
+    "emphasis": [
+      "倒數五天",
+      "G2",
+      "Caps",
+      "Hans Sama",
+      "不亂猜",
+      "12月5日",
+      "巴塞隆納",
+      "T1",
+      "Rekkles",
+      "2021年",
+      "Zeus",
+      "Keria",
+      "Untara",
+      "KC",
+      "KOI"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "G2 公布紅牛盃名單時只寫 Caps 與 Hans Sama 兩人名字，另外三個位置只寫 Toplaner、Jungler、Support，未寫是誰（Red Bull Gaming 轉推 G2 貼文，約 2026-11-28）；不猜測未公布人選",
+        "url": "https://x.com/redbullgaming/status/2126677851218837669"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "Red Bull Gaming 2026-11-27 公布 T1 紅牛盃名單：Untara、Oner、Faker、Peyz、Rekkles；Zeus、Keria 因個人行程缺席",
+        "url": "https://x.com/redbullgaming/status/2126257247974039763"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "Red Bull League of Its Own 2026-12-05 在巴塞隆納 Olímpic Arena Badalona，對手 G2、KC、KOI",
+        "url": "https://www.redbull.com/int-en/events/red-bull-league-of-its-own"
+      },
+      {
+        "id": "F4",
+        "level": "report",
+        "text": "Leaguepedia（cargo TournamentPlayers，11-29 查）：Rekkles 2021 年 LEC 春、夏季（含季後賽）效力 G2 打下路，同年 Caps 也在 G2——兩人 2021 年是隊友",
+        "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=TournamentPlayers&fields=Link,Team,OverviewPage,Role&where=Link%3D%27Rekkles%27%20AND%20Team%3D%27G2%20Esports%27"
+      },
+      {
+        "id": "F5",
+        "level": "report",
+        "text": "Rekkles 這次在 T1 名單打輔助（2023-12 以輔助身分加入 T1 Academy）",
+        "url": "https://www.youtube.com/watch?v=aHQkoccinj0"
+      }
+    ],
+    "segments": [
+      {
+        "image": "data/cards/2026-11-29_kr04/c1_g2_roster_mystery.png",
+        "seconds": 3.4,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "say": "紅牛盃倒數五天，G2名單竟然只寫Caps跟Hans Sama，剩下三個位置全留白！",
+        "note": "第一格原創直式名單卡（tools/card.py 1080x1920、title 留空）：Caps、Hans Sama 寫名字，上路／打野／輔助三格標「？」，出處 G2 官方 X",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26168.5,
+        "end": 26171.7,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.12,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "3 格留白",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "rumor",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports（2024）",
+        "note": "2024 紅牛盃轉播 G2 Esports 紅黑視覺動畫（peek 26169s 確認）；接續第一段旁白",
+        "source_text": "轉播音樂（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26134.0,
+        "end": 26137.2,
+        "mute": true,
+        "layout": "fit",
+        "fx": "zoomin",
+        "transition": "cut",
+        "callout": {
+          "text": "2024 紅牛盃畫面",
+          "at": 0.2,
+          "dur": 2.5,
+          "color": "report",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports（2024）",
+        "say": "上路打野跟輔助只寫位置不寫人名，官方還沒公布我們絕不亂猜。",
+        "note": "2024 巴黎紅牛盃 G2 選手訪談鏡頭，Caps 在右側入鏡（peek 26134s–26137s 確認）",
+        "source_text": "訪談原音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26140.5,
+        "end": 26143.7,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "官方未公布不亂猜",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports（2024）",
+        "note": "2024 巴黎紅牛盃 Hans Sama 個人宣傳片特寫與 HANS SAMA 名牌（peek 26140s–26143s 確認）；接續上段旁白",
+        "source_text": "宣傳片音樂（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DZDsrh-inWY",
+        "start": 34.8,
+        "end": 36.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.05,
+        "fx": "zoomin",
+        "transition": "flash",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports（2025）",
+        "say": "不過這場12月5日在巴塞隆納開打的紅牛盃，已確定的看點就夠精彩！",
+        "note": "2025 紅牛盃官方對戰圖卡 T1 VS G2 ESPORTS（peek 35s–36s 確認）",
+        "source_text": "轉播音樂（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DZDsrh-inWY",
+        "start": 93.5,
+        "end": 97.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.1,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "2025 紅牛盃畫面",
+          "at": 0.2,
+          "dur": 2.6,
+          "color": "report",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports（2025）",
+        "note": "2025 紅牛盃 T1 對決 G2 河道團戰實戰畫面，下方 G2 鏡頭列含 Caps 與 Hans Sama（peek 94s–98s 確認）；接續上段旁白",
+        "source_text": "賽事語音精華（靜音）"
+      },
+      {
+        "image": "data/cards/2026-11-29_kr04/c2_rekkles_caps_2021.png",
+        "seconds": 3.8,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.1
+          }
+        ],
+        "say": "代表T1打輔助的Rekkles，將正面對上2021年在G2的老隊友Caps！",
+        "note": "原創直式數據卡（tools/card.py 1080x1920、title 留空）：Rekkles 與 Caps 2021 G2 同隊關係與 12/5 紅牛盃重逢整理",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aHQkoccinj0",
+        "start": 100.9,
+        "end": 104.1,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.18,
+        "focus": 0.52,
+        "cover_subs": 0.16,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "2023 官方畫面",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.25
+        },
+        "credit": "YouTube @T1（2023）",
+        "note": "2023 T1 官方〈Welcome, Rekkles〉訓練室互動畫面（無韓文字幕）；接續上段旁白",
+        "source_text": "宣傳片配樂（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aHQkoccinj0",
+        "start": 115.3,
+        "end": 119.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.22,
+        "focus": 0.5,
+        "cover_subs": 0.14,
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "credit": "YouTube @T1（2023）",
+        "say": "據電競百科紀錄，2021年Rekkles在G2打下路，跟Caps並肩作戰整季，如今轉輔助代表T1重逢！",
+        "note": "2023 T1 官方〈Welcome, Rekkles〉正面穿 T1 隊服鏡頭（下緣小英文字以 cover_subs 處理）",
+        "source_text": "宣傳片配樂（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26035.0,
+        "end": 26039.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.18,
+        "focus": 0.45,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "2024 巴黎紅牛盃",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports（2024）",
+        "note": "2024 巴黎紅牛盃身穿 T1 戰袍的 Rekkles 在比賽席與隊友交談；接續上段旁白",
+        "source_text": "現場音（靜音）"
+      },
+      {
+        "image": "data/cards/2026-11-29_kr04/c3_t1_vs_g2_compare.png",
+        "seconds": 4.0,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "say": "一邊T1少了Zeus與Keria，找來Untara跟Rekkles補位，另一邊G2三格名單還沒揭曉，",
+        "note": "原創直式數據卡（tools/card.py 1080x1920、title 留空）：T1 與 G2 雙邊紅牛盃名單對照",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26175.0,
+        "end": 26178.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.1,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "12/5 巴塞隆納",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.25
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports（2024）",
+        "note": "2024 紅牛盃藍色主舞台全場空景（peek 26175s–26178s 確認）；接續上段旁白",
+        "source_text": "現場音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26050.5,
+        "end": 26053.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.18,
+        "focus": 0.42,
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 0.6
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports（2024）",
+        "say": "加上KC跟KOI同場參戰，這場老隊友對決你看好誰？",
+        "note": "2024 巴黎紅牛盃 Rekkles 戴耳機在 T1 選手席備戰",
+        "source_text": "現場音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26009.8,
+        "end": 26012.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "YouTube @Red Bull Esports（2024）",
+        "note": "2024 紅牛盃滿場歐洲觀眾應援畫面；結尾問句無縫循環回開頭 G2 空白名單卡",
+        "source_text": "現場歡呼（靜音）"
+      }
+    ],
+    "yt_title": "紅牛盃倒數 5 天！G2 名單只公布 2 人？Rekkles 將對決 2021 年老隊友 Caps！ #Shorts",
+    "description": "2026 年 12 月 5 日巴塞隆納紅牛盃（Red Bull League of Its Own）進入倒數 5 天！G2 Esports 公布出賽名單時，只寫了中路 Caps 與下路 Hans Sama 兩人名字，上路、打野、輔助三格全留白（官方尚未公布人選，本片不予猜測）。\n\n不過已確定的看點就夠精彩：本屆代表 T1 出賽打輔助的 Rekkles（與 Untara 補位因個人行程缺席的 Zeus、Keria），將正面碰上他 2021 年在 G2 打下路時的中路老隊友 Caps！再加上 KC 與 KOI 同場參戰，你看好誰？\n\n資料來源：Red Bull Gaming 官方 X、G2 官方 X、Red Bull 官方活動頁、Leaguepedia、T1 官方 YouTube。\n旁白為 AI 語音。資訊截至 2026-11-29。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "紅牛盃",
+      "G2",
+      "T1",
+      "Caps",
+      "Rekkles",
+      "HansSama",
+      "Faker"
+    ]
+  }
+]

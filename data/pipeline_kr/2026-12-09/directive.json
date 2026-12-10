@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-09",
+  "target_batch": "2026-12-09（今日加開）",
+  "author": "Claude Code 領導者（代 Analyst；12-08 起暫停派 Antigravity）",
+  "based_on": [
+    "2026-12-09 08:29 growth_tracker：訂閱 123（一夜 +19）、公開總觀看 1,247,659；7 天 +72 訂、Subs/10K 0.78；W2 目標 190–225 訂，距下限 67 訂",
+    "channel_analyst 12-09：99 支公開片；LoL/LCK/T1 中位數 1.84x，非 LoL 0.00–0.09x；Shorts 46–62 秒勝率最高",
+    "12-08 directive 的 boost／avoid 仍有效（t1_live 權重 3、T1 幕後互動 2、lck_news 1；繪畫教室 idea5zqo020 不再剪 Shorts）"
+  ],
+  "goal": "使用者 12-09：最終目標是 YPP 營利，短期高成長是手段。每支片要同時能衝流量、又經得起「重複使用的內容」審核。",
+  "batch_plan": [
+    {
+      "slot": "kr01",
+      "action": "取消：已以 PHqMW_ZCdZI 上架"
+    },
+    {
+      "slot": "kr02",
+      "action": "取消：與 XBVSBXjeGzo 同來源同段（YHHzLYWUFTA 384–430／490–497 秒）"
+    },
+    {
+      "slot": "kr03",
+      "action": "Tom 維持擱置"
+    },
+    {
+      "slot": "kr04",
+      "action": "只剪 x01（Peyz 訂燉雞）；x03 HLE、x04 Kiin 取消（使用者：主要做 T1 相關選手）；x02 留之後"
+    }
+  ],
+  "format": {
+    "monetization_rule_1209": "docs/template.md「營利優先：解說三明治」：①開頭前提旁白 1 句 ≤4 秒（原片沒有的背景）②原聲笑點不插旁白 ③≥2 張原片沒有的資訊字卡（facts 附網址）④結尾一句我們的觀點；旁白＋字卡＋定格解說 ≥ 全片 25%；plan 寫 original_value；翻譯字幕不算加工",
+    "source_rule_1208": "longform_craft.md 4c：選題單同時列直播錄影與官方剪輯版，優先直播錄影；避開 T1 另加配樂的段落；標出處",
+    "voice": "zh-TW-HsiaoChenNeural +10%（Shorts）",
+    "length": "Shorts 45–58 秒",
+    "title_patterns": [
+      "疑問懸念句",
+      "情緒驚嘆句",
+      "具體數字",
+      "前 26 字講完誰＋反差"
+    ],
+    "first_frame": "第 1 格即動態表情或衝突動作＋聲音",
+    "unchanged_rules": [
+      "🔒 鎖定念法不改；不准鏡像、改速、變調、縮框、遮浮水印",
+      "字幕不能比原話多；視訊框的臉要和說話者一致，不確定就不寫名字",
+      "事實必附網址與等級（official／report／rumor）；不上架、不碰帳號"
+    ]
+  },
+  "avoid": [
+    "繪畫教室 idea5zqo020 再剪 Shorts",
+    "非 LoL 題材",
+    "未官宣弱傳聞、二創頻道素材、T1 自己的 Shorts 當素材"
+  ],
+  "user_rule_1209_no_dup": "使用者：「請注意內容不要與之前上傳內容重複」",
+  "user_rule_1209_t1_focus": "使用者 12-09：「只要剪第一片就好 我主要還是想做t1相關選手的」"
+}

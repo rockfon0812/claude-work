@@ -1,0 +1,344 @@
+{
+  "_note": "status 三級：official＝隊伍／聯盟官方公告，而且我親眼看到原公告（貼文截圖或公告圖）；report＝具名媒體報導，包含媒體標 [오피셜] 但我看不到原公告的；rumor＝匿名爆料或社群傳聞，包含媒體轉述的匿名消息。X 貼文 WebFetch 回 402、IG 要登入、Sheep Esports 回 403，所以官方原貼文本身一則都沒能打開。目前標 official 的，都是在新聞影片 붐바야 YgciMyEHT-0 裡用 peek 親眼看到的官方公告圖或 X 截圖（秒數見 evidence），貼文網址沒有取得。quote 欄是我用自己的話轉述，不是原文。",
+  "as_of": "2026-11-18 台灣時間上午約 9 點（Inven LoL 新聞列表最新一則是 11-17 21:54，11-18 還沒有新消息）",
+  "summary": "開市第一天的官方公告幾乎都是『合約結束』（GEN Kiin／Canyon、KT 五人、KRX 全隊、BNK 四人、NS 四人），沒有任何一位明星選手的『加盟』官方公告。Zeus 回 T1 仍是傳聞：多家外媒轉述，源頭是 11-15 的匿名微博；T1 只回應『確定了會另外公告』；HLE 到 11-17 晚上連 Zeus 合約結束的公告都還沒發。T1 一軍（Doran）、HLE 選手（Zeus、Kanavi）、DK（ShowMaker）三隊都沒有選手公告。",
+  "news": [
+    {
+      "id": "F1", "who": "Kiin、Canyon（GEN）",
+      "claim": "GEN 在 11-17 透過官方社群宣布與 Kiin、Canyon 的合約結束，兩人成為自由球員。三年合作畫下句點。",
+      "status": "official",
+      "evidence": "붐바야 YgciMyEHT-0 第 8 秒畫面出現 GEN 的『THANK YOU KIIN』『THANK YOU CANYON』公告圖；第 14 秒字卡寫 GEN 是上午 9 點第一個發公告的隊伍",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323447&site=lol",
+      "source2": "https://www.invenglobal.com/articles/28679/geng-parts-ways-with-kiin-and-canyon-ending-three-year-journey；https://esport.vision/lol/news/kiin-canyon-leave-geng-free-agents-2027（11-17）",
+      "outlet": "Inven，記者 신연재", "date": "2026-11-17 09:19",
+      "quote": "GEN 感謝 Kiin 一直以穩定的表現帶領隊伍；也說會長久記得和 Canyon 一起寫下的榮耀時刻（轉述）",
+      "caveat": "公告只說合約結束，沒有說不會再談。前例：2025 年 Canyon 合約到期成為自由球員，隔天早上就跟 GEN 續約（Inven Global 2025-11-18 https://www.invenglobal.com/articles/19909/canyon-re-signs-with-geng-commits-to-2026-worlds-championship-push）。所以不可以講『Kiin、Canyon 離開 GEN』，要講『GEN 宣布合約結束、兩人成為自由球員』。clip.dor.gg 的『開市即終止合約』說法：我在 dor.gg 兩頁（lck-free-agency-stove-league、geng-roster-contracts）都找不到這句，只有『合約到期日 11-16』（依 Riot 合約資料庫）。這條現在已被 GEN 官方公告取代，dor.gg 不用再引。"
+    },
+    {
+      "id": "F2", "who": "KT Rolster",
+      "claim": "KT 在 11-17 透過官方社群宣布與 Effort、Jiwoo、Ghost、실비（이승복）、Pollu 五名選手以及教練 Sonstar 合約結束。",
+      "status": "official",
+      "evidence": "붐바야 YgciMyEHT-0 第 8 秒畫面有 KT 的『FAREWELL EFFORT』『FAREWELL GHOST』公告圖（另外三人的圖沒看到）",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323460&site=lol",
+      "source2": "https://esport.vision/lol/news/kt-rolster-2027-roster-cuzz-leaves-raptor-taeyoon-kellin（11-17，寫 KT 發了聲明並引用道別文）",
+      "outlet": "Inven，記者 김홍제", "date": "2026-11-17 10:11",
+      "quote": "KT 宣布與 Effort、Jiwoo、Ghost、실비、Pollu 合約結束（轉述）",
+      "caveat": "「실비 이승복」是 Inven 的寫法，英文 ID 我沒查證，畫面上不要寫這個人。Bdd、PerfecT 已在 10 月官方續約到 2028（Inven Global 2026-10-08；國民日報 2026-10-28 寫兩年續約）。"
+    },
+    {
+      "id": "F3", "who": "Cuzz（KT→DNS）",
+      "claim": "Cuzz 離開 KT，回到 DN SOOPers（DNS），這是他兩年後重回這支隊伍。",
+      "status": "report",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323501&site=lol（18:11 離隊）；https://www.inven.co.kr/webzine/news/?news=323503&site=lol（19:06 加盟 DNS）",
+      "outlet": "Inven，記者 김홍제（兩篇都標 [오피셜]）", "date": "2026-11-17 18:11／19:06",
+      "quote": "Cuzz 結束在 KT 的生涯，回到 DN SOOPers（轉述）",
+      "caveat": "Inven 標了 [오피셜]，但加盟那篇沒寫是誰、在哪個管道公告；原公告我沒看到，所以標 report。Sheep Esports 11-17 先以消息來源報導（붐바야 263 秒畫面引用）。"
+    },
+    {
+      "id": "F4", "who": "BNK FEARX 四人",
+      "claim": "BNK FEARX 在 11-17 透過官方社群宣布與 Clear、Raptor、Taeyoon、Kellin 合約結束。",
+      "status": "report",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323446&site=lol",
+      "outlet": "Inven，記者 신연재，標 [오피셜]", "date": "2026-11-17 09:10",
+      "quote": "BNK 送走多名主力，說會為踏上新挑戰的選手加油（轉述）",
+      "caveat": "Inven 寫明是官方社群公告，但原公告圖我沒看到（붐바야 80 秒只有選手宣傳照），所以照規則標 report。內文沒有提到 KT。"
+    },
+    {
+      "id": "F5", "who": "Raptor、Taeyoon、Kellin → KT",
+      "claim": "Sheep Esports 引述消息來源：BNK 的 Raptor、Taeyoon、Kellin 預計加盟 KT。",
+      "status": "report",
+      "source": "https://esport.vision/lol/news/kt-rolster-2027-roster-cuzz-leaves-raptor-taeyoon-kellin",
+      "source2": "Sheep Esports 原文 403；10-18 首次報導（esport.vision 寫的日期）；clip.dor.gg 11-12 前也引用",
+      "outlet": "Sheep Esports（匿名消息來源）；esport.vision 轉述", "date": "首報 2026-10-18；esport.vision 2026-11-17",
+      "quote": "三人與 BNK 的合約 11-17 結束、成為自由球員，轉往 KT 仍是傳言；BNK 之前說沒有允許選手接觸其他隊（轉述 esport.vision）",
+      "caveat": "KT 沒有公告。前半（三人成為自由球員）可以講，後半（去 KT）一定要標『報導』。esport.vision 自己把這件事寫成 rumour。"
+    },
+    {
+      "id": "F6", "who": "VicLa（BNK）",
+      "claim": "VicLa 續留 BNK FEARX，並擔任 2027 隊長。",
+      "status": "official",
+      "evidence": "붐바야 YgciMyEHT-0 231–247 秒畫面有 BNK 的『CONTRACT EXTENSION VicLa』公告圖，字卡寫『BNK 官方・上午 9 點 30 分』",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323456&site=lol",
+      "outlet": "Inven，記者 김홍제", "date": "2026-11-17 09:38",
+      "quote": "VicLa 2027 年也和 BNK 一起，還會擔任隊長（轉述）",
+      "caveat": "合約年限沒公布。"
+    },
+    {
+      "id": "F7", "who": "農心 NS",
+      "claim": "NS 在 11-17 透過官方社群宣布與 Sponge、Scout、Diable、Lehends 四名主力以及教練 김재희 合約結束；同樣今年到期的 Kingen 不在名單裡，隊方說目前沒有可以說的。",
+      "status": "report",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323477&site=lol",
+      "outlet": "Inven，記者 신연재，標 [오피셜]", "date": "2026-11-17 12:39",
+      "quote": "NS 宣布除了 Kingen 以外的四名主力合約結束；隊方對 Kingen 表示『目前沒有能說的部分』（轉述）",
+      "caveat": "原公告圖沒看到，照規則標 report。"
+    },
+    {
+      "id": "F8", "who": "Kiwoom DRX（KRX）",
+      "claim": "KRX 用一則貼文宣布一軍選手（Rich、Willer、Vincenzo、Ucal、Aiming、Andil 等）與教練團全部合約結束。",
+      "status": "official",
+      "evidence": "붐바야 YgciMyEHT-0 62 秒畫面有 KRX 官方 X 貼文截圖（『ROSTER UPDATE』）",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323450&site=lol",
+      "outlet": "Inven，記者 김홍제", "date": "2026-11-17 09:32",
+      "quote": "KRX 宣布 2026 年一軍選手與教練團全員合約結束（轉述）",
+      "caveat": "截圖字太小，名單以 Inven 為準。"
+    },
+    {
+      "id": "F9", "who": "HLE 教練團",
+      "claim": "HLE 在 11-17 宣布監督 Homme（尹成英）與教練 Shin 合約結束；當晚再宣布由教練 Mowgli（이재하）升任新監督。",
+      "status": "official（監督離隊）／report（新監督）",
+      "evidence": "붐바야 YgciMyEHT-0 140 秒畫面有 HLE『THANK YOU Farewell』公告圖（Homme、Shin），字卡寫『HLE 官方・上午 9 點』；新監督的原公告沒看到",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323461&site=lol（10:12 離隊）；https://www.inven.co.kr/webzine/news/?news=323506&site=lol（20:53 新監督，標 [오피셜]）",
+      "outlet": "Inven，記者 신연재／김홍제", "date": "2026-11-17",
+      "quote": "Homme 帶隊拿下隊史第一座 MSI，世界賽止步瑞士輪；Mowgli 當了三年教練，第一次當監督（轉述）",
+      "caveat": "HLE 這天發了教練公告，卻沒有發任何選手公告（見 F13）。"
+    },
+    {
+      "id": "F10", "who": "HLE 新教練（爆料）",
+      "claim": "Inven 獨家：前 KT 教練 Sonstar 與輔助 Life（轉任教練）有望加入 HLE。",
+      "status": "report（單一出處）",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323507&site=lol",
+      "outlet": "Inven，記者 신연재，標 [단독]", "date": "2026-11-17 21:54",
+      "quote": "兩人加入 HLE 教練團『有力』（轉述）",
+      "caveat": "獨家，HLE 沒公告。"
+    },
+    {
+      "id": "F11", "who": "T1",
+      "claim": "T1 上午 9 點後只公告了二軍（T1 Esports Academy）的合約結束，包括 Cloud；一軍（Doran）沒有任何公告。",
+      "status": "official（Cloud 合約結束）；Doran＝未公告",
+      "evidence": "붐바야 YgciMyEHT-0 116 秒畫面有 T1 官方 X 貼文截圖『Thank you, Cloud』；同畫面字卡寫『T1 官方・上午 9 點後只結束二軍合約：구티、사이퍼、클라우드』",
+      "source": "https://www.youtube.com/watch?v=YgciMyEHT-0（116 秒）",
+      "outlet": "붐바야（YouTube 新聞頻道）", "date": "2026-11-17",
+      "caveat": "구티、사이퍼 兩人名字只有這支影片的字卡（單一出處），畫面上不要寫。Inven 列表到 11-17 21:54 沒有任何 T1 一軍公告。"
+    },
+    {
+      "id": "F12", "who": "T1 監督（爆料）",
+      "claim": "Inven 獨家：前 T1 教練 Roach（김강희）有望以監督身分回 T1；T1 原教練團合約在 11-17 上午 9 點到期。",
+      "status": "report（單一出處）",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323445&site=lol",
+      "outlet": "Inven，記者 신연재，標 [단독]", "date": "2026-11-17 09:35",
+      "quote": "Roach 2023、2024 在 T1 一軍拿下世界賽二連霸，2024 季後入伍、8 月退伍，2027 年接 T1 一軍監督的可能性高（轉述）",
+      "caveat": "T1 沒有公告。這篇沒有提到 Zeus 或 Doran。"
+    },
+    {
+      "id": "F13", "who": "Zeus（HLE）—本片主角",
+      "claim": "Zeus 回 T1：外媒說已談妥兩年＋一年選擇權、原本預計 11-17 公告；但到 11-18 上午為止 T1、HLE、Zeus 都沒有公告。HLE 也還沒發 Zeus（和 Kanavi）的合約結束公告。",
+      "status": "rumor",
+      "source": "https://esport.vision/lol/news/zeus-reportedly-returning-to-t1-lck-2027（11-16 發、11-17 更新，消息來源只寫『insiders』）",
+      "source2": "Strafe 11-15（作者 Bruno Rodrigues）追到源頭是 11-15 一則匿名微博貼文，再往前是韓國論壇的傳言 https://www.strafe.com/news/read/zeus-rumored-to-return-to-t1-in-2027-on-two-year-deal-with-third-year-option/；韓媒 글로벌이코노믹 11-17 08:31（記者 김진태）轉述外媒並取得 T1 回應 https://www.g-enews.com/article/ICT/2026/11/20261117074452186038169980b3_1；bo3.gg 同樣轉述（頁面打不開，只看到標題）",
+      "outlet": "esport.vision（無作者）、Strafe、글로벌이코노믹", "date": "2026-11-15～17",
+      "quote": "T1 關係人士：『Zeus 的合約如果確定，會另外發公告』，對簽約內容不多說（글로벌이코노믹，轉述）；Strafe：T1、HLE、Zeus 都沒有證實，條件也沒有獨立證實（轉述）",
+      "observed": "HLE 11-17 發了監督離隊與新監督的公告，卻沒有任何選手公告（Inven 列表；붐바야 122 秒字卡『HLE：Zeus、Kanavi 還沒有發表』）。韓國頻道 도로롤 -NwPGyY4Pvc（11-17）說 HLE 該發的 Zeus 合約結束公告沒出現、T1 也沒提，篤定回歸的 T1 粉絲開始不安。",
+      "caveat": "沒有任何一家韓國媒體用自己的消息來源報導『Zeus 和 T1 談妥』；外媒的源頭是匿名微博。所以標 rumor，不是 report。可以講的事實是：①Zeus 世界賽前拒絕 HLE 提前續約（Inven 11-02 記者 이두현，report）；②Zeus 的 HLE 合約 11-16 到期（etoday 11-13 引 Riot 合約資料庫，report）；③T1 說『確定了會另外公告』（韓媒取得的回應）。不可以講『Zeus 已經回 T1』『Zeus 簽了 2+1』。"
+    },
+    {
+      "id": "F14", "who": "Doran（T1）",
+      "claim": "Doran 的 T1 合約 11-16 到期；到 11-18 上午 T1 對他沒有任何公告（續約或結束都沒有）。",
+      "status": "report（到期）；去向＝查不到",
+      "source": "https://www.etoday.co.kr/news/view/2647803（11-13 到期名單）；Strafe 11-15 引 Riot 合約資料庫：Doran 的合約沒有延到 2027",
+      "caveat": "Inven 論壇有『티원 도란 재계약』貼文，是網友呼籲，沒有任何出處（https://www.inven.co.kr/board/lol/4625/4288457），不能用。"
+    },
+    {
+      "id": "F15", "who": "Kanavi（HLE）",
+      "claim": "Kanavi 的 HLE 合約（2026 一年約）11-16 到期；HLE 到 11-17 晚上沒有公告。",
+      "status": "report（到期）；去向＝查不到",
+      "source": "https://www.etoday.co.kr/news/view/2647803；一年約見 2025-11-23 HLE 官方社群公告的媒體轉述（韓國經濟 https://www.hankyung.com/article/202511230291i，只看到摘要）",
+      "caveat": "『Kanavi 去 KRX』是 11 月初的頻道傳聞（舊選題單 N13），KRX 現在已經全隊清空，傳聞沒有後續，不要講。"
+    },
+    {
+      "id": "F16", "who": "ShowMaker（DK）",
+      "claim": "ShowMaker 合約 11-16 到期；DK 到 11-17 為止沒有發任何選手合約公告。",
+      "status": "report（到期）；DK 沒公告是觀察（單一出處：붐바야 128 秒字卡）",
+      "source": "https://www.etoday.co.kr/news/view/2647803；https://www.youtube.com/watch?v=YgciMyEHT-0（128 秒）",
+      "caveat": "DK 2026-07-16 官方承認欠薪並表示正在出售（GameMeca，舊選題單 N12）。진일보 11-18 寫『DK 16 日宣布結束 FC Online 隊』，這篇把 Canyon 誤寫成 Kanavi，可信度低，單一出處，不用。"
+    },
+    {
+      "id": "F17", "who": "Deft → NS",
+      "claim": "Deft 11-18 退伍；韓媒報導他已確定加入農心 NS，NS 還沒有官方公告。",
+      "status": "report",
+      "source": "https://www.wikitree.co.kr/articles/1168586",
+      "source2": "국민일보 2026-10-28（記者 윤민섭，寫『據悉』）https://www.kmib.co.kr/article/20261027502176；데일리e스포츠 2026-10-11（匿名關係者）；Strafe 2026-10-10 引 LEC Wooloo；esport.vision 2026-11-14（寫退伍日 11-18、NS 預計退伍後公告）",
+      "outlet": "위키트리，記者 권미정", "date": "2026-10-23 14:09",
+      "quote": "NS 關係人士對 wikitree 說『Deft 的入隊已經確定』；合約年限、年薪沒有公開；退伍日是 11 月 18 日（轉述）",
+      "caveat": "有具名媒體＋隊方關係人士的說法，所以是 report 不是 rumor；但沒有官方公告。붐바야 287 秒說法律上 19 日 0 時才是平民身分，官宣最快可能在那之後（單一出處的推測，不要講成時間表）。arca.live 有匿名貼文說『最終告吹』，沒有任何具名出處，不用。"
+    },
+    {
+      "id": "F18", "who": "HANJIN BRION",
+      "claim": "BRION 2026 年先發五人（Casting、GIDEON、Roamer、Teddy、Namgung）全員續留 2027。",
+      "status": "report",
+      "source": "Sheep Esports 消息來源報導（原頁 403，只看到搜尋摘要）；etoday 2026-11-13 https://www.etoday.co.kr/news/view/2647803；진일보 2026-11-18 https://www.jnilbo.com/news/articleView.html?idxno=90000083824",
+      "caveat": "找不到 BRION 的官方公告；진일보 這篇有人名錯誤，只當第三個出處。"
+    },
+    {
+      "id": "F19", "who": "DNS",
+      "claim": "DNS 監督 Gogoong（유병준）續約到 2028（11-17 上午 10 點公告）；DuDu 續約到 2028（11-16 公告）。",
+      "status": "official（Gogoong）／report（DuDu）",
+      "evidence": "붐바야 YgciMyEHT-0 255 秒畫面有 DNS 官方 X 貼文截圖『RE-SIGN』（Gogoong）",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323430&site=lol（DuDu，11-16 20:27，標 [오피셜]）",
+      "caveat": "台灣觀眾關注度低，CH4 可以不講。"
+    },
+    {
+      "id": "F20", "who": "BNK 監督",
+      "claim": "BNK FEARX 11-15 宣布教練 Ladder 升任監督（到 2028），原監督 Edo 轉任總監督。",
+      "status": "report",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323396&site=lol（11-16 10:27，標 [오피셜]）",
+      "caveat": "舊選題單把這條標 official；照這次的規則（要看到原公告）改標 report。"
+    },
+    {
+      "id": "F21", "who": "Nuguri",
+      "claim": "Inven 獨家：Nuguri 在退役約四年後試探復出。",
+      "status": "report（單一出處）",
+      "source": "https://www.inven.co.kr/webzine/news/?news=323467&site=lol",
+      "outlet": "Inven [단독]", "date": "2026-11-17 10:44",
+      "caveat": "標題是『타진』（試探），不是簽約。"
+    },
+    {
+      "id": "F22", "who": "Canyon → HLE（傳聞）",
+      "claim": "韓國頻道轉述匿名爆料者：HLE 有接觸 Canyon，Canyon 傾向 HLE。",
+      "status": "rumor",
+      "source": "https://www.youtube.com/watch?v=-NwPGyY4Pvc（도로롤，11-17，60–92 秒，listen.py 聽到）；https://www.youtube.com/watch?v=lPZOxLubjvE（붐바야 11-17 標題『캐니언 한화생명 유력!』，內容沒看）",
+      "caveat": "源頭是匿名『썰쟁이』，只能放在『網友在傳』，畫面標紅色『傳聞』，不要放進鉤子。"
+    }
+  ],
+  "not_found": [
+    "Zeus、Kanavi、Doran、ShowMaker 四人：所屬隊伍的任何合約公告（到 11-17 21:54 的 Inven 列表、붐바야 11-17 整理都沒有）。",
+    "任何一位明星選手的『加盟』官方公告：0 則。",
+    "KT 官方確認 Raptor、Taeyoon、Kellin 加盟：沒有。",
+    "BRION 全員續約的官方公告：沒有。",
+    "NS 官方公告 Deft 加盟：沒有（預計退伍後）。",
+    "官方原貼文網址：X（402）、IG（要登入）都打不開；標 official 的條目都靠新聞影片裡的公告圖／截圖。建議主對話用瀏覽器開各隊 X 補網址。",
+    "LCK 官方對開市的公告原文：沒找到（時間依 etoday 引 Riot 全球規章）。",
+    "Taeyoon、Kellin、Cuzz 的正面臉畫面：沒找到（LCK 官方 KT vs BFX 精華 f2ahGjE8KmE peek 兩次都沒產出縮圖）。"
+  ],
+  "do_not_use": [
+    {"what": "Zeus『已經』回 T1、『簽了 2+1』『3 年』", "why": "源頭是匿名微博（Strafe），沒有任何官方或具名韓媒證實（F13）。"},
+    {"what": "Kiin 2027 年入伍", "why": "只出現在一則粉絲社群貼文的搜尋摘要，沒有任何出處。"},
+    {"what": "Deft 加盟 NS『最終告吹』", "why": "arca.live 匿名貼文。"},
+    {"what": "Canyon 確定去 HLE", "why": "匿名爆料者（F22）。"},
+    {"what": "DK 結束 FC Online 隊、DK 解散說", "why": "진일보單一出處且有人名錯誤；解散說沒有具名報導。"},
+    {"what": "『Doran 已續約』", "why": "Inven 論壇網友貼文，沒有出處。"},
+    {"what": "esportstransfer、namu.wiki、fmkorea 整理的名單與判斷", "why": "使用者編輯或社群整理；fmkorea 11-10 的整理自己寫明『全部是傳聞』。"},
+    {"what": "붐바야、도로롤等韓國頻道自己做的字卡與選手宣傳照拼圖", "why": "可以當查證線索；畫面能不用就不用（那是他們的編排），要用只取官方公告圖那一格、≤4 秒並標出處。"}
+  ],
+  "project": {
+    "title_working": "Zeus 回 T1 了嗎？2027 LCK 轉會期開市整理（長片 16:9，約 8 分鐘）＋ 2 支導流 Shorts",
+    "tone": "熱血激昂（使用者 2026-11-16 確認）。熱血是語氣，每條消息要先喊等級，不能把傳聞講成定案。",
+    "zeus_verdict": {
+      "level": "rumor（傳聞）",
+      "why": "外媒 esport.vision 的消息來源只寫『insiders』，Strafe 追到源頭是 11-15 一則匿名微博；沒有任何韓國媒體用自己的消息來源報導。T1 對韓媒只說『確定了會另外公告』。HLE 到 11-17 晚上還沒發 Zeus 的合約結束公告。",
+      "reveal_line_3m00": "「到今天為止——Zeus 回 T1，是【傳聞】。外媒說談好兩年加一年，但源頭是一則匿名微博；T1 只說『確定了會另外公告』；HLE 連 Zeus 的合約結束都還沒公告。」",
+      "upgrade_rule": "上架前再查一次 T1、HLE 官方 X。T1 一發 Zeus 公告，3:00 揭曉改成『官方』、Shorts 1 重剪；只有韓媒具名報導（例如 Inven [단독] 寫 Zeus 和 T1 談妥）就改成『報導』。"
+    },
+    "official_count": "嚴格算（看到原公告圖或截圖）＝7 則：GEN Kiin／Canyon（F1）、KT 五人＋教練（F2）、BNK VicLa 續約（F6）、KRX 全隊（F8）、HLE 監督 Homme 離隊（F9）、T1 二軍 Cloud（F11）、DNS 監督續約（F19）。媒體標 [오피셜] 但我沒看到原公告的＝6 則，標 report：Cuzz（F3）、BNK 四人（F4）、NS 四人（F7）、HLE 新監督（F9 後半）、DuDu（F19 後半）、BNK Ladder（F20）。明星選手的加盟官方公告＝0 則。",
+    "trend": {
+      "summary": "開市第一天韓國 YouTube 的轉會整理全面爆量。觀眾最買單的有兩件事：一是 GEN 上野被說『謝謝』，二是 Zeus 到底回不回 T1。連韓國頻道都開始做『追出處』，所以『分級查證』正好就是市場要的東西。以下觀看數都是公開數字，含重播。",
+      "pain_points": [
+        "亞軍 GEN 一開市就對 Kiin、Canyon 說謝謝，粉絲怕拆隊。依據：붐바야 YgciMyEHT-0（開市整理，1 天，日均 54.3 萬，爆款比 4.02）；GEN 官方決賽幕後 6LFBpAXyego 上傳 1 天 21 萬觀看；핑찍어 g9Fa20J6ESE『Canyon 在 GEN 的最後一次決賽？』爆款比 9.06。",
+        "T1 一軍完全沒公告、HLE 不發 Zeus 公告，『該來的公告沒來』讓粉絲焦慮。依據：도로롤 -NwPGyY4Pvc（訂閱 5,200，日均 6 萬，爆款比 11.6）。"
+      ],
+      "thrill_points": [
+        "Zeus 回 T1、2023–24 冠軍上路重組的想像。依據：핑찍어 kEe7nlz7JsE（訂閱 2,430，日均 1.2 萬，爆款比 35.65）；롤카 vS9ZvWgS548『Zeus 基本確定回 T1…』爆款比 16.22；티모준위 NNwqjoGDO9A 日均 22.3 萬。",
+        "教練大洗牌：Roach 回 T1、HLE 換帥。依據：아리tv ryBYTWdX1Kw 日均 16.1 萬；롤고리즘 aJiCIpe4CkE（訂閱 1,040，爆款比 16.1）。"
+      ],
+      "controversy": [
+        "Zeus 回 T1 到底真的假的。韓國小頻道專做『追出處』的影片也爆：신의 한 수 CbaNZiclVNw『3 年合約說，追出處之後…』爆款比 13.16、qqYu2rsJLyo 爆款比 16.94；롤 하이라이트TV qdu-w1lrCLA『用實際貼文確認』（訂閱 95，爆款比 17.94）；협곡통신 SuEGql7-jNs（訂閱 39，日均 1.6 萬）。",
+        "『先說謝謝、後說歡迎回來』：韓國隊伍在選手進自由市場時先發 Thank you，去年 Canyon 隔天就續約。Reddit 有人專門討論（붐바야 359 秒引用），這是反常識的點。"
+      ],
+      "zh_market_gap": "中文關鍵字幾乎沒有同題材（舊選題單：一週最高日均不到 2,000）；台灣觀眾要看繁中分級整理只能找韓文二手資料。"
+    },
+    "chapters_need_cards": [
+      "0:30–1:15 規則：沒有任何可用畫面，全靠數據卡（時間軸 11-15 教練解禁 → 11-16 23:59 UTC 到期 → 台灣 11-17 08:00 開市；UTC 與台灣時間對照；等級圖例）。",
+      "3:00 揭曉：全螢幕等級章（自製）。",
+      "3:00–4:15 CH2 T1 上路：Doran 畫面有 3 段，但『T1 一軍零公告』這件事只能用數據卡說（T1 陣容卡：Faker、Keria 到 2029；Oner、Peyz 到 2028；上路格『?』；二軍 Cloud 已公告）。",
+      "5:30–6:45 CH4：Raptor、Deft 有臉；Taeyoon、Kellin、Cuzz 沒有臉，要用『隊伍間箭頭』數據卡撐（KT 出：Effort、Jiwoo、Ghost、Cuzz；KT 傳進：Raptor、Taeyoon、Kellin〔報導〕；NS：Deft〔報導〕；BRION 全員續留〔報導〕）。",
+      "6:45–7:30 反轉：到期看板翻牌全靠數據卡（官方結束：Kiin、Canyon；未公告：Zeus、Kanavi、Doran、ShowMaker；前例卡：2025 年 Canyon 到期隔天續約）。"
+    ],
+    "materials": [
+      {"type": "官方影片（T1 2024 Zeus 告別片）", "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y", "channel": "T1", "ranges": [[11, 17, "Zeus 練習生時期正面自我介紹（字幕『上路 Zeus 崔宇齊』）"], [147, 153, "世界賽冠軍舞台、獎盃（遠景）"], [163, 171, "『THANK YOU ZEUS』告別卡，Zeus 抱獎盃笑"]], "peek": "0–176 秒已看（3、11、19…171）", "use": "鉤子『兩年前』＋CH1", "risk": "隊伍官方影片（中高）；2024-11-23 上傳、91 萬觀看"},
+      {"type": "選手採訪（Zeus 本人，Sheep Esports）", "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw", "ranges": [[22, 30, "Zeus 正面中景，HLE 外套"], [40, 52, "說『感到很大的責任、對不起』（人工韓文字幕）"], [97, 104, "Zeus 正面（可當 CTA 結尾、接回開頭）"]], "peek": "舊選題單已確認 22–97 秒", "use": "CH1／CTA", "risk": "媒體採訪（中）"},
+      {"type": "新聞頻道（Zeus 背影、Doran 採訪）", "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA", "channel": "THIRD", "ranges": [[98, 106, "Zeus 背影，外套 ZEUS 10"], [16, 30, "Doran 正面採訪（T1 外套）"], [30, 36, "T1 五人在台上（四強輸 BLG）"]], "peek": "舊選題單已確認", "note": "下方 THIRD 字幕條、左上標誌要用 zoom 裁掉", "use": "鉤子＋CH1＋CH2", "risk": "新聞頻道二創（中高）"},
+      {"type": "比賽精華（T1 vs BLG 四強，LCK 官方）", "url": "https://www.youtube.com/watch?v=EZC69nAoOMs", "ranges": [[582, 588, "左下選手鏡頭名牌 DORAN"], [600, 607, "BLG VICTORY 3–1 T1"]], "peek": "舊選題單已確認", "use": "CH2", "risk": "官方轉播（高），每段 ≤10 秒"},
+      {"type": "世界賽決賽（Cielo 台灣轉播二創）", "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE", "ranges": [[3802, 3808, "右下選手鏡頭名牌 KIIN（第四局 GEN 1 打 BLG）"], [3812, 3818, "右下選手鏡頭名牌 CANYON"], [3837, 3843, "右下 KIIN"], [3847, 3853, "右下 CANYON"], [3978, 3984, "GEN 起身離席，外套背面 KIIN、CANYON"]], "peek": "3800–3860 本次已確認（每 5 秒）；3978–3984 舊選題單已確認", "note": "選手鏡頭很小，要局部放大右下 1.6 倍以上", "use": "CH3", "risk": "官方轉播二創（高），每段 ≤10 秒"},
+      {"type": "選手採訪（Canyon，LCK 官方）", "url": "https://www.youtube.com/watch?v=U9VmBYCPhdc", "ranges": [[32, 39, "Canyon 正面持麥，下方官方名牌『GEN CANYON』與數據條"], [44, 48, "Canyon 正面特寫（無名牌）"]], "peek": "30–90 秒本次已確認", "use": "CH3（補 Canyon 正面臉）", "risk": "官方轉播（高），≤10 秒"},
+      {"type": "選手採訪（Kiin）", "url": "https://www.youtube.com/watch?v=BpO1u-s2JUg", "channel": "롤민일보", "ranges": [[24, 30, "Kiin 正面（GEN 外套）"]], "peek": "舊選題單已確認", "use": "CH3", "risk": "個人／媒體頻道（中）"},
+      {"type": "官方幕後（GEN 決賽 BTS，11-17 上傳）", "url": "https://www.youtube.com/watch?v=6LFBpAXyego", "channel": "Gen.G Esports", "ranges": [[654, 660, "輸掉後舞台遠景，GEN 內嵌字幕『[Chovy] 可惜…』『[Canyon] 太可惜了』"], [944, 950, "GEN 選手擁抱（過去奪冠畫面）"], [994, 1000, "五人在舞台揮手，GEN 字幕『謝謝大家 2026 年也愛 기캐쵸룰듀 和 GEN』"]], "peek": "650–1009 秒本次已看", "note": "794–934 秒戴眼鏡的受訪選手身分沒確認，不要用。畫面有 GEN 內嵌韓文字幕，要另配中文字幕避開", "use": "CH3 情緒收尾（『五個人的最後一次揮手？』只能講成畫面描述，不能說是告別）", "risk": "隊伍官方影片（中高）"},
+      {"type": "新聞頻道（開市第一天整理；含官方公告圖）", "url": "https://www.youtube.com/watch?v=YgciMyEHT-0", "channel": "붐바야", "ranges": [[8, 12, "五張官方公告圖並排：THANK YOU KIIN、THANK YOU CANYON、FAREWELL EFFORT、FAREWELL GHOST、HLE THANK YOU"], [62, 66, "KRX 官方 X 貼文截圖 ROSTER UPDATE"], [116, 120, "T1 官方 X 貼文截圖『Thank you, Cloud』"], [231, 235, "BNK『CONTRACT EXTENSION VicLa』公告圖"]], "peek": "0–360 秒本次已看", "note": "這是別人的編排，只取公告圖那一格局部放大、每段 ≤4 秒並標出處；他們的韓文字卡要裁掉", "use": "CH4 計數器／CH3 開頭", "risk": "新聞頻道二創（中高）"},
+      {"type": "選手採訪（Raptor，LCK 官方，2025）", "url": "https://www.youtube.com/watch?v=BfSuv8AWBKE", "ranges": [[17, 24, "Raptor 正面持麥，下方名牌『PLAYER OF THE MATCH RAPTOR』，BNK 隊服"]], "peek": "10–70 秒本次已確認；12 秒是觀眾席的一般觀眾，不要用", "use": "CH4 KT 段", "risk": "官方轉播（高），≤10 秒"},
+      {"type": "記者會（Deft，2024 世界賽 KT）", "url": "https://www.youtube.com/watch?v=FbveTaX6RgE", "channel": "이포커스", "ranges": [[14, 34, "右邊 Deft 拿麥克風（KT 外套），左邊戴口罩的是監督"]], "peek": "10–100 秒本次已確認", "note": "左上有『WORLDS 24 T1 vs KT』標、下方有該頻道的問題字卡，要裁", "use": "CH4 NS 段", "risk": "媒體頻道（中）"},
+      {"type": "選手採訪（ShowMaker）", "url": "https://www.youtube.com/watch?v=NvhFJnGucak", "channel": "롤민일보", "ranges": [[361, 374, "ShowMaker『明年會怎樣不知道，如果還能打 LCK…』（人工韓文字幕）"]], "peek": "舊選題單：22–97 秒確認 DK 外套；361–374 同機位", "use": "CH4 或反轉段『沒公告的人』", "risk": "中"},
+      {"type": "比賽精華（BLG vs HLE，LCK 官方）", "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk", "ranges": [[2082, 2088, "左下名牌 KANAVI"]], "peek": "舊選題單已確認；Zeus 選手鏡頭仍沒找到", "use": "反轉段『未公告：Kanavi』", "risk": "高，≤10 秒"},
+      {"type": "待搜素材", "search_terms": ["T1 X Zeus 2027（上架前查）", "Hanwha Life Esports X Zeus Kanavi", "BFX Taeyoon Kellin 인터뷰 2026", "Cuzz KT 인터뷰 2026", "농심 데프트 오피셜（11-19 後）"], "use": "官方公告一出就補進 CH1／CH4"},
+      {"type": "原創數據卡（自己做，長片原創性的主體）", "what": "①開市時間軸＋UTC／台灣對照；②等級圖例（官方綠／報導黃／傳聞紅）；③Zeus 出處鏈：匿名微博 → 外媒 → 韓媒轉述 → T1『確定再公告』；④T1 陣容卡（上路『?』）；⑤GEN 陣容卡（Chovy、Ruler、Duro 留；上野空格）；⑥隊伍間箭頭（KT／BNK／NS／DNS）；⑦『已官方』計數器（7）；⑧到期看板翻牌（官方結束／未公告）；⑨前例卡：2025 Canyon 到期隔天續約", "use": "全片，約占一半畫面"}
+    ],
+    "transform": [
+      "旁白解說：每條先喊等級再講內容；Zeus 段做『出處鏈』——一路追到匿名微博，這是韓國爆料頻道不做、我們做的原創價值。",
+      "畫面重組：同一個人用『比賽名牌 → 採訪正面 → 數據卡』三連切，先讓觀眾認人，再聽消息；GEN 段把決賽名牌、Canyon 採訪、GEN 幕後揮手接成『三年 → 一張 Thank you』。",
+      "加快節奏：CH4 每條 10–15 秒，每條配一張箭頭卡＋whoosh；『已官方』計數器每跳一格就是一個小高潮。",
+      "畫中畫：Zeus 段用 ZEUS 10 背影當大畫面、小窗放 2024 T1『THANK YOU ZEUS』卡；反轉段用 GEN 揮手當底、小窗放 2025 Canyon 續約前例卡。",
+      "局部放大：選手鏡頭名牌（KIIN、CANYON、DORAN、KANAVI、RAPTOR）、官方公告圖、X 截圖的日期列都推近 1.4–1.8 倍，當『點名』動作。",
+      "不用鏡像、變調、縮小加框；官方轉播單段 ≤10 秒、全片合計 ≤60 秒；別人新聞頻道的畫面只取官方公告圖那一格。"
+    ]
+  },
+  "items": [
+    {
+      "priority": 1,
+      "topic": "（長片）Zeus 回 T1 了嗎？2027 LCK 轉會期開市整理——查得到的全在這",
+      "angle": "懸念加查證：開頭問 Zeus 回不回 T1，3:00 揭曉『傳聞』，並把出處一路追到匿名微博；中段用 GEN 被說謝謝、T1 零公告、KT 大換血當三個小高潮；反轉段講『說謝謝不等於離隊』。",
+      "why_now": "開市第一天（11-17）韓國同題材日均 54 萬（붐바야）、22 萬（티모준위）、16 萬（아리tv）；小頻道『追出處』型影片爆款比 13–36。Zeus 公告隨時可能出現，越早上架越能吃到搜尋量。",
+      "domain": "gaming",
+      "first_frame": "T1 2024 告別卡『THANK YOU ZEUS』（pVou5L2Fw4Y 163 秒）推近，疊大字『兩年前，T1 說了再見』",
+      "no_context": "是：『THANK YOU ＋ 人名 ＋ 隊徽』不懂前情也看得懂是一則告別；下一格接『今天，他可能回來？』就成立。",
+      "sources": [
+        {"url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y", "channel": "T1", "what": "2024 Zeus 告別片", "ranges": [[163, 171, "THANK YOU ZEUS 卡"], [11, 17, "Zeus 正面自我介紹"]], "subs": "有內嵌韓英字幕"},
+        {"url": "https://www.youtube.com/watch?v=hs1rAgeB-kw", "channel": "Sheep Esports", "what": "Zeus 淘汰採訪", "ranges": [[22, 30, "Zeus 正面"], [40, 52, "『責任、對不起』"]], "subs": true},
+        {"url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE", "channel": "Cielo-聯盟精華", "what": "決賽名牌", "ranges": [[3802, 3808, "KIIN"], [3812, 3818, "CANYON"]], "subs": false},
+        {"url": "https://www.youtube.com/watch?v=6LFBpAXyego", "channel": "Gen.G Esports", "what": "決賽幕後", "ranges": [[994, 1000, "五人揮手"]], "subs": "內嵌韓文"},
+        {"url": "https://www.youtube.com/watch?v=YgciMyEHT-0", "channel": "붐바야", "what": "官方公告圖", "ranges": [[8, 12, "五張 Thank you／Farewell 公告圖"]], "subs": false}
+      ],
+      "facts": ["F1、F2、F6、F8、F9、F11 為官方；F3、F4、F5、F7、F12、F17、F18 為報導；F13（Zeus 回 T1）、F22 為傳聞。到期日依 etoday 2026-11-13 引 Riot 合約資料庫。前例：Inven Global 2025-11-18 Canyon 隔天續約。"],
+      "suggest": {"mode": "narrated（男聲熱血旁白）＋Zeus、ShowMaker 原音各 4–6 秒", "look": "16:9 長片模板；等級色固定（綠／黃／紅）", "length": "7:30–8:30"},
+      "transform": "見 project.transform。原創價值：分級查證、Zeus 出處鏈、到期看板翻牌、前例對照——這些都是我們自己的整理與數據卡，來源畫面只當佐證。",
+      "latest_upload": "2026-11-20 22:00（台灣）；T1 或 HLE 一發 Zeus 公告就改 3:00 揭曉與 CH1，最好在公告後 24 小時內上架",
+      "risk": "版權：LCK 官方轉播、Cielo（高，單段 ≤10 秒、合計 ≤60 秒）；T1、GEN 官方影片（中高）；Sheep、롤민일보、이포커스、THIRD、붐바야（中～中高）。事實：Zeus 一定要標傳聞；Kiin、Canyon 只能說『合約結束、成為自由球員』。"
+    },
+    {
+      "priority": 1,
+      "topic": "（Shorts 1）Zeus 回 T1 了嗎？——我們把出處追到底",
+      "angle": "單一爆點：『外媒說談好了』→ 一路追 → 源頭是一則匿名微博 → T1：『確定了會另外公告』→ 大章『傳聞』。這是爭議點，觀眾會想留言站隊。結尾回到 Zeus 臉＋『公告一出來我們就更新』，接回開頭形成循環。",
+      "why_now": "롤카 vS9ZvWgS548『Zeus 基本確定回 T1』爆款比 16.22，신의 한 수『追出處』兩支爆款比 13–17，핑찍어 35.65：同題材有正反兩派，都在爆。",
+      "domain": "gaming",
+      "first_frame": "Zeus 正面（hs1rAgeB-kw 22 秒）＋大字『回 T1 了嗎？』＋右上紅色問號章",
+      "no_context": "是：人臉＋『回 T1 了嗎？』就是一個是非題，不懂 LoL 的人也知道在問『一個人會不會回老東家』；第 2 秒接 T1 2024『THANK YOU ZEUS』卡補背景。",
+      "sources": [
+        {"url": "https://www.youtube.com/watch?v=hs1rAgeB-kw", "channel": "Sheep Esports", "what": "Zeus 正面", "ranges": [[22, 30, "鉤子"], [97, 104, "結尾循環"]], "subs": true},
+        {"url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y", "channel": "T1", "what": "2024 告別卡", "ranges": [[163, 171, "THANK YOU ZEUS"]], "subs": "內嵌"},
+        {"url": "https://www.youtube.com/watch?v=vfkLAOq-bxA", "channel": "THIRD", "what": "ZEUS 10 背影", "ranges": [[98, 104, "背影"]], "subs": false}
+      ],
+      "facts": ["F13 全文（等級、出處鏈、T1 回應）；Zeus 拒絕 HLE 提前續約（Inven 2026-11-02，report）；HLE 合約 11-16 到期（etoday，report）。"],
+      "suggest": {"mode": "narrated", "look": "pop（總監方案指定；與本週其他支錯開）", "length": "45–55 秒"},
+      "transform": "原創價值是『出處鏈』數據卡（匿名微博 → 外媒 → 韓媒 → T1 回應），我們自己查、自己做；來源畫面只有 3 段 Zeus 鏡頭。",
+      "latest_upload": "2026-11-19 22:00（台灣）。T1 若在這之前公告，整支改成『官方確認』版再上。",
+      "risk": "版權中～中高（Sheep、T1 官方影片、THIRD）。事實風險高：一定標『傳聞』，不講合約年限。"
+    },
+    {
+      "priority": 2,
+      "topic": "（Shorts 2）GEN 對 Kiin、Canyon 說『謝謝』——但去年 Canyon 隔天就回來了",
+      "angle": "反常識：韓國隊伍在選手進自由市場時先發 Thank you。開頭是官方 THANK YOU 公告圖，中段是決賽名牌＋幕後揮手，轉折是『2025 年 Canyon 也收過一樣的公告，隔天續約』，結尾『到期 ≠ 離隊，這次呢？』接回公告圖。跟 Shorts 1 的『追出處』角度不同。",
+      "why_now": "붐바야 開市整理日均 54.3 萬，開頭就是 GEN；GEN 官方決賽幕後 1 天 21 萬觀看；Reddit 有人專門吐槽韓國隊這種『先謝謝再歡迎回來』（붐바야 359 秒引用）。",
+      "domain": "gaming",
+      "first_frame": "GEN 官方『THANK YOU KIIN』『THANK YOU CANYON』兩張公告圖局部放大（붐바야 YgciMyEHT-0 8 秒那格）",
+      "no_context": "是：『THANK YOU＋選手名』一看就懂是告別；反轉『去年隔天就回來』用一張前例卡講清楚。",
+      "sources": [
+        {"url": "https://www.youtube.com/watch?v=YgciMyEHT-0", "channel": "붐바야", "what": "官方公告圖", "ranges": [[8, 12, "THANK YOU KIIN／CANYON（只取這兩格）"]], "subs": false},
+        {"url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE", "channel": "Cielo-聯盟精華", "what": "決賽名牌", "ranges": [[3802, 3808, "KIIN"], [3812, 3818, "CANYON"], [3978, 3984, "離席外套背面"]], "subs": false},
+        {"url": "https://www.youtube.com/watch?v=U9VmBYCPhdc", "channel": "LCK", "what": "Canyon 正面＋名牌", "ranges": [[32, 39, "Canyon"]], "subs": false},
+        {"url": "https://www.youtube.com/watch?v=6LFBpAXyego", "channel": "Gen.G Esports", "what": "幕後", "ranges": [[654, 660, "[Canyon] 太可惜了"], [994, 1000, "五人揮手"]], "subs": "內嵌韓文"},
+        {"url": "https://www.youtube.com/watch?v=BpO1u-s2JUg", "channel": "롤민일보", "what": "Kiin 正面", "ranges": [[24, 30, "Kiin"]], "subs": true}
+      ],
+      "facts": ["F1（GEN 官方，11-17 09:19 Inven）；前例：Inven Global 2025-11-18，Canyon 合約到期隔天早上續約；GEN 剩下的 Chovy、Ruler、Duro 合約到 2027（舊選題單 N6，report）。"],
+      "suggest": {"mode": "narrated＋Canyon『太可惜了』原音 2 秒", "look": "impact（總監方案指定）", "length": "35–45 秒"},
+      "transform": "原創價值：把『官方公告』和『去年前例』並排對照，加上我們的提問；不是轉貼公告。",
+      "latest_upload": "2026-11-20 22:00（台灣）；GEN 若在這之前公告續約或 Kiin／Canyon 有新隊伍，改成『答案揭曉』版",
+      "risk": "版權：Cielo、LCK 官方（高，單段 ≤10 秒）、GEN 官方影片（中高）、붐바야畫面（中高，只取公告圖 ≤4 秒）。事實：不可以說兩人『離開 GEN』或『會回來』。"
+    }
+  ]
+}

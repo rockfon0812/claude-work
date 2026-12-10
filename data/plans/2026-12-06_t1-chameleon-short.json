@@ -1,0 +1,583 @@
+[
+  {
+    "id": "youtube:idea5zqo020@934.0",
+    "series": "t1_live",
+    "length_class": "B",
+    "ab": {
+      "E1": "A",
+      "E2": "B",
+      "E3": "A"
+    },
+    "style": "gaming",
+    "mode": "highlight",
+    "look": "classic",
+    "layout": "fill",
+    "zoom": 1.0,
+    "orig_volume": 1.0,
+    "bgm": "none",
+    "auto_sfx": false,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "sub_font": "huninn",
+    "sub_size": 62,
+    "sub_margin": 830,
+    "title_anim": false,
+    "title_y": 0.02,
+    "credit_y": 0.875,
+    "title": "Faker繪畫教室笑瘋",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v4/s1_b1_robot.mp4",
+    "source_url": "https://www.youtube.com/watch?v=idea5zqo020",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "yt_title": "金教練變身藍白機器人笑瘋 Faker！鬼貼臉找不到乳牛崩潰，Oner 怒喊：旺乎哥看台啦！ #Shorts",
+    "description": "T1 官方 2026 年 12 月 6 日最新實況精華《페이커의 그림 교실》（Faker 的繪畫教室）原聲繁中翻譯精華！\n\n玩《Meccha Chameleon》塗色偽裝躲貓貓：金教練 Roach 完美化身藍白機器人並排坐沙發，笑瘋 Faker 與 Oner；農場地圖鬼貼臉找不到乳牛與小精靈崩潰喊「這騙人的吧？」，Oner 趴泥土堆被 Peanut 秒抓當場怒喊「旺乎哥偷看實況啦！」\n\n※ 全程 100% 保留 T1 官方韓文原聲，補上繁體中文翻譯。\n\n延伸看：完整版熊博士拆解長片（含 Faker 變身生牛肉＆「肉」牌貓咪！上架後點左下角相關影片）\n訂閱熊博士，每天 1 分鐘追 T1／LCK 爆笑實況與電競焦點！",
+    "hashtags": [
+      "Shorts",
+      "T1",
+      "Faker",
+      "Oner",
+      "Keria",
+      "Zeus",
+      "Roach",
+      "Peanut",
+      "Untara",
+      "LCK",
+      "英雄聯盟",
+      "T1實況"
+    ],
+    "emphasis": [
+      "金教練",
+      "第一名",
+      "佩服",
+      "騙人的吧",
+      "偷看實況",
+      "看台",
+      "Oner"
+    ],
+    "cover": {
+      "image": "data/cards/2026-12-06_chameleon_short/cover_src.png",
+      "text": "金教練變機器人|Faker當場笑瘋",
+      "tag": "T1實況",
+      "tag_color": "22C55E"
+    },
+    "design": "使用者 2026-12-06 插隊指定：100% 原聲（mode: highlight、bgm: none、auto_sfx: false）、不剪零碎（僅 2 個完整連續大段：32.5s 藍白機器人＋骰子＆25.05s 使用者指定 t=911s 農場乳牛與喊看台，總長 57.55s ≤58s），直式上下分割呈現大畫面偽裝＋大臉反應，粉圓體 70px 白字黑框無黑底繁中字幕放於下方安全帶（sub_margin=380）零疊字零壓臉；第 40 秒附 E1=A 導流長片跳字。",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-12-06《페이커의 그림 교실》(idea5zqo020)：934–966.5s 金教練 Roach 偽裝藍白機器人並排坐沙發笑瘋 Faker 與 Oner、Oner 偽裝藍骰子；903.5–928.55s 農場地圖 Keria 找不到乳牛與小精靈喊「騙人的吧」、Oner 被 Peanut 秒抓喊「旺乎哥偷看實況啦」。",
+        "url": "https://www.youtube.com/watch?v=idea5zqo020"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-06_chameleon/short_stack_v4/s1_b1_robot.mp4",
+        "start": 0.0,
+        "end": 32.5,
+        "transition": "cut",
+        "note": "原片 934.00–966.50s 完整不斷裂原聲＋自然分鏡直式上下分割：Roach 藍白機器人笑瘋 Faker → Oner 藍骰子 → Oner 狂讚佩服",
+        "source_text": "見 subs（對齊官方燒錄韓英字幕與原音）",
+        "subs": [
+          [
+            1.6,
+            5.8,
+            "（Faker）金教練真的超好笑哈哈哈"
+          ],
+          [
+            6.5,
+            9.1,
+            "哇分數 400！怎麼這麼高，不對吧？"
+          ],
+          [
+            9.1,
+            10.0,
+            "喔耶 500 分！"
+          ],
+          [
+            10.0,
+            12.5,
+            "（Faker）Oner 也藏得很不錯耶哈哈"
+          ],
+          [
+            13.4,
+            15.0,
+            "Oner 這把真的服了"
+          ],
+          [
+            15.0,
+            16.1,
+            "（Oner）這把還不錯吧？"
+          ],
+          [
+            16.1,
+            17.6,
+            "這把真的給你第一名！"
+          ],
+          [
+            17.6,
+            19.6,
+            "（Oner）我終於幹成一件大事了！"
+          ],
+          [
+            19.8,
+            22.2,
+            "（Faker）但金教練真的有夠好笑"
+          ],
+          [
+            22.3,
+            26.5,
+            "（Oner）這到底怎麼想出來的啦！"
+          ],
+          [
+            26.6,
+            29.2,
+            "（Oner）哇這個人真的太扯了哈哈哈"
+          ],
+          [
+            29.8,
+            32.4,
+            "（Oner）我真的超佩服這位哥！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/short_stack_v4/s1_b2_farm.mp4",
+        "start": 0.0,
+        "end": 25.05,
+        "transition": "cut",
+        "note": "原片 903.50–928.55s（含 t=911s）完整不斷裂原聲＋直式上下分割：Keria 找不到乳牛崩潰 → Oner 泥土堆被 Peanut 秒抓怒喊看台",
+        "source_text": "見 subs（對齊官方燒錄韓英字幕與原音）",
+        "subs": [
+          [
+            0.1,
+            1.8,
+            "在哪裡在哪裡？"
+          ],
+          [
+            1.9,
+            4.3,
+            "該不會是你吧？"
+          ],
+          [
+            4.3,
+            6.5,
+            "超傻眼，我剛居然找不到？"
+          ],
+          [
+            6.5,
+            8.3,
+            "真的假的？這騙人的吧？"
+          ],
+          [
+            8.3,
+            10.3,
+            "哇這真的太誇張了！"
+          ],
+          [
+            10.3,
+            12.3,
+            "（Untara）Oner 這個更離譜！"
+          ],
+          [
+            12.3,
+            14.3,
+            "（Untara）金教練比較難找"
+          ],
+          [
+            14.3,
+            15.7,
+            "這居然找不到喔？"
+          ],
+          [
+            15.7,
+            16.7,
+            "（Oner）好，這把穩了…"
+          ],
+          [
+            16.7,
+            18.0,
+            "啊就是這個這個這個！"
+          ],
+          [
+            18.0,
+            20.1,
+            "喔抓到了抓到了！"
+          ],
+          [
+            20.7,
+            22.7,
+            "（Oner）啊等一下，旺乎哥…"
+          ],
+          [
+            22.7,
+            25.0,
+            "（Oner）你偷看實況（看台）啦！！"
+          ]
+        ],
+        "callout": {
+          "text": "完整7分鐘點左下角",
+          "at": 10.5,
+          "dur": 3.5,
+          "color": "22C55E",
+          "y": 0.488
+        }
+      }
+    ]
+  },
+  {
+    "id": "youtube:idea5zqo020@1109.8",
+    "series": "t1_live",
+    "length_class": "B",
+    "ab": {
+      "E1": "A",
+      "E2": "B",
+      "E3": "A"
+    },
+    "style": "gaming",
+    "mode": "highlight",
+    "look": "meme",
+    "layout": "fill",
+    "zoom": 1.0,
+    "orig_volume": 1.0,
+    "bgm": "none",
+    "auto_sfx": false,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "sub_font": "rounded",
+    "sub_size": 62,
+    "sub_margin": 830,
+    "title_anim": false,
+    "title_y": 0.02,
+    "credit_y": 0.875,
+    "title": "Faker神級偽裝掉漆",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v4/s2_b1_izakaya.mp4",
+    "source_url": "https://www.youtube.com/watch?v=idea5zqo020",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "yt_title": "這根本玩成精！Faker 變身居酒屋「肉」牌貓咪，結果頭頂掉漆破功；下一秒變「生牛肉」就在腳邊！ #Shorts",
+    "description": "T1 官方 2026 年 12 月 6 日實況精華《페이커의 그림 교실》（Faker 的繪畫教室）原聲繁中翻譯第 2 彈！\n\n這支收錄 Faker 兩場最離譜的神級偽裝：\n・居酒屋地圖：Faker 完美融入「肉 居酒屋」貓咪招牌，全員看傻喊「李相赫太扯了吧！根本玩成精了」，結果竟因為頭頂油漆突然掉漆破功，只能笑著認栽「原本完美無缺的說」！\n・廚房大廳：Untara 找人找到崩潰喊沒頭緒，隊友直接指著他腳前暗架上的「生牛肉」——竟然就是 Faker 本人！\n\n※ 全程 100% 保留 T1 官方韓文原聲，補上繁體中文翻譯。\n\n延伸看：完整版熊博士拆解長片（含金教練藍白機器人＆農場乳牛！點左下角相關影片）\n訂閱熊博士，每天 1 分鐘追 T1／LCK 爆笑實況！",
+    "hashtags": [
+      "Shorts",
+      "T1",
+      "Faker",
+      "Oner",
+      "Keria",
+      "Untara",
+      "LCK",
+      "英雄聯盟",
+      "T1實況"
+    ],
+    "emphasis": [
+      "李相赫",
+      "玩成精",
+      "超神",
+      "油漆",
+      "完美無缺",
+      "生牛肉",
+      "怎麼找得到"
+    ],
+    "cover": {
+      "image": "data/cards/2026-12-06_chameleon_short/s2_cover_src.png",
+      "text": "Faker變肉招牌|掉漆當場破功",
+      "tag": "T1實況",
+      "tag_color": "22C55E"
+    },
+    "design": "Short #2（與 #1 不同場次、零重疊）：look meme（白條黑字）＋rounded 60px 白字黑框無黑底字幕；100% 原聲零旁白零多餘配樂；僅 2 個完整不斷裂大段（28.1s 居酒屋貓咪招牌掉漆 → 18.05s 廚房生牛肉揭曉，總長 46.15s）。",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-12-06《페이커의 그림 교실》(idea5zqo020)：1109.8–1137.9s 居酒屋地圖 Faker 偽裝肉字貓咪招牌後因頭頂掉漆被發現；612.5–630.55s 廚房大廳 Faker 偽裝生牛肉藏在暗架上。",
+        "url": "https://www.youtube.com/watch?v=idea5zqo020"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-06_chameleon/short_stack_v4/s2_b1_izakaya.mp4",
+        "start": 0.0,
+        "end": 28.1,
+        "transition": "cut",
+        "note": "原片 1109.80–1137.90s 完整不斷裂：Faker 變身居酒屋肉牌貓咪壁畫→全隊驚呼→頭頂掉漆被抓自嘲",
+        "source_text": "見 subs",
+        "subs": [
+          [
+            1.7,
+            4.8,
+            "（Untara）喂～李相赫那什麼鬼啦！"
+          ],
+          [
+            4.8,
+            7.6,
+            "喂李相赫太扯了吧！根本玩成精了！"
+          ],
+          [
+            7.7,
+            11.4,
+            "（Keria）哇這什麼啦？相赫哥超神耶！"
+          ],
+          [
+            11.5,
+            13.5,
+            "這把真的畫超好"
+          ],
+          [
+            13.5,
+            15.8,
+            "這怎麼找？我絕對找不到"
+          ],
+          [
+            17.6,
+            19.7,
+            "【被發現了！】啊抓包了！"
+          ],
+          [
+            19.8,
+            21.8,
+            "喔～找得真好！"
+          ],
+          [
+            21.8,
+            25.4,
+            "（Faker）啊我頭上油漆突然掉了啦…"
+          ],
+          [
+            25.4,
+            28.0,
+            "（Faker）原本完美無缺的說，完蛋了"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/short_stack_v4/s2_b2_steak.mp4",
+        "start": 0.0,
+        "end": 18.05,
+        "transition": "cut",
+        "note": "原片 612.50–630.55s 完整不斷裂：Untara 找無人崩潰→腳前揭曉 Faker 生牛肉→Oner 傻眼 Faker 燦笑",
+        "source_text": "見 subs",
+        "subs": [
+          [
+            0.8,
+            3.8,
+            "（Oner）義真哥多待一下，讓我逆轉！"
+          ],
+          [
+            3.9,
+            6.5,
+            "（Untara）我真的完全沒頭緒耶"
+          ],
+          [
+            6.5,
+            9.2,
+            "（Untara）讓我看看藏哪，得抓點感覺"
+          ],
+          [
+            9.2,
+            11.2,
+            "到底在哪裡？"
+          ],
+          [
+            11.4,
+            12.7,
+            "就在你腳前面！"
+          ],
+          [
+            12.7,
+            15.0,
+            "（Oner）哇什麼鬼？（竟偽裝生牛肉）"
+          ],
+          [
+            15.0,
+            18.0,
+            "（Oner）喂，那塊生牛肉怎麼找得到啦！"
+          ]
+        ],
+        "callout": {
+          "text": "完整7分鐘點左下角",
+          "at": 5.5,
+          "dur": 3.5,
+          "color": "22C55E",
+          "y": 0.488
+        }
+      }
+    ]
+  },
+  {
+    "id": "youtube:idea5zqo020@565.2",
+    "series": "t1_live",
+    "length_class": "B",
+    "ab": {
+      "E1": "A",
+      "E2": "B",
+      "E3": "A"
+    },
+    "style": "gaming",
+    "mode": "highlight",
+    "look": "news",
+    "layout": "fill",
+    "zoom": 1.0,
+    "orig_volume": 1.0,
+    "bgm": "none",
+    "auto_sfx": false,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "sub_font": "wenkai",
+    "sub_size": 62,
+    "sub_margin": 830,
+    "title_anim": false,
+    "title_y": 0.02,
+    "credit_y": 0.875,
+    "title": "Keria破千分Oner窗簾",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v4/s3_b1_kitchen1k.mp4",
+    "source_url": "https://www.youtube.com/watch?v=idea5zqo020",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "yt_title": "把鬼當肥羊刷破 1,000 分！Keria 才剛得意就被抓，抬頭驚見 Oner 變身天花板窗簾！ #Shorts",
+    "description": "T1 官方 2026 年 12 月 6 日實況精華《페이커의 그림 교실》（Faker 的繪畫教室）原聲繁中翻譯第 3 彈！\n\n廚房大廳整段一刀不剪：Keria 偽裝餐桌水果貼臉狂刷分數衝破 1,000 分，全隊傻眼「完全把鬼當肥羊刷」，結果 Keria 剛開口講解「通常都會看桌子底下吧」下一秒當場被抓！轉頭切視角才發現 Oner 竟然變身黃藍窗簾高掛天花板，旁邊還藏著 Zeus，鬼直接從正下方走過去完全沒看到！\n\n※ 全程 100% 保留 T1 官方韓文原聲，補上繁體中文翻譯。\n\n延伸看：完整版熊博士拆解長片（含金教練藍白機器人＆Faker「肉」字招牌！點左下角相關影片）\n訂閱熊博士，每天 1 分鐘追 T1／LCK 爆笑實況！",
+    "hashtags": [
+      "Shorts",
+      "T1",
+      "Keria",
+      "Oner",
+      "Zeus",
+      "Faker",
+      "Peanut",
+      "LCK",
+      "英雄聯盟",
+      "T1實況"
+    ],
+    "emphasis": [
+      "1,000 分",
+      "肥羊",
+      "嚇死我",
+      "Oner 超強",
+      "Zeus"
+    ],
+    "cover": {
+      "image": "data/cards/2026-12-06_chameleon_short/s3_cover_src.png",
+      "text": "Keria狂刷破千分|Oner笑到抱頭",
+      "tag": "T1實況",
+      "tag_color": "22C55E"
+    },
+    "design": "Short #3（與 #1/#2 零重疊）：look news（紅條白字）＋wenkai 60px 白字黑框無黑底字幕；100% 原聲零旁白零多餘配樂；全片僅 1 個完全不斷裂的 46.16 秒連續長鏡頭（廚房大廳 Keria 刷破千分→立旗被抓→Oner 變窗簾與 Zeus）。",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-12-06《페이커의 그림 교실》(idea5zqo020)：565.17–611.33s 廚房大廳 Keria 分數逼近破千、剛說通常看桌下即被抓，Oner 偽裝黃藍窗簾高掛牆上、Zeus 躲在旁未被發現。",
+        "url": "https://www.youtube.com/watch?v=idea5zqo020"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-06_chameleon/short_stack_v4/s3_b1_kitchen1k.mp4",
+        "start": 0.0,
+        "end": 46.16,
+        "transition": "cut",
+        "note": "原片 565.17–611.33s 單一完整不斷裂鏡頭：Keria 刷破千分＋Oner/Keria 狂笑＋Keria 立旗被抓＋Oner 變天花板窗簾",
+        "source_text": "見 subs",
+        "subs": [
+          [
+            0.2,
+            4.8,
+            "（Keria 躲餐桌貼臉狂刷分數…）"
+          ],
+          [
+            5.1,
+            8.6,
+            "（Oner＆Keria 笑瘋）看這裡這裡！"
+          ],
+          [
+            8.7,
+            12.0,
+            "你看 Keria 分數，快破千了！"
+          ],
+          [
+            12.0,
+            13.8,
+            "（Untara）喂，1,000 分？！"
+          ],
+          [
+            13.8,
+            16.6,
+            "怎麼可能拿到 1,000 分啦哈哈"
+          ],
+          [
+            16.8,
+            19.0,
+            "完全把鬼當肥羊在刷耶"
+          ],
+          [
+            19.0,
+            21.4,
+            "（Keria）通常會先看桌子底下吧"
+          ],
+          [
+            21.5,
+            22.8,
+            "喔喔嚇死我！（當場被抓）"
+          ],
+          [
+            22.8,
+            24.2,
+            "找到了嗎？"
+          ],
+          [
+            24.2,
+            25.2,
+            "對，抓到一個了！"
+          ],
+          [
+            25.2,
+            28.8,
+            "超好笑，旺乎哥這個絕對找不到"
+          ],
+          [
+            28.8,
+            30.3,
+            "啊全找到了嗎？"
+          ],
+          [
+            30.3,
+            32.0,
+            "我先幫大家把這局拿下來"
+          ],
+          [
+            32.1,
+            34.0,
+            "Oner 在哪裡啊？"
+          ],
+          [
+            34.0,
+            36.2,
+            "（Oner）我就在你們附近啊"
+          ],
+          [
+            36.3,
+            39.2,
+            "（Keria）啊這裡是什麼？Oner 超強！"
+          ],
+          [
+            39.4,
+            42.2,
+            "這要怎麼抓啦？"
+          ],
+          [
+            42.4,
+            45.8,
+            "（Oner 抱頭狂笑）旁邊還有 Zeus 喔！"
+          ]
+        ],
+        "callout": {
+          "text": "完整7分鐘點左下角",
+          "at": 30.0,
+          "dur": 3.5,
+          "color": "22C55E",
+          "y": 0.488
+        }
+      }
+    ]
+  }
+]

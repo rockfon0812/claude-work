@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-27",
+  "channel_id": "UCzOBTTTM4AdVt3Qvih3AijQ",
+  "studio_data_available": false,
+  "snapshot_summary": {
+    "total_videos": 66,
+    "subscribers": 24,
+    "subscribers_delta_4d": 17,
+    "total_views": 198689,
+    "views_delta_4d": 114597,
+    "median_views": 371.5
+  },
+  "based_on": [
+    "dCya-bvE0co 97,551（4天 +49,178，日增 12,294，中位數 262.6x；LCK 四大上路大風吹）",
+    "iTkIoAb7FQk 20,625（4天 +19,128，日增 4,782，中位數 55.5x；Faker 帶 Peyz 霸凌 Oner/Keria 實況）",
+    "T83tCg5Qolw 15,805（4天 +6,242，日增 1,561，中位數 42.5x；GEN 大洗牌對比 T1）",
+    "m2ivexeDpdc 8,865（4天 +7,102，日增 1,776，中位數 23.9x，29秒互動率 0.68%；Oner+Zeus 實況）",
+    "KI6fmOoNqno 2,317（11/25 上架 48h 破千，互動率 0.95%；Zeus 重返 T1 鎖到 2029）"
+  ],
+  "boost": [
+    {
+      "topic": "LCK 豪門轉會官宣／超級戰艦戰力對決（非重複新進展）",
+      "weight": 3,
+      "people": ["Kiin", "Canyon", "Gumayusi", "Zeka", "Zeus", "Faker"],
+      "why": "近 4 天頻道前 3 爆款佔 2 席（97,551 與 15,805），LoL 賽道中位數 1,000（全頻道 2.69x）；外部 24h 韓網 HLE「Kiin+Canyon+Zeka+Gumayusi」分析片單日 173,820 觀看正熱"
+    },
+    {
+      "topic": "T1 回歸後首秀倒數／實況操作爆點與趣味互動",
+      "weight": 3,
+      "people": ["Zeus", "Faker", "Oner", "Peyz", "Keria"],
+      "why": "T1 實況片近 4 天單支暴漲 +19,128 達 20,625（55.5x 中位數），29 秒短片達 8,865（23.9x）；外部 24h Zeus 回歸 T1 實況五殺單日 20,676 觀看，12/5 巴塞隆納紅牛盃首秀倒數 8 天"
+    },
+    {
+      "topic": "LCK 完整官宣陣容對比（DK 도카쇼스딜／GEN 三新秀／KT 重組）",
+      "weight": 2,
+      "people": ["Doran", "Kanavi", "ShowMaker", "Chovy", "Ruler", "Sharvel", "Siwoo", "Bdd"],
+      "why": "豪門陣容洗牌與對比題材穩定破 4,386–15,805（11.8x–42.5x 中位數），且 GEN（11/24）、KT（11/25）、HLE（11/26）剛完成關鍵官宣"
+    }
+  ],
+  "avoid": [
+    {
+      "topic": "純單局戰報或無敘事單片段操作",
+      "why": "同週對照組 Keria 單片段僅 26 觀看、世界賽單局戰報僅 59 觀看（遠低於中位數 371.5）"
+    },
+    {
+      "topic": "已做過之重複題材（Zeus 簽 3 年官宣、LCK 奢侈稅、Viper 抗癌、BLG 卡車、LPL 規則改革）",
+      "why": "頻道與待審佇列已有完整版本，重複製作易分散推流並降低訂閱轉換"
+    },
+    {
+      "topic": "平鋪直敘無情緒／無懸念標題",
+      "why": "對照組〈T1 2027 陣容只差一則公告〉僅 234 觀看，相較驚嘆號標題（中位數 989.5，2.66x）差距逾 4 倍"
+    }
+  ],
+  "format": {
+    "length": "46–58 秒（中位數 6,762，18.2x）或 ≤30 秒（中位數 5,523.5，14.9x）",
+    "title_patterns": [
+      "出大事了！…",
+      "…？（對比懸念／反差問句）",
+      "具體數字（年份／天數／五殺／勝率／人數）＋情緒驚嘆號"
+    ],
+    "first_frame": "事件主角特寫或高能操作第一格直接進場，0.3 秒內出聲，嚴禁閃頻特效與片頭寒暄"
+  },
+  "sequels": [
+    "HLE 11/26 官宣 Kiin 加盟聯手 Canyon、Zeka、Gumayusi：宇宙戰艦正式成軍，2027 直接硬剛 T1",
+    "Zeus 回歸 T1 實況直接狂砍五殺＋倒數 8 天 12/5 巴塞隆納紅牛盃首秀對決歐洲三雄",
+    "Gen.G 官宣完整 2027 陣容：Chovy＋Ruler 帶 Siwoo＋Sharvel＋Cloud 三新秀豪賭",
+    "DK 2027「Doran+Kanavi+ShowMaker+Smash+Delight」成形：cvMax 領軍能否衝擊冠亞",
+    "KT 2027 陣容塵埃落定：Bdd 留守聯手前 BFX 三核 Raptor＋Taeyoon＋Kellin"
+  ],
+  "quota": {
+    "kr_lol": 5
+  }
+}

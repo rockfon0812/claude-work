@@ -1,0 +1,434 @@
+[
+  {
+    "id": "youtube:P6XNKpeJQvs@2805.0",
+    "brief_id": "kr02",
+    "series": "t1_live",
+    "length_class": "B",
+    "ab": {
+      "E1": "A",
+      "E2": "B",
+      "E3": "B"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "meme",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "sub_font": "rounded",
+    "sub_size": 70,
+    "sub_margin": 325,
+    "title_anim": false,
+    "title_y": 0.035,
+    "credit_y": 0.865,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "T1靈魂三選一|全員答案超真實",
+    "url": "data/work/2026-12-06_kr02/src/w1_2805.mp4",
+    "source_url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "credit": "LCK 官方 YouTube（2026-05-31）",
+    "layout": "zoom",
+    "zoom": 1.65,
+    "bgm": "funny/Sneaky Snitch",
+    "bgm_volume": 0.90,
+    "orig_volume": 1.0,
+    "auto_sfx": false,
+    "yt_title": "跟黃仁勳吃炸雞還是去漢江叫外送？Faker 喊餓秒選炸雞，Doran 竟當場叛變丟包 Keria！ #Shorts",
+    "description": "LCK 官方節目《롤리나잇》Ep.71（2026-05-31）出了一道趣味三選一問答題給 T1 全員：選項 1 是跟張員瑛、Karina、薛侖、Yuna 去漢江叫外送；選項 2 是跟 Faker、Caps、Knight、APA 衝世界彈性五排第一；選項 3 是跟三星李在鎔、現代鄭義宣、SK 崔泰源、NVIDIA 黃仁勳晚上吃炸雞。\n\nKeria 認真選了炸雞團求自我成長，Faker 秒跟進卻只是因為「現在肚子餓，覺得他們會請吃炸雞配飯」；Oner 選了漢江團卻嘴硬直說「純粹喜歡漢江」，被問點什麼外送只笑回「那幾位想吃的」！現場 Doran 先一本正經選打五排學中路，結果 Peyz 面無表情複製 Oner 答案「我喜歡漢江、外送點那幾位想吃的」，沒想到下一秒 Doran 竟當場叛變喊「那人數剛好我也去！」，被主持人吐槽還少一人後，竟直接把 Faker 也拉進漢江團，把 Keria 獨自丟去吃炸雞！\n\n註：節目中的女團成員僅為 LCK 官方節目設計的三選一題目選項，無任何私人關係暗示。僅開頭 1 句前提為 AI 語音（zh-TW-HsiaoChenNeural），主體全程保留 LCK 官方節目韓文原聲，繁中字幕依韓文原音忠實翻譯。資訊截至 2026-12-06。\n\n延伸看：W50《롤리나잇》深度長片（長片上架後補綁）\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "Faker",
+      "Oner",
+      "Keria",
+      "Doran",
+      "Peyz",
+      "T1實況",
+      "電競"
+    ],
+    "design": "t1_live 系列（kr02 急件，E1=A／E2=B 46–56s／E3=B）：highlight 節奏（僅第 0 段 1 句 ≤3 秒前提旁白，中後段零旁白，靠直式三選一字卡＋人名條／解說跳字＋韓文原聲與繁中字幕推動；因 make_short.py 僅於 mode:narrated 合成 say 並啟用原聲 sidechain 壓低配樂，技術欄位填 mode:narrated 搭 orig_volume:1.0）。採 meme 風格（白底黑字常駐頂標 title_anim=false＋純黑背景，與 12-05 pop/classic 及 12-04 news/impact 全換）、源泉圓體粗 rounded 70px 白字黑框無黑底字幕（sub_margin=325 置於影片框下緣安全黑帶，徹底與原片韓文字幕分離）、配樂 funny/Sneaky Snitch（bgm_volume 0.90）。預錄段（w1/w2）均單機位 zoom 1.75 放大並設 cover_subs 0.28–0.30 霧化底端韓文字幕；現場段（w3）無內嵌字幕，特寫 zoom 1.72、四人全景改依說話者 zoom 1.65 切換 focus（Doran 0.18 ↔ 主持人 0.80 ↔ 四人 0.50）。於 70%（Seg 12）置入 E1=A 2.2s 訂閱跳字「訂閱熊博士｜追T1日常」（y=0.205 頂部黑帶不壓臉不擋字幕），白閃 3 次，結尾落於現場笑聲不斷音循環回開場。版權風險：高（LCK 官方節目，≤58s、不遮浮水印、不鏡像改速）。",
+    "cover": {
+      "image": "data/work/2026-12-06_kr02/cover_cands/peyz_495.png",
+      "text": "T1全都愛漢江|黃仁勳輸了？",
+      "tag": "T1實況",
+      "tag_color": "22C55E",
+      "lift": 0.14,
+      "focus": 0.50
+    },
+    "emphasis": [
+      "Faker",
+      "Oner",
+      "Keria",
+      "Doran",
+      "Peyz",
+      "漢江",
+      "炸雞",
+      "好餓",
+      "五排",
+      "學中路",
+      "相赫哥"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "LCK 官方 YouTube 於 2026-05-31 上傳《[롤리나잇] Ep.71 그저 한강을 좋아하는 청년들 (feat. Doran, Peyz)》（P6XNKpeJQvs，長 54:05，2026-12-05 實查 209,224 觀看），節目副標正是「只是單純喜歡漢江的青年們」，全片最高熱度重播區間即落在 46:34–50:51（2794–3051s）。",
+        "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "片中 2807.4–2824.8s：節目預錄出題給 Keria、Oner、Faker 三選一聚會——選項 1「去漢江叫外送吃的：張員瑛、Karina、薛侖、Yuna」；選項 2「衝全世界伺服器五排彈性第一：Faker、Caps、Knight、APA」；選項 3「說有好消息晚上揪吃炸雞的：三星會長李在鎔、現代會長鄭義宣、SK 會長崔泰源、NVIDIA 執行長黃仁勳」。",
+        "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "片中 2824.8–2846.5s：Keria 選炸雞團，理由是「人生價值觀以成長為目標」；Faker 同樣選炸雞團，理由是「總覺得我現在肚子好餓，感覺他們會請我吃炸雞配飯，應該會吃得很香」。",
+        "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs"
+      },
+      {
+        "id": "F4",
+        "level": "official",
+        "text": "片中 2921.0–2946.3s：Oner 選了第 1 組（漢江外送團），一臉正經說「純粹因為我喜歡漢江，喜歡漢江、氣氛又好」，被 PD 追問去漢江要點什麼外送時笑答「看那幾位想吃什麼」。",
+        "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs"
+      },
+      {
+        "id": "F5",
+        "level": "official",
+        "text": "片中 2971.2–3047.2s：現場 Doran 先選第 2 組「彈性積分第一好像也不錯，還能順便學中路」；Peyz 秒答「我應該會去漢江…嗯，我喜歡漢江」，被問點什麼外送回「那幾位想吃的吧」。接著 Doran 當場叛變喊「啊那人數剛好我也去」，被男主持人吐槽「哪有人數剛好，還少一個！要再帶誰？」後，Doran 直接點名「相赫哥（Faker），他有交情嘛」，主持人笑喊把 Faker 也拉進來、把 Keria 丟下。",
+        "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-06_kr02/src/w1_2805.mp4",
+        "start": 0.00,
+        "end": 2.85,
+        "layout": "zoom",
+        "zoom": 1.20,
+        "focus": 0.50,
+        "cover_subs": 0.30,
+        "mute": true,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "say": "T1三選一，全員答案超扯！",
+        "note": "[原片 2805.0–2807.5s] Keria/Oner/Faker 三分割動態開場＋全片唯一 1 句前提旁白（≤3s），cover_subs 0.30 霧化底端韓字",
+        "source_text": "（開頭唯一前提旁白段靜音）",
+        "sfx": [
+          { "name": "pop", "at": 0.0 },
+          { "name": "boom", "at": 0.05 }
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-06_kr02/c1_options.png",
+        "seconds": 2.65,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[自製直式三選一字卡] 零旁白直接交代三個節目選項，紫黑舞台糊底無韓字",
+        "source_text": "（選項字卡：漢江外送／世界五排／吃炸雞）",
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.15 }
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w1_2805.mp4",
+        "start": 19.90,
+        "end": 24.85,
+        "layout": "zoom",
+        "zoom": 1.75,
+        "focus": 0.50,
+        "cover_subs": 0.33,
+        "mute": false,
+        "volume": 2.6,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 2824.9–2829.85s] Keria 單機位放大認真選炸雞團求自我成長（為結尾丟包 Keria 埋伏筆）",
+        "source_text": "[Keria] 저는 좋은 소식이 있으니까 치킨 먹자는... 인생의 가치관이 또 발전이 목표기 때문에",
+        "callout": { "text": "Keria：選炸雞團", "at": 0.15, "dur": 2.3, "color": "00C853", "y": 0.205 },
+        "subs": [
+          [19.90, 22.15, "（Keria）我選晚上吃炸雞那組"],
+          [22.20, 24.85, "（Keria）因為我人生目標是自我成長"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w1_2805.mp4",
+        "start": 35.75,
+        "end": 41.45,
+        "layout": "zoom",
+        "zoom": 1.75,
+        "focus": 0.50,
+        "cover_subs": 0.33,
+        "mute": false,
+        "volume": 2.8,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 2840.75–2846.45s] Faker 單機位放大一臉正經喊餓想蹭炸雞配飯（結尾切於 Oner 發聲前）",
+        "source_text": "[Faker] 왠지 지금 배고파 가지고 치킨에 밥을 사주실 것 같아 가지고 맛있게 먹을 것 같습니다",
+        "callout": { "text": "Faker：也選炸雞！", "at": 0.15, "dur": 2.4, "color": "FFE000", "y": 0.205 },
+        "sfx": [{ "name": "pop", "at": 0.15 }],
+        "subs": [
+          [35.75, 37.45, "（Faker）總覺得我現在好餓"],
+          [37.45, 39.50, "（Faker）感覺他們會請吃炸雞配飯"],
+          [39.50, 41.45, "（Faker）應該會吃得很香"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w2_2920.mp4",
+        "start": 8.00,
+        "end": 12.00,
+        "layout": "zoom",
+        "zoom": 1.75,
+        "focus": 0.50,
+        "cover_subs": 0.33,
+        "mute": false,
+        "volume": 2.4,
+        "transition": "flash",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 2928.0–2932.0s] Oner 單機位放大強辯純粹喜歡漢江（白閃 #2）",
+        "source_text": "[Oner] 아 근데 제가 한강을 좋아해 가지고, 한강을 더 좋아하기도 하고",
+        "callout": { "text": "Oner：選漢江團！", "at": 0.15, "dur": 2.3, "color": "FF6B9D", "y": 0.205 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.15 }
+        ],
+        "subs": [
+          [8.00, 10.45, "（Oner）就、純粹是我喜歡漢江啦"],
+          [10.45, 12.00, "（Oner）特別喜歡漢江"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w2_2920.mp4",
+        "start": 19.65,
+        "end": 24.85,
+        "layout": "zoom",
+        "zoom": 1.75,
+        "focus": 0.50,
+        "cover_subs": 0.33,
+        "mute": false,
+        "volume": 2.5,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 2939.65–2944.85s] PD 追問去漢江點什麼外送，Oner 笑回看那幾位想吃什麼＋留 0.5s 笑聲空間",
+        "source_text": "[PD] 한강 가서 배달음식 어떤 거 시켜? [Oner] 저... 저분들이 원하는 거",
+        "callout": { "text": "嘴硬只愛漢江", "at": 2.1, "dur": 2.3, "color": "FFE000", "y": 0.205 },
+        "sfx": [{ "name": "pop", "at": 2.1 }],
+        "subs": [
+          [19.65, 21.55, "（PD）去漢江要點什麼外送？"],
+          [21.65, 24.45, "（Oner）看、看那幾位想吃什麼～"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 0.85,
+        "end": 3.05,
+        "layout": "zoom",
+        "zoom": 1.48,
+        "focus": 0.46,
+        "mute": false,
+        "volume": 1.8,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 2970.85–2973.05s] 切進現場舞台雙人鏡頭（無內嵌字幕），Doran 認真選彈性五排",
+        "source_text": "[Doran] 자유랭크 1위도 괜찮은 것 같은데",
+        "callout": { "text": "現場！Doran選五排", "at": 0.1, "dur": 2.0, "color": "38BDF8", "y": 0.205 },
+        "subs": [
+          [0.85, 3.05, "（Doran）彈性積分第一好像也不錯"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 6.55,
+        "end": 8.45,
+        "layout": "zoom",
+        "zoom": 1.48,
+        "focus": 0.46,
+        "mute": false,
+        "volume": 1.8,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 2976.55–2978.45s] Doran 接著說想順便學點中路（跳過重複唸名單）",
+        "source_text": "[Doran] 미드도 좀 배우고",
+        "subs": [
+          [6.55, 8.45, "（Doran）還能順便學一下中路"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 9.25,
+        "end": 10.60,
+        "layout": "zoom",
+        "zoom": 1.48,
+        "focus": 0.46,
+        "mute": false,
+        "volume": 1.8,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 2979.25–2980.60s] Doran 補完應該挺好玩的（剪去中間停頓）",
+        "source_text": "[Doran] 재밌을 것 같습니다",
+        "subs": [
+          [9.25, 10.60, "（Doran）應該挺好玩的"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 31.80,
+        "end": 34.10,
+        "layout": "zoom",
+        "zoom": 1.52,
+        "focus": 0.62,
+        "mute": false,
+        "volume": 1.50,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 3001.8–3004.1s] 現場雙人框偏右聚焦 Peyz，淡定秒答去漢江",
+        "source_text": "[Peyz] 저는 한강 갈 것 같습니다",
+        "callout": { "text": "Peyz：我也去漢江", "at": 0.15, "dur": 2.0, "color": "FF6B9D", "y": 0.205 },
+        "subs": [
+          [31.80, 34.10, "（Peyz）我應該會去漢江"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 35.55,
+        "end": 38.55,
+        "layout": "zoom",
+        "zoom": 1.72,
+        "focus": 0.50,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 3005.55–3008.55s] Peyz 高畫質單人大特寫，主持人追問＋Peyz 面無表情回喜歡漢江",
+        "source_text": "[MC] 페이즈도 한강 좋아하나요? [Peyz] 네, 한강 좋아합니다",
+        "subs": [
+          [35.55, 37.00, "（主持）Peyz也喜歡漢江嗎？"],
+          [37.25, 38.55, "（Peyz）嗯，我喜歡漢江"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 40.75,
+        "end": 42.60,
+        "layout": "zoom",
+        "zoom": 1.72,
+        "focus": 0.50,
+        "mute": false,
+        "volume": 1.20,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 3010.75–3012.60s] Peyz 特寫傾聽主持人問去漢江要點什麼外送",
+        "source_text": "[MC] 배달음식 어떤 거 드실 거예요?",
+        "subs": [
+          [40.75, 42.60, "（主持）去漢江要點什麼外送？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 46.30,
+        "end": 49.30,
+        "layout": "zoom",
+        "zoom": 1.72,
+        "focus": 0.50,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 3016.30–3019.30s] Peyz 完美複製 Oner 劇本並偷笑（留 0.65s 笑點空間）＋全片 70% 處 E1=A 2.2s 訂閱鉤子",
+        "source_text": "[Peyz] 저... 저분들이 원하시는 것 같아요",
+        "callout": { "text": "訂閱熊博士｜追T1日常", "at": 0.5, "dur": 2.2, "color": "22C55E", "y": 0.205 },
+        "sfx": [{ "name": "ding", "at": 0.5 }],
+        "subs": [
+          [46.30, 48.75, "（Peyz）那幾位想吃的吧……"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 53.95,
+        "end": 56.75,
+        "layout": "zoom",
+        "zoom": 1.65,
+        "focus": 0.18,
+        "mute": false,
+        "volume": 0.90,
+        "transition": "flash",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 3023.95–3026.75s] 白閃 #3＋左聚焦 Doran 舉麥秒叛變！",
+        "source_text": "[Doran] 아 그러면 수가 맞으니까 저도...",
+        "callout": { "text": "說好學中路呢！？", "at": 0.15, "dur": 2.4, "color": "FF4D4D", "y": 0.205 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "boom", "at": 0.15 }
+        ],
+        "subs": [
+          [53.95, 56.75, "（Doran）啊那人數剛好，我也去…"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 56.75,
+        "end": 60.65,
+        "layout": "zoom",
+        "zoom": 1.65,
+        "focus": 0.80,
+        "mute": false,
+        "volume": 0.72,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 3026.75–3030.65s] 右聚焦主持人！女主持笑趴桌上、男主持大喊還少一人",
+        "source_text": "[MC] 뭔 수가 맞아! 한 명 모자라!",
+        "subs": [
+          [56.75, 59.55, "（主持）哪有人數剛好！"],
+          [59.65, 60.65, "（主持）還少一個啦！"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 62.80,
+        "end": 66.10,
+        "layout": "zoom",
+        "zoom": 1.65,
+        "focus": 0.18,
+        "mute": false,
+        "volume": 0.90,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 3032.80–3036.10s] 左切回 Doran 舉手直接拉 Faker 下水",
+        "source_text": "[MC] 한 명 누구 데려갈 거예요? [Doran] 상혁이 형, 친분이 있으니까...",
+        "callout": { "text": "竟拉Faker下水！", "at": 1.0, "dur": 2.1, "color": "FFE000", "y": 0.205 },
+        "sfx": [{ "name": "pop", "at": 1.0 }],
+        "subs": [
+          [62.80, 63.70, "（主持）還要再帶誰去？"],
+          [63.70, 66.10, "（Doran）相赫哥…他有交情嘛"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+        "start": 66.45,
+        "end": 70.85,
+        "layout": "zoom",
+        "zoom": 1.22,
+        "focus": 0.50,
+        "mute": false,
+        "volume": 0.85,
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026-05-31）",
+        "note": "[原片 3036.45–3040.85s] 四人全景收尾＋保留舞台 LoLLy night 標誌，全場大笑丟包 Keria、實測尾段 -18.8~-22.4 dB 無縫循環",
+        "source_text": "[MC] 아 페이커까지 껴서! 페이커, 오너 해서 케리아 두고!",
+        "callout": { "text": "Keria獨自吃炸雞", "at": 2.4, "dur": 2.0, "color": "FF6B9D", "y": 0.205 },
+        "subs": [
+          [66.45, 68.40, "（主持）把Faker也拉進來湊齊！"],
+          [68.60, 70.85, "（主持）直接把Keria丟下啦！"]
+        ]
+      }
+    ]
+  }
+]

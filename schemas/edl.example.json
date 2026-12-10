@@ -1,0 +1,151 @@
+{
+  "schema_version": "video-production-edl/1.0",
+  "project": {
+    "project_id": "proj_demo_jensen_20261124",
+    "job_id": "job_demo_001",
+    "title": "黃仁勳11天回歸精華導覽",
+    "platform": "youtube_long",
+    "aspect_ratio": "16:9",
+    "language": "zh-TW",
+    "target_duration_ms": 12000,
+    "style": "tech_documentary",
+    "audience": "台灣科技與投資觀眾",
+    "created_at": "2026-11-24T12:40:00+08:00"
+  },
+  "assets": [
+    {
+      "asset_id": "asset_msnow",
+      "path": "data/cache/jensen_2026/msnow_reinstate.mp4",
+      "media_type": "video",
+      "duration_ms": 115000,
+      "width": 1920,
+      "height": 1080,
+      "fps": 29.97,
+      "has_audio": true,
+      "credit": "MS NOW"
+    },
+    {
+      "asset_id": "asset_nightmarket",
+      "path": "data/cache/jensen_2026/casual/lex_jensen_nightmarket.mp4",
+      "media_type": "video",
+      "duration_ms": 110000,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "has_audio": true,
+      "credit": "Lex Fridman"
+    },
+    {
+      "asset_id": "bgm_epic",
+      "path": "assets/bgm/epic/Heroic Age.mp3",
+      "media_type": "audio",
+      "duration_ms": 60000,
+      "has_audio": true,
+      "credit": "Kevin MacLeod (CC BY 4.0)"
+    }
+  ],
+  "timeline": {
+    "duration_ms": 12000,
+    "fps": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "tracks": ["video_main", "audio_main", "audio_bgm", "subtitle_main"]
+  },
+  "clips": [
+    {
+      "clip_id": "clip_01_hook",
+      "asset_id": "asset_msnow",
+      "source_in_ms": 0,
+      "source_out_ms": 6000,
+      "timeline_start_ms": 0,
+      "track": "video_main",
+      "purpose": "hook",
+      "volume": 1.0,
+      "mute": false,
+      "speed": 1.0,
+      "fade_in_ms": 150,
+      "fade_out_ms": 150,
+      "effects": ["none"],
+      "note": "MS NOW anchor breaking news reinstatement"
+    },
+    {
+      "clip_id": "clip_02_broll",
+      "asset_id": "asset_nightmarket",
+      "source_in_ms": 62000,
+      "source_out_ms": 68000,
+      "timeline_start_ms": 6000,
+      "track": "video_main",
+      "purpose": "b_roll",
+      "volume": 0.25,
+      "mute": false,
+      "speed": 1.0,
+      "fade_in_ms": 150,
+      "fade_out_ms": 300,
+      "effects": ["none"],
+      "note": "Jensen Huang casual night market dinner in Taipei"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "format": "srt",
+    "burn_in": true,
+    "font_name": "Microsoft JhengHei",
+    "font_size": 24,
+    "entries": [
+      {
+        "index": 1,
+        "start_ms": 300,
+        "end_ms": 5700,
+        "text": "美國直播突發：輝達董事會全票請回黃仁勳！"
+      },
+      {
+        "index": 2,
+        "start_ms": 6200,
+        "end_ms": 11700,
+        "text": "短短11天奇蹟逆轉，台股供應鏈與夜市人氣再度沸騰！"
+      }
+    ]
+  },
+  "audio_beds": [
+    {
+      "bed_id": "bed_01",
+      "asset_id": "bgm_epic",
+      "source_in_ms": 0,
+      "source_out_ms": 12000,
+      "timeline_start_ms": 0,
+      "volume": 0.18,
+      "fade_in_ms": 500,
+      "fade_out_ms": 800,
+      "loop": true
+    }
+  ],
+  "transitions": [
+    {
+      "from_clip_id": "clip_01_hook",
+      "to_clip_id": "clip_02_broll",
+      "type": "cut",
+      "duration_ms": 0
+    }
+  ],
+  "output": {
+    "output_path": "output/pipeline_runs/job_demo_001/final.mp4",
+    "export_srt_path": "output/pipeline_runs/job_demo_001/final.srt",
+    "container": "mp4",
+    "video_codec": "libx264",
+    "audio_codec": "aac",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "crf": 20,
+    "preset": "veryfast",
+    "audio_bitrate": "192k",
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  "validation": {
+    "validated": false,
+    "validator_version": "1.0.0",
+    "errors": [],
+    "warnings": []
+  }
+}

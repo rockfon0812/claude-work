@@ -1,0 +1,40 @@
+[
+  {
+    "out": "data/cards/2026-12-04_kr02/c1_h2h_stats.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "scale": 0.9,
+    "bg_frame": {
+      "video": "data/cache/kr_20261127/t1_zeus_home.mp4",
+      "t": 41.0
+    },
+    "bg_dim": 0.36,
+    "bg_blur": 18,
+    "rows": [
+      ["總局數", "Zeus 51：69 Kiin", "report"],
+      ["系列賽", "Kiin 24：15 領先", "report"],
+      ["Bo5", "14場剛好 7：7", "38BDF8"],
+      ["轉折點", "Kiin 近期 6 連勝", "F59E0B"]
+    ]
+  },
+  {
+    "out": "data/cards/2026-12-04_kr02/c2_2027_swap.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "scale": 0.9,
+    "bg_frame": {
+      "video": "data/cache/kr_20261127/hle_kiin.mp4",
+      "t": 84.0
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 18,
+    "rows": [
+      ["Zeus", "2座世界冠→回T1", "official"],
+      ["Kiin", "獨缺世界冠→接HLE", "official"],
+      ["2027", "Zeus回T1、Kiin接HLE", "38BDF8"],
+      ["懸念", "誰先奪Bo5第8勝？", "F59E0B"]
+    ]
+  }
+]

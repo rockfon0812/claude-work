@@ -1,0 +1,84 @@
+[
+  {
+    "name": "01_表面超帥登場_下台自爆僵成NPC",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-03\\gaming\\01_表面超帥登場_下台自爆僵成NPC\\short.mp4",
+    "seconds": 29,
+    "segments": 7,
+    "mode": "narrated",
+    "bgm": "Life of Riley",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-02）",
+        "https://www.youtube.com/watch?v=udLyFMK6jpQ"
+      ]
+    ],
+    "chapters": [],
+    "start": 301,
+    "auto_window": false,
+    "title": "表面超帥登場|下台自爆僵成NPC",
+    "credit": "T1 官方 YouTube（2026-12-02）",
+    "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+    "id": "youtube:udLyFMK6jpQ@301.2",
+    "yt_title": "Zeus 回 T1 發表會表面超淡定，下台竟自爆「大腦當機變 NPC」！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.28,
+    "look": "classic",
+    "avg_seg": 4.1,
+    "callouts": 3,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 38,
+    "first_say": "Zeus回歸T1發表會，表面帥到像走紅毯，"
+  },
+  {
+    "name": "02_世界冠軍太多反被砍_LCK奢侈稅新規限2人",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-03\\gaming\\02_世界冠軍太多反被砍_LCK奢侈稅新規限2人\\short.mp4",
+    "seconds": 52,
+    "segments": 16,
+    "mode": "narrated",
+    "bgm": "Five Armies",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "LCK 官方 YouTube（2026 世界賽決賽預告）",
+        "https://www.youtube.com/watch?v=YH8EfCcgxHs"
+      ],
+      [
+        "LoL Esports 官方 YouTube（2026 世界賽回顧）",
+        "https://www.youtube.com/watch?v=MiUAC8ukAFQ"
+      ],
+      [
+        "T1 官方 YouTube（Welcome Back Home, Zeus）",
+        "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      ]
+    ],
+    "chapters": [],
+    "start": 358,
+    "auto_window": false,
+    "title": "世界冠軍太多反被砍？|LCK奢侈稅新規限2人",
+    "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+    "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+    "id": "youtube:YH8EfCcgxHs@357.8",
+    "yt_title": "世界冠軍太多反被砍？LCK 奢侈稅新規「成績減免每隊限 2 人」有多狠！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "news",
+    "avg_seg": 3.3,
+    "callouts": 7,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 289,
+    "first_say": "世界冠軍拿太多，竟然反被聯盟規則卡住？"
+  }
+]

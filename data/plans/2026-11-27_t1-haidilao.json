@@ -1,0 +1,257 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "meme",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+16%",
+    "loop": true,
+    "progress_bar": false,
+    "title": "T1有多愛海底撈？|戰隊御用食堂史",
+    "title_anim": false,
+    "url": "data/cache/t1_haidilao/t1_hdl_sauce.mp4",
+    "id": "local:kr_20261127_branch_t1_haidilao_r2",
+    "credit": "YouTube @T1",
+    "layout": "zoom",
+    "zoom": 1.08,
+    "focus": 0.5,
+    "bgm": "upbeat/Carefree",
+    "bgm_volume": 0.92,
+    "auto_sfx": false,
+    "emphasis": [
+      "T1",
+      "海底撈",
+      "2016年",
+      "MSI",
+      "Faker",
+      "一週吃三次",
+      "火鍋基金",
+      "健康點",
+      "醫師禁看",
+      "雙黑海",
+      "百萬觀看",
+      "聯名",
+      "Zeus",
+      "御用食堂"
+    ],
+    "yt_title": "T1有多愛海底撈？！從2016吃到變官方聯名，Faker竟說想吃健康點就選海底撈？揭秘T1御用食堂十年淵源！ #shorts #t1 #faker #lol #海底撈",
+    "hashtags": [
+      "shorts",
+      "英雄聯盟",
+      "LOL",
+      "T1",
+      "Faker",
+      "Zeus",
+      "Oner",
+      "Peyz",
+      "Keria",
+      "海底撈"
+    ],
+    "description": "說到 T1 聚餐，粉絲第一個想到的永遠是海底撈！你知道 T1 跟海底撈的感情到底有多深嗎？從 2016 年上海 MSI 一試成主顧、遲到罰金變火鍋基金、Faker 一本正經說想吃健康點就選海底撈，到 T1 官方狂拍破百萬觀看《Meal T1me 海底撈特輯》、甚至 2026 年春季直接吃出官方聯名「T1 WIN SET」！如今 Zeus 正式回歸 T1，你去海底撈都必點什麼？",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "2025-04-03 T1 官方 YouTube 發布《Clear-Cut Preferences | Meal T1me : Haidilao Edition》，累積破 115 萬觀看",
+        "url": "https://www.youtube.com/watch?v=mwrElQlODew"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "2026-05-05 T1 官方 YouTube 發布《Don't Tell Faker's Doctor | Meal T1me: Haidilao Part 2》（68 萬觀看）",
+        "url": "https://www.youtube.com/watch?v=ejqOZ7Al8qM"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "2026-05-09 T1 官方 YouTube 發布《Unkillable Haidilao King's Go-To Sauce | Meal T1me》公開選手海底撈私房沾醬",
+        "url": "https://www.youtube.com/watch?v=Zy2owuNCsyw"
+      },
+      {
+        "id": "F4",
+        "level": "report",
+        "text": "據 UDN 遊戲角落報導，Faker 與 T1 自 2016 年上海 MSI 結緣海底撈，愛吃到曾被爆一週吃三次，隊內甚至會將遲到罰金累積當作海底撈聚餐基金",
+        "url": "https://game.udn.com/game/story/122089/8408281"
+      },
+      {
+        "id": "F5",
+        "level": "report",
+        "text": "據上報 Up Media 報導，飲食自律的 Faker 曾被問到想吃什麼時回答「想吃健康點就選海底撈」引發社群爆笑",
+        "url": "https://www.upmedia.mg/tw/game/lol/248868"
+      },
+      {
+        "id": "F6",
+        "level": "report",
+        "text": "據 LINE TODAY 報導，Faker 與 T1 因頻繁造訪海底撈，傳出擁有雙黑海等級會員趣聞",
+        "url": "https://today.line.me/tw/v3/article/5y2K38V"
+      },
+      {
+        "id": "F7",
+        "level": "report",
+        "text": "據 The Trip Pick 與遊民星空報導，韓國海底撈於 2026 年 4 月 1 日至 5 月 31 日與 T1 推出官方聯名「T1 WIN SET」火鍋套餐與周邊",
+        "url": "https://www.thetrippick.com/news/articleView.html?idxno=3374"
+      },
+      {
+        "id": "F8",
+        "level": "official",
+        "text": "2026-11-25 T1 官方 YouTube 發布《Welcome Back Home, Zeus》正式官宣 Zeus 簽約三年回歸 T1，2027 新陣容齊聚",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/cache/t1_haidilao/t1_hdl_sauce.mp4",
+        "start": 51.8,
+        "end": 56.8,
+        "mute": true,
+        "transition": "cut",
+        "zoom": 1.08,
+        "fx": "zoomin",
+        "sfx": "boom",
+        "note": "Faker 身穿黑色 Hi 海底撈圍裙第 0 格正面特寫（T1 官方無字幕片段）",
+        "source_text": "無對白",
+        "credit": "YouTube @T1",
+        "say": "說到T1聚餐就想到海底撈，到底這支戰隊有多愛海底撈？"
+      },
+      {
+        "url": "data/cache/t1_haidilao/t1_hdl_ep1.mp4",
+        "start": 238.5,
+        "end": 243.5,
+        "mute": true,
+        "transition": "cut",
+        "zoom": 1.05,
+        "fx": "zoomin",
+        "callout": {
+          "text": "十年真愛",
+          "at": 0.4,
+          "dur": 2.0,
+          "color": "official",
+          "y": 0.80
+        },
+        "note": "T1 全員圍坐海底撈大圓桌、滿桌肉盤與火鍋沸騰（T1 官方無字幕片段）",
+        "source_text": "無對白",
+        "credit": "YouTube @T1",
+        "say": "據媒體報導，這段緣分，早在2016年上海MSI開始！"
+      },
+      {
+        "image": "data/cards/2026-11-27_t1_haidilao/c1_hdl_origin.png",
+        "seconds": 5.0,
+        "layout": "fit",
+        "transition": "cut",
+        "sfx": "ding",
+        "note": "原創數據卡：T1 與海底撈的十年淵源（移除 fx: zoomin 並下移標題避免頂部白條裁字）",
+        "source_text": "無對白",
+        "say": "Faker一試成主顧，被爆一週吃三次，遲到罰金變火鍋基金！"
+      },
+      {
+        "url": "data/cache/t1_haidilao/t1_hdl_ep2.mp4",
+        "start": 78.5,
+        "end": 82.9,
+        "mute": true,
+        "transition": "cut",
+        "zoom": 1.08,
+        "fx": "zoomin",
+        "sfx": "whoosh",
+        "note": "Faker 穿黑色 Hi 海底撈圍裙坐在滿山大白菜後面開心聊天（T1 官方無字幕）",
+        "source_text": "無對白",
+        "credit": "YouTube @T1",
+        "say": "平時飲食超自律的李哥，對海底撈卻有迷之執著！"
+      },
+      {
+        "url": "data/cache/t1_haidilao/t1_hdl_sauce.mp4",
+        "start": 57.6,
+        "end": 63.2,
+        "mute": true,
+        "transition": "cut",
+        "zoom": 1.08,
+        "fx": "zoomout",
+        "callout": {
+          "text": "健康飲食？",
+          "at": 0.4,
+          "dur": 2.0,
+          "color": "report",
+          "y": 0.80
+        },
+        "note": "Faker 拿湯匙穿 Hi 圍裙笑開懷（T1 官方無字幕）",
+        "source_text": "無對白",
+        "credit": "YouTube @T1",
+        "say": "據上報報導，他竟說想吃健康點就選海底撈，還拍醫師禁看特輯！"
+      },
+      {
+        "image": "data/cards/2026-11-27_t1_haidilao/c2_hdl_faker.png",
+        "seconds": 4.7,
+        "layout": "fit",
+        "transition": "cut",
+        "sfx": "ding",
+        "note": "原創數據卡：李哥的海底撈傳說（移除 fx: zoomin 避免白條裁字）",
+        "source_text": "無對白",
+        "say": "連會員都傳出吃到雙黑海，官方特輯更狂破百萬觀看！"
+      },
+      {
+        "url": "data/cache/t1_haidilao/t1_hdl_sauce.mp4",
+        "start": 2.5,
+        "end": 7.6,
+        "mute": true,
+        "transition": "cut",
+        "zoom": 1.05,
+        "fx": "zoomin",
+        "sfx": "whoosh",
+        "note": "海底撈醬料台舀特調沾醬特寫（T1 官方無字幕）",
+        "source_text": "無對白",
+        "credit": "YouTube @T1",
+        "say": "想每天看T1場外趣聞，追蹤最新情報，記得點讚訂閱熊博士！"
+      },
+      {
+        "url": "data/cache/t1_haidilao/t1_hdl_ep2.mp4",
+        "start": 147.6,
+        "end": 153.2,
+        "mute": true,
+        "transition": "cut",
+        "zoom": 1.08,
+        "fx": "zoomin",
+        "note": "Peyz 與 Keria 穿 Hi 海底撈圍裙在熱騰騰麻辣鍋前開心夾菜（T1 官方無字幕）",
+        "source_text": "無對白",
+        "credit": "YouTube @T1",
+        "say": "T1甚至吃到變聯名，據報導2026春季推出T1專屬套餐！"
+      },
+      {
+        "url": "data/cache/t1_haidilao/t1_hdl_ep2.mp4",
+        "start": 537.5,
+        "end": 543.1,
+        "mute": true,
+        "transition": "cut",
+        "zoom": 1.08,
+        "fx": "zoomout",
+        "sfx": "riser",
+        "note": "Faker 與隊友在海底撈包廂笑著指向沸騰火鍋（T1 官方無字幕）",
+        "source_text": "無對白",
+        "credit": "YouTube @T1",
+        "say": "如今Zeus正式回歸T1，粉絲都在敲碗，海底撈戰隊再度合體！"
+      },
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 61.1,
+        "end": 66.0,
+        "mute": true,
+        "transition": "cut",
+        "zoom": 1.08,
+        "fx": "zoomin",
+        "sfx": "boom",
+        "note": "Zeus 身穿白色 T1 戰袍正面比出 T1 手勢（已改「慶功跟團建，全都少不了它」杜絕多音字）",
+        "source_text": "無對白",
+        "credit": "YouTube @T1",
+        "say": "慶功跟團建，全都少不了它，海底撈根本是T1御用食堂！"
+      },
+      {
+        "image": "data/cards/2026-11-27_t1_haidilao/c3_hdl_collab.png",
+        "seconds": 5.2,
+        "layout": "fit",
+        "transition": "cut",
+        "sfx": "ding",
+        "note": "原創數據卡：吃到變官方聯名投票互動板（已修第 2 列官宣文案並移除 fx: zoomin）",
+        "source_text": "無對白",
+        "say": "去海底撈想學李哥配沾醬，還是吃T1同款鍋？留言告訴我！"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-09",
+  "analyst": "uses 2026-12-08 directive (direction gate PASS 11:45)",
+  "scout": "done 3 構想 (data/briefs/2026-12-09_kr-lol.json)",
+  "analyst_extra": "12-09 08:30 領導者代做：directive.json（今日加開；訂閱 123）",
+  "editor_extra": "kr04 v2 PASS（領導者抽格）；上架包 output/2026-12-09/kr-lol_上架包.md",
+  "scout_extra": "done 4 構想 (data/briefs/2026-12-09_kr-lol_extra.json；x01 Peyz 訂餐 t1_live P1、x03 Gumayusi 遲到 lck_news P2、x02 外送到了 t1_live P3 為 x01 下集、x04 Kiin 首爾大學 esports_lore P3；皆有 dup_check；直播錄影皆不可得：SOOP VOD 限訂閱者) 2026-12-09 09:15",
+  "fact_gate_extra": "PASS x01/x03/x04（09:20）；x02 留 12-10"
+}

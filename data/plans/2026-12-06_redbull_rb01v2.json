@@ -1,0 +1,327 @@
+[
+ {
+  "id": "youtube:MxtI-0Q18zw@3.4",
+  "brief_id": "rb01",
+  "series": "lck_news",
+  "length_class": "std",
+  "ab": {
+   "E1": "A",
+   "E2": null,
+   "E3": "excluded_longform_feed"
+  },
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "news",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "+10%",
+  "sub_font": "rounded",
+  "sub_size": 62,
+  "sub_margin": 340,
+  "title_anim": false,
+  "title_y": 0.025,
+  "credit_y": 0.855,
+  "loop": true,
+  "progress_bar": false,
+  "loudness": -14,
+  "loudnorm": "linear",
+  "title": "T1紅牛盃兩勝一敗|Caps借給T1",
+  "url": "data/work/2026-12-06_rb01/c1_stack.mp4",
+  "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+  "credit": "Caedrel / Red Bull Esports",
+  "layout": "fill",
+  "bgm": "upbeat/Wallpaper",
+  "bgm_volume": 0.9,
+  "orig_volume": 1.0,
+  "auto_sfx": false,
+  "yt_title": "T1 紅牛盃 2 勝 1 敗！Caps 現場借給 T1 打輔助贏 G2，賽後笑認「完全不會韓文」？ #Shorts",
+  "description": "2026 巴塞隆納紅牛盃（Red Bull League of Its Own，2026-12-05）T1 三場表演賽拿下 2 勝 1 敗（0–1 負 KC、1–0 勝 G2、1–0 勝 Movistar KOI）。\n\n其中對陣 G2 的第二場最荒謬：賽前 Caps 與 Rekkles 現場交換隊伍，Rekkles 穿黑色 T1 隊服回老東家 G2 打下路，Caps 則穿著紅色 G2 隊服借給 T1 打一場輔助、搭檔 Faker 走下路，主播還說他登入的帳號叫「T1 Caps」（遊戲裡顯示的仍是 G2 Caps）！最後 T1 以 32–25 拿下當天第一勝，現場主播與 Caedrel 更開玩笑說「原來只要隊裡有個歐洲選手就贏了」。賽後 Caps 直接坐上 Caedrel 現場實況台受訪，笑認自己完全不會韓文，賽前只臨時問 Rekkles 幾句像是「我有線權」的說法，結果進場還是忘了！\n\n註：僅開頭 1 句前提為 AI 語音（zh-TW-HsiaoChenNeural），主體全程保留現場英文轉播與 Caedrel／Caps 原聲並配忠實繁中字幕。\n素材來源：\n・Caedrel 官方主頻道：https://www.youtube.com/watch?v=MxtI-0Q18zw\n・Caedrel Clips 官方精華：https://www.youtube.com/watch?v=eBbgrrEPkzY\n・Red Bull Esports 官方賽事 VOD：https://www.youtube.com/watch?v=8upNhyUFdWk\n・賽果核對（Leaguepedia）：https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own\n\n延伸看：W49 巴塞隆納紅牛盃 T1 爆笑全紀錄長片（預計 12-07 19:00 上架，上架後補綁）\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+  "hashtags": [
+   "Shorts",
+   "英雄聯盟",
+   "LOL",
+   "LCK",
+   "T1",
+   "Faker",
+   "Caps",
+   "Rekkles",
+   "G2",
+   "Caedrel",
+   "紅牛盃",
+   "電競"
+  ],
+  "design": "rb01 急件（highlight 風格：僅 c1 開頭 1 句 ≤2.3s 前提旁白 zh-TW-HsiaoChenNeural +10%，技術欄位設 mode:narrated＋orig_volume:1.0 啟用單句合成與 sidechain 壓低配樂，其餘全程原聲）。4 段皆 10.9–14.1s（≥8s 不零碎且 ≤15s 轉播紅線），總長 52.4s。全照 leader_fact_gate 修正：不用「跳槽」、不稱 G2 為 Caps 老東家、c1 切於 14.3s 避開 15.4s 髒話、c2 起於 36.1s 避開 34.0s 髒話、c3 明標主播與 Caedrel 笑話且不提撞臉觀眾、不放 KDA 字卡。c1/c2/c4 以 stream_stack.py 製作上下分割直式檔，c3 用 zoom 1.32 保留計分板與主堡。look: news＋rounded＋upbeat/Wallpaper＋白閃 3 次＋E1=A 74% 處 11 字長片訂閱鉤子。",
+  "cover": {
+   "image": "data/work/2026-12-06_rb01/cover_36.4.jpg",
+   "fit": true,
+   "text": "T1兩勝一敗！|Caps借給T1",
+   "tag": "LCK快報",
+   "tag_color": "E11D48"
+  },
+  "emphasis": [
+   "兩勝一敗",
+   "T1 Caps",
+   "第一勝",
+   "歐洲人",
+   "韓文"
+  ],
+  "facts": [
+   {
+    "id": "F1",
+    "level": "report",
+    "text": "Leaguepedia 2026 Red Bull League of Its Own MatchSchedule 記載：2026-12-05 巴塞隆納共 6 場 Bo1，T1 依序為 Match 4 0–1 負 Karmine Corp、Match 5 1–0 勝 G2 Esports、Match 6 1–0 勝 Movistar KOI，總戰績 2 勝 1 敗。",
+    "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own"
+   },
+   {
+    "id": "F2",
+    "level": "official",
+    "text": "Red Bull Esports 官方 Match 5 VOD（8upNhyUFdWk）與 Caedrel 官方現場 co-stream 精華（MxtI-0Q18zw）確認：T1 vs G2 賽前 Caps 與 Rekkles 現場交換隊伍，Caps 穿 G2 隊服借給 T1 打一場輔助搭檔 Faker 下路，終場 40:11 T1 以 32–25 擊敗 G2。",
+    "url": "https://www.youtube.com/watch?v=MxtI-0Q18zw"
+   },
+   {
+    "id": "F3",
+    "level": "official",
+    "text": "Caedrel Clips 官方影片（eBbgrrEPkzY，351.8–365.7s）確認：Caps 賽後親臨 Caedrel 現場實況台，被問跟 T1 打的語音與會不會韓文，回覆不會韓文、賽前曾問 Rekkles 幾句像是「我有線權」，並笑認後來忘了。",
+    "url": "https://www.youtube.com/watch?v=eBbgrrEPkzY"
+   },
+   {
+    "id": "F4",
+    "level": "official",
+    "text": "Red Bull Esports 官方 Match 4 VOD（2cPzSz7pT5A，KC 39–28 T1）與 Match 6 VOD（lS6eMWs72NM，T1 31–25 MKOI）確認另兩場比分。",
+    "url": "https://www.youtube.com/watch?v=2cPzSz7pT5A"
+   }
+  ],
+  "segments": [
+   {
+    "url": "data/work/2026-12-06_rb01/c1_stack.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 0.0,
+    "end": 11.25,
+    "layout": "fill",
+    "mute": false,
+    "volume": 1.0,
+    "transition": "cut",
+    "credit": "Caedrel / Red Bull Esports",
+    "say": "T1兩勝一敗，Caps借給T1",
+    "note": "[原片 MxtI-0Q18zw 3.05–14.30s，11.25s，嚴格結束於 15.42s 髒話之前] 前 2.45s 輕度壓低原音（無關鍵對白）讓唯一 1 句前提旁白清晰落地，2.53s 起原聲拉回 100%：Caps 與 Rekkles 舞台換邊＋Caedrel 驚呼。",
+    "source_text": "Caster: 'Caps and Rekkles are switching sides!' Caedrel: 'What?!' Caster: 'Caps is gonna play with T1.' Caedrel: 'What?!' Caster: 'Rekkles is gonna go back to G2.' Caedrel: 'Caps on T1?!'",
+    "callout": {
+     "text": "現場交換隊伍！",
+     "at": 2.65,
+     "dur": 2.4,
+     "color": "FFE000",
+     "y": 0.165
+    },
+    "sfx": [
+     {
+      "name": "pop",
+      "at": 0.0
+     }
+    ],
+    "subs": [
+     [
+      2.53,
+      5.1,
+      "（主播）Caps跟Rekkles要交換邊了！"
+     ],
+     [
+      5.5,
+      6.1,
+      "（Caedrel）啥？！"
+     ],
+     [
+      6.1,
+      7.45,
+      "（主播）Caps要借給T1打！"
+     ],
+     [
+      7.45,
+      9.3,
+      "（主播）Rekkles回老東家G2！"
+     ],
+     [
+      9.5,
+      11.1,
+      "（Caedrel）Caps幫T1打？！"
+     ]
+    ]
+   },
+   {
+    "url": "data/work/2026-12-06_rb01/c2_stack.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 0.0,
+    "end": 13.5,
+    "layout": "fill",
+    "mute": false,
+    "volume": 1.05,
+    "transition": "flash",
+    "credit": "Caedrel / Red Bull Esports",
+    "note": "[原片 MxtI-0Q18zw 36.10–49.60s，13.5s，起點嚴格晚於 34.04s 髒話] 白閃 #1，分割畫面 Caps 穿紅 G2 隊服坐 T1 席、Rekkles 穿黑 T1 隊服坐 G2 席，登入帳號 T1 Caps，Caedrel 笑翻。",
+    "source_text": "Caster: 'Caps is logging on to an account which the username is T1 Caps.' Caedrel: 'No, there's no way! There's no way! It's gonna be T1 Caps! That's gonna look so strange.'",
+    "callout": {
+     "text": "主播：帳號叫 T1 Caps",
+     "at": 2.7,
+     "dur": 3.0,
+     "color": "E11D48",
+     "y": 0.715
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     },
+     {
+      "name": "boom",
+      "at": 2.7
+     }
+    ],
+    "subs": [
+     [
+      0.0,
+      2.0,
+      "（主播）Caps正在登入一個帳號"
+     ],
+     [
+      2.5,
+      5.0,
+      "（主播）他登入的帳號叫「T1 Caps」"
+     ],
+     [
+      5.4,
+      8.3,
+      "（Caedrel）不可能吧！真的假的！"
+     ],
+     [
+      8.3,
+      10.6,
+      "（Caedrel）真的要叫T1 Caps了！"
+     ],
+     [
+      11.6,
+      13.45,
+      "（Caedrel）看起來也太怪了吧！"
+     ]
+    ]
+   },
+   {
+    "url": "data/work/rb01_src/mxt_c3.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 1.1,
+    "end": 15.2,
+    "layout": "zoom",
+    "zoom": 1.32,
+    "focus": 0.5,
+    "mute": false,
+    "volume": 1.0,
+    "transition": "flash",
+    "credit": "Caedrel / Red Bull Esports",
+    "note": "[原片 MxtI-0Q18zw 1301.10–1315.20s，14.1s] 白閃 #2，40:11 拆爆 G2 主堡（32–25），跳字交代 T1 終場 2 勝 1 敗；字幕明標主播與 Caedrel 玩笑，不提台下觀眾。",
+    "source_text": "Caster: 'T1 will take the win and secure their first win of the day! ... All it took was a European player on their team!' Caedrel: 'True! That's all it took to win!'",
+    "callout": {
+     "text": "紅牛盃戰績 2勝1敗\n負KC｜勝G2・MKOI",
+     "at": 1.3,
+     "dur": 4.2,
+     "color": "22C55E",
+     "y": 0.215
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     },
+     {
+      "name": "ding",
+      "at": 1.3
+     }
+    ],
+    "subs": [
+     [
+      2.35,
+      5.95,
+      "（主播）T1贏了！拿下今天第一勝！"
+     ],
+     [
+      9.9,
+      12.35,
+      "（主播笑虧）原來有歐洲人就行！"
+     ],
+     [
+      12.4,
+      15.1,
+      "（Caedrel笑回）真的，有歐洲人就贏了"
+     ]
+    ]
+   },
+   {
+    "url": "data/work/2026-12-06_rb01/c4_stack.mp4",
+    "source_url": "https://www.youtube.com/watch?v=eBbgrrEPkzY",
+    "start": 0.0,
+    "end": 13.9,
+    "layout": "fill",
+    "mute": false,
+    "volume": 1.15,
+    "transition": "flash",
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "note": "[原片 eBbgrrEPkzY 351.80–365.70s，13.9s] 白閃 #3，賽後 Caps 穿紅 G2 隊服上 Caedrel 實況台對談爆料不會韓文；片內 74% 處放 E1=A 11 字長片訂閱鉤子。",
+    "source_text": "Caedrel: 'Bro, what was that like playing with T1? What was the comms? Do you know any Korean?' Caps: 'No, no, I don't know. I was asking Rekkles a bit before, like some lines like \"I have prio\", you know.' Caedrel: 'Yeah, you forgot?' Caps: 'Yeah.'",
+    "callout": {
+     "text": "看爆笑長片｜訂閱熊博士",
+     "at": 0.4,
+     "dur": 2.4,
+     "color": "22C55E",
+     "y": 0.675
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     },
+     {
+      "name": "ding",
+      "at": 0.4
+     }
+    ],
+    "subs": [
+     [
+      0.1,
+      2.05,
+      "（Caedrel）跟T1打是什麼感覺？"
+     ],
+     [
+      2.05,
+      3.5,
+      "（Caedrel）語音講啥？你會韓文嗎？"
+     ],
+     [
+      4.15,
+      5.85,
+      "（Caps）不會啊，我完全不會韓文"
+     ],
+     [
+      5.85,
+      7.6,
+      "（Caps）賽前有臨時問Rekkles幾句"
+     ],
+     [
+      7.7,
+      10.45,
+      "（Caps）像是「我有線權」怎麼講…"
+     ],
+     [
+      12.35,
+      13.85,
+      "（Caedrel）結果忘了？（Caps）對！"
+     ]
+    ]
+   }
+  ],
+  "callouts": [
+   [
+    44.5,
+    47.5,
+    "賽後上Caedrel台爆料",
+    "FFE000",
+    0.675
+   ]
+  ]
+ }
+]

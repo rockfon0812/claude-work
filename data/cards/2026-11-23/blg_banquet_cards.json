@@ -1,0 +1,50 @@
+[
+  {
+    "out": "data/cards/2026-11-23/blg_ch1.png",
+    "title": "第 1 章｜開場先疊甲？爆笑的前半場",
+    "rows": [
+      ["節目", "2026-11-21 B站《BLG慶功飯堂夜》", "official"],
+      ["疊甲", "主持毛毛開場宣告：二創純屬娛樂無惡意", "report"],
+      ["名場面", "聖槍哥隔空重現 EDG 奪冠經典動作", "official"]
+    ],
+    "note": "資料來源：Bilibili @BLG电子竞技俱乐部 官方直播全程回放",
+    "bg": "0D1321",
+    "scale": 0.92
+  },
+  {
+    "out": "data/cards/2026-11-23/blg_ch2.png",
+    "title": "第 2 章｜全場結冰！DORAN OUT 卡車突襲",
+    "rows": [
+      ["事故", "播粉絲 AI 二創驚見「DORAN OUT」卡車", "rumor"],
+      ["反應", "Viper 與全體隊員笑容瞬間消失臉垮", "rumor"],
+      ["原話", "現場脫口：「這卡車攻擊性太強了！」", "report"]
+    ],
+    "note": "資料來源：Bilibili @BLG电子竞技俱乐部 官方直播全程回放",
+    "bg": "1C0B10",
+    "scale": 0.92
+  },
+  {
+    "out": "data/cards/2026-11-23/blg_ch3.png",
+    "title": "第 3 章｜從爆笑變淚目？網喊像「散夥飯」",
+    "rows": [
+      ["致詞", "Viper 全中文感性致謝 Daeny 與 ON", "official"],
+      ["救場", "毛毛察覺太像告別式，急笑喊太溫情", "report"],
+      ["彈幕", "直播間狂刷「淚目」「到賢別走」", "none"]
+    ],
+    "note": "資料來源：Bilibili @BLG电子竞技俱乐部 官方直播全程回放",
+    "bg": "0F1624",
+    "scale": 0.92
+  },
+  {
+    "out": "data/cards/2026-11-23/blg_ch4.png",
+    "title": "第 4 章｜海外炎上 vs B站兩極激辯",
+    "rows": [
+      ["外網", "韓網、PTT 痛批官方不尊重敗方與前隊友", "rumor"],
+      ["陸網", "部分認為事前已疊甲，僅屬粉絲玩梗", "report"],
+      ["焦點", "奪冠官方慶功直播的審核紅線在哪？", "official"]
+    ],
+    "note": "資料整理：PTT／X（Twitter）／韓國論壇／Bilibili 社群討論",
+    "bg": "12141D",
+    "scale": 0.92
+  }
+]

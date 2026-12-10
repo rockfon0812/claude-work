@@ -1,0 +1,258 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+12%",
+    "id": "youtube:UEGOFxU0-zk@hle2027",
+    "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+    "credit": "LCK／Gen.G Esports／Sheep Esports",
+    "title": "HLE輔助大地震|Gumayusi新搭檔是誰",
+    "design": "T1粉絲俱樂部風格快報（impact）：聚焦完全未開發的 11-21 HLE 輔助換血爆料（Career 傳取代 Delight）＋留在 HLE 的前 T1 AD Gumayusi 身邊全員大換血，並帶出 Delight 傳加盟 DK 的骨牌效應。卡片跳字皆設 y=0.70 避開大標。",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Heroic Age",
+    "bgm_volume": 0.45,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+        "start": 2040.0,
+        "end": 2047.5,
+        "transition": "cut",
+        "credit": "LCK 官方轉播",
+        "mute": true,
+        "say": "T1粉絲們注意！留在HLE的Gumayusi，明年身邊的隊友可能要全部大換血了！",
+        "callout": {"text": "HLE 全面換血？", "at": 0.2, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.2}],
+        "note": "HLE 世界賽結算畫面"
+      },
+      {
+        "image": "data/cards/2026-11-21/s1_hle_roster.png",
+        "seconds": 11.5,
+        "transition": "cut",
+        "say": "根據外媒Sheep Esports最新報導，HLE除了傳出簽下前GEN上野Kiin和Canyon，連輔助都要換成Career，原本的Delight傳出被移出先發名單！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：2027 HLE 陣容大地震"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+        "start": 640.0,
+        "end": 648.5,
+        "transition": "cut",
+        "credit": "YouTube @Gen.G Esports",
+        "mute": true,
+        "say": "沒錯，原本跟Gumayusi搭檔的Zeus傳出回歸T1，取而代之的是前GEN冠軍上野組合Kiin配Canyon。",
+        "callout": {"text": "報導：Kiin+Canyon", "at": 0.5, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "ding", "at": 0.5}],
+        "note": "GEN 選手畫面"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 22.0,
+        "end": 30.5,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.53,
+        "credit": "YouTube @Sheep Esports",
+        "mute": true,
+        "say": "而且連鎖反應還沒結束！被移出HLE先發的輔助Delight，韓媒獨家爆料竟然最接近加盟DK！",
+        "note": "Zeus 受訪過場"
+      },
+      {
+        "image": "data/cards/2026-11-21/s1_delight_dk.png",
+        "seconds": 9.0,
+        "transition": "cut",
+        "say": "如果成真，DK就會集結Doran、Kanavi、ShowMaker、Smash加上Delight，根本是全明星銀河戰艦！",
+        "callout": {"text": "DK 最後一塊拼圖？", "at": 0.6, "dur": 2.5, "y": 0.70},
+        "sfx": [{"name": "boom", "at": 0.6}],
+        "note": "自製數據卡：Delight 傳去 DK"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 17.0,
+        "end": 27.5,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.55,
+        "credit": "YouTube @THIRD",
+        "mute": true,
+        "say": "2027年HLE新陣容對上全新DK，加上傳聞迎回Zeus的T1，你覺得明年LCK誰會笑到最後？留言告訴我們！",
+        "note": "Doran 特寫結尾"
+      }
+    ],
+    "emphasis": ["Gumayusi", "Career", "Delight", "Kiin", "Canyon", "DK"],
+    "facts": [
+      "HLE 輔助 Career 傳加盟、Delight 離先發：Sheep Esports / Xportsnews / Rostermania 11-21。",
+      "Kiin（1 年約）、Canyon（1+1 年）傳去 HLE：國民日報獨家；Delight 傳去 DK：Inven 323659。"
+    ],
+    "yt_title": "T1粉絲快報！HLE輔助大地震：Career傳取代Delight，Gumayusi明年隊友全換血？ #LOL #LCK #T1",
+    "description": "2027 LCK 轉會期 11-21 最新動態！外媒報導 HLE 除傳出簽下前 GEN 上野 Kiin 與 Canyon 外，輔助也傳出將由 Career 接手、原輔助 Delight 傳出移出先發並接近加盟 DK！留在 HLE 的前 T1 AD Gumayusi 將迎來全新陣容，你怎麼看明年 HLE 與 DK 的戰力？\n（旁白為 AI 語音；所有未官宣資訊均標註【報導】；畫面來源 LCK／Gen.G／Sheep Esports／THIRD。）",
+    "hashtags": ["英雄聯盟", "LOL", "LCK", "T1", "HLE", "Gumayusi", "轉會"]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "elegant",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+12%",
+    "id": "youtube:FbveTaX6RgE@nsdrx",
+    "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+    "credit": "YouTube @eFocus／LCK",
+    "title": "2022 DRX重聚|Deft退伍秒官宣NS",
+    "design": "情懷熱血快報（classic）：專題聚焦 2022 DRX 世界冠軍三人組（Kingen、Pyosik、Deft）在 2026-11 農心 NS 正式官宣重聚！全部為官方已確認消息，搭配記者會 Deft 畫面與 2 張高對比數據卡。",
+    "layout": "zoom",
+    "zoom": 1.4,
+    "focus": 0.65,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.45,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+        "start": 14.0,
+        "end": 22.0,
+        "transition": "cut",
+        "credit": "YouTube @eFocus（媒體記者會）",
+        "mute": true,
+        "say": "老玩家直接起雞皮疙瘩！剛退伍的傳奇AD Deft，竟然直接官宣重聚2022年世界冠軍老戰友！",
+        "callout": {"text": "官方：Deft 回來了", "at": 0.3, "dur": 2.5, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.3}],
+        "note": "Deft 記者會正面拿麥克風"
+      },
+      {
+        "image": "data/cards/2026-11-21/s2_ns_drx.png",
+        "seconds": 12.2,
+        "transition": "cut",
+        "say": "農心NS正式官宣2027新陣容，上路Kingen、打野Pyosik，再加上剛退伍的Deft，2022年DRX奇蹟奪冠三人組竟然在NS合體了！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：2022 DRX 三人重聚 NS"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+        "start": 20.0,
+        "end": 30.5,
+        "transition": "cut",
+        "zoom": 1.6,
+        "focus": 0.65,
+        "credit": "YouTube @eFocus（媒體記者會）",
+        "mute": true,
+        "say": "還記得四年前那場感動全世界的最後一舞嗎？當時沒人看好的DRX一路從入圍賽殺進決賽，擊敗T1拿下冠軍。",
+        "callout": {"text": "2022 奇蹟奪冠", "at": 0.5, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "ding", "at": 0.5}],
+        "note": "Deft 正面特寫"
+      },
+      {
+        "image": "data/cards/2026-11-21/s2_deft_back.png",
+        "seconds": 11.5,
+        "transition": "cut",
+        "say": "如今四年過去，Deft服完兵役隔天就火速官宣復出，披上農心紅衣，搭配中路Calix和輔助Andil，再次向世界賽發起衝擊。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：退伍隔天官宣"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+        "start": 26.5,
+        "end": 34.5,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.65,
+        "credit": "YouTube @eFocus（媒體記者會）",
+        "mute": true,
+        "say": "這套情懷拉滿的農心NS，你覺得明年能打進世界賽嗎？在留言區替Deft加油吧！",
+        "note": "Deft 畫面結尾"
+      }
+    ],
+    "emphasis": ["Deft", "Kingen", "Pyosik", "DRX", "農心NS", "世界冠軍"],
+    "facts": [
+      "NS 2027 官方陣容 Kingen／Pyosik／Calix／Deft／Andil（Sheep Esports [OFFICIAL] 11-19、Inven 323613/323617）。"
+    ],
+    "yt_title": "老粉起雞皮疙瘩！Deft退伍火速官宣加盟NS，2022 DRX世界冠軍三人組奇蹟重聚！ #LOL #LCK #Deft",
+    "description": "農心 NS（Nongshim RedForce）正式官宣 2027 LCK 陣容：剛退伍的傳奇 AD Deft 與 Kingen、Pyosik 三位 2022 DRX 世界冠軍成員奇蹟重聚，搭配 Calix 與 Andil！你期待這支情懷拉滿的 NS 明年打進世界賽嗎？\n（旁白為 AI 語音；畫面來源 YouTube @eFocus 媒體記者會。）",
+    "hashtags": ["英雄聯盟", "LOL", "LCK", "Deft", "DRX", "NS", "轉會"]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "pop",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+12%",
+    "id": "youtube:6LFBpAXyego@genvst1",
+    "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+    "credit": "Gen.G Esports／T1／THIRD",
+    "title": "GEN大洗牌|對比T1鎖死到2029",
+    "design": "熱血電競解說風（pop + zh-CN-YunjianNeural）：聚焦 11-20/21 最新未開發新聞——GEN 提拔二軍 MVP 輔助 Cloud、放行 Duro，整個上野輔全洗牌，強烈對比 T1 核心四人鎖約到 2028–2029！",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.45,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+        "start": 945.0,
+        "end": 953.0,
+        "transition": "cut",
+        "credit": "YouTube @Gen.G Esports",
+        "mute": true,
+        "say": "LCK休賽季真的瘋了！豪門GEN不只送走上野，現在連輔助都要大換血了！",
+        "callout": {"text": "GEN 全面洗牌！", "at": 0.3, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.3}],
+        "note": "GEN 隊員擁抱畫面"
+      },
+      {
+        "image": "data/cards/2026-11-21/s3_gen_shift.png",
+        "seconds": 13.5,
+        "transition": "cut",
+        "say": "最新消息指出，GEN在告別Kiin和Canyon後，直接提拔二軍MVP輔助Cloud升上一軍，並允許原輔助Duro接觸其他隊伍，上路更傳出鎖定十八歲天才Siwoo！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：GEN 2027 全面大洗牌"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 25.0,
+        "end": 33.5,
+        "transition": "cut",
+        "zoom": 1.4,
+        "focus": 0.5,
+        "credit": "YouTube @THIRD",
+        "mute": true,
+        "say": "反觀隔壁的T1，策略完全相反！核心班底早就全部用長約鎖死，根本不動如山！",
+        "callout": {"text": "T1 核心全鎖死", "at": 0.4, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "ding", "at": 0.4}],
+        "note": "T1 畫面"
+      },
+      {
+        "image": "data/cards/2026-11-21/s3_t1_stable.png",
+        "seconds": 10.5,
+        "transition": "cut",
+        "say": "Faker和Keria合約直達2029年，Oner和Peyz也鎖到2028年，現在只差媒體盛傳簽下三年約的Zeus最後一紙官宣！",
+        "sfx": [{"name": "boom", "at": 0.5}],
+        "note": "自製數據卡：T1 鎖死到 2029"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 150.5,
+        "end": 161.5,
+        "transition": "cut",
+        "zoom": 1.15,
+        "focus": 0.45,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "一邊是GEN大膽啟用新血青春風暴，一邊是T1原班核心再戰三年，2027年你更看好誰拿下LCK冠軍？留言投票！",
+        "note": "Zeus 抱獎盃畫面結尾"
+      }
+    ],
+    "emphasis": ["GEN", "Cloud", "Duro", "Siwoo", "T1", "2029", "Zeus"],
+    "facts": [
+      "GEN 提拔 LCK CL MVP 輔助 Cloud、允許 Duro 接觸其他隊伍：Rostermania / Sheep Esports 11-20/21。",
+      "T1 Faker/Keria 至 2029、Oner/Peyz 至 2028、Zeus 傳 3 年約回歸待官宣：Esport.vision / Sheep Esports 11-21。"
+    ],
+    "yt_title": "GEN全面大洗牌！提拔二軍MVP輔助Cloud、放行Duro，對比T1鎖死到2029誰更穩？ #LOL #LCK #T1 #GEN",
+    "description": "2027 LCK 兩大豪門截然不同的建隊方向！GEN 送走 Kiin 與 Canyon 後，最新宣布提拔 LCK CL MVP 輔助 Cloud 並放行 Duro，上路傳鎖定 18 歲 Siwoo；反觀 T1 核心 Faker、Keria 鎖約至 2029，Oner、Peyz 鎖至 2028，只差傳聞回歸的 Zeus 官宣！你更看好哪一隊？\n（旁白為 AI 語音；畫面來源 Gen.G Esports／T1／THIRD。）",
+    "hashtags": ["英雄聯盟", "LOL", "LCK", "T1", "GEN", "Faker", "Zeus", "轉會"]
+  }
+]

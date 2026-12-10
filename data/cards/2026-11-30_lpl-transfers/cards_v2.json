@@ -1,0 +1,30 @@
+[
+  {
+    "out": "data/cards/2026-11-30_lpl-transfers/lp1_v2.png",
+    "size": "1080x1920",
+    "title": "",
+    "bg": "0E1116",
+    "inline": true,
+    "scale": 0.92,
+    "rows": [
+      ["AL 菲姐", "直播點名想買 Elk", "official"],
+      ["WBG 11/26", "送別 Elk 等五人", "official"],
+      ["WBG 11/27", "送別 Clearlove", "official"],
+      ["JDG 11/27", "送走台灣中野等四人", "official"]
+    ]
+  },
+  {
+    "out": "data/cards/2026-11-30_lpl-transfers/lp2_v2.png",
+    "size": "1080x1920",
+    "title": "",
+    "bg": "0E1116",
+    "inline": true,
+    "scale": 0.92,
+    "rows": [
+      ["BLG", "目前尚未宣布去留", "official"],
+      ["合約資料", "到期日改為今年", "report"],
+      ["韓媒報導", "KRX 要簽 Viper", "report"],
+      ["網傳消息", "BLG 接觸其他下路", "rumor"]
+    ]
+  }
+]

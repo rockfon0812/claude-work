@@ -1,0 +1,6 @@
+[
+  {"out": "data/cards/2026-11-18/shorts/v4_t1.png", "size": "1080x1920", "title": "T1 與 DK 官方", "scale": 0.56,
+   "rows": [["官方", "11/19 T1 送別 Doran", "official"], ["官方", "11/20 DK 簽 Doran", "official"], ["未公告", "T1：Zeus 加入", "none"]], "note": ""},
+  {"out": "data/cards/2026-11-18/shorts/v4_level.png", "size": "1080x1920", "title": "截至 11/21", "scale": 0.6,
+   "rows": [["官方", "HLE：合約結束", "official"], ["報導", "回 T1、3 年約", "report"], ["未公告", "T1：Zeus 加入", "none"]], "note": ""}
+]

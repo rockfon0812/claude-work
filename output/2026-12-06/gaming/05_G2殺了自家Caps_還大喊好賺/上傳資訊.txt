@@ -1,0 +1,44 @@
+【YouTube Shorts】
+標題：G2 殺了自家 Caps 竟然全隊喊賺？Caps 賽後開玩笑自嘲「怕看起來像打假賽」！ #Shorts
+說明：
+2026 巴塞隆納紅牛盃（2026-12-05）T1 對 G2 交換隊伍表演賽的荒謬隊內語音與賽後玩笑：
+
+穿黑色 T1 隊服回到老東家 G2 的 Rekkles 一本正經研究選角喊「就選姍娜吧」，對面 T1 的 Oner 卻笑到轉筆；進遊戲後 G2 成功擊殺被借去 T1 的自家中路 Caps，全隊語音竟然興奮狂喊「Nice！我們把 Caps 殺了！賺！」。賽後 Caps 坐在 Caedrel 實況台更開玩笑自嘲「要是我幫 T1 打到 10 分鐘才 3 等，看起來超像打假賽，加入 T1 然後開始送頭，經典歐洲體驗」！
+
+註：僅開頭 1 句前提為 AI 語音（zh-TW-HsiaoChenNeural），主體全程保留現場語音與 Caps／Caedrel 原聲並配忠實繁中字幕；「打假賽」為 Caps 賽後現場開玩笑自嘲。
+素材來源：
+・Caedrel Clips 官方精華（語音）：https://www.youtube.com/watch?v=eBbgrrEPkzY
+・Caedrel Clips 官方精華（賽後玩笑）：https://www.youtube.com/watch?v=Glj5DQ5jNOY
+
+延伸看：W49 巴塞隆納紅牛盃 T1 爆笑全紀錄長片（預計 12-07 19:00 上架，上架後補綁）
+訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！
+原出處：Caedrel Clips / Red Bull Esports
+https://www.youtube.com/watch?v=eBbgrrEPkzY
+音樂：Fluffing a Duck — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#Shorts #英雄聯盟 #LOL #LCK #T1 #Caps #Rekkles #Oner #G2 #Caedrel #紅牛盃 #T1實況 #電競
+
+【TikTok】
+文案：
+G2 殺了自家 Caps 竟然全隊喊賺？Caps 賽後開玩笑自嘲「怕看起來像打假賽」！ #Shorts #英雄聯盟 #LOL #LCK #T1 #Caps #Rekkles #Oner #G2 #Caedrel #紅牛盃 #T1實況 #電競
+（來源：Caedrel Clips / Red Bull Esports｜音樂：Fluffing a Duck — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：35 秒｜片段數：3｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】（fix1 重算，依 fix_redbull_1.md 修正零碎字幕與 0:21 白閃）
+- 修改內容：
+  1. 字幕零碎根治：look 由逐詞跳字 `impact` 改為整句 `classic`（`iansui` 60px、`sub_margin 290`、`credit_y 0.875`，全批 classic 2 次符合 ≤2 上限，字體與配樂仍零重複），開頭旁白「G2殺了自家Caps竟然喊賺」整句一次顯示；全片原聲字幕全部改為完整句子、每句停留 1.5–3.3 秒，說話者標籤與句子同行（無孤立說話者標籤）。
+  2. 跳字位置調整：c1「Rekkles認真選角」、c2「殺了自家Caps！賺！」改放 `y=0.76`（Caedrel 鏡頭下方、字幕上方空白區），避免與頂部常駐大標或人臉重疊。
+  3. 0:21 白閃：工具預設白閃為 `0.22s`（原版 `sheet.jpg` `00:21` 恰好抽到 `21.4s` 白閃第 0 格）；微調 c2 結束點至 `8.55s`（`262.15s`，於「Worth!」結束後、切鏡前），使 c3 白閃落於 `21.15–21.37s`（實抽 10fps `data/work/2026-12-06_rb05/flash_check_v2.jpg` 確認白閃嚴格為 0.22 秒，且新版 `sheet.jpg` `00:21` 完全清晰）。
+- 技術指標：34.7s（t1_live E2=A 25–35s；3 段：12.6s／8.55s／13.6s，皆 ≥8s 且 ≤15s 轉播紅線）、gap_check=0、audio_check 0 死寂段／片尾 2s -16.1 dB、ebur128 I=-14.3 LUFS／LRA=8.1 LU／Peak=-1.4 dBFS、無進度條、無片尾、白閃 2 次（12.6s／21.15s，皆 0.22s）。
+- 語音與原聲對照（listen.py --file short.mp4，small zh 0–3.0s＋分段 en 2.0–34.75s，並對照原片 c1 逐詞實聽）：
+  1. 0.0–2.6s（TTS HsiaoChen +10%）：實聽「G2燒了自家CAPS竟然很賺」（殺／喊被 zh 模型聽成近音，建議人耳確認）↔ 整句字幕「G2殺了自家Caps竟然喊賺」✅
+  2. 2.5–12.6s（eBbgrrEPkzY 221.0–233.6s，結束於 234.36s 髒話前）：c1 實聽「Just pick Senna... I will be weak, but the game is crazy」「I'm analyzing」「Rekkles is like doing the draft and Oner is just...」↔ 整句繁中字幕吻合、零髒話 ✅
+  3. 12.6–21.15s（eBbgrrEPkzY 253.6–262.15s）：實聽「Nice! / Nice. / We killed Caps, worth it.」↔ 整句繁中字幕吻合 ✅
+  4. 21.15–34.75s（Glj5DQ5jNOY 229.6–243.2s）：實聽「level 3 at like 10 minutes... looks like I'm actually win-trading / I joined T1... start running them down / just like classic European experience」↔ 整句繁中字幕與「Caps 賽後開玩笑自嘲」跳字吻合 ✅
+- 畫面與轉換元素：已從新版 short.mp4 重抽 35 格 sheet.jpg＋check.jpg＋cover.jpg（T1實況 #22C55E、「G2殺自家Caps｜竟全隊大喊賺」）逐格目視確認無疊字無殘詞無壓臉；E1=A 65% 處 9 字鉤子「看長片｜訂閱熊博士」＋說明欄延伸看／訂閱兩行＋CC BY 授權＋雙原片網址均齊全；未動🔒鎖定念法。
+- 版權風險：高（含 Red Bull 隊內語音與 Caedrel 實況畫面，≤58s，未做鏡像／變調／改速／遮浮水印）。

@@ -1,0 +1,82 @@
+[
+  {
+    "out": "data/cards/2026-11-28_rb01/c1_t1_missing.png",
+    "size": "1080x1920",
+    "bg": "0E1116",
+    "scale": 1.0,
+    "title": "",
+    "rows": [
+      [
+        "缺席",
+        "Zeus（上路）",
+        "FF4D4D"
+      ],
+      [
+        "缺席",
+        "Keria（輔助）",
+        "FF4D4D"
+      ],
+      [
+        "出賽",
+        "Faker、Oner、Peyz",
+        "official"
+      ]
+    ],
+    "note": "出處：Red Bull 官方 X"
+  },
+  {
+    "out": "data/cards/2026-11-28_rb01/c2_official_reason.png",
+    "size": "1080x1920",
+    "bg": "0E1116",
+    "scale": 1.0,
+    "title": "",
+    "rows": [
+      [
+        "Zeus 缺席",
+        "加入 T1 前排定的個人行程",
+        "official"
+      ],
+      [
+        "Keria 缺席",
+        "比賽日期確定前排定的行程",
+        "official"
+      ],
+      [
+        "補位",
+        "上路 Untara＋輔助 Rekkles",
+        "FFD600"
+      ]
+    ],
+    "note": "出處：Red Bull 官方 X"
+  },
+  {
+    "out": "data/cards/2026-11-28_rb01/c3_redbull_matchup.png",
+    "size": "1080x1920",
+    "bg": "0E1116",
+    "scale": 1.0,
+    "title": "",
+    "rows": [
+      [
+        "賽事",
+        "12/5 巴塞隆納紅牛盃",
+        "official"
+      ],
+      [
+        "補位",
+        "Untara、Rekkles",
+        "FFD600"
+      ],
+      [
+        "核心",
+        "Faker、Oner、Peyz",
+        "official"
+      ],
+      [
+        "對手",
+        "G2、KC、KOI",
+        "official"
+      ]
+    ],
+    "note": "出處：Red Bull 官方"
+  }
+]

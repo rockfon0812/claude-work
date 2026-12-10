@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-29",
+  "for_upload": "2026-11-30",
+  "based_on": [
+    "HLE 跳傘官宣 Kiin：2 天內約 3 萬（新）",
+    "T1 有多愛海底撈：約 1.2 萬（新，常青趣味）",
+    "T1 紅牛盃少了兩個人：上架 1 天約 1 萬（時效新聞）",
+    "Faker 欺負隊友實況：累計約 2.7 萬，2 天 +6,375",
+    "Oner＋Zeus 實況：+3,135",
+    "開場秀上／下：2,900／6,400"
+  ],
+  "boost": [
+    {
+      "topic": "LCK 官宣與陣容新消息（24 小時內）",
+      "weight": 3,
+      "people": [
+        "Zeus",
+        "Kiin",
+        "Canyon",
+        "Faker",
+        "Keria",
+        "Rekkles"
+      ],
+      "why": "HLE 官宣 3 萬、紅牛名單 1 天 1 萬：時效新聞是本週最強賽道"
+    },
+    {
+      "topic": "T1 選手日常／隊伍文化趣聞（常青）",
+      "weight": 2,
+      "people": [
+        "Faker",
+        "Oner",
+        "Zeus",
+        "Keria",
+        "Peyz"
+      ],
+      "why": "海底撈 1.2 萬、Faker 欺負隊友 2.7 萬持續漲，不靠時效也能長尾"
+    },
+    {
+      "topic": "12/5 紅牛盃賽前（Rekkles、Untara、對手 G2/KC/KOI）",
+      "weight": 2,
+      "people": [
+        "Rekkles",
+        "Untara",
+        "Faker"
+      ],
+      "why": "紅牛名單 1 天 1 萬，賽前續集有承接"
+    }
+  ],
+  "avoid": [
+    {
+      "topic": "同一事件換句話再做一次（Zeus 回歸記者會已有 4 支以上）",
+      "why": "「T1管理層低頭認輸」473、「Zeus is BACK 精華」522，重複題材衰退"
+    },
+    {
+      "topic": "整局戰報",
+      "why": "歷史中位數低"
+    }
+  ],
+  "format": {
+    "length": "46–58 秒或 ≤30 秒",
+    "title_patterns": [
+      "出大事了！…",
+      "…？",
+      "具體數字"
+    ],
+    "first_frame": "事件本身",
+    "voice": "zh-CN-YunxiNeural",
+    "champion_names": "官方台灣中文名"
+  },
+  "sequels": [
+    "紅牛盃賽前：T1 vs G2 的舊帳／Rekkles 回 T1 的第一句話（有來源才做）"
+  ],
+  "quota": {
+    "kr_lol": 4
+  },
+  "note": "11-27 舊紅牛盃 Shorts 標題仍寫「Zeus 首秀」，請使用者照 output/2026-11-28/紅牛盃Shorts更正.md 改"
+}

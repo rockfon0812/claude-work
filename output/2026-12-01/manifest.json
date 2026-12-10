@@ -1,0 +1,80 @@
+[
+  {
+    "name": "01_Zeus穿回T1西裝首播_自嘲我是新人",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-01\\gaming\\01_Zeus穿回T1西裝首播_自嘲我是新人\\short.mp4",
+    "seconds": 46,
+    "segments": 16,
+    "mode": "narrated",
+    "bgm": "Carefree",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（Zeus 回歸首播）",
+        "https://www.youtube.com/watch?v=8aZLkgHa61M"
+      ]
+    ],
+    "chapters": [],
+    "start": 24,
+    "auto_window": false,
+    "title": "Zeus穿回T1西裝首播|自嘲我是新人",
+    "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+    "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+    "id": "youtube:8aZLkgHa61M@24",
+    "yt_title": "Zeus 穿回兩年前 T1 西裝回歸首播！舊斗內梗重現、自嘲「我是新人叫我去哪就去哪」 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.4,
+    "look": "classic",
+    "avg_seg": 2.9,
+    "callouts": 6,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 36,
+    "first_say": "兩年後回家！Zeus穿回T1西裝首播！"
+  },
+  {
+    "name": "02_T1紅牛盃三年戰績_連兩年輸老鼠隊",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-01\\gaming\\02_T1紅牛盃三年戰績_連兩年輸老鼠隊\\short.mp4",
+    "seconds": 57,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Red Bull Esports（2025 慕尼黑）",
+        "https://www.youtube.com/watch?v=olS4OEviBLA"
+      ],
+      [
+        "Red Bull Esports（2024 巴黎）",
+        "https://www.youtube.com/watch?v=81lnMlAp_NM"
+      ]
+    ],
+    "chapters": [],
+    "start": 22,
+    "auto_window": false,
+    "title": "T1紅牛盃三年戰績|連兩年輸老鼠隊",
+    "credit": "Red Bull Esports（2025 慕尼黑）",
+    "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+    "id": "youtube:olS4OEviBLA@21.5",
+    "yt_title": "紅牛盃倒數 3 天！世界冠軍 T1 竟然連兩年輸給「老鼠隊」Los Ratones，三年戰績一路下滑？ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "news",
+    "avg_seg": 4.0,
+    "callouts": 7,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 308,
+    "first_say": "紅牛盃倒數三天，世界冠軍T1竟然連兩年輸給老鼠隊Los Ratones！"
+  }
+]

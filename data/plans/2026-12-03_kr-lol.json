@@ -1,0 +1,745 @@
+[
+  {
+    "id": "youtube:udLyFMK6jpQ@301.2",
+    "series": "t1_live",
+    "length_class": "A",
+    "ab": {
+      "E1": "A",
+      "E2": "A",
+      "E3": "B"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "huninn",
+    "sub_size": 74,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "表面超帥登場|下台自爆僵成NPC",
+    "title_anim": false,
+    "credit_y": 0.84,
+    "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+    "credit": "T1 官方 YouTube（2026-12-02）",
+    "layout": "zoom",
+    "zoom": 1.28,
+    "focus": 0.62,
+    "bgm": "upbeat/Life of Riley",
+    "bgm_volume": 0.95,
+    "orig_volume": 1.0,
+    "auto_sfx": false,
+    "yt_title": "Zeus 回 T1 發表會表面超淡定，下台竟自爆「大腦當機變 NPC」！ #Shorts",
+    "description": "T1 官方 2026 年 12 月 2 日釋出《2027 T1 발표식 비하인드》發表會幕後花絮，剛回歸 T1（合約期 2027–2029）的 Zeus 穿黑西裝登場、與粉絲擊掌、在召喚師獎盃旁舉起白色 T1 ZEUS 球衣，全場看起來帥氣又淡定。\n\n沒想到一下台受訪他就自己破功，親口自爆一入場剛好開始播影片，心裡想著「我現在該進去了嗎？」結果大腦直接當機，整個人僵得像 NPC 一樣；被工作人員稱讚看起來很淡定，Zeus 還偷笑回「我盡量不表現出來」！\n\n開頭旁白為 AI 語音，中後段保留 T1 官方影片韓文原聲，繁中字幕依官方英文字幕與韓文原音翻譯。資訊截至 2026-12-03。\n\n延伸看：回家了！Zeus 離開 T1 的兩年完整始末（https://www.youtube.com/watch?v=Vsz2fNrdR58）\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "Zeus",
+      "T1發表會",
+      "電競"
+    ],
+    "design": "t1_live 系列（E2 A 組 25–35 秒、E1=A 片內鉤子）：classic 霧化背景常駐雙行大標（title_anim: false 無縫循環）＋粉圓體 huninn 74px 白字黑框無黑底字幕，搭輕快 upbeat/Life of Riley 配樂（bgm_volume 0.95，原聲段自動 sidechain 壓低）。前 7.6 秒短旁白破題配樓梯僵立、走道擊掌與舉起 T1 球衣反差，16:9 原片採 zoom 1.25–1.35 完整保留右上角 T1 浮水印；後 21.7 秒全程保留官方韓文原聲＋依 listen.py 與官方英文字幕精準對齊繁中字幕，於高潮後 73% 處（y=0.25 霧化安全區，不壓臉不擋字幕）跳出 2.5 秒 E1 鉤子「追 T1 新陣容，訂閱熊博士」，最後原聲偷笑回「我盡量不表現出來」直接循環回開頭。",
+    "cover": {
+      "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+      "t": 465.2,
+      "focus": 0.48,
+      "zoom": 1.08,
+      "lift": 0.08,
+      "text": "表面超帥|其實大腦當機",
+      "tag": "T1實況",
+      "tag_color": "22C55E"
+    },
+    "emphasis": [
+      "Zeus",
+      "T1",
+      "NPC",
+      "大腦直接當機",
+      "超淡定",
+      "破功"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 於 2026-12-02 上傳《2027 T1 발표식 비하인드》（2027 T1 Announcement: Behind the Scenes），記錄 2027 T1 發表會幕後花絮，Zeus 與新總教練 Kim 'Roach' Kang-hee 一同出席。",
+        "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "發表會現場主持人介紹 Zeus 入場，Zeus 穿黑西裝自階梯現身、鞠躬並沿走道與粉絲擊掌，並於召喚師獎盃旁舉起白色 T1 ZEUS 球衣（299.8–325.0s）。",
+        "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ"
+      },
+      {
+        "id": "F4",
+        "level": "official",
+        "text": "活動後 Zeus 在後台受訪自爆：一入場剛好開始播影片，心裡想著「我現在該進去了嗎？」結果大腦當機、整個人像 NPC 一樣僵硬（447.4–464.0s）；工作人員稱讚他看起來很淡定，Zeus 笑回「我盡量不表現出來」（464.0–469.1s）。",
+        "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ"
+      },
+      {
+        "id": "F5",
+        "level": "official",
+        "text": "T1 官方 2026-11-25 影片《Welcome Back Home, Zeus》官宣 Zeus 回歸，標示合約期 2027–2029。",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      }
+    ],
+    "segments": [
+      {
+        "start": 301.4,
+        "end": 303.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.78,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-02）",
+        "say": "Zeus回歸T1發表會，表面帥到像走紅毯，",
+        "note": "Zeus 黑西裝僵立在紅色閃電牆旁樓梯口＋突兀 90 度鞠躬，保留右上角 T1 浮水印",
+        "source_text": "（現場歡呼與主持人介紹入場；開頭旁白段靜音）",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "start": 305.4,
+        "end": 307.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "focus": 0.48,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-02）",
+        "note": "Zeus 走下走道與粉絲擊掌、直面鏡頭走來，保留右上角 T1 浮水印（承接第一句旁白）",
+        "source_text": "（現場歡呼；開頭旁白段靜音）"
+      },
+      {
+        "start": 320.2,
+        "end": 323.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.25,
+        "focus": 0.6,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（2026-12-02）",
+        "say": "看起來超淡定，結果一下台自己破功！",
+        "note": "Zeus 與總經理在召喚師獎盃旁舉起白色 T1 ZEUS 球衣拍照，保留右上角 T1 浮水印",
+        "source_text": "（舞台舉球衣；轉折旁白段靜音）",
+        "callout": {
+          "text": "其實超慌？",
+          "at": 0.4,
+          "dur": 2.2,
+          "color": "FFE000",
+          "y": 0.76
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.4
+          }
+        ]
+      },
+      {
+        "start": 447.4,
+        "end": 452.3,
+        "mute": false,
+        "volume": 1.15,
+        "layout": "zoom",
+        "zoom": 1.25,
+        "focus": 0.65,
+        "fx": "zoomout",
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（2026-12-02）",
+        "note": "後台受訪黑西裝正臉＋449s 原片自動回切樓梯口僵立，保留右上角 T1 浮水印",
+        "source_text": "일단 입장하자마자 일단 그 영상 커지면서 들어가는데 / Well, the video kicked on right as I was walking in",
+        "subs": [
+          [
+            447.4,
+            449.3,
+            "一入場剛好影片放下去"
+          ],
+          [
+            449.3,
+            452.3,
+            "我剛好就這樣走進去"
+          ]
+        ],
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "start": 452.3,
+        "end": 458.5,
+        "mute": false,
+        "volume": 1.15,
+        "layout": "zoom",
+        "zoom": 1.28,
+        "focus": 0.58,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-02）",
+        "note": "後台受訪正臉近景，Zeus 坦承內心慌張，保留右上角 T1 浮水印",
+        "source_text": "사실 제가 그때 지금 들어가는 건가라는 생각을 하니까 / and to be real I was thinking, Wait, am I supposed to go in now?",
+        "subs": [
+          [
+            452.3,
+            454.0,
+            "老實說我那時候"
+          ],
+          [
+            454.0,
+            456.8,
+            "心想「我現在該進去了嗎？」"
+          ],
+          [
+            456.8,
+            458.5,
+            "一想到這個就——"
+          ]
+        ]
+      },
+      {
+        "start": 458.5,
+        "end": 464.0,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.58,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-02）",
+        "note": "Zeus 自爆大腦當機、僵得像 NPC（高潮後 73% 處於霧化安全區放 E1=A 片內鉤子），保留右上角 T1 浮水印",
+        "source_text": "약간 뇌정지가 오더라고요. 그래서 조금 뭐랄까 뚝딱이었던 것 같아요. / made my brain blue-screen, so I kinda went full NPC mode.",
+        "subs": [
+          [
+            458.5,
+            461.4,
+            "大腦直接當機了，所以"
+          ],
+          [
+            461.4,
+            464.0,
+            "整個人僵得像 NPC 一樣"
+          ]
+        ],
+        "callout": {
+          "text": "訂閱熊博士追T1新陣容",
+          "at": 2.8,
+          "dur": 2.5,
+          "color": "22C55E",
+          "y": 0.76
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.2
+          },
+          {
+            "name": "ding",
+            "at": 2.8
+          }
+        ]
+      },
+      {
+        "start": 464.0,
+        "end": 469.1,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.28,
+        "focus": 0.55,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-02）",
+        "note": "側面近景工作人員稱讚淡定，Zeus 推眼鏡偷笑回盡量不表現出來，保留右上角 T1 浮水印，直接循環回開場",
+        "source_text": "[STAFF] 아니 근데 엄청 의연하게 잘하시던데요? / [Zeus] 최대한 티 안 보여주려고 노력했습니다.",
+        "subs": [
+          [
+            464.0,
+            466.3,
+            "（工作人員）但你看起來超淡定耶！"
+          ],
+          [
+            466.3,
+            469.1,
+            "我盡量不表現出來"
+          ]
+        ],
+        "callout": {
+          "text": "忍住不露出破綻",
+          "at": 2.4,
+          "dur": 2.2,
+          "color": "FFE000",
+          "y": 0.76
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 2.4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "youtube:YH8EfCcgxHs@357.8",
+    "series": "esports_lore",
+    "length_class": "std",
+    "ab": {
+      "E1": "B",
+      "E3": "B"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "kai",
+    "sub_size": 68,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "世界冠軍太多反被砍？|LCK奢侈稅新規限2人",
+    "title_anim": false,
+    "credit_y": 0.86,
+    "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+    "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Five Armies",
+    "bgm_volume": 0.95,
+    "orig_volume": 0.0,
+    "auto_sfx": false,
+    "yt_title": "世界冠軍太多反被砍？LCK 奢侈稅新規「成績減免每隊限 2 人」有多狠！ #Shorts",
+    "description": "為什麼 2027 賽季 LCK 豪門很難再同時囤滿一隊世界冠軍？答案藏在 LCK 官方於 2026 年 9 月 8 日公告、9 月 18 日施行的平衡支出制度（奢侈稅／SFR）新規裡！\n\n不是砍選手薪水，而是「成績優秀選手 50% 薪資帽減免」從無上限改為每隊最多限 2 人：\n・官方規章：減免資格改依「近 3 年」成績計算，適用人數上限為每隊 2 名。\n・據韓媒 Newstoon 與 GameVu 報導：近 3 年累計滿 6 分即達標，世界賽冠軍積分從 2 分調高為 3 分；同隊連續簽約滿 3 季另享 30% 長期效力減免（乘法疊加，最低計入 35%）。\n・據韓媒 GameVu 報導：隊內前 5 高選手合計 40 億韓元為基準線，超額採累進奢侈稅（40–60 億 25%、60–80 億 35%、80–100 億 50%、100 億以上 60%）；另設 2026 年 7 月 19 日 17:00 舊約過渡紅線，原約期間不受 2 人上限限制。\n・據韓媒 GameVu 分析：舊制下 Gen.G 原可對 Canyon、Chovy、Ruler 三人套用減免，新約原則上只能三選二，但選手實際薪資不公開，無法認定新規針對任何特定戰隊。\n\n新規如何影響 2027 各隊陣容，仍需以各隊實際官宣名單為準。\n\n旁白為 AI 語音，內容整理自 LCK 官方規章公告（lolesports.com）、韓媒 Newstoon 與 GameVu。資訊截至 2026-12-03。\n\n延伸看：LCK 奢侈稅與 Faker 條款完整規則解析（https://www.youtube.com/watch?v=f6IOyW-OdvM）\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "GEN",
+      "奢侈稅",
+      "電競科普"
+    ],
+    "design": "esports_lore 系列（std 48–55 秒、E1=B 零頻道名與訂閱提示）：news 深色紅條大標（title_anim: false 無縫循環）＋標楷體 kai 68px 白字黑框無黑底字幕，搭 epic/Five Armies 配樂（bgm_volume 0.95）。與同批 kr01（classic／huninn／upbeat）三項全換。全片官方轉播與預告畫面一律 mute: true、2026 世界賽畫面均標註 2026 Worlds，交錯 2 張直式 1080x1920 inline 數據卡（title 留空、scale 0.92、layout fill），嚴守領導者事實關（不寫選手薪資金額、不說針對特定隊、標題保留問號並講明是成績減免人數上限），白閃 3 次，結尾二選一問句循環回開場獎盃。",
+    "cover": {
+      "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+      "t": 359.2,
+      "focus": 0.5,
+      "zoom": 1.12,
+      "text": "冠軍太多被砍？|LCK限2人減免",
+      "tag": "電競科普",
+      "tag_color": "3B82F6"
+    },
+    "emphasis": [
+      "LCK",
+      "限兩人",
+      "2人",
+      "三分",
+      "六分",
+      "四十億",
+      "六成",
+      "GEN",
+      "Canyon",
+      "Chovy",
+      "Ruler",
+      "三選二",
+      "7月19日",
+      "2027",
+      "官宣"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "LCK 官方 2026-09-08 於 LoL Esports 發布《2026 LCK 규정집 업데이트 안내》，公告修訂平衡支出制度（SFR）：成績優秀選手減免改依近 3 年成績計算，適用人數限制為每隊最多 2 名，並更新奢侈稅級距。",
+        "url": "https://lolesports.com/ko-KR/lolesports/news/2026-lck-rulebook-update-notice"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "韓媒 Newstoon（2026-09-10）報導：修訂於 2026 年 9 月 18 日施行；新制不分國內外，結算日前近 3 年滿 6 分即享 50% 薪資帽減免，每隊限 2 人。",
+        "url": "http://www.newstoon.co.kr/news/articleView.html?idxno=80551"
+      },
+      {
+        "id": "F3",
+        "level": "report",
+        "text": "韓媒 GameVu 與 Newstoon 報導：世界賽冠軍積分從 2 分調高為 3 分；同隊連續簽約滿 3 季另享 30% 長期效力減免（乘法疊加，最低計入 35%）。",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=60682"
+      },
+      {
+        "id": "F4",
+        "level": "report",
+        "text": "韓媒 GameVu 報導：隊內薪資前 5 高選手合計 40 億韓元為基準線，超額累進奢侈稅 25%–60%（破百億 60%）；2026 年 7 月 19 日 17:00 前核准之既有合約在原約期間不受 2 人上限限制。",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=60682"
+      },
+      {
+        "id": "F5",
+        "level": "report",
+        "text": "韓媒 GameVu 分析：舊制下 Gen.G 原可對 Canyon、Chovy、Ruler 三人套用減免，改制後新約原則上只能三選二；同時強調選手實際薪資不公開，無法單憑公開資訊認定針對特定戰隊。",
+        "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=60682"
+      },
+      {
+        "id": "F7",
+        "level": "official",
+        "text": "T1 官方 2026-11-25 影片《Welcome Back Home, Zeus》公布 Zeus 回歸並標示 2027–2029。",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      }
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+        "start": 358.0,
+        "end": 360.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+        "say": "世界冠軍拿太多，竟然反被聯盟規則卡住？",
+        "note": "布魯克林大橋夜色下金色召喚師獎盃大特寫（2026 Worlds）",
+        "source_text": "（官方預告配樂，靜音配旁白）",
+        "callout": {
+          "text": "2026 Worlds",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "3B82F6",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=MiUAC8ukAFQ",
+        "start": 1363.2,
+        "end": 1365.1,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "LoL Esports 官方 YouTube（2026 世界賽回顧）",
+        "note": "2026 世界賽決賽合力高舉召喚師獎盃（承接第一句旁白）",
+        "source_text": "（官方回顧，靜音配旁白）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+        "start": 216.2,
+        "end": 219.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.48,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+        "say": "不是砍薪水！LCK官方在2026年9月公告，五成成績減免從無上限，砍成每隊最多限兩人。",
+        "note": "2026 世界賽預告 Chovy 白色隊服正臉特寫（標註 2026 Worlds）",
+        "source_text": "（官方預告，靜音配旁白）",
+        "callout": {
+          "text": "2026 官方規章",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-03_kr02/c1_sfr_reform.png",
+        "seconds": 5.2,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "資料來源：LCK 官方規章／韓媒報導",
+        "note": "直式數據卡 1：2026-09 LCK 奢侈稅大改制四項要點（承接第二句旁白）",
+        "source_text": "官方規章與韓媒報導彙整卡片"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=MiUAC8ukAFQ",
+        "start": 1356.0,
+        "end": 1360.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "LoL Esports 官方 YouTube（2026 世界賽回顧）",
+        "say": "據韓媒報導，達標改算近三年滿六分，世界賽從兩分升到三分，長約還能再疊加三成減免。",
+        "note": "2026 世界賽決賽奪冠舞台相擁走向獎盃（標註 2026 Worlds）",
+        "source_text": "（官方回顧，靜音配旁白）",
+        "callout": {
+          "text": "韓媒報導 2026",
+          "at": 0.3,
+          "dur": 2.5,
+          "color": "report",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-03_kr02/c1_sfr_reform.png",
+        "seconds": 3.7,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "資料來源：LCK 官方規章／韓媒報導",
+        "note": "直式數據卡 1 拉遠呼應世界賽 3 分與 30% 長約疊加（承接第三句旁白）",
+        "source_text": "官方規章與韓媒報導彙整卡片"
+      },
+      {
+        "image": "data/cards/2026-12-03_kr02/c2_tax_brackets.png",
+        "seconds": 5.7,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "資料來源：韓媒 GameVu 報導（2026-09）",
+        "say": "據韓媒報導，隊內前五高合計四十億韓元為基準線，超額採累進奢侈稅，破百億最高課到六成！",
+        "note": "直式數據卡 2：40 億基準線、25%–60% 稅率級距與 7/19 紅線",
+        "source_text": "韓媒 GameVu 報導稅率級距整理卡片",
+        "callout": {
+          "text": "據韓媒報導",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+        "start": 219.2,
+        "end": 221.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.55,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+        "note": "2026 世界賽預告 Ruler 白色隊服特寫（承接第四句旁白）",
+        "source_text": "（官方預告，靜音配旁白）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+        "start": 237.2,
+        "end": 240.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.45,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+        "say": "據韓媒分析，GEN舊制原可讓Canyon、Chovy、Ruler三人減免，新約原則上只能三選二，但無法認定針對特定隊。",
+        "note": "2026 世界賽預告 Canyon 白色隊服背面露出 CANYON 回眸（標註 2026 Worlds）",
+        "source_text": "（官方預告，靜音配旁白）",
+        "callout": {
+          "text": "韓媒分析 2026",
+          "at": 0.3,
+          "dur": 2.3,
+          "color": "report",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+        "start": 240.0,
+        "end": 242.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+        "note": "2026 世界賽預告 Chovy 與 GEN 隊友並排站立（承接第五句旁白）",
+        "source_text": "（官方預告，靜音配旁白）"
+      },
+      {
+        "image": "data/cards/2026-12-03_kr02/c2_tax_brackets.png",
+        "seconds": 3.8,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "資料來源：韓媒 GameVu 報導（2026-09）",
+        "note": "直式數據卡 2 回扣稅率與 7/19 紅線（承接第五句後半旁白）",
+        "source_text": "韓媒 GameVu 報導整理卡片"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "start": 58.1,
+        "end": 59.7,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.32,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（Welcome Back Home, Zeus）",
+        "say": "新規也設了紅線：7月19日前核准的舊約，在原約期間不受兩人上限限制。",
+        "note": "Zeus 穿 T1 球衣抱胸正面站立於紅色 T1 標誌前（避開 57.6s 黑影與 60s 剪影）",
+        "source_text": "（T1 官宣片，靜音配旁白）",
+        "callout": {
+          "text": "7/19 舊約紅線",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "start": 61.5,
+        "end": 66.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.32,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Welcome Back Home, Zeus）",
+        "note": "Zeus 穿 T1 球衣正面比出 T1 手勢（承接第六句旁白）",
+        "source_text": "（T1 官宣片，靜音配旁白）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "start": 66.0,
+        "end": 71.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.28,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Welcome Back Home, Zeus）",
+        "say": "新規怎麼影響2027各隊陣容，還要看各隊官宣的實際名單。",
+        "note": "黑底巨幅霓虹紅字 2027 跳轉 2028 至 2029",
+        "source_text": "（T1 官宣片，靜音配旁白）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+        "start": 70.6,
+        "end": 73.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.28,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Welcome Back Home, Zeus）",
+        "say": "你支持每隊限兩人減免防囤冠，還是覺得不該罰強隊？",
+        "note": "霓虹紅字 2029 定格（結尾二選一問句，E1=B 零頻道名與訂閱提示）",
+        "source_text": "（T1 官宣片，靜音配旁白）",
+        "callout": {
+          "text": "限2人你挺哪邊？",
+          "at": 0.4,
+          "dur": 3.0,
+          "color": "FFE000",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.4
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+        "start": 358.2,
+        "end": 360.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+        "note": "回到金色召喚師獎盃特寫，無縫循環接回開場（2026 Worlds）",
+        "source_text": "（官方預告，靜音配旁白）"
+      }
+    ]
+  }
+]

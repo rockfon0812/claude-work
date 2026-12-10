@@ -1,0 +1,18 @@
+[
+  {"out": "data/cards/2026-11-21/l2_leave.png", "size": "1080x1920", "title": "離隊：全部官方", "scale": 0.56,
+   "rows": [["官方", "GEN 送走 Kiin", "official"], ["官方", "HLE 送走 Zeus", "official"], ["官方", "T1 送走 Doran", "official"], ["官方", "DK 送走 18歲 Siwoo", "official"]], "note": ""},
+  {"out": "data/cards/2026-11-21/l2_dk.png", "size": "1080x1920", "title": "唯一官方加盟", "scale": 0.50,
+   "rows": [["官方", "Doran 加入 DK", "official"], ["官方", "Kanavi 加入 DK", "official"], ["官方", "ShowMaker / cvMax", "official"]], "note": ""},
+  {"out": "data/cards/2026-11-21/l2_domino.png", "size": "1080x1920", "title": "四大上路骨牌", "scale": 0.54,
+   "rows": [["官方", "Doran 去 DK", "official"], ["報導", "Siwoo 去 GEN", "report"], ["報導", "Kiin 去 HLE", "report"], ["報導", "Zeus 回 T1", "report"]], "note": ""},
+  {"out": "data/cards/2026-11-21/g6_379.png", "size": "1080x1920", "title": "首日 37.9 億", "scale": 0.56,
+   "rows": [["GTA6", "首日 37.9 億美元", "official"], ["電影", "終局之戰 27.9 億", "report"], ["GTA5", "首日 8 億（近5倍）", "report"]], "note": ""},
+  {"out": "data/cards/2026-11-21/g6_pre.png", "size": "1080x1920", "title": "Take-Two 數據", "scale": 0.56,
+   "rows": [["官方", "預購 3,250 萬套", "official"], ["官方", "首日零售 37.9 億", "official"], ["報導", "英國衛報 11/21", "report"]], "note": ""},
+  {"out": "data/cards/2026-11-21/g6_play.png", "size": "1080x1920", "title": "首日玩家數據", "scale": 0.54,
+   "rows": [["PS5", "61% 美國活躍玩家", "report"], ["Xbox", "56% 活躍玩家啟動", "report"], ["時數", "首日平均逾 8 小時", "report"]], "note": ""},
+  {"out": "data/cards/2026-11-21/t1_club.png", "size": "1080x1920", "title": "T1 粉絲快報", "scale": 0.52,
+   "rows": [["官方", "Doran＋Kanavi 去 DK", "official"], ["報導", "Zeus 3年約回 T1", "report"], ["等待", "T1 官方 Welcome", "none"]], "note": ""},
+  {"out": "data/cards/2026-11-21/dk_club.png", "size": "1080x1920", "title": "DK 2027 陣容", "scale": 0.45,
+   "rows": [["官方", "Doran + Kanavi", "official"], ["官方", "ShowMaker + Smash", "official"], ["報導", "監督 cvMax / Delight?", "report"]], "note": ""}
+]

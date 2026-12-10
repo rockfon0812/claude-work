@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "based_on": "data/pipeline_kr/2026-12-07/directive.json",
+  "note": "2026-12-08（偶數日→E3=B）2 支零重複高熱度 Shorts：① t1_live E2=A 極短爆笑（Zeus 總部安頓記 172 萬觀看，揭密與 Peyz 見面 20 分鐘講平語＆被駁回的戴眼鏡冒充計畫，導流 Vsz2fNrdR58）；② esports_lore 賽場語音拆解（T1scord 2026 世界賽 vs 台灣 CFO 65 萬觀看，台灣高度共鳴，導流 Keria 長片 9tdQOEO11Vg）。",
+  "ideas": [
+    {
+      "id": "kr01",
+      "priority": 1,
+      "urgent": true,
+      "series": "t1_live",
+      "length_class": "A",
+      "topic": "Zeus 揭密回歸首播彩蛋：坐椅子全是 Peyz 主意，原本還想換戴眼鏡假裝是我！",
+      "why_now": "T1 官方〈제우스의 T1 사옥 정착기〉（NsNrkN_SqMY，2026-12-04 上傳）衝破 172 萬觀看，同時集結本頻道前兩名爆款主角 Peyz（21.9 萬）與 Zeus（17.2 萬），直接導流剛破千觀看的自家長片 Vsz2fNrdR58《T1 Zeus回家了》。",
+      "first_frame": "Zeus 在 T1 總部餐廳正臉邊吃邊笑揭密跟 Peyz 講平語（675.0s）",
+      "no_context_ok": true,
+      "angle": "才見面 20 分鐘就變麻吉？Zeus 曝光首播坐椅子全是 Peyz 主意，原本還要戴我眼鏡冒充我！",
+      "next_hook": "Vsz2fNrdR58《T1 Zeus回家了，明年誓言為LCK討回顏面!》",
+      "poll_question": "2027 T1 新陣容你最期待誰跟誰的實況互動？A. Zeus＋Peyz（眼鏡彩蛋組） B. Faker＋Zeus（老隊友重逢） C. Oner＋Peyz（買兩台車組）",
+      "facts": [
+        {
+          "id": "F1",
+          "level": "official",
+          "text": "T1 官方 YouTube 2026-12-04〈제우스의 T1 사옥 정착기〉（NsNrkN_SqMY，1,716,189 觀看，附官方韓英人工字幕）：Zeus 透露與 Peyz 在入團儀式後、開播前 20 分鐘見面就說好講平語，原本以為會怕生，沒想到 Peyz 超主動；首播 Peyz 坐他椅子的驚喜就是 Peyz 主意，而 Zeus 原本提議給 Peyz 戴上自己的眼鏡假裝是他，最後被駁回。",
+          "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+          "time_tw": "2026-12-07 22:15"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+          "start": 670.1,
+          "end": 680.5,
+          "sees": "Zeus 正臉坐 T1 餐廳桌前聊入團儀式結束後開播前 20 分鐘與 Peyz 互相打招呼講平語",
+          "says_ko": "20분 전에 제가 도착했거든요 입단식 끝나고 그래서 다 인사하고 말 편하게 해도 된다 서로 그런 얘기 하고",
+          "says_zh": "開播前 20 分鐘剛結束入團儀式，打完招呼就說好講平語",
+          "burned_subs": false,
+          "credit": "T1 官方 YouTube（2026-12-04）"
+        },
+        {
+          "id": "c2",
+          "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+          "start": 687.9,
+          "end": 700.7,
+          "sees": "Zeus 側鏡笑著回想首播 Peyz 坐在自己椅子上，工作人員驚訝問原來是 Peyz 的點子",
+          "says_ko": "그리고 그 수환이가 자리에 앉아 있었잖아요 그것도 이제 수환이가 뭔가 재밌을 것 같다 해가지고 / 아 페이즈 선수 아이디어였어요?",
+          "says_zh": "首播時 Peyz 坐在我位子上，其實也是他覺得好玩主動提的！",
+          "burned_subs": false,
+          "credit": "T1 官方 YouTube（2026-12-04）"
+        },
+        {
+          "id": "c3",
+          "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+          "start": 712.0,
+          "end": 722.3,
+          "sees": "Zeus 笑著自爆原本想把眼鏡戴在 Peyz 臉上假裝是自己，結尾出現「안경 바꿔 쓰기 (기각됨)」小字",
+          "says_ko": "원래는 제 안경 씌우고 저인 척하게 하려고 했었거든요 그건 제 아이디어였는데 근데 그건 좀 아닌 것 같다 해서 기각",
+          "says_zh": "原本還想把我的眼鏡戴在他臉上假裝是我，那是我的主意，結果被駁回了！",
+          "burned_subs": true,
+          "credit": "T1 官方 YouTube（2026-12-04）"
+        }
+      ],
+      "copyright_risk": "中：T1 官方頻道實況 Vlog（≤35 秒，原聲切點對齊官方韓文字幕＋台灣女聲開頭鉤子＋中段轉場旁白）",
+      "suggest": {
+        "mode": "narrated",
+        "length": "31–35 秒（E2 A 組）",
+        "look": "classic",
+        "sub_font": "huninn",
+        "bgm": "upbeat/Life of Riley"
+      }
+    },
+    {
+      "id": "kr02",
+      "priority": 2,
+      "urgent": false,
+      "series": "esports_lore",
+      "length_class": "std",
+      "topic": "2026 世界賽 T1 隊內語音揭密：台灣 CFO 凱莎肥到讓 Faker 喊尊重，Keria 金色銳空 27 分鐘翻盤！",
+      "why_now": "補齊 30 天 esports_lore 20% 系列配比，T1 官方 T1scord vs 台灣戰隊 CFO（2Y7n348Lbdg，65 萬觀看，具 0.58／0.48 真實熱度高點）高度契合台灣觀眾共鳴，直接導流自家 Keria 長片 9tdQOEO11Vg（183 觀看）。",
+      "first_frame": "2026 世界賽 T1 vs CFO 巴龍會戰 Keria 金色銳空開團 SHUT DOWN 凱莎（236.0s）",
+      "no_context_ok": true,
+      "angle": "台灣 CFO 把凱莎養到多恐怖？聽 T1 隊內語音：Faker 與 Keria 直喊「一定要尊重」，最後靠金色銳空 27 分鐘逆轉！",
+      "next_hook": "9tdQOEO11Vg《為什麼 Keria 被公認是史上最強怪物輔助？》",
+      "poll_question": "這波 2026 世界賽 T1 對決 CFO 逆轉關鍵是誰？A. Keria 銳空抓凱莎開團 B. Faker 中婭沙漏進場拖時間 C. Peyz 裝備追上反打",
+      "facts": [
+        {
+          "id": "F1",
+          "level": "official",
+          "text": "T1 官方 YouTube 2026-10-27〈금빛 라칸 [T1scord 2026 vs CFO]〉（2Y7n348Lbdg，649,864 觀看，附官方韓英人工字幕與選手說話標籤）：2026 世界賽瑞士輪（2-1 池關鍵戰）T1（Doran、Oner、Faker、Peyz、Keria）對陣台灣戰隊 CFO，中期 Keria 與 Faker 坦言「凱莎太肥了，一定要尊重、一定要終結他」；24 分鐘團戰 Faker 喊有中婭沙漏、Keria 銳空果斷開凱莎成功擊殺；隨後 Peyz 稱裝備已追上、Keria 冷靜喊「急的是他們，我們打營運就好」，最終 27 分鐘逆轉獲勝挺進 2 勝 1 敗組。",
+          "url": "https://www.youtube.com/watch?v=2Y7n348Lbdg",
+          "time_tw": "2026-12-07 22:15"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "url": "https://www.youtube.com/watch?v=2Y7n348Lbdg",
+          "start": 147.4,
+          "end": 154.8,
+          "sees": "T1SCORD 紅框 Keria 特寫，隊內語音警告 CFO 凱莎太肥一定要尊重與終結",
+          "says_ko": "[Keria] 카이사 너무 잘 커서 좀 잘 봐야 되긴 할 듯 [Faker] 어, 카이사 잘 컸다 [Keria] 성장 한 번 끊어야 되긴 한다 [Oner] 카이사 일단 노플, 노궁 턴이긴 해",
+          "says_zh": "（Keria）凱莎太肥了得小心看（Faker）對凱莎很肥（Keria）得斷一次他發育（Oner）他這波沒閃沒大",
+          "burned_subs": false,
+          "credit": "T1 官方 YouTube（2026 世界賽）"
+        },
+        {
+          "id": "c2",
+          "url": "https://www.youtube.com/watch?v=2Y7n348Lbdg",
+          "start": 224.3,
+          "end": 237.2,
+          "sees": "24 分鐘中河會戰（熱度 0.58 最高點）：Faker 喊有中婭沙漏，Keria 銳空精準開進 CFO 凱莎觸發 SHUT DOWN",
+          "says_ko": "[Faker] 5대5 한 번 볼래? 나 존야거든 [Keria] 카이사, 카이사 [Faker] 카이사 잡을만 해, 잡았어",
+          "says_zh": "（Faker）這波打 5 打 5 嗎？我有中婭沙漏（Keria）凱莎、凱莎！（Faker）抓得到了，收掉！",
+          "burned_subs": false,
+          "credit": "T1 官方 YouTube（2026 世界賽）"
+        },
+        {
+          "id": "c3",
+          "url": "https://www.youtube.com/watch?v=2Y7n348Lbdg",
+          "start": 258.3,
+          "end": 267.6,
+          "sees": "T1SCORD 紅框 Peyz 與 Keria 語音（熱度 0.48 次高點）：Peyz 喊裝備追上、Keria 冷靜喊急的是他們",
+          "says_ko": "[Peyz] 템 따라잡아서 카이사 안 잡아도 될듯? [Keria] 애네가 급해, 운영하면 되긴 해",
+          "says_zh": "（Peyz）我裝備追上了，不用硬抓凱莎（Keria）急的是他們，打營運就好",
+          "burned_subs": false,
+          "credit": "T1 官方 YouTube（2026 世界賽）"
+        },
+        {
+          "id": "c4",
+          "url": "https://www.youtube.com/watch?v=2Y7n348Lbdg",
+          "start": 277.4,
+          "end": 289.2,
+          "sees": "26–27 分鐘終極團戰：Keria 喊開、Faker 中婭沙漏＋傳送進場、集火凱莎喊「結束了」",
+          "says_ko": "[Keria] 이거 봐도 돼 [Faker] 존야야 존야, 나 텔 탔고 보자 [Keria] 카이사 카이사 [Faker] 잡았어, 끝 끝 끝",
+          "says_zh": "（Keria）這波能開（Faker）中婭沙漏！我傳送了看這波！（Keria）凱莎凱莎！（Faker）收掉了，結束結束！",
+          "burned_subs": false,
+          "credit": "T1 官方 YouTube（2026 世界賽）"
+        }
+      ],
+      "copyright_risk": "高：含 2026 世界賽官方轉播畫面與 T1 隊內語音（片長 ≤55 秒，嚴守 ≤58 秒上限，非賽事段用原創數據卡與解說旁白）",
+      "suggest": {
+        "mode": "narrated",
+        "length": "48–54 秒（esports_lore 標準）",
+        "look": "news",
+        "sub_font": "rounded",
+        "bgm": "epic/Heroic Age"
+      }
+    }
+  ]
+}

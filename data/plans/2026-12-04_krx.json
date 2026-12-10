@@ -1,0 +1,402 @@
+[
+  {
+    "id": "krx_1204_official_final",
+    "series": "lck_news",
+    "length_class": "std",
+    "ab": {
+      "E1": "A",
+      "E3": "B"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "wenkai",
+    "sub_size": 68,
+    "sub_margin": 240,
+    "title": "Viper官宣回LCK！|KRX七人到位",
+    "title_anim": false,
+    "title_y": 0.05,
+    "credit_y": 0.94,
+    "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=TDMaMj5o2HY",
+    "credit": "KIWOOM DRX 官方 YouTube（2026-12-04）",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Heroic Age",
+    "bgm_volume": 0.95,
+    "orig_volume": 0.0,
+    "auto_sfx": false,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "yt_title": "Viper壓軸官宣回LCK！KRX一口氣公布Scout與完整七人陣容，2027誰扛得住？ #Shorts",
+    "description": "壓軸官宣！剛隨 BLG 拿下 2026 世界賽冠軍的下路 Viper，於 2026 年 12 月 4 日正式官宣回歸 LCK 加盟 KIWOOM DRX（KRX）！KRX 官方 X 貼文更特別以中文詩「不問來時風與雨，青龍相伴護君途。蒼藍月色映通碧，與君攜手繪宏圖。」迎接壓軸主角。\n\nKRX 2027 完整官宣陣容一次看（教練團由官方 X 圖卡標示；五名選手圖卡未標位置，對照 Leaguepedia 賽事資料庫）：\n・教練團：總教練 Helper（HEAD COACH）、教練 Fury（COACH）\n・上路：HaeTae（Suhyeon Sim）\n・打野：Lucid（Yonghyeok Choi）\n・中路：Scout（Yechan Lee，官方貼文：「等了太久的傳聞，今天正式結束」）\n・下路：Viper（Dohyeon Park，2026 世界冠軍）\n・輔助：Duro（Mingyu Ju）\n\n至於 Viper 離隊後的 BLG 下路空缺，據韓媒 Inven 報導傳出由 19 歲下路 Diable 接替，目前尚未官宣。\n\n資料來源：KIWOOM DRX 官方 X（@DRX_LCK）、KIWOOM DRX 官方 YouTube（https://www.youtube.com/watch?v=TDMaMj5o2HY）、DRX 官網冠名公告（https://www.drx.gg/news/?bmode=view&idx=170456386）、LCK 官方 YouTube（2026 世界賽決賽 https://www.youtube.com/watch?v=huFH_r9JjPA ／2026 First Stand https://www.youtube.com/watch?v=CD7_8Iwc2YA ）、韓媒 Inven（news=323996）、Leaguepedia Players API。旁白為 AI 語音（zh-CN-YunxiNeural +16%），資訊截至 2026-12-04。\n\n延伸看：BLG 奪冠慶功宴大翻車？現場驚見「DORAN OUT」卡車全體臉垮，Viper 感性致詞更被網喊像散夥飯！（https://www.youtube.com/watch?v=x3cyx2HiMeg）\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "KRX",
+      "DRX",
+      "Viper",
+      "Scout",
+      "LCK快報",
+      "電競"
+    ],
+    "design": "kr03a KRX 官宣正式成品（lck_news，目標 48–54 秒，12-04 偶數日晚插隊 E1=A／E3=B）：依使用者裁示單支使用 zh-CN-YunxiNeural +16%（不動 config 與規則）；look news 紅色橫幅（title_y=0.05、title_anim=false）＋霞鶩文楷 wenkai 68px 白字黑框無黑底字幕＋epic/Heroic Age 配樂（與同日 kr01 meme/huninn/funny、kr02 impact/rounded/Crossing the Chasm 三項全換）。前 3 秒第 0 格即為 Viper 穿 KRX 隊服實拍＋官方 X 壓軸圖卡＋pop/boom 旁白重擊；完整納入官方影片 TDMaMj5o2HY 與全部 6 張官方 X 圖卡（涵蓋 7 位教練與選手，每張 ≤2.9s、出處寫 KIWOOM DRX 官方 X），加 1 張 1080x1920 直式完整陣容卡（inline:true、title 留空）；官方中文詩明標「官方貼文」入跳字；Viper 世界冠軍回 LCK 為事實、Diable 傳接 BLG 嚴格標「韓媒報導（未官宣）」；零合約年限與金額；五名選手未標於圖卡之位置明標對照 Leaguepedia；白閃 3 次；75% 處放 E1=A 訂閱鉤子「追轉會，訂閱熊博士」（9 字，y=0.21 安全位）；尾段 111.3–113.5s 無縫接回開場 113.6s 形成連續畫面循環。",
+    "cover": {
+      "image": "data/cache/kr_20261204_krx/krx_card_viper.jpg",
+      "text": "Viper回LCK！|KRX七人官宣",
+      "tag": "LCK快報",
+      "tag_color": "E11D48"
+    },
+    "emphasis": [
+      "Viper",
+      "KRX",
+      "LCK",
+      "Scout",
+      "2026",
+      "世界冠軍",
+      "Helper",
+      "Fury",
+      "HaeTae",
+      "Lucid",
+      "Duro",
+      "Diable",
+      "韓媒報導",
+      "還沒"
+    ],
+    "facts": [
+      {
+        "id": "K1",
+        "level": "official",
+        "text": "KRX 2026-12-04 公布 2027 完整陣容（官方 X 貼文「60 Minutes Until Our New Era Begins」，SOOP 與 YouTube 同步）。",
+        "url": "https://x.com/DRX_LCK/status/2128776347338080610"
+      },
+      {
+        "id": "K2",
+        "level": "official",
+        "text": "KIWOOM DRX 官方 X 圖卡官宣教練團：總教練 Helper（HEAD COACH）、教練 Fury（COACH）。",
+        "url": "https://x.com/DRX_LCK/status/2128792679664238696"
+      },
+      {
+        "id": "K3",
+        "level": "official",
+        "text": "KIWOOM DRX 官方 X 圖卡官宣上路 HaeTae（Suhyeon Sim／심수현；圖卡未標位置，對照 Leaguepedia 為 Top）。",
+        "url": "https://x.com/DRX_LCK/status/2128793936684839283"
+      },
+      {
+        "id": "K4",
+        "level": "official",
+        "text": "KIWOOM DRX 官方 X 圖卡官宣輔助 Duro（Mingyu Ju／주민규；圖卡未標位置，對照 Leaguepedia 為 Support）。",
+        "url": "https://x.com/DRX_LCK/status/2128795194921189687"
+      },
+      {
+        "id": "K5",
+        "level": "official",
+        "text": "KIWOOM DRX 官方 X 圖卡官宣打野 Lucid（Yonghyeok Choi／최용혁；圖卡未標位置，對照 Leaguepedia 為 Jungle）。",
+        "url": "https://x.com/DRX_LCK/status/2128796453246255470"
+      },
+      {
+        "id": "K6",
+        "level": "official",
+        "text": "KIWOOM DRX 官方 X 圖卡官宣中路 Scout（Yechan Lee／이예찬；貼文：Rumors kept coming... Today, we put an end to all the speculation. 等了太久的傳聞，今天正式結束；對照 Leaguepedia 為 Mid）。",
+        "url": "https://x.com/DRX_LCK/status/2128797711541428390"
+      },
+      {
+        "id": "K7",
+        "level": "official",
+        "text": "KIWOOM DRX 官方 X 圖卡壓軸官宣下路 Viper（Dohyeon Park／박도현；貼文用中文詩：「不问来时风与雨，青龙相伴护君途。苍蓝月色映通碧，与君携手绘宏图。」）。",
+        "url": "https://x.com/DRX_LCK/status/2128798971388936567"
+      },
+      {
+        "id": "K8",
+        "level": "official",
+        "text": "KIWOOM DRX 官方 YouTube〈키움 DRX Roster 2027〉（2026-12-04 上傳，154 秒）。",
+        "url": "https://www.youtube.com/watch?v=TDMaMj5o2HY"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "2026-03-19 DRX 官方公告與韓國券商 Kiwoom 證券簽署冠名贊助 MOU，品牌升級為 KIWOOM DRX（KRX）。",
+        "url": "https://www.drx.gg/news/?bmode=view&idx=170456386"
+      },
+      {
+        "id": "F4",
+        "level": "official",
+        "text": "Viper 隨 BLG 奪下 2026 世界賽冠軍（決賽 3-1 擊敗 Gen.G，LCK 官方 G4 精華 huFH_r9JjPA）。",
+        "url": "https://www.youtube.com/watch?v=huFH_r9JjPA"
+      },
+      {
+        "id": "F5",
+        "level": "report",
+        "text": "韓媒 Inven 2026-11-30 報導（news=323996）：19 歲下路 Diable 傳出接替 Viper 的 BLG 位置（尚未官宣，僅能稱韓媒報導）。",
+        "url": "https://www.inven.co.kr/webzine/news/?news=323996&site=lol"
+      },
+      {
+        "id": "F6",
+        "level": "report",
+        "text": "Leaguepedia Players Cargo API（2026-12-04 實查對照五名選手位置）：HaeTae=Top、Lucid=Jungle、Scout=Mid、Viper=Bot、Duro=Support；Helper／Fury=Coach。",
+        "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID%2CName%2CNativeName%2CRole%2CTeam&where=ID+IN+%28%27HaeTae%27%2C%27Haetae%27%2C%27Duro%27%2C%27Lucid%27%2C%27Scout%27%2C%27Viper%20%28Park%20Do-hyeon%29%27%29"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+        "start": 113.2,
+        "end": 115.9,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.55,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 YouTube",
+        "say": "壓軸官宣！世界冠軍Viper回LCK加盟KRX！",
+        "note": "第 0 格即動態實拍 Viper 穿 KRX 隊服背影走向隊友＋0.3s 內出聲，無淡入無靜態標題卡",
+        "source_text": "（官方陣容影片靜音配旁白）",
+        "callout": { "text": "壓軸官宣 Viper", "at": 0.15, "dur": 1.9, "color": "official", "y": 0.21 },
+        "sfx": [
+          { "name": "pop", "at": 0.0 },
+          { "name": "boom", "at": 0.05 }
+        ]
+      },
+      {
+        "image": "data/cache/kr_20261204_krx/krx_card_viper.jpg",
+        "seconds": 2.9,
+        "mute": true,
+        "layout": "fit",
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 X",
+        "note": "官方 X 圖卡 1（2.9s ≤3s，開頭前 3 秒見 Viper）：VIPER 壓軸指槍帥照（承接開場句）",
+        "source_text": "KIWOOM DRX 官方 X 壓軸圖卡",
+        "callout": { "text": "下路 Viper", "at": 0.2, "dur": 2.4, "color": "official", "y": 0.21 },
+        "sfx": [{ "name": "ding", "at": 0.2 }]
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/viper_worlds2026_g4win_760_786.mp4",
+        "start": 16.6,
+        "end": 20.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽）",
+        "say": "剛隨BLG奪2026冠軍，KRX官方用中文詩寫著，與君攜手繪宏圖！",
+        "note": "2026 世界賽決賽 G4 巨幕 VICTORY BLG 與奪冠畫面（標註 2026 世界冠軍）",
+        "source_text": "（LCK 官方賽事精華靜音配旁白）",
+        "callout": { "text": "2026 世界冠軍", "at": 0.2, "dur": 2.6, "color": "official", "y": 0.21 }
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+        "start": 116.3,
+        "end": 119.1,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.42,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 YouTube",
+        "note": "Viper 穿 KRX 隊服天台側臉實拍（承接官方中文詩旁白，兩行跳字明標官方貼文且不壓頭不貼邊）",
+        "source_text": "（官方陣容影片靜音配旁白；引用 KRX 官方 X 中文詩）",
+        "callout": { "text": "官方貼文\n與君攜手繪宏圖", "at": 0.2, "dur": 2.4, "color": "38BDF8", "y": 0.22 }
+      },
+      {
+        "image": "data/cache/kr_20261204_krx/krx_card_scout.jpg",
+        "seconds": 2.9,
+        "mute": true,
+        "layout": "fit",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "KIWOOM DRX 官方 X",
+        "say": "不只Viper，中路也官宣簽下Scout，官方直言等了太久的傳聞今天結束！",
+        "note": "官方 X 圖卡 2（2.9s ≤3s）：SCOUT（白閃 #1 切入中路壓軸級官宣）",
+        "source_text": "KIWOOM DRX 官方 X 圖卡（貼文：Rumors kept coming... Today, we put an end to all the speculation.）",
+        "callout": { "text": "中路 Scout", "at": 0.2, "dur": 2.4, "color": "official", "y": 0.21 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.2 }
+        ]
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+        "start": 102.0,
+        "end": 105.3,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.58,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 YouTube",
+        "note": "SCOUT 穿 KRX 隊服俯瞰天橋背影實拍（承接中路旁白）",
+        "source_text": "（官方陣容影片靜音配旁白）"
+      },
+      {
+        "image": "data/cache/kr_20261204_krx/krx_card_coaches.jpg",
+        "seconds": 2.9,
+        "mute": true,
+        "layout": "fit",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "KIWOOM DRX 官方 X",
+        "say": "完整七人陣容也全揭曉，由總教練Helper搭檔教練Fury領軍！",
+        "note": "官方 X 圖卡 3（2.9s ≤3s）：HEAD COACH HELPER 與 COACH FURY（白閃 #2）",
+        "source_text": "KIWOOM DRX 官方 X 教練團圖卡",
+        "callout": { "text": "教練 Helper／Fury", "at": 0.2, "dur": 2.3, "color": "official", "y": 0.21 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.2 }
+        ]
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+        "start": 148.6,
+        "end": 151.3,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 YouTube",
+        "note": "KIWOOM DRX 官方隊徽標誌畫面（無特定人物，避免觀眾誤認他人為教練 Fury；承接教練團旁白）",
+        "source_text": "（官方陣容影片靜音配旁白）"
+      },
+      {
+        "image": "data/cache/kr_20261204_krx/krx_card_haetae.jpg",
+        "seconds": 2.4,
+        "mute": true,
+        "layout": "fit",
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 X",
+        "say": "對照電競資料庫位置，上路是HaeTae、打野簽下Lucid、輔助由Duro把關！",
+        "note": "官方 X 圖卡 4（2.4s ≤3s）：HAETAE（對照 Leaguepedia Top）",
+        "source_text": "KIWOOM DRX 官方 X 圖卡＋Leaguepedia 對照",
+        "callout": { "text": "上路 HaeTae", "at": 0.2, "dur": 2.0, "color": "official", "y": 0.21 },
+        "sfx": [{ "name": "ding", "at": 0.2 }]
+      },
+      {
+        "image": "data/cache/kr_20261204_krx/krx_card_lucid.jpg",
+        "seconds": 2.4,
+        "mute": true,
+        "layout": "fit",
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 X",
+        "note": "官方 X 圖卡 5（2.4s ≤3s）：LUCID（對照 Leaguepedia Jungle，承接上野輔旁白）",
+        "source_text": "KIWOOM DRX 官方 X 圖卡＋Leaguepedia 對照",
+        "callout": { "text": "打野 Lucid", "at": 0.2, "dur": 2.0, "color": "official", "y": 0.21 },
+        "sfx": [{ "name": "boom", "at": 0.2 }]
+      },
+      {
+        "image": "data/cache/kr_20261204_krx/krx_card_duro.jpg",
+        "seconds": 2.4,
+        "mute": true,
+        "layout": "fit",
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 X",
+        "note": "官方 X 圖卡 6（2.4s ≤3s）：DURO（對照 Leaguepedia Support，承接上野輔旁白）",
+        "source_text": "KIWOOM DRX 官方 X 圖卡＋Leaguepedia 對照",
+        "callout": { "text": "輔助 Duro", "at": 0.2, "dur": 2.0, "color": "official", "y": 0.21 }
+      },
+      {
+        "image": "data/cards/2026-12-04_krx/c1_krx_2027_roster.png",
+        "seconds": 3.1,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 X＋Leaguepedia",
+        "say": "全新升級的KRX，2027五名選手加教練團一次官宣到位！",
+        "note": "直式 1080x1920 完整陣容卡（inline:true、title 留空、scale 0.90）：一次看懂 7 人名單",
+        "source_text": "官方 X 公告＋Leaguepedia 對照整理卡",
+        "callout": { "text": "2027 七人全到位", "at": 0.2, "dur": 2.5, "color": "official", "y": 0.21 }
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+        "start": 135.2,
+        "end": 138.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.38,
+        "focus": 0.44,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 YouTube",
+        "note": "五名選手天台正面同框齊聚（實測 zoom 1.6 會裁到最左側選手，微調至最大不裁人 zoom 1.38 / focus 0.44 確保五人完整入鏡）",
+        "source_text": "（官方陣容影片靜音配旁白）"
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/diable_fs2026_penta_1070_1096.mp4",
+        "start": 14.2,
+        "end": 19.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "LCK 官方 YouTube（2026 First Stand）",
+        "say": "Viper留下的BLG下路，韓媒報導由Diable接棒，但還沒官宣！",
+        "note": "2026 First Stand BFX vs BLG 五殺畫面（白閃 #3，黃標明註「韓媒報導（未官宣）」，end 延至 19.5s 確保旁白與字幕完整留在本段不疊 KRX 名單）",
+        "source_text": "（LCK 官方賽事精華靜音配旁白；Inven 323996 報導）",
+        "callout": { "text": "韓媒報導（未官宣）", "at": 0.2, "dur": 3.4, "color": "report", "y": 0.21 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.2 }
+        ]
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+        "start": 145.0,
+        "end": 147.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.25,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 YouTube",
+        "note": "藍光五人名單字樣 HAETAE LUCID SCOUT VIPER DURO（避開 144s 轉場故障格與 147.5s 末段溶解暗格；75% 高潮後放 E1=A 訂閱鉤子，9 字 y=0.21 安全位）",
+        "source_text": "（官方陣容影片靜音配旁白）",
+        "callout": { "text": "追轉會，訂閱熊博士", "at": 0.2, "dur": 1.9, "color": "38BDF8", "y": 0.21 },
+        "sfx": [{ "name": "ding", "at": 0.2 }]
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+        "start": 129.7,
+        "end": 133.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.42,
+        "focus": 0.43,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 YouTube",
+        "say": "這套KRX新陣容明年能排LCK第幾？留言聊聊！",
+        "note": "五人天台並肩背影轉身同框（原 123–126.5 在 zoom 1.6 會裁掉最左 Duro，改取同景 129.7–133.2 並用最大不裁人 zoom 1.42 / focus 0.43 確保五人全程完整入鏡，帶出 E3=B 開放問句收尾）",
+        "source_text": "（官方陣容影片靜音配旁白）"
+      },
+      {
+        "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+        "start": 111.1,
+        "end": 113.2,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.65,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "KIWOOM DRX 官方 YouTube",
+        "note": "VIPER 穿 KRX 隊服走向隊友，113.2s 精準銜接第 1 段 113.2s 無縫視覺循環",
+        "source_text": "（官方陣容影片靜音配旁白）"
+      }
+    ]
+  }
+]

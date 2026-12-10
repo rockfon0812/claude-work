@@ -1,0 +1,264 @@
+{
+ "title": "放空一個國家的貨幣，怎麼賺錢？",
+ "voice": "zh-CN-YunxiNeural",
+ "rate": "+6%",
+ "character": "plush",
+ "glasses": true,
+ "bgm": {
+  "mood": "calm",
+  "name": "Deliberate Thought"
+ },
+ "bgm_volume": 0.16,
+ "sub_max_chars": 12,
+ "scenes": [
+  {
+   "id": "z1",
+   "background": "trading",
+   "say": "1992 年，有人放空英鎊，據報導賺進大約十億美元。怎麼做到的？",
+   "transition": "cut",
+   "tail": 0.5,
+   "elements": [
+    {
+     "type": "counter",
+     "value": 10,
+     "from": 0,
+     "decimals": 0,
+     "suffix": " 億美元",
+     "prefix": "",
+     "label": "據報導獲利約",
+     "start": 0.05,
+     "count_seconds": 1.4,
+     "box": [
+      0.42,
+      0.18,
+      0.52,
+      0.4
+     ],
+     "style": "dark",
+     "size": 0.22,
+     "sfx": "ding",
+     "sfx_offset": 1.4,
+     "sfx_volume": 0.4,
+     "vertical": {
+      "box": [
+       0.06,
+       0.14,
+       0.88,
+       0.26
+      ],
+      "size": 0.24
+     }
+    },
+    {
+     "type": "text",
+     "text": "放空一國貨幣？",
+     "box": [
+      0.06,
+      0.45,
+      0.88,
+      0.08
+     ],
+     "size": 0.07,
+     "start": 2.5,
+     "align": "center",
+     "style": "plain",
+     "in": "up",
+     "sfx": "pop"
+    }
+   ],
+   "bear": {
+    "x": 0.2,
+    "y": 0.86,
+    "height": 0.78,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "think"
+     }
+    ],
+    "vertical": {
+     "x": 0.5,
+     "y": 0.86,
+     "height": 0.42
+    },
+    "plush": {
+     "x": 0.22,
+     "y": 0.8,
+     "height": 0.76,
+     "vertical": {
+      "x": 0.5,
+      "y": 0.88,
+      "height": 0.48
+     }
+    }
+   },
+   "say_delay": 0.05,
+   "facts": [
+    "S2"
+   ]
+  },
+  {
+   "id": "z2",
+   "background": "study",
+   "say": "第一步，借來英鎊。第二步，馬上換成德國馬克。第三步，等英鎊貶值。第四步，用比較少的馬克換回英鎊還掉，差額就是獲利。",
+   "transition": "cut",
+   "tail": 0.5,
+   "elements": [
+    {
+     "type": "bullets",
+     "items": [
+      "① 借英鎊",
+      "② 換成馬克",
+      "③ 英鎊貶值",
+      "④ 換回英鎊還掉",
+      "差額＝獲利"
+     ],
+     "box": "board",
+     "start": 0.4,
+     "interval": 2.3,
+     "size": 0.06,
+     "style": "chalk",
+     "sfx": "ding",
+     "sfx_volume": 0.3
+    }
+   ],
+   "bear": {
+    "x": 0.2,
+    "y": 0.86,
+    "height": 0.78,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "explain"
+     }
+    ],
+    "vertical": {
+     "x": 0.5,
+     "y": 0.86,
+     "height": 0.42
+    },
+    "plush": {
+     "x": 0.22,
+     "y": 0.8,
+     "height": 0.76,
+     "vertical": {
+      "x": 0.5,
+      "y": 0.88,
+      "height": 0.48
+     }
+    }
+   },
+   "facts": []
+  },
+  {
+   "id": "z3",
+   "background": "study",
+   "say": "反過來，如果英鎊沒跌，放空的人就虧錢。",
+   "transition": "cut",
+   "tail": 0.5,
+   "elements": [
+    {
+     "type": "text",
+     "text": "英鎊沒跌 → 虧錢",
+     "box": "board",
+     "size": 0.08,
+     "start": 0.3,
+     "align": "center",
+     "style": "chalk",
+     "in": "up"
+    }
+   ],
+   "bear": {
+    "x": 0.2,
+    "y": 0.86,
+    "height": 0.78,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "think"
+     }
+    ],
+    "vertical": {
+     "x": 0.5,
+     "y": 0.86,
+     "height": 0.42
+    },
+    "plush": {
+     "x": 0.22,
+     "y": 0.8,
+     "height": 0.76,
+     "vertical": {
+      "x": 0.5,
+      "y": 0.88,
+      "height": 0.48
+     }
+    }
+   },
+   "facts": []
+  },
+  {
+   "id": "z4",
+   "background": "study",
+   "say": "這不是投資方法，是 1992 年真實發生的事。那誰站在另一邊？長片告訴你。",
+   "transition": "cut",
+   "tail": 0.3,
+   "elements": [
+    {
+     "type": "text",
+     "text": "誰站在另一邊？",
+     "box": "board",
+     "size": 0.08,
+     "start": 1.5,
+     "align": "center",
+     "style": "chalk",
+     "in": "up"
+    },
+    {
+     "type": "tag",
+     "text": "不是投資建議",
+     "box": [
+      0.06,
+      0.1,
+      0.88,
+      0.05
+     ],
+     "start": 0.4,
+     "anchor": "topright",
+     "bg": [
+      60,
+      60,
+      60
+     ],
+     "opacity": 0.85
+    }
+   ],
+   "bear": {
+    "x": 0.2,
+    "y": 0.86,
+    "height": 0.78,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "explain"
+     }
+    ],
+    "vertical": {
+     "x": 0.5,
+     "y": 0.86,
+     "height": 0.42
+    },
+    "plush": {
+     "x": 0.22,
+     "y": 0.8,
+     "height": 0.76,
+     "vertical": {
+      "x": 0.5,
+      "y": 0.88,
+      "height": 0.48
+     }
+    }
+   },
+   "facts": []
+  }
+ ]
+}

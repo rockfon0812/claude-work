@@ -1,0 +1,40 @@
+【YouTube Shorts】
+標題：打 T1 打到一半，對手衝去跟 Faker 自拍！Caedrel 看到發文時間當場笑瘋 #Shorts
+說明：
+2026 巴塞隆納紅牛盃（2026-12-05）壓軸戰 Movistar KOI 對決 T1，比賽才打到 18 分鐘，鏡頭竟然拍到 MKOI 選手 Jojopyun 在對線時低頭滑手機！
+
+下一秒 Caedrel 舉起手機對著鏡頭秀出 @jojopyunlol 剛發的 X 貼文——竟然是 Jojopyun 與戴著耳機的 Faker 比讚合影自拍！Caedrel 看到發文時間寫著 40 秒前當場下巴掉下來，滿臉問號猜測「他殺完 Faker 後跑去自拍嗎？」並捂臉笑到合不攏嘴！
+
+註：僅開頭 1 句前提為 AI 語音（zh-TW-HsiaoChenNeural），主體全程保留 Caedrel 現場實況原聲並配忠實繁中字幕（原音 61 秒處髒話已以短嗶聲處理）。
+素材來源：
+・Caedrel Clips 官方精華：https://www.youtube.com/watch?v=cPy4Am-I8Zg
+・Red Bull Esports 官方 Match 6 VOD：https://www.youtube.com/watch?v=lS6eMWs72NM
+
+延伸看：W49 巴塞隆納紅牛盃 T1 爆笑全紀錄長片（預計 12-07 19:00 上架，上架後補綁）
+訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！
+原出處：Caedrel Clips / Red Bull Esports
+https://www.youtube.com/watch?v=cPy4Am-I8Zg
+音樂：Monkeys Spinning Monkeys — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#Shorts #英雄聯盟 #LOL #LCK #T1 #Faker #Jojopyun #MKOI #Caedrel #紅牛盃 #T1實況 #電競
+
+【TikTok】
+文案：
+打 T1 打到一半，對手衝去跟 Faker 自拍！Caedrel 看到發文時間當場笑瘋 #Shorts #英雄聯盟 #LOL #LCK #T1 #Faker #Jojopyun #MKOI #Caedrel #紅牛盃 #T1實況 #電競
+（來源：Caedrel Clips / Red Bull Esports｜音樂：Monkeys Spinning Monkeys — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：34 秒｜片段數：3｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】
+- 技術指標：34.2s（t1_live E2=A 25–35s；3 段：10.5s／12.5s／11.2s，皆 ≥8s 不零碎且 ≤15s 轉播紅線）、gap_check=0、audio_check 0 死寂段／片尾 2s -21.8 dB、ebur128 I=-14.4 LUFS／LRA=5.6 LU／Peak=-1.4 dBFS、無進度條、無片尾、白閃 2 次（10.5s／23.0s）。
+- 語音與原聲對照（listen.py --file short.mp4，small zh 0–3.5s＋en 2–34.2s）：
+  1. 0.0–2.5s（TTS HsiaoChen +10%）：實聽「打7-1到一半,對手發菲格茲拍」（T1/Faker 被 zh 模型轉寫為近音，建議人耳確認）↔ 字幕「打T1一半，對手發Faker自拍」✅
+  2. 2.0–10.5s（cPy4Am-I8Zg 34.0–44.5s）：實聽「Jojo is on his phone while he's laning. Is he scrolling TikTok? Wait!」↔ 繁中字幕吻合 ✅
+  3. 10.5–23.0s（cPy4Am-I8Zg 44.5–57.0s）：實聽「He got a selfie with Faker? What? Did he run over to Faker and selfie him after he killed him? No way!」↔ 繁中字幕吻合，且畫面跳字「Caedrel 滿臉問號猜測」與字幕「（Caedrel猜問）」明確標示為 Caedrel 猜測，不當成事實 ✅
+  4. 23.0–34.2s（cPy4Am-I8Zg 57.0–68.2s）：實聽「That was 40 seconds ago / No [bleep] way / There's no way he did that mid-game to Faker」↔ 原音 61.02–61.50s 髒話已靜音並覆蓋 1000Hz 短嗶聲（註：Whisper 語言模型仍由前後文推測出星號詞，建議人耳確認嗶聲完整蓋除），字幕無髒話 ✅
+- 畫面與轉換元素：v2 重抽 35 格 sheet.jpg＋check.jpg＋cover.jpg（T1實況 #22C55E、「比賽中滑手機？｜發跟Faker自拍」）逐格目視確認無疊字無裁臉；E1=B（無片內訂閱 CTA）、E2=A（34.2s）、說明欄延伸看／訂閱兩行＋CC BY 授權＋原片網址均齊全；未用「衝去自拍」為事實、未動🔒鎖定念法。
+- 版權風險：高（含 Red Bull 轉播背景與 Caedrel 現場實況，≤58s，未做鏡像／變調／改速／遮浮水印）。

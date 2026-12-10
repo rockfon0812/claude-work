@@ -1,0 +1,477 @@
+[
+  {
+    "style": "asmr",
+    "mode": "highlight",
+    "look": "classic",
+    "id": "youtube:qq8PcYcErKs@13",
+    "url": "https://www.youtube.com/watch?v=qq8PcYcErKs",
+    "credit": "DDM ASMR（YouTube）",
+    "title": "炸雞裹醬|還脆嗎？",
+    "design": "風格設計：classic（全程白字黑邊大標，第二行黃字『還脆嗎？』），問題整支都掛在畫面上方，任何時候滑進來都知道在比什麼；霧化背景是炸雞本身的暖橘色。和第一批 ASMR（pop／impact 滿版、描述句大標、食物名跳字）換了三項：look、開頭句型（問句）、字卡風格（我們量的音量條）。版面全程 zoom：16:9 原片的臉在上半、食物在下半，滿版會讓全程大標壓在額頭，所以中景用 zoom 1.55（影片在畫面 28%–77%，大標與來源字都在影片外），咬下的鏡頭切到 zoom 1.96 當推近（同一個動作從中景跳到近景），一遠一近交替。結構是『原味→沾一下→沾滿起司→整塊裹醬→再聽一次→接回原味』：第 1 鏡就是原味雞塊咬下（0.2 秒內有聲音），音量條 6 格當基準；每一輪都是『舉起或沾醬（中景）→咬下（近景＋音量條）』；裹醬那口的音量條只剩 1–2 格，接著一張『比原味小 N dB』，再用原味／裹醬各一口做 A/B，最後一鏡是第 1 鏡之前 2.5 秒的同一塊雞，原片時間連續，無縫循環。音量條＝我們在成品音軌量的每口最大音量（50 毫秒 RMS），6 格＝第 1 鏡那口，格數＝振幅比例。",
+    "layout": "zoom",
+    "zoom": 1.55,
+    "focus": 0.45,
+    "orig_volume": 1.0,
+    "bgm": "none",
+    "auto_sfx": false,
+    "transition": "cut",
+    "segments": [
+      {
+        "start": 13.02,
+        "end": 15.98,
+        "transition": "cut",
+        "fx": "zoomin",
+        "focus": 0.45,
+        "callout": {
+          "text": "原味 ■■■■■■",
+          "at": 0.45,
+          "dur": 2.3,
+          "color": "FFD23F",
+          "y": 0.72
+        },
+        "note": "鉤子：原味炸雞（沒沾醬，雞肉白色斷面朝鏡頭）已經在嘴邊，13.35–14.1 咬下，14.6–15.9 拿開露出咬痕（0.25 秒縮圖 13.11–15.85）。原片 9.6 有跳接、16.35 起淡出到黑，這段在兩者之間。",
+        "source_text": "無對白；13.2 第一聲（-14 dB）、13.3 最大 -9 dB、15.7 第二口 -8 dB"
+      },
+      {
+        "start": 31.5,
+        "end": 33.36,
+        "transition": "cut",
+        "fx": "zoomout",
+        "focus": 0.45,
+        "callout": {
+          "text": "我們量了每一口",
+          "at": 0.1,
+          "dur": 1.7,
+          "y": 0.72
+        },
+        "note": "中景：雙手把一大塊原味炸雞舉到鏡頭前（酥皮清楚，沒沾醬），31.5 移到臉右側、32.5 到嘴邊（1 秒縮圖 29.5–32.5）。",
+        "source_text": "無對白；幾乎無聲（-45 dB 左右），咬下前的安靜"
+      },
+      {
+        "start": 33.37,
+        "end": 38.4,
+        "transition": "cut",
+        "fx": "zoomin",
+        "zoom": 1.96,
+        "focus": 0.45,
+        "note": "推近：同一塊原味炸雞咬下（33.47 起、34.3 最響），咀嚼（1 秒縮圖 33.5–36.5）。",
+        "source_text": "無對白；34.3 -13 dB、36.2 -11 dB"
+      },
+      {
+        "start": 270.61,
+        "end": 273.17,
+        "transition": "cut",
+        "focus": 0.8,
+        "callout": {
+          "text": "沾一下醬",
+          "at": 0.2,
+          "dur": 2.1,
+          "color": "FFFFFF",
+          "y": 0.72
+        },
+        "note": "中景：兩塊原味炸雞同時沾進白醬、起司醬，醬汁往下滴（270.66–273.2 縮圖）。270.24 與 273.44 是原片的交叉淡化，都在這段外面。",
+        "source_text": "無對白；沾醬幾乎無聲"
+      },
+      {
+        "start": 277.08,
+        "end": 280.76,
+        "transition": "cut",
+        "fx": "zoomin",
+        "zoom": 1.96,
+        "focus": 0.45,
+        "callout": {
+          "text": "沾醬 ■■■■■□",
+          "at": 1.2,
+          "dur": 2.3,
+          "color": "FFFFFF",
+          "y": 0.72
+        },
+        "note": "推近：咬下沾白醬的那塊（276.7 張口、277.2–279.7 咬著咀嚼；0.5 秒縮圖）。",
+        "source_text": "無對白；278.3–278.7 咬下 -10～-13 dB"
+      },
+      {
+        "start": 329.88,
+        "end": 333.06,
+        "transition": "cut",
+        "fx": "zoomin",
+        "focus": 0.85,
+        "callout": {
+          "text": "沾滿起司",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "FFB300",
+          "y": 0.72
+        },
+        "note": "中景偏右：雞塊沾進起司醬碗，提起時起司整片往下流（329.9–331.2 縮圖），之後舉在右上方。",
+        "source_text": "無對白；前一口的咀嚼聲 -12～-20 dB"
+      },
+      {
+        "start": 337.81,
+        "end": 341.61,
+        "transition": "cut",
+        "zoom": 1.96,
+        "focus": 0.5,
+        "callout": {
+          "text": "起司 ■■■■■□",
+          "at": 1.0,
+          "dur": 2.5,
+          "color": "FFB300",
+          "y": 0.72
+        },
+        "note": "推近：沾滿起司的雞塊送到嘴邊（337.9）、338.7 咬下、340 起咀嚼（0.5 秒縮圖）。",
+        "source_text": "無對白；咬下時很小聲，340.2 咀嚼 -13 dB"
+      },
+      {
+        "start": 119.42,
+        "end": 122.72,
+        "transition": "cut",
+        "fx": "zoomout",
+        "focus": 0.45,
+        "note": "中景：沾了起司的大雞腿咬下（119.5 起司在嘴邊、120.3 咬、121.5 拿開露出咬痕）。",
+        "source_text": "無對白；120.4 -11 dB、122 -12 dB"
+      },
+      {
+        "start": 384.4,
+        "end": 385.52,
+        "transition": "cut",
+        "focus": 0.7,
+        "note": "中景偏右：黑手套抓起整塊紅色醬料炸雞（6:23.7 手進畫面、6:24.7 抓起、6:25.2 提起；0.5 秒縮圖）。",
+        "source_text": "無對白；安靜"
+      },
+      {
+        "start": 385.52,
+        "end": 387.6,
+        "transition": "cut",
+        "fx": "zoomin",
+        "focus": 0.7,
+        "callout": {
+          "text": "裹醬也沾白醬",
+          "at": 0.1,
+          "dur": 1.9,
+          "color": "FF4040",
+          "y": 0.72
+        },
+        "note": "醬料炸雞從白醬碗提起，前端沾著一大坨白醬（385.6–388.5 縮圖）——和第 5 鏡的『沾白醬原味炸雞』條件一樣，差在整塊裹醬。",
+        "source_text": "無對白；安靜（-33～-45 dB）"
+      },
+      {
+        "start": 390.84,
+        "end": 394.75,
+        "transition": "cut",
+        "fx": "zoomin",
+        "zoom": 1.96,
+        "focus": 0.47,
+        "callout": {
+          "text": "裹醬 ■■□□□□",
+          "at": 1.0,
+          "dur": 2.7,
+          "color": "FF4040",
+          "y": 0.72
+        },
+        "note": "推近：咬下沾白醬的醬料炸雞（390.9 到嘴邊、391.2–392 咬進去；縮圖 390.9、391.5、392.0），咀嚼。391 附近的極靜不是原片跳接（縮圖連續）。",
+        "source_text": "無對白；咬下只有 -27～-28 dB，394.5 咀嚼 -20 dB"
+      },
+      {
+        "start": 662.0,
+        "end": 664.54,
+        "transition": "cut",
+        "fx": "zoomout",
+        "focus": 0.55,
+        "callout": {
+          "text": "比原味小 8 dB",
+          "at": 0.1,
+          "dur": 2.3,
+          "color": "FF4040",
+          "y": 0.72
+        },
+        "note": "另一塊醬料炸雞（11:01）沾白醬後提起、往嘴邊送（661.5–664.5 縮圖）。",
+        "source_text": "無對白；安靜（-38～-52 dB）"
+      },
+      {
+        "start": 2.41,
+        "end": 6.9,
+        "transition": "cut",
+        "zoom": 1.96,
+        "focus": 0.45,
+        "callout": {
+          "text": "再聽一次：原味",
+          "at": 0.15,
+          "dur": 2.4,
+          "color": "FFD23F",
+          "y": 0.72
+        },
+        "note": "A/B 的 A：原味雞塊咬下（2.47 咬著、3.47、4.47；1 秒縮圖），沒沾醬。",
+        "source_text": "無對白；2.9 -14 dB、5.3 -13 dB"
+      },
+      {
+        "start": 664.96,
+        "end": 668.64,
+        "transition": "cut",
+        "fx": "zoomin",
+        "zoom": 1.96,
+        "focus": 0.47,
+        "callout": {
+          "text": "裹醬",
+          "at": 0.3,
+          "dur": 2.6,
+          "color": "FF4040",
+          "y": 0.72
+        },
+        "note": "A/B 的 B：咬下第 12 鏡那塊醬料炸雞（665.5 咬、666.5–668.5 咀嚼；1 秒縮圖）。",
+        "source_text": "無對白；咬下 -27～-30 dB"
+      },
+      {
+        "start": 10.53,
+        "end": 13.02,
+        "transition": "cut",
+        "focus": 0.45,
+        "note": "收尾：第 1 鏡之前的 2.5 秒，同一塊原味炸雞在嘴邊咬著（10.6–12.8 縮圖）；原片下一格就是第 1 鏡，版面、焦點相同、不推近，無縫循環。",
+        "source_text": "無對白；咀嚼聲，終點 13.02 落在 -43 dB 的空檔"
+      }
+    ],
+    "facts": [
+      "頻道 DDM ASMR 땅규，標題『ASMR MUKBANG FRIED CHICKEN & SEASONED CHICKEN & FRENCH FRIES & ONION RINGS & CHICKEN NUGGETS』，2026-11-14 上架，12:13；觀看 235,808、訂閱 905,000（選題單，yt-dlp 2026-11-17）。",
+      "畫面（剪輯部門用 480p 原片逐格看）：原味炸雞＝沒沾醬的炸雞（2.4–16、29.5–40 秒親眼追到從拿起到咬下都沒沾醬）；沾醬＝原味炸雞沾白色醬或起司色醬；裹醬＝整塊淋紅色醬的醬料炸雞（seasoned chicken），383–394、657–669 秒兩次都先沾白醬再咬。醬名沒查證，字卡只寫『白醬』『起司』。",
+      "更正選題單：53 秒那口上面有白醬（49.7–53.2 秒白醬在雞塊頂端），不是原味；302 秒那口前一秒他把另一塊放進起司碗、嘴邊那塊來歷看不清，所以都不當『原味』用。",
+      "整支音軌每 2 秒最大音量（50 毫秒 RMS）：原味與沾醬的咬下多在 -10～-14 dB（8–16、34–40、56–60、120–122、278、300–306 秒）；醬料炸雞的咬下全落在 -20～-30 dB（384–420、664–700 秒）。所以『裹醬那口比較小聲』在這支影片裡是一致的，不是挑兩口；但只代表這支影片，不推論成定律。",
+      "字卡的音量條與『比原味小 N dB』用成品音軌重量（見 review_note），不用原片初測值。",
+      "聲音：整支無說話（listen.py）、無配樂（素材部門頻譜檢查 0/366 區塊）；底噪 -46.0 dB、中位數 -38.8 dB。"
+    ],
+    "yt_title": "炸雞裹了醬還脆嗎？我們量了每一口的聲音 #ASMR #Shorts",
+    "description": "同一桌炸雞：原味、沾一下醬、沾滿起司、整塊裹醬，咬下去的聲音差多少？音量條是我們用成品音軌量的每一口最大音量（6 格＝第一口原味）；只代表這支影片的這幾口，不是所有炸雞的定律。全程原聲、無說話、無配樂。\n原片：DDM ASMR《ASMR MUKBANG FRIED CHICKEN & SEASONED CHICKEN & FRENCH FRIES & ONION RINGS & CHICKEN NUGGETS》（2026-11-14，https://www.youtube.com/watch?v=qq8PcYcErKs）。\n本片只做選段、剪接與字卡，未加任何配樂或音效。",
+    "hashtags": [
+      "ASMR",
+      "咀嚼音",
+      "吃播",
+      "炸雞",
+      "mukbang",
+      "eatingsounds",
+      "Shorts"
+    ],
+    "review_note": "剪輯部門 2026-11-17 第一版成品重量（50 毫秒 RMS，依成品實際接點 0/2.9/5.8/…/44.0 秒分段）：第 1 鏡原味 -13.0 dB＝6 格；第 5 鏡沾白醬 -15.5（4.5→5 格）；第 7 鏡沾滿起司 -15.1（4.7→5 格）；第 11 鏡醬料炸雞 -20.8（2.4→2 格，比第 1 鏡小 7.9 dB→字卡『比原味小 8 dB』）；A/B 的 B（第 14 鏡）-28.3。原片初測差約 11 dB，成品經 loudnorm 動態壓縮後剩 8 dB，字卡照成品。『整塊裹醬』原本 y 0.72 壓在桌上那塊紅色炸雞上，改 y 0.47。｜統籌 2026-11-17 晚第 1 輪：安靜鏡頭太多（3–6、25.5–30.3、34–37 秒都在 -40 dB 上下，整支約 17 秒近乎無聲）→ 第 2 鏡 30.4→31.5、整塊裹醬併入下一鏡（384.4–385.52 無字卡＋385.52–387.6『裹醬也沾白醬』）、第 12 鏡 661.5→662.0；補回有聲的：第 3 鏡延到 38.4、A 鏡延到 6.9。音量條與 dB 字卡重算後要重量。說明欄加『只代表這支影片』。"
+  },
+  {
+    "style": "asmr",
+    "mode": "highlight",
+    "look": "elegant",
+    "id": "youtube:8y25_dsZZAI@216",
+    "url": "https://www.youtube.com/watch?v=8y25_dsZZAI",
+    "credit": "KIMI ASMR（YouTube）",
+    "title": "一口一種口感",
+    "design": "風格設計：elegant（深色純色底＋襯線米白大標＋金色字卡），把一桌彩色糖果當『品嚐菜單』來排：名稱用米白、口感用金色，四種口感＝四道『菜』（草莓內餡→超Q→喀滋喀滋→臉是糖果會脆）。和第一批 ASMR（pop／impact 滿版、描述句）以及同批 S1（classic 霧化底、問句、音量條）都不同：look、開頭句型（直述的承諾句）、字卡風格（菜單式名稱＋口感）。版面 zoom 1.55：嘴在影片上緣、手和糖在中間、下面一整排包裝；深色底和原片黑背景接在一起，字卡全部放在上方深色帶（大標上方，像菜單的標題列），不壓嘴、糖和手。結構是『結果先給→倒回』：第 1 鏡就是咬開白色足球軟糖、拿開看到裡面的紅色草莓內餡，接著倒回去看紅色足球膠殼被打開、白色軟糖擠出來、再咬一口；之後每種糖都是『近拍（看造型或斷面）→咬下』，每 3–4 秒換鏡；推拉用 fx（不切 zoom 1.96：KIMI 的嘴在影片最上緣，放大的影片框會頂到全程大標）。最後一鏡是紅色足球膠殼還在嘴邊、雙手開始打開它（原片 196–199.5），下一格就是第 1 鏡咬開裡面的軟糖，形成循環。全程原聲；202–212 秒的塑膠吱聲就是畫面上打開膠殼的聲音，保留。",
+    "layout": "zoom",
+    "zoom": 1.55,
+    "focus": 0.5,
+    "orig_volume": 1.0,
+    "bgm": "none",
+    "auto_sfx": false,
+    "transition": "cut",
+    "segments": [
+      {
+        "start": 216.18,
+        "end": 219.9,
+        "transition": "cut",
+        "fx": "zoomin",
+        "focus": 0.5,
+        "callout": {
+          "text": "草莓內餡",
+          "at": 2.0,
+          "dur": 1.6,
+          "color": "E8B86D",
+          "y": 0.14
+        },
+        "note": "鉤子：白色足球軟糖已在嘴邊咬下（216.3、217.0），217.6 拿開，218.3–219.8 手上的軟糖白皮裡是紅色內餡（縮圖 216.3–219.8）。",
+        "source_text": "無對白；創作者字幕 219.0–224.0『It's filled with strawberry-flavored filling!』"
+      },
+      {
+        "start": 199.86,
+        "end": 203.34,
+        "transition": "cut",
+        "fx": "zoomout",
+        "focus": 0.5,
+        "note": "倒回：雙手打開紅色足球造型的塑膠膠殼（0.5 秒縮圖 198.7–203.7）。",
+        "source_text": "無對白；塑膠膠殼的吱聲（素材部門頻譜看到的 202–212 秒音調峰就是這個）；創作者字幕 200.6『Let's pop the soccer ball!!』"
+      },
+      {
+        "start": 208.38,
+        "end": 212.04,
+        "transition": "cut",
+        "fx": "zoomin",
+        "focus": 0.42,
+        "callout": {
+          "text": "足球軟糖",
+          "at": 0.3,
+          "dur": 1.8,
+          "color": "F5E9D0",
+          "y": 0.14
+        },
+        "note": "白色軟糖從透明模子裡被擠出來（0.5 秒縮圖 208.2–212.0）；214.7 原片交叉淡化不在範圍內。",
+        "source_text": "無對白；創作者字幕 211.5『It's white, not red jelly!』"
+      },
+      {
+        "start": 220.28,
+        "end": 223.76,
+        "transition": "cut",
+        "focus": 0.5,
+        "note": "再咬一口（220.4 到嘴邊、222.0 咬著紅色內餡；縮圖）。",
+        "source_text": "無對白；這段最大 -7 dB（這支最響之一）",
+        "fx": "zoomin"
+      },
+      {
+        "start": 29.76,
+        "end": 32.8,
+        "transition": "cut",
+        "fx": "zoomout",
+        "focus": 0.45,
+        "callout": {
+          "text": "小雞棉花糖",
+          "at": 0.25,
+          "dur": 1.8,
+          "color": "F5E9D0",
+          "y": 0.14
+        },
+        "note": "近拍：黃色小雞棉花糖坐在巧克力底座上，手翻過來看到巧克力底（縮圖 29.8、30.5、31.5）。",
+        "source_text": "無對白；創作者字幕 9.0『Baby chick』、30.9『The bottom is chocolate, and the chick is marshmallow!』"
+      },
+      {
+        "start": 37.42,
+        "end": 40.98,
+        "transition": "cut",
+        "focus": 0.55,
+        "callout": {
+          "text": "超Q",
+          "at": 0.8,
+          "dur": 2.0,
+          "color": "E8B86D",
+          "y": 0.14
+        },
+        "note": "咬小雞（37.5 拿到嘴邊、38.5 咬下、39.8 拿開；縮圖）。",
+        "source_text": "無對白；創作者字幕 48.6『The marshmallow is super chewy!』"
+      },
+      {
+        "start": 59.5,
+        "end": 62.54,
+        "transition": "cut",
+        "fx": "zoomin",
+        "focus": 0.5,
+        "callout": {
+          "text": "底部是巧克力",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "F5E9D0",
+          "y": 0.14
+        },
+        "note": "斷面：雙手把咬過的小雞掰開，黃色棉花糖連著巧克力底（縮圖 59.6、61.0）；62.4 送到嘴邊。",
+        "source_text": "無對白；創作者字幕 60.6『Chocolate + marshmallow tastes even better together!』"
+      },
+      {
+        "start": 325.5,
+        "end": 328.45,
+        "transition": "cut",
+        "fx": "zoomin",
+        "focus": 0.5,
+        "callout": {
+          "text": "彩虹脆杯",
+          "at": 0.3,
+          "dur": 2.0,
+          "color": "F5E9D0",
+          "y": 0.14
+        },
+        "note": "近拍：剛撕開蓋子的 Nim's 杯，滿杯彩虹穀片（縮圖 325.8–328.2）。328.6→329.0 杯子位置跳動（原片疑似短淡化跳接，第一版成品 00:26 看到疊影），這版收在 328.45 前。",
+        "source_text": "無對白；創作者字幕 304.7『Nim's Crispy Cup!』"
+      },
+      {
+        "start": 334.62,
+        "end": 338.12,
+        "transition": "cut",
+        "fx": "zoomout",
+        "focus": 0.45,
+        "note": "黃色湯匙挖起一匙穀片（1 秒縮圖 334.5–337.5）。",
+        "source_text": "無對白"
+      },
+      {
+        "start": 340.12,
+        "end": 343.6,
+        "transition": "cut",
+        "focus": 0.5,
+        "callout": {
+          "text": "喀滋喀滋",
+          "at": 0.5,
+          "dur": 2.2,
+          "color": "E8B86D",
+          "y": 0.14
+        },
+        "note": "第一口送進嘴裡（340.5 湯匙到嘴邊、341.0 杯在下方），咀嚼。",
+        "source_text": "無對白；最大 -7 dB；創作者字幕 343.2『Crunch, crunch! The happiest first bite』",
+        "fx": "zoomin"
+      },
+      {
+        "start": 757.46,
+        "end": 761.04,
+        "transition": "cut",
+        "focus": 0.6,
+        "callout": {
+          "text": "毛毛蟲棉花糖",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "F5E9D0",
+          "y": 0.14
+        },
+        "note": "近拍：一串粉、黃棉花糖，最前面是畫了臉的黃色頭（縮圖 757.5、759.5）。",
+        "source_text": "無對白；創作者字幕 753.5『Caterpillar Marshmallow!』"
+      },
+      {
+        "start": 782.7,
+        "end": 786.12,
+        "transition": "cut",
+        "focus": 0.5,
+        "note": "橫拿著那串，咬黃色的頭（縮圖 782.8–786.0）。避開 776–779 嘴唇包住往外拉的畫面。",
+        "source_text": "無對白",
+        "fx": "zoomin"
+      },
+      {
+        "start": 787.12,
+        "end": 790.68,
+        "transition": "cut",
+        "fx": "zoomout",
+        "focus": 0.5,
+        "callout": {
+          "text": "臉是糖果，會脆",
+          "at": 0.4,
+          "dur": 2.4,
+          "color": "E8B86D",
+          "y": 0.14
+        },
+        "note": "咬下糖果做的臉（788.6–790.4 牙齒咬著黃色的臉；縮圖）。",
+        "source_text": "無對白；創作者字幕 780.0『The face is candy, so it's crunchy!』"
+      },
+      {
+        "start": 195.56,
+        "end": 198.0,
+        "transition": "cut",
+        "focus": 0.5,
+        "note": "收尾：紅色足球膠殼拿在嘴邊（195.6、196.3、197.2、198.1 縮圖），和第 1 鏡白色軟糖在嘴邊是同一個位置——嘴對嘴接回第 1 鏡，形成循環。不推近。",
+        "source_text": "無對白；創作者字幕 195.6『Soccer ball!』"
+      }
+    ],
+    "facts": [
+      "頻道 KIMI ASMR 키미，標題『ASMR RAINBOW CANDY NIM'S CRISPY CUP SOCCER BALL GUMMY CHOCOLATE …』，2026-10-29 上架，17:17；觀看 153,007、訂閱 273,000（選題單，yt-dlp 2026-11-17）。",
+      "字卡全部取自創作者自己的英文字幕（transcript.py --lang en，剪輯部門 2026-11-17 重抓）：195.6 Soccer ball!／211.5 It's white, not red jelly!／219.0 It's filled with strawberry-flavored filling!／9.0 Baby chick／30.9 The bottom is chocolate, and the chick is marshmallow!／48.6 The marshmallow is super chewy!／304.7 Nim's Crispy Cup!／343.2 Crunch, crunch! The happiest first bite／753.5 Caterpillar Marshmallow!／780.0 The face is candy, so it's crunchy!",
+      "翻譯：Soccer ball＋gummy＝足球軟糖；super chewy＝超Q；Crunch, crunch＝喀滋喀滋；Nim's Crispy Cup＝彩虹脆杯（杯裡是彩虹穀片＋白巧克力，創作者字幕 349–361）。",
+      "畫面（剪輯部門用 480p 原片逐格看）：每一鏡的內容寫在 note；不用 776–779（嘴唇包住棉花糖往外拉）、849–866 巧克力球（品牌盒佔半個畫面、看不到咬下）。",
+      "聲音：整支無說話（listen.py）、無連續配樂；202–212 秒的零星音調峰是畫面上打開塑膠膠殼的吱聲（第 2 鏡，保留）。原片整支每 2 秒最大音量多在 -7～-17 dB、中位數 -25.4 dB、底噪 -34.7 dB——咀嚼幾乎沒停，所以接點選 80 毫秒平滑後的局部低點（-28～-44 dB）。"
+    ],
+    "yt_title": "一口一種口感：足球軟糖、小雞棉花糖、彩虹脆杯、毛毛蟲 #ASMR #Shorts",
+    "description": "白色足球軟糖裡是草莓內餡、小雞棉花糖超Q、彩虹脆杯喀滋喀滋、毛毛蟲棉花糖的臉是糖果做的會脆——一口一種口感。字卡翻譯自創作者自己的英文字幕。全程原聲、無說話、無配樂。\n原片：KIMI ASMR《ASMR RAINBOW CANDY NIM'S CRISPY CUP SOCCER BALL GUMMY CHOCOLATE》（2026-10-29，https://www.youtube.com/watch?v=8y25_dsZZAI）。\n本片只做選段、剪接與字卡，未加任何配樂或音效。",
+    "hashtags": [
+      "ASMR",
+      "咀嚼音",
+      "吃播",
+      "糖果",
+      "mukbang",
+      "eatingsounds",
+      "Shorts"
+    ],
+    "review_note": "剪輯部門 2026-11-17 第一版自查：zoom 1.96 的三鏡（00:11、00:30、00:38）大標壓在嘴唇上 → 全改 1.55＋fx；『底部是巧克力』碰到掰開的棉花糖、字卡疊在蠟筆包裝上不好讀 → 全部 y 0.14（上方深色帶）；收尾鏡原本是手拿膠殼特寫，和第 1 鏡構圖接不上 → 改 195.5–198.12 膠殼貼在嘴邊。第二版再改：第 8 鏡避開 328.6–329 的疊影（改 325.5–328.45）；第 11 鏡終點 761.18→761.04（第二版在這個接點量到 8.5 毫秒數位靜音，是片段音訊比畫面短）。"
+  }
+]

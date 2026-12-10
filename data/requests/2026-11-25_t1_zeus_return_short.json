@@ -1,0 +1,515 @@
+{
+  "project_id": "proj_20261125_t1_zeus_return",
+  "job_id": "job_20261125_t1_zeus_return_short_v5_pron",
+  "title": "02_T1今晚官宣Zeus簽3年約回歸至2029_說明會全整理",
+  "category": "gaming",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 59188,
+  "style": "esports_breaking_news_short",
+  "language": "zh-TW",
+  "audience": "台灣英雄聯盟與 LCK 電競觀眾",
+  "bgm_path": "assets/bgm/epic/Heroic Age.mp3",
+  "bgm_volume": 0.14,
+  "assets": [
+    {
+      "asset_id": "card_cover",
+      "path": "data/cards/2026-11-25/t1_zeus_v4_00.jpg"
+    },
+    {
+      "asset_id": "vid_zeus_jersey",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "vid_zeus_2029",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "card_event",
+      "path": "data/cards/2026-11-25/t1_zeus_v4_01.jpg"
+    },
+    {
+      "asset_id": "card_roster",
+      "path": "data/cards/2026-11-25/t1_zeus_v4_02.jpg"
+    },
+    {
+      "asset_id": "vid_zeus_hug",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "card_coaches_a",
+      "path": "data/cards/2026-11-25/t1_zeus_v4_03.jpg"
+    },
+    {
+      "asset_id": "card_coaches_b",
+      "path": "data/cards/2026-11-25/t1_zeus_v4_03.jpg"
+    },
+    {
+      "asset_id": "vid_zeus_title",
+      "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+    },
+    {
+      "asset_id": "card_cta",
+      "path": "data/cards/2026-11-25/t1_zeus_v4_04.jpg"
+    }
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261125_t1_zeus_return",
+      "job_id": "job_20261125_t1_zeus_return_short_v5_pron",
+      "title": "02_T1今晚官宣Zeus簽3年約回歸至2029_說明會全整理",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 59188,
+      "style": "esports_breaking_news_short",
+      "audience": "台灣英雄聯盟與 LCK 電競觀眾"
+    },
+    "assets": [
+      {
+        "asset_id": "card_cover",
+        "path": "data/cards/2026-11-25/t1_zeus_v4_00.jpg",
+        "media_type": "image",
+        "credit": "T1 Official 2026-11-25 Announcement"
+      },
+      {
+        "asset_id": "vid_zeus_jersey",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "vid_zeus_2029",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "card_event",
+        "path": "data/cards/2026-11-25/t1_zeus_v4_01.jpg",
+        "media_type": "image",
+        "credit": "T1 Official 2026-11-25 Announcement"
+      },
+      {
+        "asset_id": "card_roster",
+        "path": "data/cards/2026-11-25/t1_zeus_v4_02.jpg",
+        "media_type": "image",
+        "credit": "T1 Official 2026-11-25 Announcement"
+      },
+      {
+        "asset_id": "vid_zeus_hug",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "card_coaches_a",
+        "path": "data/cards/2026-11-25/t1_zeus_v4_03.jpg",
+        "media_type": "image",
+        "credit": "T1 Official 2026-11-25 Announcement"
+      },
+      {
+        "asset_id": "card_coaches_b",
+        "path": "data/cards/2026-11-25/t1_zeus_v4_03.jpg",
+        "media_type": "image",
+        "credit": "T1 Official 2026-11-25 Announcement"
+      },
+      {
+        "asset_id": "vid_zeus_title",
+        "path": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "media_type": "video",
+        "credit": "T1 Official YouTube: Welcome Back Home, Zeus"
+      },
+      {
+        "asset_id": "card_cta",
+        "path": "data/cards/2026-11-25/t1_zeus_v4_04.jpg",
+        "media_type": "image",
+        "credit": "T1 Official 2026-11-25 Announcement"
+      },
+      {
+        "asset_id": "bgm_heroic",
+        "path": "assets/bgm/epic/Heroic Age.mp3",
+        "media_type": "audio",
+        "credit": "Kevin MacLeod (CC BY 4.0)"
+      }
+    ],
+    "timeline": {
+      "duration_ms": 59188,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": [
+        "video_main",
+        "audio_main",
+        "audio_bgm",
+        "subtitle_main"
+      ]
+    },
+    "clips": [
+      {
+        "clip_id": "c01_card_cover",
+        "asset_id": "card_cover",
+        "source_in_ms": 0,
+        "source_out_ms": 3500,
+        "timeline_start_ms": 0,
+        "track": "video_main",
+        "purpose": "hook",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin",
+          "flash_hit"
+        ],
+        "note": "Upgraded T1 jersey Zeus cover"
+      },
+      {
+        "clip_id": "c02_vid_zeus_jersey",
+        "asset_id": "vid_zeus_jersey",
+        "source_in_ms": 59500,
+        "source_out_ms": 65968,
+        "timeline_start_ms": 3500,
+        "track": "video_main",
+        "purpose": "hook",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Official video: Zeus in T1 jersey + T1 hand sign"
+      },
+      {
+        "clip_id": "c03_vid_zeus_2029",
+        "asset_id": "vid_zeus_2029",
+        "source_in_ms": 70000,
+        "source_out_ms": 76600,
+        "timeline_start_ms": 9968,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Official video: 2028->2029 contract reveal"
+      },
+      {
+        "clip_id": "c04_card_event",
+        "asset_id": "card_event",
+        "source_in_ms": 0,
+        "source_out_ms": 7052,
+        "timeline_start_ms": 16568,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "T1 Basecamp 18:00 announcement highlights"
+      },
+      {
+        "clip_id": "c05_card_roster",
+        "asset_id": "card_roster",
+        "source_in_ms": 0,
+        "source_out_ms": 6500,
+        "timeline_start_ms": 23620,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin",
+          "flash_hit"
+        ],
+        "note": "2027 T1 5-man contract lock 2028-2029"
+      },
+      {
+        "clip_id": "c06_vid_zeus_hug",
+        "asset_id": "vid_zeus_hug",
+        "source_in_ms": 39000,
+        "source_out_ms": 45500,
+        "timeline_start_ms": 30120,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Official video: T1 Worlds hug & trophy lift"
+      },
+      {
+        "clip_id": "c07_card_coaches_a",
+        "asset_id": "card_coaches_a",
+        "source_in_ms": 0,
+        "source_out_ms": 5854,
+        "timeline_start_ms": 36620,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "New coaching staff Roach Easyhoon UmTi (part 1)"
+      },
+      {
+        "clip_id": "c08_card_coaches_b",
+        "asset_id": "card_coaches_b",
+        "source_in_ms": 0,
+        "source_out_ms": 5854,
+        "timeline_start_ms": 42474,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "New coaching staff Roach Easyhoon UmTi (part 2)"
+      },
+      {
+        "clip_id": "c09_vid_zeus_title",
+        "asset_id": "vid_zeus_title",
+        "source_in_ms": 76600,
+        "source_out_ms": 81600,
+        "timeline_start_ms": 48328,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Official video: WELCOME BACK HOME ZEUS title"
+      },
+      {
+        "clip_id": "c10_card_cta",
+        "asset_id": "card_cta",
+        "source_in_ms": 0,
+        "source_out_ms": 5860,
+        "timeline_start_ms": 53328,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "ZOFK + Peyz debate CTA"
+      }
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "t1z_00_cover",
+        "text": "t1z_00_cover",
+        "timeline_start_ms": 80,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/b929425cb2ea00b015fe01f4.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "t1z_01_event",
+        "text": "t1z_01_event",
+        "timeline_start_ms": 10048,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/9b980b22b3a8ba38db8cbffc.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "t1z_02_roster",
+        "text": "t1z_02_roster",
+        "timeline_start_ms": 23700,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/b5c715de7d25ab23ddf92bda.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "t1z_03_coaches",
+        "text": "t1z_03_coaches",
+        "timeline_start_ms": 36700,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/3d406b35ca8e6fc42a324b67.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "t1z_04_cta",
+        "text": "t1z_04_cta",
+        "timeline_start_ms": 48408,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/c99afa04c674afe1a724566f.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 15,
+      "entries": [
+        {
+          "index": 1,
+          "start_ms": 80,
+          "end_ms": 3407,
+          "text": "重大快訊！T1 今晚六點正式官宣！"
+        },
+        {
+          "index": 2,
+          "start_ms": 3457,
+          "end_ms": 9678,
+          "text": "冠軍上路 Zeus 強勢回歸，直接簽下三年長約到 2029 年！"
+        },
+        {
+          "index": 3,
+          "start_ms": 10048,
+          "end_ms": 15427,
+          "text": "今晚在首爾江南 T1 Basecamp 舉辦的 2027 新賽季說明會，"
+        },
+        {
+          "index": 4,
+          "start_ms": 15477,
+          "end_ms": 18685,
+          "text": "官方預告海報上的閃電彩蛋終於正式兌現，"
+        },
+        {
+          "index": 5,
+          "start_ms": 18735,
+          "end_ms": 23390,
+          "text": "Zeus 告別 HLE 重披紅黑戰袍，全球粉絲瞬間刷爆直播間！"
+        },
+        {
+          "index": 6,
+          "start_ms": 23700,
+          "end_ms": 27007,
+          "text": "攤開 2027 T1 五人先發名單簡直太誇張！"
+        },
+        {
+          "index": 7,
+          "start_ms": 27057,
+          "end_ms": 31600,
+          "text": "Zeus、Faker 跟 Keria 全部鎖定到 2029 年，"
+        },
+        {
+          "index": 8,
+          "start_ms": 31650,
+          "end_ms": 36370,
+          "text": "Oner 搭配頂級年輕下路 Peyz 合約也一路簽到 2028！"
+        },
+        {
+          "index": 9,
+          "start_ms": 36700,
+          "end_ms": 41130,
+          "text": "教練團同樣迎來大洗牌，揮別 kkOma、Tom 與 Mata 後，"
+        },
+        {
+          "index": 10,
+          "start_ms": 41180,
+          "end_ms": 43951,
+          "text": "由剛退伍回歸的 Roach 接任總教練，"
+        },
+        {
+          "index": 11,
+          "start_ms": 44001,
+          "end_ms": 48098,
+          "text": "聯手 Easyhoon 跟 UmTi 今晚同步發表就任宣言！"
+        },
+        {
+          "index": 12,
+          "start_ms": 48408,
+          "end_ms": 51634,
+          "text": "冠軍核心重聚再加 Peyz 助陣，"
+        },
+        {
+          "index": 13,
+          "start_ms": 51684,
+          "end_ms": 57718,
+          "text": "你覺得這套宇宙戰艦 2027 能重返王座嗎？留言告訴熊博士！"
+        }
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bed_main",
+        "asset_id": "bgm_heroic",
+        "source_in_ms": 0,
+        "source_out_ms": 59188,
+        "timeline_start_ms": 0,
+        "volume": 0.14,
+        "fade_in_ms": 250,
+        "fade_out_ms": 700,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {
+        "from_clip_id": "c01_card_cover",
+        "to_clip_id": "c02_vid_zeus_jersey",
+        "type": "flash",
+        "duration_ms": 300
+      },
+      {
+        "from_clip_id": "c02_vid_zeus_jersey",
+        "to_clip_id": "c03_vid_zeus_2029",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c03_vid_zeus_2029",
+        "to_clip_id": "c04_card_event",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c04_card_event",
+        "to_clip_id": "c05_card_roster",
+        "type": "flash",
+        "duration_ms": 280
+      },
+      {
+        "from_clip_id": "c05_card_roster",
+        "to_clip_id": "c06_vid_zeus_hug",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c06_vid_zeus_hug",
+        "to_clip_id": "c07_card_coaches_a",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c08_card_coaches_b",
+        "to_clip_id": "c09_vid_zeus_title",
+        "type": "flash",
+        "duration_ms": 260
+      },
+      {
+        "from_clip_id": "c09_vid_zeus_title",
+        "to_clip_id": "c10_card_cta",
+        "type": "fade",
+        "duration_ms": 220
+      }
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261125_t1_zeus_return_short_v5_pron/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261125_t1_zeus_return_short_v5_pron/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 19,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

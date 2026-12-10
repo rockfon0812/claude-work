@@ -1,0 +1,200 @@
+[
+  {
+    "style": "gaming",
+    "mode": "highlight",
+    "id": "youtube:XM976FTeJco@44",
+    "url": "https://www.youtube.com/watch?v=XM976FTeJco",
+    "credit": "YouTube：最神聯盟",
+    "title": "Faker 阿卡莉進場|逆風打出 2 換 5",
+    "zoom": 1.3,
+    "bgm": "epic",
+    "segments": [
+      {
+        "start": 44.5, "end": 47.5, "transition": "cut",
+        "note": "鉤子：畫面上方跳出 ACE! 提示，計分板擊殺數 T1 8：BLG 12；下方是 Peyz 與 Viper 的選手鏡頭。",
+        "source_text": "內嵌字幕：「T1 這一波打出了一個 2 換 5」"
+      },
+      {
+        "start": 6.0, "end": 11.0, "transition": "flash", "fx": "zoomin",
+        "note": "鋪陳：遊戲時間 27:48，計分板 T1 47.7K 對 BLG 53.5K（BLG 旁標 +5.8K），擊殺 3：10。雙方在河道／龍區相遇，BLG 先開戰，技能特效炸開。",
+        "source_text": "內嵌字幕：「悟空應該沒辦法做側切啦 他得正面」「直接開 安可曲唱」"
+      },
+      {
+        "start": 14.5, "end": 19.0, "transition": "cut",
+        "note": "擊殺提示「BLG Viper has slain T1 Oner!」，擊殺數變 3：11；BLG 的大招掃進 T1 陣型。",
+        "source_text": "內嵌字幕：「把 Oner 頂在牆上」「第一時間 Oner 已經倒下了」「大招直接掃找 Xun 麻煩」"
+      },
+      {
+        "start": 19.0, "end": 25.0, "transition": "cut",
+        "note": "畫面中央偏上標著 T1 Faker 的英雄衝進 BLG 後排，連續跳出 SHUT DOWN! 提示，擊殺數從 3：11 變成 5：11。",
+        "source_text": "內嵌字幕：「Faker 往前坐進去」「有了」「已經先把對方的 Viper 切掉了」"
+      },
+      {
+        "start": 20.0, "end": 22.5, "speed": 0.5, "transition": "flash", "fx": "zoomin",
+        "note": "慢動作重播 Faker 進場到 SHUT DOWN! 跳出的那 2.5 秒（放慢後 5 秒）。",
+        "source_text": "內嵌字幕：「Faker 往前坐進去」「有了」（慢動作時原音會變慢，導演可考慮這段 mute）"
+      },
+      {
+        "start": 38.0, "end": 44.5, "transition": "flash",
+        "note": "收尾：T1 追擊殘血的 BLG，擊殺數 7：12 變 8：12，跳出 DOUBLE KILL! 提示；右下角切到紅色燈光的觀眾席。",
+        "source_text": "內嵌字幕：「配上的是 Doran 的傷害」「把 Bin 給做到擊殺了」「Knight 也要倒」「T1 這一波打出了一個 2 換 5」"
+      }
+    ],
+    "callouts": [
+      [3.2, 5.0, "落後 5.8K"],
+      [18.6, 20.2, "重播"]
+    ],
+    "sfx": [[0.1, "boom"], [10.5, "riser"], [14.0, "boom"]],
+    "facts": [
+      "賽事：2026 世界賽四強（畫面左下角有 SEMIFINALS 字樣、WORLDS 26 標誌；來源：轉播畫面）",
+      "對戰：T1（LCK #3）對 BLG（LPL #2）（來源：計分板）",
+      "開戰前（遊戲時間 27:48）：T1 47.7K、BLG 53.5K，BLG 領先 5.8K；擊殺數 T1 3：BLG 10（來源：計分板）",
+      "團戰後（28:28）：擊殺數 T1 8：BLG 12，即 T1 拿 5 個擊殺、BLG 拿 2 個；畫面跳出 ACE!（來源：計分板與提示）",
+      "先倒下的是 T1 Oner（提示：BLG Viper has slain T1 Oner!）",
+      "Faker 用阿卡莉（來源：原片開頭字幕「來了阿卡莉 絕境李」與選角畫面；原片標題：T1 overcomes a 6k gold deficit as Faker once again delivers a legendary clutch performance）",
+      "內嵌字幕說 Faker 進場後「已經先把對方的 Viper 切掉了」、之後 Bin 與 Knight 相繼倒下、「T1 這一波打出了一個 2 換 5」",
+      "T1 選手：Doran、Oner、Faker、Peyz、Keria；BLG 選手：Bin、Xun、Knight、Viper、ON（來源：選角畫面與計分板）",
+      "未確認：DOUBLE KILL 是誰拿的、這是系列賽第幾局、最終誰贏了這一局與系列賽"
+    ],
+    "yt_title": "逆風 5.8K！Faker 阿卡莉進場，T1 一波 2 換 5 團滅 BLG｜2026 世界賽四強",
+    "description": "2026 世界賽四強 T1 vs BLG：T1 經濟落後 5.8K，龍區團戰 Oner 先倒，Faker 的阿卡莉進場切後排，T1 打出 2 換 5 團滅 BLG。",
+    "hashtags": ["英雄聯盟", "LOL", "Faker", "T1", "BLG", "世界賽", "Worlds2026", "聯盟精華"]
+  },
+  {
+    "style": "gaming",
+    "mode": "highlight",
+    "id": "youtube:8TkYTv5OhcQ@78",
+    "url": "https://www.youtube.com/watch?v=8TkYTv5OhcQ",
+    "credit": "YouTube：最神聯盟",
+    "title": "Bin 被兩人越塔|塔下反殺 1 換 1",
+    "zoom": 1.2,
+    "bgm": "upbeat",
+    "segments": [
+      {
+        "start": 78.5, "end": 81.5, "transition": "cut",
+        "note": "鉤子：上路塔下，畫面上方跳出「BLG Bin has slain DK Lucid!」，擊殺數 DK 0：BLG 2，遊戲時間 02:27。",
+        "source_text": "無法得知（原片沒有內嵌字幕，是賽事轉播原音）"
+      },
+      {
+        "start": 66.5, "end": 71.5, "transition": "flash", "fx": "zoomin",
+        "note": "鋪陳：遊戲時間 02:15，Bin 站在自家上路塔下；DK Siwoo 帶著兵線壓到塔前，DK Lucid 從畫面右下方繞過來。",
+        "source_text": "無法得知"
+      },
+      {
+        "start": 72.5, "end": 78.5, "transition": "cut",
+        "note": "Siwoo 與 Lucid 兩人一起走進塔下動手，Bin 頭上出現 STUNNED，火焰特效炸開；Bin 殘血但還活著。",
+        "source_text": "無法得知"
+      },
+      {
+        "start": 102.0, "end": 108.8, "transition": "flash",
+        "note": "官方重播鏡頭（左上角有 REPLAY 字樣、拉近視角）：同一波越塔的近距離畫面，結尾跳出「BLG Bin has slain DK Lucid!」。",
+        "source_text": "無法得知"
+      },
+      {
+        "start": 112.0, "end": 117.5, "transition": "cut",
+        "note": "官方重播續：Bin 繼續與 Siwoo 在塔下互打，最後跳出「DK Siwoo has slain BLG Bin!」。",
+        "source_text": "無法得知"
+      }
+    ],
+    "callouts": [
+      [3.2, 5.0, "2 抓 1"],
+      [14.1, 15.7, "重播"]
+    ],
+    "sfx": [[0.1, "boom"], [8.5, "riser"], [20.0, "boom"]],
+    "facts": [
+      "賽事：2026 世界賽八強（畫面左下角有 QUARTERFINALS 字樣、WORLDS 26 標誌）",
+      "對戰：DK（LCK #4）對 BLG（LPL #2）（來源：計分板）",
+      "遊戲時間 02:15–02:33，發生在上路 BLG 的防禦塔下",
+      "越塔的是 DK Siwoo 與 DK Lucid 兩人（來源：角色頭上的名字）",
+      "擊殺提示一：BLG Bin has slain DK Lucid!（02:27，擊殺數變 DK 0：BLG 2）",
+      "擊殺提示二：DK Siwoo has slain BLG Bin!（擊殺數變 DK 1），所以這一波是 1 換 1",
+      "在這之前 BLG 已拿到 FIRST BLOOD（原片 59 秒處，另一個位置）",
+      "原片標題：[S16 Worlds] BLG vs DK Bin’s insane overclocked 1v2 outplay! ShowMaker’s do-or-die Viktor runs ou...",
+      "未確認：Bin、Siwoo、Lucid 各用什麼英雄（畫面沒有文字標示）、這是系列賽第幾局、賽評說了什麼、最終勝負"
+    ],
+    "yt_title": "Bin 被 DK 兩人越塔，塔下反殺打野 1 換 1｜2026 世界賽八強 BLG vs DK",
+    "description": "2026 世界賽八強 BLG vs DK：開局兩分多鐘 DK 的 Siwoo 與 Lucid 越塔包夾 Bin，Bin 在塔下先擊殺 Lucid，最後 1 換 1。",
+    "hashtags": ["英雄聯盟", "LOL", "Bin", "BLG", "DK", "LPL", "世界賽", "Worlds2026", "聯盟精華"]
+  },
+  {
+    "style": "gaming",
+    "mode": "highlight",
+    "id": "youtube:_4X3NYyllts@80",
+    "url": "https://www.youtube.com/watch?v=_4X3NYyllts",
+    "credit": "YouTube：T1 Keria",
+    "title": "Keria 聊亞運趣事|Zeka 對到眼才起床",
+    "layout": "fit",
+    "cover_subs": 0.15,
+    "bgm": "funny",
+    "segments": [
+      {
+        "start": 80.5, "end": 84.0, "transition": "cut",
+        "note": "鉤子（結論先講）：Keria 個人實況，主畫面是他正在打的遊戲，右下角是 Keria 的鏡頭（白 T 恤、紅白電競椅）；左上有 T1 STREAM HIGHLIGHTS 標誌。",
+        "source_text": "內嵌英文字幕：「(Zeka) has to lock eyes with me to actually get up」「or he'll just pass back out.」"
+      },
+      {
+        "start": 51.6, "end": 57.7, "transition": "flash",
+        "note": "畫面先是遊戲設定視窗，接著畫面中央跳出白色的觀眾留言卡（SOOP 標誌）；右下角 Keria 看著螢幕。",
+        "source_text": "內嵌英文字幕：「Funny stories from the Asian Games?」「Funny stories... do I even have any?」留言卡：「Heard you woke Zeka up to hit the gym」「Nah, it's not like I woke him up for the gym」",
+        "sfx": [{"name": "pop", "at": 2.2}]
+      },
+      {
+        "start": 57.7, "end": 62.8, "transition": "cut",
+        "note": "遊戲畫面（Keria 的角色在下路草叢附近走位），右下角 Keria 邊打邊講。",
+        "source_text": "內嵌英文字幕：「Usually, before bed」「we'd be like, \"Let's hit the gym at 9:30 AM.\"」",
+        "callout": {"text": "約 9:30 運動", "at": 1.8, "dur": 1.8}
+      },
+      {
+        "start": 62.8, "end": 68.8, "transition": "cut",
+        "note": "遊戲畫面（下路對線、技能特效），右下角 Keria 繼續講。",
+        "source_text": "內嵌英文字幕：「But then I'd—」「wake up around 9:10–9:20」「like, every single time.」"
+      },
+      {
+        "start": 69.6, "end": 75.7, "transition": "cut",
+        "note": "遊戲畫面（兵線交戰），右下角 Keria。",
+        "source_text": "內嵌英文字幕：「But if I stay in bed」「I'll get lazy and skip the gym」「so I brush my teeth, wash my face」「and go lie on the couch.」"
+      },
+      {
+        "start": 75.7, "end": 84.0, "transition": "cut",
+        "note": "遊戲畫面，右下角 Keria 一度用手托著臉；81–82 秒左上角跳出觀眾贊助的貼圖動畫（100）。最後 3.5 秒與鉤子是同一段（故事講完、回到開頭那句）。",
+        "source_text": "內嵌字幕：「건우(HLE Zeka) 알람 울릴 때까지／I wait for Zeka's alarm」「to go off」「and when it does, Zeka—」「has to lock eyes with me to actually get up」「or he'll just pass back out.」",
+        "sfx": [{"name": "riser", "at": 2.6}],
+        "callout": {"text": "對到眼才起床", "at": 5.0, "dur": 1.8}
+      }
+    ],
+    "subs": [
+      [51.6, 52.6, "亞運有什麼趣事？"],
+      [52.6, 53.6, "趣事…我有嗎？"],
+      [53.6, 56.6, "觀眾：聽說你叫 Zeka 起床運動"],
+      [56.6, 57.7, "不是我叫他起床啦"],
+      [57.7, 58.6, "通常是睡前"],
+      [58.6, 62.8, "約好早上 9 點半去運動"],
+      [62.8, 64.6, "可是我每次"],
+      [64.6, 66.6, "9 點 10 到 20 分就醒了"],
+      [66.6, 68.8, "每次都這樣"],
+      [69.6, 70.6, "一直躺在床上的話"],
+      [70.6, 72.6, "我會懶得去運動"],
+      [72.6, 73.6, "所以先刷牙洗臉"],
+      [73.6, 75.7, "再去沙發上躺著"],
+      [75.7, 78.6, "等 Zeka 的鬧鐘響"],
+      [78.6, 80.5, "鬧鐘響了以後，Zeka"],
+      [80.5, 81.7, "要跟我對到眼才肯起床"],
+      [81.7, 84.0, "不然他又會睡回去"]
+    ],
+    "emphasis": ["Zeka", "對到眼"],
+    "facts": [
+      "來源：YouTube 頻道「T1 Keria」，影片標題「자유의 몸이 된 케리아의 복귀 방송!」，2026-10-28 上傳，長 501 秒，橫式 1920x1080；畫面左上有 T1 STREAM HIGHLIGHTS 2026 標誌、右下鏡頭標 KERIA",
+      "觀眾問亞運時的趣事（內嵌字幕：Funny stories from the Asian Games?）；留言卡寫「Heard you woke Zeka up to hit the gym」",
+      "Keria 否認是他叫 Zeka 起床（Nah, it's not like I woke him up for the gym）",
+      "兩人睡前約好早上 9:30 去運動（Let's hit the gym at 9:30 AM）",
+      "Keria 每次都在 9:10–9:20 左右先醒；怕繼續躺會懶得去，所以先刷牙洗臉、到沙發上躺著",
+      "他等 Zeka 的鬧鐘響；鬧鐘響了以後 Zeka 要跟他對到眼才會真的起床，不然又睡回去（has to lock eyes with me to actually get up / or he'll just pass back out）",
+      "原片韓文字幕把 Zeka 標為「건우(HLE Zeka)」，即 HLE 的 Zeka",
+      "中文字幕是依原片內嵌英文字幕翻譯，不是直接從韓語翻",
+      "未確認：是哪一屆亞運哪一天的事、兩人是否同房（原片這段沒說）；Keria 正在玩的英雄與對局內容與故事無關"
+    ],
+    "yt_title": "Keria 實況聊亞運趣事：Zeka 要跟我對到眼才肯起床去運動",
+    "description": "Keria 在個人實況被問到亞運期間的趣事，講起每天早上等 Zeka 鬧鐘響、一起去運動的故事。中文字幕依原片內嵌英文字幕翻譯。",
+    "hashtags": ["英雄聯盟", "LOL", "Keria", "T1", "Zeka", "LCK", "選手實況", "聯盟精華"]
+  }
+]

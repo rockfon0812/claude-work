@@ -1,0 +1,201 @@
+[
+ {
+  "id": "youtube:DiNzdlOOitQ@45",
+  "style": "knowledge",
+  "mode": "narrated",
+  "look": "classic",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "+8%",
+  "orig_volume": 1.0,
+  "layout": "fit",
+  "bgm": "epic/Crossing the Chasm",
+  "bgm_volume": 0.9,
+  "url": "data/cache/jensen_2026/msnow_reinstate.mp4",
+  "credit": "MS NOW／PBS NewsHour／India Today／NVIDIA",
+  "title": "黃仁勳復職第2天|12月要上國會",
+  "emphasis": [
+   "三成一",
+   "百分之六",
+   "特赦",
+   "緘默權",
+   "十二月",
+   "唯一",
+   "獨立調查"
+  ],
+  "design": "冷開場用 MS NOW 主播驚呼復職原聲（9 秒）→ 股價卡 → 川普 11/20 原聲「Jensen is one of them」→ 復職後願意特赦 → 12 月國會兩道關卡卡片 → 獨立調查持續 → 收句接回開頭。只寫官方與具名媒體報導，不碰私生活指控細節。",
+  "facts": [
+   {
+    "level": "official",
+    "text": "11/23 輝達董事會全票通過，黃仁勳即刻復職總裁、執行長與董事；成立僅由獨立董事組成的委員會調查「外國情報活動」報導，調查會進行到結束",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+   },
+   {
+    "level": "report",
+    "text": "11/23 輝達股價大漲約 31%",
+    "url": "https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864"
+   },
+   {
+    "level": "report",
+    "text": "11/24 輝達股價跌近 6%，收 155.38 美元",
+    "url": "https://www.foxnews.com/live-news/ai-tech-jensen-huang-nvidia-trade-stocks-market-donald-trump-november-24"
+   },
+   {
+    "level": "report",
+    "text": "川普 11/24 表示願意特赦黃仁勳但認為他不需要；說他不需要援引第五修正案（緘默權），要他說實話（Fox 即時報導引述紐約郵報）",
+    "url": "https://www.foxnews.com/live-news/ai-tech-jensen-huang-nvidia-trade-stocks-market-donald-trump-november-24"
+   },
+   {
+    "level": "report",
+    "text": "12/1 眾議院委員會閉門約談；12/3 參議院銀行委員會公開聽證，黃仁勳是唯一列名證人",
+    "url": "https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864"
+   },
+   {
+    "level": "official",
+    "text": "川普 11/20 原聲：he made some bad decisions, but he is a brilliant person… we have to protect our brilliant people. Jensen is one of them.",
+    "url": "https://www.youtube.com/watch?v=DiNzdlOOitQ"
+   },
+   {
+    "level": "official",
+    "text": "MS NOW 11/23 主播原聲：Holy cow! We have breaking news right now. Oh my God, NVIDIA's board has reinstated…",
+    "url": "https://www.youtube.com/watch?v=MALWUnhQs1s"
+   }
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 9.0,
+    "volume": 0.6,
+    "transition": "cut",
+    "credit": "MS NOW（2026-11-23 直播）",
+    "note": "主播突發新聞驚呼（11-24 片已確認畫面）",
+    "source_text": "Holy cow! We have breaking news right now. Oh my God, NVIDIA's board has reinstated"
+   },
+   {
+    "image": "data/cards/2026-11-25/j_stock.png",
+    "seconds": 6.2,
+    "transition": "flash",
+    "say": "董事會宣布復職當天，輝達大漲約三成一，隔天就回吐將近百分之六。"
+   },
+   {
+    "url": "data/cache/jensen_2026/news_trump_surge30.mp4",
+    "start": 65.0,
+    "end": 68.8,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "India Today（新聞畫面）",
+    "note": "新聞呈現川普畫面（11-24 plan note）",
+    "source_text": "壓低不用",
+    "say": "其實川普早在二十號就替他說話："
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DiNzdlOOitQ",
+    "start": 45.9,
+    "end": 49.6,
+    "volume": 1.2,
+    "transition": "cut",
+    "credit": "PBS NewsHour（2026-11-20）",
+    "note": "川普談黃仁勳",
+    "source_text": "we have to protect our brilliant people. Jensen is one of them.",
+    "layout": "zoom",
+    "zoom": 1.3
+   },
+   {
+    "url": "data/cache/jensen_2026/news_trump_surge30.mp4",
+    "start": 68.8,
+    "end": 72.0,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "India Today（新聞畫面）",
+    "callout": {
+     "text": "願意特赦？",
+     "at": 0.8,
+     "dur": 1.8,
+     "color": "report",
+     "y": 0.8
+    },
+    "say": "川普二十四號又說，他願意特赦黃仁勳，但覺得他用不到，還要他在國會說實話、別行使緘默權。"
+   },
+   {
+    "url": "data/cache/jensen_2026/casual/cleo_jensen_fireside.mp4",
+    "start": 12.2,
+    "end": 15.6,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "Cleo Abram（訪談）",
+    "layout": "zoom",
+    "zoom": 1.3,
+    "note": "黃仁勳近景（13–15 秒格親看）",
+    "source_text": "壓低不用"
+   },
+   {
+    "url": "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4",
+    "start": 223.0,
+    "end": 225.2,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "NVIDIA 官方（GTC 2026）",
+    "layout": "zoom",
+    "zoom": 1.3,
+    "note": "黃仁勳舞台（223.5、224.5 秒格）",
+    "source_text": "壓低不用"
+   },
+   {
+    "image": "data/cards/2026-11-25/j_congress.png",
+    "seconds": 8.0,
+    "transition": "cut",
+    "say": "下一關在十二月：一號眾議院閉門約談，三號參議院公開聽證，黃仁勳是唯一列名的證人。"
+   },
+   {
+    "url": "data/cache/jensen_2026/casual/nvidia_hq_aerial.mp4",
+    "start": 29.0,
+    "end": 34.5,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "NVIDIA 官方（總部空拍）",
+    "note": "輝達總部屋頂空拍（11-25 親看 30、34 秒格）",
+    "source_text": "壓低不用",
+    "say": "董事會也強調，針對外國情報活動的獨立調查，會一直進行到結束。"
+   },
+   {
+    "url": "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4",
+    "start": 219.0,
+    "end": 223.0,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "NVIDIA 官方（GTC 2026）",
+    "note": "黃仁勳皮衣舞台近景（11-25 親看 219、224 秒格）",
+    "source_text": "壓低不用",
+    "say": "人是回來了，但真正的考驗，現在才開始。",
+    "layout": "zoom",
+    "zoom": 1.3
+   }
+  ],
+  "subs": [
+   [
+    0.0,
+    4.2,
+    "天啊！突發新聞！"
+   ],
+   [
+    4.2,
+    9.0,
+    "輝達董事會讓黃仁勳復職了"
+   ],
+   [
+    45.9,
+    49.6,
+    "川普：我們得保護聰明人，黃仁勳就是其中之一"
+   ]
+  ],
+  "yt_title": "黃仁勳復職第 2 天：股價回吐、12/3 要上參議院聽證，川普還說願意特赦 #shorts #黃仁勳 #輝達",
+  "description": "輝達董事會 11/23 宣布黃仁勳即刻復職，股價當天大漲約 31%，隔天回吐近 6%。川普在專訪中說願意特赦他、要他在國會說實話；12/1 眾議院閉門約談、12/3 參議院公開聽證。董事會也表示，針對外國情報活動的獨立調查會持續到結束。\n\n資料來源：\n- 輝達官方新聞稿 11/23：https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director\n- NBC News 11/23：https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864\n- Fox News 11/24 即時報導：https://www.foxnews.com/live-news/ai-tech-jensen-huang-nvidia-trade-stocks-market-donald-trump-november-24\n（旁白為 AI 語音；本片非投資建議。）",
+  "hashtags": [
+   "黃仁勳",
+   "輝達",
+   "NVIDIA",
+   "美股",
+   "Shorts"
+  ],
+  "loop": true
+ }
+]

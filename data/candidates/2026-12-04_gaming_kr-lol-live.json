@@ -1,0 +1,36 @@
+[
+  {
+    "id": "youtube:D1ZkOSkCzPc",
+    "url": "https://www.youtube.com/watch?v=D1ZkOSkCzPc",
+    "title": "분해서 울던 페이커가 9년 뒤, 지고도 만족한다고 말한 이유",
+    "channel": "스타 별책부록",
+    "channel_url": "https://www.youtube.com/channel/UCa1eUnOh80jnMRJS0KAuysg",
+    "credit": "YouTube @스타 별책부록",
+    "duration": 952,
+    "views": 2082,
+    "keyword": "T1 페이커 방송 하이라이트",
+    "enriched": true,
+    "upload_date": "20261201",
+    "age_days": 3,
+    "views_per_day": 694,
+    "subscribers": 483,
+    "outlier": 2.08,
+    "likes": 4,
+    "language": "ko",
+    "manual_subs": [],
+    "zh_subs": false,
+    "auto_subs": true,
+    "chapters": 10,
+    "heatmap": false,
+    "tags": [],
+    "signals": {
+      "velocity": 0.0,
+      "outlier": 0.0,
+      "subs_track": 0.0,
+      "chapters": 1.0,
+      "heatmap": 0.0,
+      "proven": 0.0
+    },
+    "score": 0.3
+  }
+]

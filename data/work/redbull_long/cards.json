@@ -1,0 +1,236 @@
+[
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/p00_hook_tbd.png",
+  "title": "【賽後補畫面 8s】12/05 巴塞隆納關鍵一幕",
+  "rows": [
+   ["狀態", "賽前占位｜12/05 賽後替換現場高潮 8 秒", "rumor"],
+   ["陣容", "Untara・Oner・Faker・Peyz・Rekkles", "official"]
+  ],
+  "note": "賽前試算占位卡（不捏造戰果）｜12/05 賽後替換為 Red Bull 官方轉播靜音畫面（8 秒內）",
+  "bg_frame": {"video": "data/cache/kr_20261127/redbull_loio.mp4", "t": 5.0},
+  "bg_dim": 0.14,
+  "bg_blur": 12,
+  "scale": 0.88
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c00_slide.png",
+  "title": "T1 紅牛盃近三年走勢",
+  "rows": [
+   ["2023", "柏林首屆：4 勝 1 敗（僅負 G2）", "official"],
+   ["2024", "巴黎站：2 勝 3 敗（首負老鼠隊）", "report"],
+   ["2025", "慕尼黑站：1 勝 2 敗（連兩年負老鼠隊）", "rumor"]
+  ],
+  "note": "出處：Leaguepedia MatchSchedule（2023–2025 Red Bull League of Its Own）",
+  "bg_frame": {"video": "data/cache/redbull_long/rb25_stage_open.mkv", "t": 2.0},
+  "bg_dim": 0.22,
+  "bg_blur": 12,
+  "scale": 0.9
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/ch1.png",
+  "title": "第 1 章　剛簽回 Zeus，為何缺席？",
+  "rows": [
+   ["焦點", "官方缺席原因＋紅牛盃三年走勢", "3B82F6"]
+  ],
+  "note": "",
+  "bg_frame": {"video": "data/cache/kr_20261127/t1_zeus_home.mp4", "t": 37.0},
+  "bg_dim": 0.24,
+  "bg_blur": 12
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c01b_roster_diff.png",
+  "title": "48 小時內的反轉：官宣回歸卻雙雙缺席",
+  "rows": [
+   ["11/25", "T1 官宣 Zeus 回歸，簽約三年到 2029", "official"],
+   ["11/27", "Red Bull 公布巴塞隆納名單：Zeus、Keria 缺席", "official"],
+   ["變動", "上路改由 Untara、輔助改由 Rekkles 出賽", "official"]
+  ],
+  "note": "出處：T1 官方 YouTube（2026-11-25）、Red Bull Gaming 官方 X（2026-11-27）",
+  "bg_frame": {"video": "data/cache/kr_20261127/t1_zeus_home.mp4", "t": 64.0},
+  "bg_dim": 0.22,
+  "bg_blur": 14,
+  "scale": 0.84
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c01_missing.png",
+  "title": "Zeus、Keria 缺席官方說明（只看原文）",
+  "rows": [
+   ["Zeus", "行程於加入 T1 之前即已排定", "official"],
+   ["Keria", "行程於比賽日期確定前即已排定", "official"],
+   ["補位", "上路 Untara ＋ 輔助 Rekkles 救火", "official"],
+   ["原則", "官方未說明細節，本片絕不揣測行程", "3B82F6"]
+  ],
+  "note": "出處：Red Bull Gaming 官方 X（2026-11-27 公告原文）",
+  "bg_frame": {"video": "data/cache/kr_20261127/t1_zeus_home.mp4", "t": 49.0},
+  "bg_dim": 0.32,
+  "bg_blur": 16,
+  "scale": 0.86
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c02_2023.png",
+  "title": "2023 柏林：T1 不是每年都在翻車",
+  "rows": [
+   ["戰績", "4 勝 1 敗（首屆強勢開局）", "official"],
+   ["勝場", "連勝 BIG、NNO、KC、Heretics", "report"],
+   ["唯一敗", "僅敗給歐洲豪門 G2 Esports", "report"]
+  ],
+  "note": "出處：Leaguepedia 2023 Red Bull League of Its Own MatchSchedule",
+  "bg_frame": {"video": "data/cache/redbull_long/rb24_t1_roster.mkv", "t": 2.0},
+  "bg_dim": 0.24,
+  "bg_blur": 14,
+  "scale": 0.9
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c03_3yr_trend.png",
+  "title": "2024 轉折到 2025：連兩年敗給老鼠隊",
+  "rows": [
+   ["2023", "柏林 4 勝 1 敗（僅負 G2）", "official"],
+   ["2024", "巴黎 2 勝 3 敗（勝 G2、KC；首負老鼠隊）", "report"],
+   ["2025", "慕尼黑 1 勝 2 敗（勝 NNO；連兩年負老鼠隊）", "rumor"]
+  ],
+  "note": "出處：Leaguepedia（2023–2025 Red Bull League of Its Own）",
+  "bg_frame": {"video": "data/cache/redbull_long/rb25_lr_win.mkv", "t": 1.8},
+  "bg_dim": 0.32,
+  "bg_blur": 14,
+  "scale": 0.85
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c04_2026_matchups.png",
+  "title": "2026 巴塞隆納紅牛盃：單日連戰三強",
+  "rows": [
+   ["時間", "2026 年 12 月 5 日｜西班牙巴塞隆納", "official"],
+   ["KC", "法國人氣戰隊 Karmine Corp", "report"],
+   ["G2", "歐洲豪門 G2 Esports（賽前僅公布 2 人）", "official"],
+   ["KOI", "西班牙地主隊 Movistar KOI", "report"]
+  ],
+  "note": "出處：Red Bull Gaming 官方 X（2026-11-27）、Leaguepedia 2026 紅牛盃條目",
+  "bg_frame": {"video": "data/cache/kr_20261127/redbull_loio.mp4", "t": 5.0},
+  "bg_dim": 0.24,
+  "bg_blur": 14,
+  "scale": 0.85
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/ch2.png",
+  "title": "第 2 章　Untara 與 Rekkles 是誰？",
+  "rows": [
+   ["焦點", "兩張老面孔的 T1 淵源與老隊友重逢", "3B82F6"]
+  ],
+  "note": "",
+  "bg_frame": {"video": "data/cache/redbull_long/rb24_stage_rekkles.mkv", "t": 1.6},
+  "bg_dim": 0.28,
+  "bg_blur": 12
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c05_untara.png",
+  "title": "補位上路：Untara 的 T1 淵源與提摩招牌",
+  "rows": [
+   ["稱號", "官方稱「最愛的提摩玩家」・單挑 Faker 146 萬播", "official"],
+   ["選手", "2017–2018 效力 SKT 上路", "report"],
+   ["教練", "2021–2022 任 T1 Rookies 教練", "report"],
+   ["現職", "2023 年 12 月起任 T1 實況主", "report"]
+  ],
+  "note": "出處：Red Bull Gaming X（2026-11-27）、Leaguepedia、YouTube @Untara",
+  "bg_frame": {"video": "data/cache/redbull_long/untara_780_830.mp4", "t": 45.0},
+  "bg_dim": 0.35,
+  "bg_blur": 14,
+  "scale": 0.80
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c06_rekkles.png",
+  "title": "補位輔助：Rekkles 的 T1 淵源",
+  "rows": [
+   ["二隊", "2023-12 官方〈Welcome, Rekkles〉加入 T1 二隊", "official"],
+   ["替補", "據外媒：2024 世界賽列一軍替補（未上場）", "report"],
+   ["離隊", "2024-11 離隊，隔月即救火巴黎紅牛盃", "report"]
+  ],
+  "note": "出處：T1 官方 YouTube、esports.gg、esports.net、Leaguepedia",
+  "bg_frame": {"video": "data/cache/redbull_long/welcome_rekkles.mp4", "t": 116.0},
+  "bg_dim": 0.30,
+  "bg_blur": 14,
+  "scale": 0.84
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c06b_2024_swap.png",
+  "title": "事實釐清：2024 巴黎換位玩法",
+  "rows": [
+   ["2024", "對 G2 場上：Rekkles 打希維爾下路", "report"],
+   ["換位", "Faker 該場打巴德輔助（趣味換位）", "report"],
+   ["2026", "本屆巴塞隆納名單：Rekkles 正式列輔助", "official"]
+  ],
+  "note": "出處：Red Bull Esports 2024 巴黎轉播實拍核對、Leaguepedia 2024／2026",
+  "bg_frame": {"video": "data/cache/redbull_long/rb24_rekkles_talk.mkv", "t": 1.5},
+  "bg_dim": 0.14,
+  "bg_blur": 12,
+  "scale": 0.86
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c07_g2_caps.png",
+  "title": "G2 賽前懸念：只寫兩人＋老隊友重逢",
+  "rows": [
+   ["已公布", "中路 Caps・下路 Hans Sama（其餘三格不猜）", "official"],
+   ["老隊友", "Rekkles 2021 年效力 G2，與 Caps 同隊", "report"],
+   ["看點", "改打輔助重披 T1 戰袍，巴塞隆納隔網重逢", "3B82F6"]
+  ],
+  "note": "出處：Red Bull Gaming X（2026-11-28）、Leaguepedia 2021／2026",
+  "bg_frame": {"video": "data/cache/redbull_long/rb24_g2_closeup.mkv", "t": 1.5},
+  "bg_dim": 0.22,
+  "bg_blur": 13,
+  "scale": 0.84
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/c08_t1_lineup.png",
+  "title": "2026 巴塞隆納 T1 出賽名單",
+  "rows": [
+   ["新核心", "Oner（野）・Faker（中）・Peyz（下）領軍", "official"],
+   ["救火組", "Untara（上）・Rekkles（輔）老面孔助陣", "official"],
+   ["完整體", "Zeus、Keria 歸隊後為 2027 陣容 ZOFPK", "3B82F6"]
+  ],
+  "note": "出處：Red Bull Gaming 官方 X（2026-11-27）、T1 官方 YouTube",
+  "bg_frame": {"video": "data/cache/kr_20261127/redbull_loio.mp4", "t": 22.0},
+  "bg_dim": 0.24,
+  "bg_blur": 14,
+  "scale": 0.85
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/p01_ch3_tbd.png",
+  "title": "【賽後補齊】第 3 章　巴塞隆納三場硬仗",
+  "rows": [
+   ["對戰 1", "T1 vs KC（12/05 賽後補 BP、團戰、勝負）", "rumor"],
+   ["對戰 2", "T1 vs G2（揭曉 G2 三格名單＋Rekkles 碰 Caps）", "rumor"],
+   ["對戰 3", "T1 vs Movistar KOI（地主壓軸與最終戰績）", "rumor"]
+  ],
+  "note": "賽後占位卡（預計 03:45–06:15，約 150s；轉播合計 58 秒內）｜嚴禁賽前捏造戰果",
+  "bg_frame": {"video": "data/cache/kr_20261127/redbull_loio.mp4", "t": 36.0},
+  "bg_dim": 0.24,
+  "bg_blur": 14,
+  "scale": 0.84
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/p02_ch4_tbd.png",
+  "title": "【賽後補齊】第 4 章　透露了 2027 什麼訊號？",
+  "rows": [
+   ["曲線", "四年紅牛盃完整走勢（2023–2026 實績）", "rumor"],
+   ["觀察", "Peyz＋Oner＋Faker 線下節奏（明標為推論）", "rumor"],
+   ["原聲", "賽後官方場邊訪問金句 8–12 秒（依聲音切點）", "rumor"]
+  ],
+  "note": "賽後占位卡（預計 06:15–07:20，約 65s）｜12/05 賽後查核官方素材補齊",
+  "bg_frame": {"video": "data/cache/redbull_long/rb24_faker_crowd.mkv", "t": 1.5},
+  "bg_dim": 0.24,
+  "bg_blur": 14,
+  "scale": 0.84
+ },
+ {
+  "out": "data/cards/2026-12-06_redbull-recap/p03_end_cta.png",
+  "title": "下週預告與訂閱｜追 2027 LCK 不迷路",
+  "rows": [
+   ["待補", "12/05 賽後補實際戰果結論與三選一留言投票", "rumor"],
+   ["下週", "W50：Viper 轉會大結局與 2027 LCK 四強深評", "3B82F6"],
+   ["片尾", "點旁邊看《Zeus 離開 T1 的兩年》＋訂閱熊博士", "official"]
+  ],
+  "note": "賽前試算骨架卡（12/05 賽後依真實戰果微調結論與情境 A／B 標題縮圖）",
+  "bg_frame": {"video": "data/cache/kr_20261127/t1_zeus_home.mp4", "t": 40.0},
+  "bg_dim": 0.14,
+  "bg_blur": 12,
+  "scale": 0.84
+ }
+]

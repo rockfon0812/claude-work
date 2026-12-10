@@ -1,0 +1,23 @@
+[
+  {"out": "data/cards/2026-11-18/hle.png", "title": "HLE 在 11/17 發了什麼？",
+   "rows": [["官方", "監督 Homme、教練 Shin　合約結束", "official"], ["報導", "新監督：教練 Mowgli 升任", "report"], ["未公告", "Zeus、Kanavi：0 則", "none"]],
+   "note": "出處：HLE 官方公告圖（新聞影片畫面）、Inven 11/17"},
+  {"out": "data/cards/2026-11-18/t1_reply.png", "title": "T1 的回應",
+   "rows": [["T1", "「Zeus 的合約如果確定，會另外公告」", "none"]],
+   "note": "出處：韓媒 Global Economic 11/17 取得的 T1 回應（轉述）"},
+  {"out": "data/cards/2026-11-18/t1_roster.png", "title": "T1 2027：上路是誰？",
+   "rows": [["上路", "Doran 合約 11/16 到期，T1 未公告", "none"], ["報導", "Faker、Keria 合約到 2029", "report"]],
+   "note": "出處：etoday 11/13；媒體轉述 T1 過去公告；T1 官方 X 查詢 11/18"},
+  {"out": "data/cards/2026-11-18/t1_coach.png", "title": "T1 監督",
+   "rows": [["報導", "Roach 有望回 T1 當監督（Inven 獨家）", "report"], ["報導", "2023、2024 帶 T1 兩連霸；今年 8 月退伍", "report"], ["未公告", "T1 還沒公告", "none"]],
+   "note": "出處：Inven 2026-11-17"},
+  {"out": "data/cards/2026-11-18/move_2.png", "title": "已經動起來的：NS",
+   "rows": [["報導", "Deft → NS（11/18 退伍）", "report"], ["報導", "NS：四名主力合約結束，Kingen 不在名單", "report"]],
+   "note": "出處：wikitree 10/23、國民日報 10/28、Inven 11/17；NS 還沒公告 Deft"},
+  {"out": "data/cards/2026-11-18/move_3.png", "title": "已經動起來的：KRX、BNK、BRION",
+   "rows": [["官方", "KRX：一軍與教練團全數合約結束", "official"], ["官方", "BNK：VicLa 續約，2027 擔任隊長", "official"], ["報導", "BRION：先發五人全員續留", "report"]],
+   "note": "出處：KRX 官方 X、BNK 官方公告圖（新聞影片畫面）；BRION 為媒體報導"},
+  {"out": "data/cards/2026-11-18/move_4.png", "title": "其他動向", "scale": 0.9,
+   "rows": [["官方", "DNS：監督 Gogoong 續約到 2028", "official"], ["報導", "DNS：DuDu 續約到 2028", "report"], ["報導", "BNK：Ladder 升任監督", "report"], ["報導", "Nuguri 退役約四年，試探復出（Inven 獨家）", "report"]],
+   "note": "出處：DNS 官方 X 截圖（新聞影片畫面）、Inven 11/16–17"}
+]

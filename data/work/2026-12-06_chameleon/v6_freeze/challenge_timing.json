@@ -1,0 +1,102 @@
+{
+  "fz03": {
+    "file": "data/work/2026-12-06_chameleon/v6_freeze/fz03_farm_cow.mp4",
+    "dur": 9.56,
+    "timing": {
+      "t3": 3.0,
+      "t2": 3.6374999999999997,
+      "t1": 4.1625000000000005,
+      "one_end": 4.312500000000001,
+      "ans_start": 5.2125,
+      "say_end": 8.637500000000001,
+      "reveal": 4.763
+    },
+    "pip_box": [
+      450,
+      604,
+      703,
+      794
+    ],
+    "zoom": 1.9
+  },
+  "fz02": {
+    "file": "data/work/2026-12-06_chameleon/v6_freeze/fz02_oner_wall.mp4",
+    "dur": 10.68,
+    "timing": {
+      "t3": 4.102,
+      "t2": 4.745958000000001,
+      "t1": 5.27625,
+      "one_end": 5.4277500000000005,
+      "ans_start": 6.336875,
+      "say_end": 8.016166,
+      "reveal": 5.882
+    },
+    "pip_box": [
+      883,
+      353,
+      1083,
+      503
+    ],
+    "zoom": 2.4
+  },
+  "fz01": {
+    "file": "data/work/2026-12-06_chameleon/v6_freeze/fz01_beef.mp4",
+    "dur": 10.85,
+    "timing": {
+      "t3": 4.266166,
+      "t2": 4.910083,
+      "t1": 5.440416,
+      "one_end": 5.591916,
+      "ans_start": 6.501,
+      "say_end": 8.142415999999999,
+      "reveal": 6.046
+    },
+    "pip_box": [
+      1040,
+      560,
+      1260,
+      725
+    ],
+    "zoom": 2.18
+  },
+  "fz04": {
+    "file": "data/work/2026-12-06_chameleon/v6_freeze/fz04_robot.mp4",
+    "dur": 10.21,
+    "timing": {
+      "t3": 3.65,
+      "t2": 4.2875000000000005,
+      "t1": 4.8125,
+      "one_end": 4.9625,
+      "ans_start": 5.862500000000001,
+      "say_end": 7.562500000000001,
+      "reveal": 5.413
+    },
+    "pip_box": [
+      747,
+      425,
+      1147,
+      725
+    ],
+    "zoom": 1.2
+  },
+  "fz05": {
+    "file": "data/work/2026-12-06_chameleon/v6_freeze/fz05_meat_sign.mp4",
+    "dur": 10.43,
+    "timing": {
+      "t3": 3.8625,
+      "t2": 4.5,
+      "t1": 5.025,
+      "one_end": 5.175000000000001,
+      "ans_start": 6.075,
+      "say_end": 7.7,
+      "reveal": 5.625
+    },
+    "pip_box": [
+      838,
+      205,
+      1094,
+      695
+    ],
+    "zoom": 1.2
+  }
+}

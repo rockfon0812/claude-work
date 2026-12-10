@@ -1,0 +1,64 @@
+[
+  {
+    "out": "data/cards/2026-11-21/speed_stats.png",
+    "title": "IShowSpeed GTA 6 馬拉松數據",
+    "size": "1920x1080",
+    "scale": 0.9,
+    "rows": [
+      ["第一場", "搶先開玩 23 小時 45 分 / 6,700 萬觀看", "official"],
+      ["第二場", "連肝突破 24 小時 / 3,685 萬觀看", "official"],
+      ["第三場", "通關最終章 6 小時 07 分 / 2,008 萬觀看", "official"],
+      ["總計", "累計超過 53 小時・突破 1.2 億次觀看", "report"]
+    ],
+    "note": "資料來源：YouTube @IShowSpeed 公開直播存檔數據（2026-11-21 實測）"
+  },
+  {
+    "out": "data/cards/2026-11-21/speed_24h.png",
+    "title": "連播 24 小時：體力見底還要後空翻",
+    "size": "1920x1080",
+    "scale": 0.9,
+    "rows": [
+      ["開播", "從 11-19 搶先解鎖一路實況不間斷", "official"],
+      ["名場面", "倒數跨過 24 小時直接原地後空翻慶祝", "official"],
+      ["嘴硬", "嘴上說差點動不了，接著又喊要拚 48 小時", "report"]
+    ],
+    "note": "整理自 YouTube @IShowSpeed 第二場馬拉松直播 hwSg39yIBGU"
+  },
+  {
+    "out": "data/cards/2026-11-21/speed_48h.png",
+    "title": "連肝 48 小時的精神狀態",
+    "size": "1920x1080",
+    "scale": 0.9,
+    "rows": [
+      ["破防", "聽到劇情說白忙一場，當場對螢幕崩潰大喊", "official"],
+      ["崩潰", "48 小時沒睡，看到結局劇情差點當場落淚", "official"],
+      ["紀錄", "三場馬拉松累計觀看超越無數遊戲發布會", "none"]
+    ],
+    "note": "整理自 YouTube @IShowSpeed 最終章直播 OIeLbmyraRQ"
+  },
+  {
+    "out": "data/cards/2026-11-21/speed_twist.png",
+    "title": "50 小時最大反轉：竟然打出壞結局？",
+    "size": "1920x1080",
+    "scale": 0.88,
+    "rows": [
+      ["真相", "朋友當場告知：GTA 6 共有三種不同結局", "official"],
+      ["結局", "他連肝兩天打出的只是壞結局，不是真結局", "rumor"],
+      ["條件", "要進好結局必須先存滿 200 萬美元", "report"],
+      ["崩潰", "聊天室早就一直提醒，結果他完全沒聽進去", "none"]
+    ],
+    "note": "資料來源：YouTube @IShowSpeed 直播原音（OIeLbmyraRQ 結尾段落）"
+  },
+  {
+    "out": "data/cards/2026-11-21/speed_cta.png",
+    "title": "連肝 53 小時打出壞結局，你撐得住嗎？",
+    "size": "1920x1080",
+    "scale": 0.9,
+    "rows": [
+      ["發售", "GTA 6 首日零售額破 37.9 億美元創影史紀錄", "official"],
+      ["熱潮", "IShowSpeed 三場直播合計突破 1.2 億次觀看", "official"],
+      ["互動", "你覺得 Speed 哪個崩潰瞬間最離譜？", "none"]
+    ],
+    "note": "歡迎在留言區分享你的看法｜本片所有畫面皆標註原始出處"
+  }
+]

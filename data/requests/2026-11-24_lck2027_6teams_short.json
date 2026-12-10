@@ -1,0 +1,295 @@
+{
+  "project_id": "proj_20261124_lck2027_6teams",
+  "job_id": "job_20261124_lck2027_6teams_short_clean_vfx",
+  "title": "04_2027_LCK六大豪門五人陣容總覽",
+  "category": "gaming",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 68600,
+  "style": "esports_roster_showcase",
+  "language": "zh-TW",
+  "audience": "台灣英雄聯盟與 LCK 電競觀眾",
+  "bgm_path": "assets/bgm/epic/Heroic Age.mp3",
+  "bgm_volume": 0.16,
+  "assets": [
+    {"asset_id": "card_intro", "path": "data/cards/2026-11-24/lck2027_00_intro.png"},
+    {"asset_id": "card_intro_2", "path": "data/cards/2026-11-24/lck2027_00_intro.png"},
+    {"asset_id": "card_gen", "path": "data/cards/2026-11-24/lck2027_01_gen.png"},
+    {"asset_id": "card_hle", "path": "data/cards/2026-11-24/lck2027_02_hle.png"},
+    {"asset_id": "card_t1", "path": "data/cards/2026-11-24/lck2027_03_t1.png"},
+    {"asset_id": "card_dk", "path": "data/cards/2026-11-24/lck2027_04_dk.png"},
+    {"asset_id": "card_kt", "path": "data/cards/2026-11-24/lck2027_05_kt.png"},
+    {"asset_id": "card_ns", "path": "data/cards/2026-11-24/lck2027_06_ns.png"}
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261124_lck2027_6teams",
+      "job_id": "job_20261124_lck2027_6teams_short_clean_vfx",
+      "title": "04_2027_LCK六大豪門五人陣容總覽",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 68600,
+      "style": "esports_roster_showcase",
+      "audience": "台灣英雄聯盟與 LCK 電競觀眾"
+    },
+    "assets": [
+      {"asset_id": "card_intro", "path": "data/cards/2026-11-24/lck2027_00_intro.png", "media_type": "image", "credit": "Esports Arena Intro Cover"},
+      {"asset_id": "card_intro_2", "path": "data/cards/2026-11-24/lck2027_00_intro.png", "media_type": "image", "credit": "Esports Arena Intro Cover"},
+      {"asset_id": "card_gen", "path": "data/cards/2026-11-24/lck2027_01_gen.png", "media_type": "image", "credit": "GEN 2026 Official Photography Editorial Card"},
+      {"asset_id": "card_hle", "path": "data/cards/2026-11-24/lck2027_02_hle.png", "media_type": "image", "credit": "HLE 2026 Official Photography Editorial Card"},
+      {"asset_id": "card_t1", "path": "data/cards/2026-11-24/lck2027_03_t1.png", "media_type": "image", "credit": "T1 2026 Official Photography Editorial Card"},
+      {"asset_id": "card_dk", "path": "data/cards/2026-11-24/lck2027_04_dk.png", "media_type": "image", "credit": "DK 2026 Official Photography Editorial Card"},
+      {"asset_id": "card_kt", "path": "data/cards/2026-11-24/lck2027_05_kt.png", "media_type": "image", "credit": "KT 2026 Official Photography Editorial Card (AD TBD)"},
+      {"asset_id": "card_ns", "path": "data/cards/2026-11-24/lck2027_06_ns.png", "media_type": "image", "credit": "NS 2026 Official Photography Editorial Card"},
+      {"asset_id": "bgm_heroic", "path": "assets/bgm/epic/Heroic Age.mp3", "media_type": "audio", "credit": "Kevin MacLeod (CC BY 4.0)"}
+    ],
+    "timeline": {
+      "duration_ms": 68600,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": ["video_main", "audio_main", "audio_bgm", "subtitle_main"]
+    },
+    "clips": [
+      {
+        "clip_id": "c01_intro_hook",
+        "asset_id": "card_intro",
+        "source_in_ms": 0,
+        "source_out_ms": 4700,
+        "timeline_start_ms": 0,
+        "track": "video_main",
+        "purpose": "hook",
+        "volume": 0.0,
+        "mute": true,
+        "effects": ["zoomin", "glow_pop", "flash_hit"],
+        "note": "Opening cover RGB flash impact"
+      },
+      {
+        "clip_id": "c01_intro_hold",
+        "asset_id": "card_intro_2",
+        "source_in_ms": 0,
+        "source_out_ms": 4700,
+        "timeline_start_ms": 4700,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": ["beat_zoom", "glow_pop", "shake"],
+        "note": "Cover buildup with beat zoom + RGB + shake into flash transition"
+      },
+      {
+        "clip_id": "c02_gen",
+        "asset_id": "card_gen",
+        "source_in_ms": 0,
+        "source_out_ms": 9000,
+        "timeline_start_ms": 9400,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": ["zoomin", "glow_pop", "flash_hit", "shake"],
+        "note": "GEN explosive reveal after cover flash transition"
+      },
+      {
+        "clip_id": "c03_hle",
+        "asset_id": "card_hle",
+        "source_in_ms": 0,
+        "source_out_ms": 9700,
+        "timeline_start_ms": 18400,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": ["zoomin", "glow_pop", "flash_hit"],
+        "note": "HLE 2026 official editorial card"
+      },
+      {
+        "clip_id": "c04_t1",
+        "asset_id": "card_t1",
+        "source_in_ms": 0,
+        "source_out_ms": 10350,
+        "timeline_start_ms": 28100,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 0.0,
+        "mute": true,
+        "effects": ["zoomin", "glow_pop", "flash_hit", "shake"],
+        "note": "T1 climax reveal with RGB + shake"
+      },
+      {
+        "clip_id": "c05_dk",
+        "asset_id": "card_dk",
+        "source_in_ms": 0,
+        "source_out_ms": 9050,
+        "timeline_start_ms": 38450,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": ["zoomin", "glow_pop", "flash_hit"],
+        "note": "DK official 2027 roster card"
+      },
+      {
+        "clip_id": "c06_kt",
+        "asset_id": "card_kt",
+        "source_in_ms": 0,
+        "source_out_ms": 9950,
+        "timeline_start_ms": 47500,
+        "track": "video_main",
+        "purpose": "main",
+        "volume": 0.0,
+        "mute": true,
+        "effects": ["zoomin", "glow_pop", "flash_hit"],
+        "note": "KT roster card with AD TBD note"
+      },
+      {
+        "clip_id": "c07_ns",
+        "asset_id": "card_ns",
+        "source_in_ms": 0,
+        "source_out_ms": 11150,
+        "timeline_start_ms": 57450,
+        "track": "video_main",
+        "purpose": "cta",
+        "volume": 0.0,
+        "mute": true,
+        "effects": ["zoomin", "glow_pop", "flash_hit"],
+        "note": "NS official roster card + CTA"
+      }
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "lck_00_intro_v2",
+        "text": "2027 LCK 轉會大戰塵埃落定！六大豪門全新五人陣容正式集結，各隊磨刀霍霍，誰能稱霸新賽季？",
+        "timeline_start_ms": 120,
+        "volume": 1.28,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/89530fb3e9c393a33e4aeeff.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "lck_01_gen",
+        "text": "第一隊，GEN！Chovy 跟 Ruler 雙核心領軍，搭配新秀 Siwoo、Sharvel 與 Cloud，青春風暴全面換血！",
+        "timeline_start_ms": 9550,
+        "volume": 1.28,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/5065987adb29534a33b08a76.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "lck_02_hle",
+        "text": "第二隊，HLE！直接挖來 Kiin 跟 Canyon 頂級上野，聯手 Zeka、Gumayusi 與 Career，全新銀河艦隊降臨！",
+        "timeline_start_ms": 18550,
+        "volume": 1.28,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/d14dccc2510d9d099cfb6623.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "lck_03_t1",
+        "text": "第三隊，T1！Oner、Faker、Peyz 與 Keria 冠軍核心全留，外加外媒直指 Zeus 強勢回歸，王朝劍指衛冕！",
+        "timeline_start_ms": 28250,
+        "volume": 1.28,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/5033e588577a41142f0fa5f3.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "lck_04_dk",
+        "text": "第四隊，DK！ShowMaker 浪漫續約，正式官宣 Doran、Kanavi 與 Delight 重磅加盟，五人先發全數到位！",
+        "timeline_start_ms": 38600,
+        "volume": 1.28,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/8339d623b7f429ce8f95cd79.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "lck_05_kt_v2",
+        "text": "第五隊，KT！續留 Bdd 與 PerfecT，迎來打野 Raptor 搭配 Kellin，目前 AD 位尚未官宣、網傳可能是 Taeyoon！",
+        "timeline_start_ms": 47650,
+        "volume": 1.28,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/59b8f2a5cb53c247e6e2b281.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "lck_06_ns",
+        "text": "第六隊，NS！Kingen、Pyosik 與 Deft 冠軍老將重聚，搭配 Calix 與 Andil！這六隊你最看好誰？留言告訴熊博士！",
+        "timeline_start_ms": 57600,
+        "volume": 1.28,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/95ad91e6f663a9659f9f997c.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 13,
+      "entries": [
+        {"index": 1, "start_ms": 120, "end_ms": 4650, "text": "2027 LCK 轉會大戰塵埃落定！"},
+        {"index": 2, "start_ms": 4750, "end_ms": 9250, "text": "六大豪門集結，各隊磨刀霍霍！"},
+        {"index": 3, "start_ms": 9550, "end_ms": 13800, "text": "GEN：Chovy 與 Ruler 雙核領軍"},
+        {"index": 4, "start_ms": 13900, "end_ms": 18200, "text": "搭配三新秀青春風暴全面換血！"},
+        {"index": 5, "start_ms": 18550, "end_ms": 23100, "text": "HLE：挖來 Kiin、Canyon 頂級上野"},
+        {"index": 6, "start_ms": 23200, "end_ms": 27900, "text": "聯手 Zeka、Gumayusi 銀河艦隊！"},
+        {"index": 7, "start_ms": 28250, "end_ms": 33300, "text": "T1：Faker、Keria 四大核心全留"},
+        {"index": 8, "start_ms": 33400, "end_ms": 38250, "text": "外媒直指 Zeus 回歸，劍指衛冕！"},
+        {"index": 9, "start_ms": 38600, "end_ms": 42900, "text": "DK：ShowMaker 續約、全員官宣"},
+        {"index": 10, "start_ms": 43000, "end_ms": 47300, "text": "Doran、Kanavi、Delight 重磅加盟！"},
+        {"index": 11, "start_ms": 47650, "end_ms": 52400, "text": "KT：續留 Bdd、PerfecT 補進 Raptor、Kellin"},
+        {"index": 12, "start_ms": 52500, "end_ms": 57250, "text": "※備註：AD 位尚未官宣（網傳 Taeyoon）！"},
+        {"index": 13, "start_ms": 57600, "end_ms": 62900, "text": "NS：Kingen、Pyosik、Deft 重聚"},
+        {"index": 14, "start_ms": 63000, "end_ms": 68300, "text": "你最看好哪一隊？留言告訴熊博士！"}
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bgm_heroic_age",
+        "asset_id": "bgm_heroic",
+        "source_in_ms": 0,
+        "source_out_ms": 68600,
+        "timeline_start_ms": 0,
+        "volume": 0.16,
+        "fade_in_ms": 400,
+        "fade_out_ms": 1400,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {"from_clip_id": "c01_intro_hold", "to_clip_id": "c02_gen", "type": "flash", "duration_ms": 340},
+      {"from_clip_id": "c02_gen", "to_clip_id": "c03_hle", "type": "flash", "duration_ms": 180},
+      {"from_clip_id": "c03_hle", "to_clip_id": "c04_t1", "type": "flash", "duration_ms": 220},
+      {"from_clip_id": "c04_t1", "to_clip_id": "c05_dk", "type": "flash", "duration_ms": 180},
+      {"from_clip_id": "c05_dk", "to_clip_id": "c06_kt", "type": "flash", "duration_ms": 180},
+      {"from_clip_id": "c06_kt", "to_clip_id": "c07_ns", "type": "flash", "duration_ms": 200}
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261124_lck2027_6teams_short_clean_vfx/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261124_lck2027_6teams_short_clean_vfx/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 18,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

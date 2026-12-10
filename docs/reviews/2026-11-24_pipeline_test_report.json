@@ -1,0 +1,360 @@
+{
+  "executed_at": "2026-11-24T05:38:03.107114+00:00",
+  "total_tests": 20,
+  "passed": 20,
+  "failed": 0,
+  "all_passed": true,
+  "results": [
+    {
+      "test_id": "TEST_01",
+      "title": "正常單段影片剪輯",
+      "input": {
+        "source": "data/work/pipeline_autotests/fixtures/v_1080p30_a.mp4",
+        "in_ms": 500,
+        "out_ms": 2500
+      },
+      "expected": "輸出 2000ms 1080p@30fps MP4 並通過 Technical/Editorial QC",
+      "actual": {
+        "duration_ms": 2027,
+        "qc_passed": true
+      },
+      "status": "PASS",
+      "duration_ms": 2000,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_02",
+      "title": "多段影片串接與轉場",
+      "input": {
+        "clips": 3,
+        "transitions": [
+          "cut",
+          "fade"
+        ]
+      },
+      "expected": "三段無縫串接為 4500ms MP4 且 QC PASS",
+      "actual": {
+        "clips": 3,
+        "duration_ms": 4557
+      },
+      "status": "PASS",
+      "duration_ms": 2125,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_03",
+      "title": "不同解析度素材正規化串接",
+      "input": {
+        "resolutions": [
+          "1920x1080",
+          "1280x720",
+          "640x640"
+        ]
+      },
+      "expected": "自動 scale+pad 統一輸出 1920x1080",
+      "actual": {
+        "normalized_resolution": "1920x1080",
+        "warnings_logged": 4
+      },
+      "status": "PASS",
+      "duration_ms": 1438,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_04",
+      "title": "不同影格率素材（24fps + 60fps → 30fps）",
+      "input": {
+        "input_fps": [
+          24,
+          60
+        ],
+        "target_fps": 30
+      },
+      "expected": "正規化為 30.0 fps 並通過 Technical QC",
+      "actual": {
+        "output_fps": 30.0
+      },
+      "status": "PASS",
+      "duration_ms": 1375,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_05",
+      "title": "無音訊串流素材（自動補齊靜音軌串接）",
+      "input": {
+        "silent_asset": "data/work/pipeline_autotests/fixtures/v_silent_no_audio.mp4"
+      },
+      "expected": "無音軌素材與有音軌素材成功串接並輸出雙聲道 AAC",
+      "actual": {
+        "source_has_audio": false,
+        "output_has_audio": true,
+        "channels": 2
+      },
+      "status": "PASS",
+      "duration_ms": 1031,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_06",
+      "title": "背景音樂混合與淡入淡出",
+      "input": {
+        "bgm": "data/work/pipeline_autotests/fixtures/bgm_track.mp3",
+        "volume": 0.5,
+        "fade_ms": [
+          300,
+          400
+        ]
+      },
+      "expected": "靜音畫面成功混入 BGM 且平均響度 > -35 dBFS",
+      "actual": {
+        "mean_dbfs": -31.07,
+        "qc_passed": true
+      },
+      "status": "PASS",
+      "duration_ms": 1780,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_07",
+      "title": "SRT 字幕產出與畫面燒錄",
+      "input": {
+        "captions_count": 2,
+        "burn_in": true
+      },
+      "expected": "產出合法 UTF-8 SRT 並成功燒錄進 MP4 通過雙重 QC",
+      "actual": {
+        "exported_srt_entries": 2,
+        "srt_path": "output\\pipeline_autotests\\t07_srt_burn\\out.srt"
+      },
+      "status": "PASS",
+      "duration_ms": 1781,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_08",
+      "title": "EDL 時間碼錯誤攔截（負數、超出片長、倒置與重疊）",
+      "input": {
+        "in_ms": -200,
+        "out_ms": 99999
+      },
+      "expected": "Validator 回傳 valid=False 並阻擋渲染（VALIDATION_ERROR）",
+      "actual": {
+        "valid": false,
+        "caught_error_count": 6,
+        "render_blocked_code": "VALIDATION_ERROR"
+      },
+      "status": "PASS",
+      "duration_ms": 47,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_09",
+      "title": "素材不存在錯誤攔截",
+      "input": {
+        "missing_path": "data/cache/does_not_exist_999.mp4"
+      },
+      "expected": "回傳標準化 ASSET_ERROR 並在驗證階段攔截",
+      "actual": {
+        "probe_error_code": "ASSET_ERROR",
+        "validator_caught": true
+      },
+      "status": "PASS",
+      "duration_ms": 0,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_10",
+      "title": "損壞輸入失敗處理、保護原始素材與目錄越界阻擋",
+      "input": {
+        "corrupt": "data/work/pipeline_autotests/fixtures/corrupt_source.mp4",
+        "traversal": "../../Windows/System32/cmd.exe"
+      },
+      "expected": "攔截損壞素材、禁止覆蓋原片、阻擋路徑越界",
+      "actual": {
+        "corrupt_caught": "ASSET_ERROR",
+        "source_asset_intact": true,
+        "traversal_blocked": "INPUT_ERROR"
+      },
+      "status": "PASS",
+      "duration_ms": 16,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_11",
+      "title": "渲染過程中斷與暫存檔原子清理",
+      "input": {
+        "interrupt_render_after_ms": 30
+      },
+      "expected": "回報 RENDER_ERROR、不殘留半成品 MP4、保留 Phase 01-06 Checkpoints",
+      "actual": {
+        "error_code": "RENDER_ERROR",
+        "partial_output_absent": true,
+        "last_successful_phase": "PHASE_06_DRY_RUN"
+      },
+      "status": "PASS",
+      "duration_ms": 1202,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_12",
+      "title": "SQLite Checkpoint 斷點續跑與防重跑驗證",
+      "input": {
+        "job_id": "job_t11_interrupt"
+      },
+      "expected": "精準從 PHASE_07 恢復執行至 PHASE_11 完成，Phase 01–06 零重複執行",
+      "actual": {
+        "resumed_from": "PHASE_07_EDIT_EXECUTION",
+        "phase_01_attempts": 1,
+        "final_status": "COMPLETED"
+      },
+      "status": "PASS",
+      "duration_ms": 4531,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_13",
+      "title": "損壞／截斷輸出檔案偵測",
+      "input": {
+        "truncated_bytes": 512
+      },
+      "expected": "Technical QC 實際解碼驗證失敗並回報 passed=False",
+      "actual": {
+        "qc_passed": false,
+        "detected_errors": [
+          "Corrupted or unreadable media container 't13_corrupted_output.mp4': [Errno 1094995529] Invalid data found when processing input: 'D:\\\\Projects\\\\lol-shorts-agent\\\\output\\\\pipeline_autotests\\\\t13_corrupted_output.mp4'"
+        ]
+      },
+      "status": "PASS",
+      "duration_ms": 16,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_14",
+      "title": "QC 不合格觸發 PHASE_10 自動修正並交付 v2",
+      "input": {
+        "flawed_caption_cps": 56.0
+      },
+      "expected": "Phase 09 攔截 → Phase 10 自動縮短修正字幕 → 重剪通過雙重 QC 交付 v2",
+      "actual": {
+        "revision_count": 1,
+        "delivered_version": "v2",
+        "editorial_score_after_fix": 10.0
+      },
+      "status": "PASS",
+      "duration_ms": 5936,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_15",
+      "title": "多個影片任務同時平行執行（SQLite WAL 併發壓力測試）",
+      "input": {
+        "workers": 3
+      },
+      "expected": "3 個平行任務零鎖死、零暫存衝突，全數完成交付",
+      "actual": {
+        "concurrent_jobs": 3,
+        "completed_jobs": [
+          "job_t15_concurrent_1",
+          "job_t15_concurrent_2",
+          "job_t15_concurrent_3"
+        ]
+      },
+      "status": "PASS",
+      "duration_ms": 6484,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_16",
+      "title": "真實 1080p 素材完整 11 階段端到端 MVP 生產驗收",
+      "input": {
+        "request": "schemas/sample_project_request.json"
+      },
+      "expected": "7 大 Agent 自動完成素材分析、EDL 生成、FFmpeg 渲染、雙重 QC 與交付包產出",
+      "actual": {
+        "job_id": "job_e2e_jensen_mvp",
+        "output_mp4": "D:\\Projects\\lol-shorts-agent\\output\\pipeline_runs\\job_e2e_jensen_mvp\\delivery\\v1\\final.mp4",
+        "files_packaged": 7,
+        "editorial_score": 10.0
+      },
+      "status": "PASS",
+      "duration_ms": 250,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_17",
+      "title": "MCP STDIO Server JSON-RPC 2.0 協定與工具呼叫驗證",
+      "input": {
+        "methods": [
+          "initialize",
+          "tools/list",
+          "tools/call"
+        ]
+      },
+      "expected": "成功註冊 6 個 video_adapter_* 工具並透過 MCP 呼叫回傳結構化 JSON",
+      "actual": {
+        "mcp_tools_exposed": [
+          "video_adapter_probe",
+          "video_adapter_validate",
+          "video_adapter_render",
+          "video_adapter_qc",
+          "video_adapter_status",
+          "video_adapter_recover"
+        ],
+        "probe_call_ok": true
+      },
+      "status": "PASS",
+      "duration_ms": 906,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_18",
+      "title": "EDL 1.1 宣告式資訊卡（info_cards）自動繪製與剪入",
+      "input": {
+        "schema": "video-production-edl/1.1",
+        "card": "1920x1080"
+      },
+      "expected": "自動繪製 PNG 資訊卡並與影片片段無縫合成通過雙重 QC",
+      "actual": {
+        "card_rendered": true,
+        "card_bytes": 140707,
+        "duration_ms": 3536
+      },
+      "status": "PASS",
+      "duration_ms": 2593,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_19",
+      "title": "EDL 1.1 AI 配音軌（audio_tts_tracks）、發音詞典與自動壓低原音",
+      "input": {
+        "duck_source_volume": 0.06,
+        "auto_caption": true
+      },
+      "expected": "正確套用發音詞典、旁白段自動壓低原音至 0.06 並自動產出對齊 SRT",
+      "actual": {
+        "pronunciation_ok": true,
+        "auto_srt_entries": 1,
+        "ducked_and_mixed": true
+      },
+      "status": "PASS",
+      "duration_ms": 2108,
+      "error_log": null
+    },
+    {
+      "test_id": "TEST_20",
+      "title": "EDL 1.1 頻道片尾（8s 動動熊熊片尾）無縫自動接合",
+      "input": {
+        "outro": "assets/outro/bear_outro_16x9.mp4"
+      },
+      "expected": "主片 2s + 熊熊片尾 8s 無縫輸出 ~10s 並通過 Technical QC",
+      "actual": {
+        "main_ms": 2000,
+        "total_with_bear_outro_ms": 10000,
+        "technical_qc_passed": true
+      },
+      "status": "PASS",
+      "duration_ms": 1969,
+      "error_log": null
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+ "W": 1920,
+ "H": 1080,
+ "fps": 30,
+ "aspect": "16:9",
+ "total": 3.3,
+ "frames": 99,
+ "bgm": null,
+ "title": "b03",
+ "character": "plush",
+ "glasses": false,
+ "scenes": [
+  {
+   "background": "gradient",
+   "realistic_bg": false,
+   "duration": 3.3,
+   "transition": "cut",
+   "bear": {
+    "plush": {
+     "x": 0.16,
+     "y": 0.8,
+     "height": 0.66
+    },
+    "x": 0.16,
+    "y": 0.86,
+    "height": 0.6,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "point"
+     },
+     {
+      "t": 2.2,
+      "pose": "explain"
+     }
+    ]
+   },
+   "elements": [
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/bear_desk.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0,
+     "in": "none",
+     "layer": "world"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b03_closed.png",
+     "box": [
+      0.3,
+      0.04,
+      0.68,
+      0.92
+     ],
+     "start": 0,
+     "end": 1.05,
+     "in": "none",
+     "out": "fade"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b03_page.png",
+     "box": [
+      0.3,
+      0.04,
+      0.68,
+      0.92
+     ],
+     "start": 0.9,
+     "in": "left",
+     "sfx": "notebook/page_flip"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b03_stamp.png",
+     "box": [
+      0.3,
+      0.04,
+      0.68,
+      0.92
+     ],
+     "start": 1.9,
+     "in": "pop",
+     "sfx": "notebook/stamp",
+     "sfx_volume": 0.8
+    }
+   ],
+   "_start": 0.0,
+   "_dur": 3.3,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 0,
+   "_cues": [],
+   "_char": "plush",
+   "_glasses": false
+  }
+ ]
+}

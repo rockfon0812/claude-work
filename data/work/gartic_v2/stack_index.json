@@ -1,0 +1,98 @@
+{
+ "c01": {
+  "orig_start": 645.0,
+  "orig_end": 649.0,
+  "file": "data/work/gartic_v2/stack/c01.mp4",
+  "crop": "game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)"
+ },
+ "c02": {
+  "orig_start": 593.5,
+  "orig_end": 598.8,
+  "file": "data/work/gartic_v2/stack/c02.mp4",
+  "crop": "game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)"
+ },
+ "c03": {
+  "orig_start": 611.8,
+  "orig_end": 616.0,
+  "file": "data/work/gartic_v2/stack/c03.mp4",
+  "crop": "game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)"
+ },
+ "c04": {
+  "orig_start": 619.15,
+  "orig_end": 620.8,
+  "file": "data/work/gartic_v2/stack/c04.mp4",
+  "crop": "face (600, 300, 752, 780, 885)"
+ },
+ "c05": {
+  "orig_start": 621.0,
+  "orig_end": 624.8,
+  "file": "data/work/gartic_v2/stack/c05.mp4",
+  "crop": "game=(940, 250, 950, 639) cam=(0, 756, 414, 324)"
+ },
+ "c06": {
+  "orig_start": 626.8,
+  "orig_end": 628.8,
+  "file": "data/work/gartic_v2/stack/c06.mp4",
+  "crop": "game=(940, 250, 950, 639) cam=(0, 756, 414, 324)"
+ },
+ "c07": {
+  "orig_start": 638.0,
+  "orig_end": 640.8,
+  "file": "data/work/gartic_v2/stack/c07.mp4",
+  "crop": "game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)"
+ },
+ "c08": {
+  "orig_start": 650.0,
+  "orig_end": 652.8,
+  "file": "data/work/gartic_v2/stack/c08.mp4",
+  "crop": "game=(940, 250, 950, 639) cam=(0, 756, 414, 324)"
+ },
+ "c09": {
+  "orig_start": 653.8,
+  "orig_end": 656.8,
+  "file": "data/work/gartic_v2/stack/c09.mp4",
+  "crop": "game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)"
+ },
+ "c10": {
+  "orig_start": 657.42,
+  "orig_end": 658.3,
+  "file": "data/work/gartic_v2/stack/c10.mp4",
+  "crop": "face (50, 70, 1048, 1010, 885)"
+ },
+ "c11": {
+  "orig_start": 668.2,
+  "orig_end": 673.2,
+  "file": "data/work/gartic_v2/stack/c11.mp4",
+  "crop": "game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)"
+ },
+ "c12": {
+  "orig_start": 678.0,
+  "orig_end": 681.5,
+  "file": "data/work/gartic_v2/stack/c12.mp4",
+  "crop": "game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)"
+ },
+ "c13": {
+  "orig_start": 723.8,
+  "orig_end": 728.8,
+  "file": "data/work/gartic_v2/stack/c13.mp4",
+  "crop": "game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)"
+ },
+ "c14": {
+  "orig_start": 729.6,
+  "orig_end": 731.8,
+  "file": "data/work/gartic_v2/stack/c14.mp4",
+  "crop": "game=(940, 250, 950, 639) cam=(0, 756, 414, 324)"
+ },
+ "c15": {
+  "orig_start": 437.8,
+  "orig_end": 440.6,
+  "file": "data/work/gartic_v2/stack/c15.mp4",
+  "crop": "game=(630, 200, 980, 659) cam=(0, 770, 380, 297)"
+ },
+ "c16": {
+  "orig_start": 440.9,
+  "orig_end": 443.2,
+  "file": "data/work/gartic_v2/stack/c16.mp4",
+  "crop": "game=(640, 40, 1270, 853) cam=(0, 600, 615, 480)"
+ }
+}

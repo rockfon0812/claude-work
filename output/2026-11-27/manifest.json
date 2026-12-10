@@ -1,0 +1,421 @@
+[
+  {
+    "name": "01_HLE跳傘官宣Kiin_2027戰艦硬剛T1",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-27\\gaming\\01_HLE跳傘官宣Kiin_2027戰艦硬剛T1\\short.mp4",
+    "seconds": 53,
+    "segments": 11,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @Hanwha Life Esports",
+        "data/cache/kr_20261127/hle_kiin.mp4"
+      ],
+      [
+        "YouTube @Hanwha Life Esports",
+        "data/cache/kr_20261127/hle_canyon.mp4"
+      ],
+      [
+        "YouTube @Gen.G Esports",
+        "data/cache/kr_20261127/geng_kiin.mp4"
+      ],
+      [
+        "YouTube @T1",
+        "data/cache/kr_20261127/t1_zeus_home.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 100,
+    "auto_window": false,
+    "title": "HLE跳傘官宣Kiin|2027戰艦硬剛T1",
+    "credit": "YouTube @Hanwha Life Esports／@Gen.G Esports／@T1",
+    "url": "data/cache/kr_20261127/hle_kiin.mp4",
+    "id": "local:kr_20261127_kr01_hle_kiin_canyon_r2",
+    "yt_title": "出大事了！HLE竟直接高空跳傘官宣Kiin！打包Gen.G冠軍上野組超級戰艦硬剛T1，2027誰能奪冠？ #shorts #lol #lck #hle #t1",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "look": "classic",
+    "avg_seg": 4.8,
+    "callouts": 2,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 298,
+    "first_say": "出大事了！HLE官宣新上路，竟然直接高空跳傘！"
+  },
+  {
+    "name": "02_倒數8天紅牛盃_T1強碰歐洲三雄",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-27\\gaming\\02_倒數8天紅牛盃_T1強碰歐洲三雄\\short.mp4",
+    "seconds": 47,
+    "segments": 11,
+    "mode": "narrated",
+    "bgm": "Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @T1",
+        "data/cache/kr_20261127/t1_zeus_home.mp4"
+      ],
+      [
+        "YouTube @Red Bull Esports",
+        "data/cache/kr_20261127/redbull_loio.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 62,
+    "auto_window": false,
+    "title": "倒數8天紅牛盃|T1強碰歐洲三雄",
+    "credit": "YouTube @T1／@Red Bull Esports／Red Bull 官方",
+    "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+    "id": "local:kr_20261127_kr02_redbull_barcelona_r2",
+    "yt_title": "倒數8天！T1 12/5 飛西班牙巴塞隆納打紅牛盃，強碰G2、KC、KOI歐洲三雄，Zeus回歸後首場國際大秀來了？ #shorts #t1 #lol #zeus #faker",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "look": "news",
+    "avg_seg": 4.3,
+    "callouts": 1,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 252,
+    "first_say": "T1粉絲倒數！Zeus回歸後最快哪場能登場？"
+  },
+  {
+    "name": "01_T1又吃海底撈_戰隊御用食堂史",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-27\\gaming\\01_T1又吃海底撈_戰隊御用食堂史\\short.mp4",
+    "seconds": 54,
+    "segments": 11,
+    "mode": "narrated",
+    "bgm": "Carefree",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @T1",
+        "data/cache/t1_haidilao/t1_hdl_sauce.mp4"
+      ],
+      [
+        "YouTube @T1",
+        "data/cache/t1_haidilao/t1_hdl_ep1.mp4"
+      ],
+      [
+        "YouTube @T1",
+        "data/cache/t1_haidilao/t1_hdl_ep2.mp4"
+      ],
+      [
+        "YouTube @T1",
+        "data/cache/kr_20261127/t1_zeus_home.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 52,
+    "auto_window": false,
+    "title": "T1又吃海底撈？|戰隊御用食堂史",
+    "credit": "YouTube @T1",
+    "url": "data/cache/t1_haidilao/t1_hdl_sauce.mp4",
+    "id": "local:kr_20261127_branch_t1_haidilao_v1",
+    "yt_title": "T1又吃海底撈？！從2016吃到變官方聯名，Faker竟說想吃健康點就選海底撈？揭秘T1御用食堂十年淵源！ #shorts #t1 #faker #lol #海底撈",
+    "layout": "zoom",
+    "zoom": 1.08,
+    "look": "meme",
+    "avg_seg": 4.9,
+    "callouts": 2,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 288,
+    "first_say": "T1又傳出聚餐吃海底撈，到底這支戰隊有多愛海底撈？"
+  },
+  {
+    "name": "01_T1有多愛海底撈_戰隊御用食堂史",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-27\\gaming\\01_T1有多愛海底撈_戰隊御用食堂史\\short.mp4",
+    "seconds": 56,
+    "segments": 11,
+    "mode": "narrated",
+    "bgm": "Carefree",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @T1",
+        "data/cache/t1_haidilao/t1_hdl_sauce.mp4"
+      ],
+      [
+        "YouTube @T1",
+        "data/cache/t1_haidilao/t1_hdl_ep1.mp4"
+      ],
+      [
+        "YouTube @T1",
+        "data/cache/t1_haidilao/t1_hdl_ep2.mp4"
+      ],
+      [
+        "YouTube @T1",
+        "data/cache/kr_20261127/t1_zeus_home.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 52,
+    "auto_window": false,
+    "title": "T1有多愛海底撈？|戰隊御用食堂史",
+    "credit": "YouTube @T1",
+    "url": "data/cache/t1_haidilao/t1_hdl_sauce.mp4",
+    "id": "local:kr_20261127_branch_t1_haidilao_r2",
+    "yt_title": "T1有多愛海底撈？！從2016吃到變官方聯名，Faker竟說想吃健康點就選海底撈？揭秘T1御用食堂十年淵源！ #shorts #t1 #faker #lol #海底撈",
+    "layout": "zoom",
+    "zoom": 1.08,
+    "look": "meme",
+    "avg_seg": 5.1,
+    "callouts": 2,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 295,
+    "first_say": "說到T1聚餐就想到海底撈，到底這支戰隊有多愛海底撈？"
+  },
+  {
+    "name": "01_世界賽決賽開場秀_兩團阿卡莉同一人",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-27\\gaming\\01_世界賽決賽開場秀_兩團阿卡莉同一人\\short.mp4",
+    "seconds": 94,
+    "segments": 4,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "League of Legends 官方 YouTube",
+        "data/work/worlds_ceremony/LQtV-iOwijY.mkv"
+      ]
+    ],
+    "chapters": [],
+    "start": 72,
+    "auto_window": false,
+    "title": "世界賽決賽開場秀|兩團阿卡莉同一人",
+    "credit": "League of Legends 官方 YouTube",
+    "url": "data/work/worlds_ceremony/LQtV-iOwijY.mkv",
+    "id": "youtube:LQtV-iOwijY@72",
+    "yt_title": "2026 世界賽決賽開場秀：阿卡莉 Soyeon、阿璃 Miyeon 完整獨唱，兩團阿卡莉都是她！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.6,
+    "look": "elegant",
+    "avg_seg": 23.5,
+    "callouts": 0,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "01_世界賽決賽開場秀_阿卡莉_阿璃完整solo",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-27\\gaming\\01_世界賽決賽開場秀_阿卡莉_阿璃完整solo\\short.mp4",
+    "seconds": 56,
+    "segments": 2,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "League of Legends 官方 YouTube",
+        "data/work/worlds_ceremony/LQtV-iOwijY.mkv"
+      ]
+    ],
+    "chapters": [],
+    "start": 72,
+    "auto_window": false,
+    "title": "世界賽決賽開場秀|阿卡莉＋阿璃完整solo",
+    "credit": "League of Legends 官方 YouTube",
+    "url": "data/work/worlds_ceremony/LQtV-iOwijY.mkv",
+    "id": "youtube:LQtV-iOwijY@71",
+    "yt_title": "世界賽決賽開場秀（上）：阿卡莉 Soyeon、阿璃 Miyeon 完整 solo #Shorts",
+    "layout": "zoom",
+    "zoom": 1.6,
+    "look": "elegant",
+    "avg_seg": 27.9,
+    "callouts": 0,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "02_世界賽決賽開場秀_True_Damage回歸",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-27\\gaming\\02_世界賽決賽開場秀_True_Damage回歸\\short.mp4",
+    "seconds": 38,
+    "segments": 2,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "League of Legends 官方 YouTube",
+        "data/work/worlds_ceremony/LQtV-iOwijY.mkv"
+      ]
+    ],
+    "chapters": [],
+    "start": 621,
+    "auto_window": false,
+    "title": "世界賽決賽開場秀|True Damage回歸",
+    "credit": "League of Legends 官方 YouTube",
+    "url": "data/work/worlds_ceremony/LQtV-iOwijY.mkv",
+    "id": "youtube:LQtV-iOwijY@621",
+    "yt_title": "世界賽決賽開場秀（下）：True Damage 7 年後回歸，兩團阿卡莉都是 Soyeon #Shorts",
+    "layout": "zoom",
+    "zoom": 1.6,
+    "look": "elegant",
+    "avg_seg": 19.1,
+    "callouts": 0,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "01_離開_T1_的兩年_Zeus_回家了",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-27\\gaming\\01_離開_T1_的兩年_Zeus_回家了\\long.mp4",
+    "seconds": 558,
+    "segments": 78,
+    "mode": "narrated",
+    "bgm": "Killers、Carefree、Deliberate Thought、Heroic Age、Crossing the Chasm、Five Armies、Volatile Reaction、Inspired",
+    "aspect": "16:9",
+    "sources": [
+      [
+        "YouTube Kukinews（T1 回歸記者會 2026-11-25）",
+        "https://www.youtube.com/watch?v=8Cvj3EjwJbA"
+      ],
+      [
+        "T1 官方 YouTube",
+        "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      ],
+      [
+        "熊博士（頻道原創動畫）",
+        "data/anim/zeus_doc_intro_16x9.mp4"
+      ],
+      [
+        "LCK Global 官方 YouTube",
+        "https://www.youtube.com/watch?v=fZlupZFIEIw"
+      ],
+      [
+        "LoL Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=b56apBhNYkM"
+      ],
+      [
+        "LoL Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=sClE_FbT4X8"
+      ],
+      [
+        "LoL Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=g3NcF5Uv-w4"
+      ],
+      [
+        "LoL Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=rZHrffKAc6k"
+      ],
+      [
+        "LoL Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=jWjrdz-lLdU"
+      ],
+      [
+        "熊博士（頻道原創動畫）",
+        "data/anim/zeus_doc_bridge_16x9.mp4"
+      ],
+      [
+        "T1 官方 YouTube",
+        "https://www.youtube.com/watch?v=ZbceyjZpwT4"
+      ],
+      [
+        "LoL Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=7vOfscfR9WE"
+      ],
+      [
+        "LoL Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=IW6UT0NY_ug"
+      ],
+      [
+        "YouTube Sheep Esports",
+        "https://www.youtube.com/watch?v=hs1rAgeB-kw"
+      ],
+      [
+        "熊博士（頻道原創動畫）",
+        "data/anim/zeus_doc_cta_16x9.mp4"
+      ],
+      [
+        "LoL Esports／LCK Global／T1 官方／Kukinews／Sheep Esports",
+        "assets/outro/bear_outro_16x9.mp4"
+      ]
+    ],
+    "chapters": [
+      [
+        0.0,
+        "他回來了"
+      ],
+      [
+        35.77,
+        "17 歲的完美賽季"
+      ],
+      [
+        102.83999999999997,
+        "最痛的一夜到二連霸"
+      ],
+      [
+        222.96999999999997,
+        "帶著兩座冠軍離開"
+      ],
+      [
+        298.39,
+        "在 HLE 拿下 MSI"
+      ],
+      [
+        431.7800000000001,
+        "兩年後的答案"
+      ],
+      [
+        522.84,
+        "下一場，還要再等"
+      ],
+      [
+        549.84,
+        "片尾"
+      ]
+    ],
+    "start": 437,
+    "auto_window": false,
+    "title": "離開 T1 的兩年|Zeus 回家了",
+    "credit": "LoL Esports／LCK Global／T1 官方／Kukinews／Sheep Esports",
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "id": "youtube:8Cvj3EjwJbA@436.9",
+    "yt_title": "離開 T1，他反而拿到生涯第一座 MSI｜Zeus 回家前的兩年",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "look": "classic",
+    "avg_seg": 7.2,
+    "callouts": 19,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 1766,
+    "first_say": "二零二四年，他帶著兩座世界冠軍離開T1。兩年後，T1把他簽回來，一簽，簽到二零二九。"
+  }
+]

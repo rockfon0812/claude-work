@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-09",
+  "based_on": "data/pipeline_kr/2026-12-08/directive.json",
+  "order_ref": "data/pipeline_kr/2026-12-09/agy_order.md",
+  "checked_at_tw": "2026-12-08 12:12",
+  "voice_policy": "zh-TW-HsiaoChenNeural（Shorts +10%；YunJhe 12-08 實測仍壞；旁白最多開頭一句；嚴禁修改 assets/tts_pronunciation.json 🔒 鎖定念法；英雄名全採台灣官網中文名）",
+  "editor_new_rules_1208": [
+    "【新規 1｜視訊框的臉必須與字幕的說話者一致】字幕標了「（某某）」時，畫面上的大臉就必須是該選手。T1scord／T1 STREAM HIGHLIGHTS 多人或實況視訊框以原片名牌為準；T1 字幕左側出現「圓形頭像」代表說話的是鏡頭外的人（非當前視訊框主角）。當說話者與視訊框對不上時，禁止放大錯誤人臉，改放大遊戲畫面或刪掉說話者標籤；不確定說話者就不寫名字。",
+    "【新規 2｜字幕不能比原話多】禁止自行腦補加入「大家覺得」「太扯」「笑死」等原片沒有的字句。所有字幕翻譯必須逐句對照原文（韓文／英文原片字幕＋listen.py 實聽結果）。",
+    "【自查責任（12-08 起）】短片不經領導者成品審核，Editor 必須照 03_EDITOR.md 完整逐格檢查（check.jpg、cover.jpg）與跑 listen.py --file short.mp4 聽力自查，特別逐段核對上述兩條新規後再交件。"
+  ],
+  "unchanged_rules": [
+    "Shorts 片長一律 ≤58 秒；不准鏡像、改速、變調、縮框、遮蓋原片浮水印（Comehere_ONER 左上標、T1 右上標與左上 T1 STREAM HIGHLIGHTS 標皆保留）。",
+    "只用官方頻道與選手／實況主本人頻道，零二創搬運台、零 T1 Shorts、嚴禁使用繪畫教室（idea5zqo020）。",
+    "每條事實必附網址與分級（official／report／rumor）；不上架、不進 Studio。"
+  ],
+  "ab_batch_plan": {
+    "E1": "kr01=A（65–75% 處 2 秒角落跳字 ≤14 字，講訂閱能得到什麼，不壓臉不破循環）、kr02=B（無片內提示）、kr03=A（備用）",
+    "E2": "t1_live 兩支交錯：kr01=A（25–35 秒單一爆笑瞬間）、kr02=B（46–56 秒多段串聯）",
+    "E3": "2026-12-09 奇數日 → A（明確選項投票＋長片指路），搶救低留言率與 Subs/10K"
+  },
+  "note": "2026-12-09（奇數日→E3=A）3 支全官方來源高熱度 LoL Shorts（2 支 t1_live＋1 支 lck_news，零繪畫教室、零二創）：① kr01（P1 urgent、t1_live、E2=A 30–34s）：Oner 個人官方頻道 12/07 新片找《인사》原唱范鎮（Bumjin，自爆鑽石阿卡莉 T1 粉）上唱歌課，緊張摀耳喊進真實之房，原唱直接用「搶巴龍拼重擊」教節拍；② kr02（P2、t1_live、E2=B 48–54s）：T1 官方 105 萬播《수환아 괜찮아? 형은 괜찮아?》未使用高熱度段（完全避開已用 44s 買車段與 W50-2 長片 304s Faker 撩粉段），Oner×Peyz 單排撞敵隊語音心理戰，先被 Peyz 抓包打藍霸符，接著 Oner 狂虧「你還好嗎」一路贏到拆主堡，承接 22.5 萬爆款並暖身 W50-2 長片；③ kr03（P3、lck_news、std 48–54s）：Caedrel 官方精華 12/07 破 10 萬播，轉述前 T1 冠軍教練 Tom 12/06 個人實況英譯整理——開刀取 7 顆膽結石隔天照打 Gen.G、爆 Peyz 看太多 Shorts 忍不住想閃現、Keria 永遠覺得自己玩就贏、Faker 行程太誇張才在世界賽更強。",
+  "ideas": [
+    {
+      "id": "kr01",
+      "priority": 1,
+      "urgent": true,
+      "series": "t1_live",
+      "length_class": "A",
+      "ab": {
+        "E1": "A（65–75% 處加 2 秒角落跳字 ≤14 字，例如：訂閱熊博士｜追T1爆笑日常）",
+        "E2": "A（25–35 秒單一爆笑瞬間）",
+        "E3": "A（2026-12-09 奇數日：明確選項投票＋長片指路）"
+      },
+      "topic": "Oner 找原唱教唱歌害羞到摀耳躲起來，結果原唱是鑽石 T1 粉直接用「拼重擊搶巴龍」教節拍！",
+      "why_now": "Oner 個人官方頻道 Comehere_ONER 2026-12-07 新片（wr9h36dv3Mo，1 天破 2.5 萬觀看、附官方英文字幕），direct 對應 Analyst 權重 3 主打與 sequels[0]，同為本頻道 22.5 萬爆款主角 Oner。",
+      "first_frame": "Oner 雙手死命摀住耳朵整個人趴在桌上，旁邊原唱范鎮（Bumjin）笑著看他（片段 c1 的 183s 動態畫面）",
+      "no_context_ok": true,
+      "angle": "世界冠軍打野也有社死時刻？Oner 在原唱面前聽自己唱歌害羞趴桌，結果原唱竟用「重擊搶巴龍」教他抓拍子！",
+      "next_hook": "bXIuDeGhwLQ《這真的是職業比賽嗎？T1 紅牛盃 2 勝 1 敗笑點全紀錄》（待 12-11 W50-2《2027 T1 新五人化學反應排行》上架後改綁）",
+      "poll_question": "Oner 在原唱面前哪一幕最社死？A. 聽自己唱歌雙手摀耳趴桌 B. 現場開口唱不出聲想逃進真實之房 C. 拍子慢半拍被用「搶巴龍拼重擊」教學",
+      "facts": [
+        {
+          "id": "F1",
+          "level": "official",
+          "text": "Oner 個人官方 YouTube 頻道 Comehere_ONER（UC5FpD2izM0UHdKgaqIEGs9w）於 2026-12-07 上傳《[ENG] T1 콘서트 때 그 ‘인사’, 원곡자 앞에서 다시 불렀습니다》（wr9h36dv3Mo，長 21:31，25,159 觀看，附官方 en-US 人工字幕）：Oner 邀請曾在 T1CON 翻唱歌曲〈인사〉的原唱歌手范鎮（Bumjin）教唱歌；范鎮自稱是 T1 粉絲且英雄聯盟曾打到鑽石段位（常用阿卡莉、勒布朗，帳號名 Bumkali）。",
+          "url": "https://www.youtube.com/watch?v=wr9h36dv3Mo",
+          "time_tw": "2026-12-08 12:08"
+        },
+        {
+          "id": "F2",
+          "level": "official",
+          "text": "同支官方影片（wr9h36dv3Mo）實況互動經 peek 抽格與 listen.py --lang ko 核實：167–204s 一同回看 Oner 翻唱影片時，Oner 說自己不要聽、雙手摀耳趴桌，范鎮問「你是不是有點模仿我？」，Oner 害羞直呼「太害羞了，原來是這種感覺」；348–366s 要他現場試唱時，Oner 說「發不出聲音怎麼辦」，工作人員笑問要不要都出去，范鎮指門外說去「真實之房」；555–569s Oner 拍子慢半拍，范鎮直接用英雄聯盟比喻「開團時重擊沒了、巴龍被搶了，巴龍也很講究時機對吧，就像拼重擊一樣」，Oner 認真點頭回「時機很重要」。",
+          "url": "https://www.youtube.com/watch?v=wr9h36dv3Mo",
+          "time_tw": "2026-12-08 12:08"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "url": "https://www.youtube.com/watch?v=wr9h36dv3Mo",
+          "start": 167.0,
+          "end": 173.0,
+          "sees": "（peek 35576 167s、171s）Oner 穿酒紅帽 T 戴眼鏡坐左側，范鎮穿駝色外套坐右側操作筆電；Oner 笑著捧脖子說自己不要聽，接著鼓掌看范鎮把音量調到最大",
+          "cam_face": "雙人同框（左 Oner、右原唱范鎮 Bumjin）",
+          "speaker_on_audio": "Oner（167.0–170.0s）、范鎮（170.0–172.5s）",
+          "speaker_rule_note": "雙人同框且嘴型與原片字幕（白字 Oner、黃字范鎮）完全對齊；若加說話者括號須與當前開口者一致，不可加原片沒有的字。",
+          "says_ko": "（Oner）저는 그냥… 안 듣고 있겠습니다 （范鎮）소리 최대로 올리겠습니다",
+          "says_zh": "（Oner）我就先……不聽好了 （范鎮）我把音量調到最大",
+          "burned_subs": true,
+          "watermark": "左上角「이리오너라」頻道標（不可遮蓋）",
+          "credit": "Comehere_ONER（Oner 官方 YouTube，2026-12-07）"
+        },
+        {
+          "id": "c2",
+          "url": "https://www.youtube.com/watch?v=wr9h36dv3Mo",
+          "start": 182.5,
+          "end": 191.5,
+          "sees": "（peek 35576 183s、187s、191s）Oner 雙手死命摀住耳朵整個人趴在桌上，右下角小框播 T1 頻道翻唱畫面；范鎮笑著發問，畫面跳出大字「훅 들어온 질문」",
+          "cam_face": "雙人同框（Oner 趴桌摀耳特寫→右方范鎮笑問）",
+          "speaker_on_audio": "范鎮（189.9–191.5s）",
+          "speaker_rule_note": "182.5–189.8s 為 Oner 摀耳反應無對白（避開長時間播歌以防音樂版權），189.9s 起為范鎮開口提問；可接 c2b 197.5–201.0s Oner 抬頭喊太害羞。",
+          "says_ko": "（范鎮）저를 약간 흉내 내신 건가요?",
+          "says_zh": "（范鎮）你是不是有點在模仿我？",
+          "burned_subs": true,
+          "watermark": "左上角「이리오너라」頻道標；右下小框標「출처 - T1」（均不可遮蓋）",
+          "credit": "Comehere_ONER（Oner 官方 YouTube，2026-12-07）"
+        },
+        {
+          "id": "c3",
+          "url": "https://www.youtube.com/watch?v=wr9h36dv3Mo",
+          "start": 348.0,
+          "end": 353.0,
+          "sees": "（peek 15640 350s、353s）要現場試唱前 Oner 手捂嘴慌張笑著回頭，范鎮在一旁安撫",
+          "cam_face": "雙人同框（左 Oner、右范鎮）",
+          "speaker_on_audio": "Oner（348.1–351.1s）、范鎮（351.1–352.8s）",
+          "speaker_rule_note": "雙人同框清晰；亦可從 358.5–366.0s（工作人員問「저희 다 나가 있을까요?」＋范鎮指門外「진실의 방으로」）二選一，以控制總長在 28–34 秒內。",
+          "says_ko": "（Oner）와 근데 이거 안 나온다 어떻게 하지? （范鎮）그냥 편하게",
+          "says_zh": "（Oner）哇但是發不出聲音怎麼辦？ （范鎮）就放輕鬆",
+          "burned_subs": true,
+          "watermark": "左上角「이리오너라」頻道標",
+          "credit": "Comehere_ONER（Oner 官方 YouTube，2026-12-07）"
+        },
+        {
+          "id": "c4",
+          "url": "https://www.youtube.com/watch?v=wr9h36dv3Mo",
+          "start": 555.0,
+          "end": 568.8,
+          "sees": "（peek 2052 556s–568s）Oner 唱完拍子慢半拍尷尬大笑拍手；范鎮比手勢講解，畫面出現大字「강타 빠짐」，接著兩人一來一往認真討論巴龍重擊時機，Oner 盯著歌詞紙點頭認同",
+          "cam_face": "雙人同框（左 Oner、右范鎮；556s 為 Oner 單人笑臉）",
+          "speaker_on_audio": "Oner（555.0–555.8s）、范鎮（555.8–566.5s）、Oner（566.6–567.2s）、范鎮（567.2–568.6s）",
+          "speaker_rule_note": "全段對白經 listen.py --lang ko 與原片燒錄字幕雙重核實；注意 556s 畫面單切 Oner 臉部時開口的是范鎮「네 너무 반박에 들어갔...」，該句不要在 Oner 臉上標成（Oner），可刪說話者標籤或等 558s 雙人同框再標。",
+          "says_ko": "（Oner）아 좀 짧아요? （范鎮）네 너무 반박에 들어갔… 한타 하자고 했는데 강타 빠짐 지금 뺏겼어요 바론 뺏겼어요 바론도 타이밍이 중요하잖아요 （Oner）타이밍 중요하죠 （范鎮）네 강타 싸움 하듯이",
+          "says_zh": "（Oner）啊有點短嗎？ （范鎮）對慢了半拍……說好開團結果重擊沒了，現在被搶了、巴龍被搶了！巴龍也很講究時機對吧？ （Oner）時機很重要 （范鎮）對，就像拼重擊一樣",
+          "burned_subs": true,
+          "watermark": "左上角「이리오너라」頻道標",
+          "credit": "Comehere_ONER（Oner 官方 YouTube，2026-12-07）"
+        }
+      ],
+      "copyright_risk": "中：選手本人官方 YouTube 頻道綜藝對話段（刻意避開完整歌曲演唱，僅取 30–34 秒對話與 LoL 重擊梗，降低音樂 Content ID 風險；保留左上角原頻道浮水印）",
+      "suggest": {
+        "mode": "highlight",
+        "intro_vo": "開頭最多一句台灣女聲 HsiaoChen +10%（≤2.5 秒），其餘全原聲；原片底部已有韓文燒錄字幕，繁中字幕置中偏下並用黑框避開壓疊，cover 用 cover_subs",
+        "length": "29–34 秒（E2 A 組）",
+        "look": "pop",
+        "sub_font": "huninn",
+        "bgm": "upbeat/Life of Riley"
+      }
+    },
+    {
+      "id": "kr02",
+      "priority": 2,
+      "urgent": false,
+      "series": "t1_live",
+      "length_class": "B",
+      "ab": {
+        "E1": "B（無片內訂閱提示，作為 E1 對照組）",
+        "E2": "B（46–56 秒多段串聯）",
+        "E3": "A（2026-12-09 奇數日：明確選項投票＋長片指路）"
+      },
+      "topic": "Oner 跟學弟 Peyz 單排撞敵隊！先被秒猜「買長劍打藍霸符」，結果 Oner 狂問「你還好嗎」一路贏到拆主堡！",
+      "why_now": "承接本頻道史上第一爆款（XBVSBXjeGzo Oner×Peyz 買兩台車 22.5 萬播）同源官方長片（YHHzLYWUFTA，105 萬播）中完全未使用的 3 大高熱度段（90–104s 熱度 0.25、386–446s 標題核心「你還好嗎」連環虧、490–513s 熱度 0.32 結局拆主堡）；完全避開已用的 44s 買車段與 W50-2 長片 304s Faker 撩粉段，替 12-11 上架的 W50-2 長片《2027 T1 新五人化學反應排行》暖身。",
+      "first_frame": "全螢幕 Oner 正臉神秘問「你覺得我現在在哪？」切全螢幕 Peyz 秒答「買長劍打藍霸符吧」（片段 c1 的 96s→98s）",
+      "no_context_ok": true,
+      "angle": "隊友單排撞對面有多好笑？Peyz 秒抓包 Oner 打藍霸符，結果被學長狂虧「你還好嗎」一路打到主堡爆掉！",
+      "next_hook": "W50-2 長片《2027 T1 新五人化學反應排行》（預計 12-11 上架；目前先綁相關影片 bXIuDeGhwLQ 或 Fqec2dFEztg）",
+      "poll_question": "Oner 跟 Peyz 單排撞敵隊這場，哪一幕最好笑？A. Peyz 盲猜中 Oner 買長劍打藍霸符 B. Oner 語音連環追問「你還好嗎」逼瘋 Peyz C. 最後 34 比 14 拆主堡前 Oner 笑問「你還好嗎」",
+      "facts": [
+        {
+          "id": "F1",
+          "level": "official",
+          "text": "T1 官方 YouTube 2026-12-03 上傳《수환아 괜찮아? 형은 괜찮아?》（YHHzLYWUFTA，長 8:54，1,051,631 觀看，附官方韓英雙語燒錄字幕）：Oner（姬亞娜打野）與新隊友 Peyz（克黎思妲下路）在韓服單排排到敵對兩邊，兩人開著語音互相嘴砲。",
+          "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+          "time_tw": "2026-12-08 12:08"
+        },
+        {
+          "id": "F2",
+          "level": "official",
+          "text": "同片經 peek（21752、12160、12208、34648、8100）與 listen.py --lang ko 核實：96–103s Oner 問自己在哪，Peyz 秒猜「買長劍現在在打藍霸符吧」，畫面切到 Oner 正在打藍霸符爆笑「啊怎麼知道的真的」；388–411s 與 423–445s Oner 連番問 Peyz「你還好嗎」「在那邊回城沒事嗎」，Peyz 喊「啊別鬧了」「沒人啊」，結果立刻開戰 Oner 自己沒跟團直呼「完蛋出事了」；491–513s 最終 Oner 藍方以擊殺數 34 比 14（Oner 姬亞娜 6/2/8、Peyz 克黎思妲 6/9/3，見 510s 計分板）推爆 Peyz 主堡，Oner 508s 全螢幕笑問「你還好嗎？」。",
+          "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+          "time_tw": "2026-12-08 12:08"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+          "start": 95.8,
+          "end": 104.0,
+          "sees": "（peek 21752 96s–104s）96s 全螢幕 Oner 正臉發問→98s 全螢幕 Peyz 正臉秒答→100s 切 Oner 遊戲畫面（姬亞娜正在打藍霸符）＋左下 ONER 視訊框大笑→102s 全螢幕 Oner 正臉不服氣",
+          "cam_face": "96s 全螢幕 Oner／98s 全螢幕 Peyz／100s 左下 ONER 名牌框／102s 全螢幕 Oner（每一秒人臉與說話者 100% 一致！）",
+          "speaker_on_audio": "Oner（95.8–97.7s）、Peyz（97.7–99.7s）、Oner（99.7–103.8s）",
+          "speaker_rule_note": "完全符合新規 1：每個鏡頭的大臉就是開口的人。注意 98s 原片官方字幕為「롱소드 사고 이제 블루 치고 있겠지」（買完長劍現在在打藍霸符吧），切勿誤信自動字幕聽錯的「수풀」。",
+          "says_ko": "（Oner）내가 어디 있을 것 같아? （Peyz）롱소드 사고 이제 블루 치고 있겠지 （Oner）아 어떻게 알았냐 진짜ㅋㅋㅋ 근데 그런 뻔한 동선을 내가 썼을까?",
+          "says_zh": "（Oner）你覺得我現在在哪？ （Peyz）買了長劍現在在打藍霸符吧 （Oner）啊你怎麼知道的真的ㅋㅋㅋ 但我會走那麼好猜的路線嗎？",
+          "burned_subs": true,
+          "watermark": "左上角 T1 STREAM HIGHLIGHTS、右上角 T1 標誌（保留不遮蓋）",
+          "credit": "T1 官方 YouTube（2026-12-03）"
+        },
+        {
+          "id": "c2",
+          "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+          "start": 388.5,
+          "end": 411.5,
+          "sees": "（peek 12160 389s–411s）389s 全螢幕 Oner 正臉放話→401s Oner 遊戲畫面＋左下 ONER 視訊框「넌 괜찮네」→408–410s 切 Peyz 遊戲畫面＋右下 PEYZ 視訊框，左側出現 Oner 圓形頭像綠字問「괜찮아?」，Peyz 皺眉白字回「아 하지 마」",
+          "cam_face": "389–404s 為 Oner（全螢幕→左下框）；405–411s 為 Peyz（右下 PEYZ 名牌框）",
+          "speaker_on_audio": "Oner（388.7–392.0s、401.5–409.1s）、Peyz（409.1–409.9s）、Oner（409.9–411.4s）",
+          "speaker_rule_note": "【新規 1 關鍵點！】408–411s 畫面視訊框是 Peyz（右下名牌 PEYZ），左側圓形頭像綠字是鏡頭外的 Oner 在問「괜찮아?」。這幾秒若用 stream_stack.py 切出大臉，絕不可在 Peyz 臉上標（Oner）！408–409.1s Oner 講話時改放大遊戲畫面或刪說話者標籤，409.1–409.9s 才對應 Peyz 的「啊別鬧了」。",
+          "says_ko": "（Oner）너네 빠르면 안 되지 / 넌 괜찮네 / 괜찮아? （Peyz）아 하지 마 （Oner）아 진짜 너 괜찮아?",
+          "says_zh": "（Oner）你們可不能太快啊 / 你還挺沒事的嘛 / 你還好嗎？ （Peyz）啊別鬧了 （Oner）啊你是真的還好嗎？",
+          "burned_subs": true,
+          "watermark": "左上角 T1 STREAM HIGHLIGHTS、右上角 T1 標誌",
+          "credit": "T1 官方 YouTube（2026-12-03）"
+        },
+        {
+          "id": "c3",
+          "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+          "start": 422.8,
+          "end": 445.5,
+          "sees": "（peek 12208 423s–444s）全程為 Peyz 遊戲視角＋右下 PEYZ 名牌框；423s Oner 圓形頭像問回城沒事嗎→426–429s Peyz 白字反問「沒人啊」→435s 河道爆發會戰 Oner 圓形頭像再問「現在還這麼覺得嗎？」→438s Oner 圓形頭像「欸但我真的不在現場沒事嗎？」→444s 綠字（Oner）「啊出事了這波」",
+          "cam_face": "全程右下 PEYZ 名牌框（Oner 僅在畫面左側以圓形頭像＋綠字現身）",
+          "speaker_on_audio": "Oner 鏡頭外（423s、435s、438s、444s）、Peyz 鏡頭內（426s、429s）",
+          "speaker_rule_note": "【新規 1 關鍵點！】本段 423s、435s、438s、444s 都是鏡頭外的 Oner 講話（有左側圓形頭像／綠字），畫面只有 Peyz 的視訊框；依新規 1，Editor 處理本段時應「放大遊戲畫面（不放大 Peyz 臉）」或僅在 Peyz 開口（426–429s）時顯示 Peyz 臉，並剪掉中間空白（建議精剪 422.8–430.0s＋434.8–445.2s，約 17 秒）。",
+          "says_ko": "（Oner 鏡頭外）너 괜찮아 근데? 거기서 집 가는 거? （Peyz）안 괜찮은 거야? 아무도 없잖아~ （Oner 鏡頭外）아직도 그렇게 생각해? 야 근데 나 진짜 없는데 괜찮나? 아 사고 났다 이거",
+          "says_zh": "（Oner）但你待在那裡回城還好嗎？ （Peyz）不好嗎？明明沒人啊～ （Oner）現在還這麼覺得嗎？欸但我真的不在場，我們這波沒事吧？啊出事了這波",
+          "burned_subs": true,
+          "watermark": "左上角 T1 STREAM HIGHLIGHTS、右上角 T1 標誌",
+          "credit": "T1 官方 YouTube（2026-12-03）"
+        },
+        {
+          "id": "c4",
+          "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+          "start": 491.0,
+          "end": 513.0,
+          "sees": "（peek 34648 491s–507s、peek 8100 506s–512s）491–496s Oner 高地團戰遭終結賞金，左下 ONER 框大笑「와하하ㅋㅋㅋ 잠깐만」→503–506s Peyz 全隊陣亡灰白畫面，右下 PEYZ 框面無表情→508s 切全螢幕 Oner 燦笑「괜찮아?」→510s 計分板 34:14（Oner 6/2/8、Peyz 6/9/3）→512s 敵方主堡爆炸",
+          "cam_face": "491–496s 左下 ONER 名牌框／503–506s 右下 PEYZ 名牌框（無台詞）／508s 全螢幕 Oner／510–512s 左下 ONER 名牌框",
+          "speaker_on_audio": "Oner（491.0–496.5s、508.2–509.5s）",
+          "speaker_rule_note": "人臉與說話者 100% 一致；建議精剪 491.0–496.5s（5.5s）接 505.5–513.0s（7.5s），合計 13 秒作爆笑收尾，總片長精準落在 49–54 秒。",
+          "says_ko": "（Oner）어! 와하하ㅋㅋㅋ 잠깐만 / 괜찮아?",
+          "says_zh": "（Oner）呃！哇哈哈ㅋㅋㅋ 等一下 / 你還好嗎？",
+          "burned_subs": true,
+          "watermark": "左上角 T1 STREAM HIGHLIGHTS、右上角 T1 標誌",
+          "credit": "T1 官方 YouTube（2026-12-03）"
+        }
+      ],
+      "copyright_risk": "中：T1 官方 YouTube 實況精華（48–54 秒，無賽事轉播；已避開 44s 買車段與 W50-2 304s 段；保留原片 T1 標誌不規避）",
+      "suggest": {
+        "mode": "highlight",
+        "intro_vo": "開頭最多一句台灣女聲 HsiaoChen +10%（≤2.5 秒），其餘原聲串聯；全程嚴守新規 1（鏡頭外 Oner 講話段改放大遊戲畫面，絕不在 Peyz 臉上標 Oner）",
+        "length": "48–54 秒（E2 B 組）",
+        "look": "meme",
+        "sub_font": "rounded",
+        "bgm": "funny/Sneaky Snitch"
+      }
+    },
+    {
+      "id": "kr03",
+      "priority": 3,
+      "urgent": false,
+      "series": "lck_news",
+      "length_class": "std",
+      "ab": {
+        "E1": "A（65–75% 處加 2 秒角落跳字 ≤14 字；若今日只上 2 支則本支作為備用）",
+        "E2": null,
+        "E3": "A（2026-12-09 奇數日：明確選項投票＋長片指路）"
+      },
+      "topic": "前 T1 冠軍教練 Tom 實況大爆料：開刀取 7 顆膽結石隔天照打 Gen.G、爆 Peyz 看太多 Shorts 忍不住想閃現！",
+      "why_now": "前 T1 代理總教練 Tom（任載賢）12/06 個人實況內容引爆全球電競圈，Caedrel 官方頻道 Caedrel Clips 12/07 反應片（mNDHQgAo6nc）1 天衝破 10 萬觀看（100,458 播），direct 對應 Analyst directive boost[2] 與 sequels[1]；全程使用 Caedrel 官方實況畫面（零韓網二創搬運台），並以 Reddit r/PedroPeepos 翻譯原帖交叉核對。",
+      "first_frame": "Caedrel 戴眼鏡瞪大眼睛雙手比劃聽完 Tom 割 7 顆膽結石隔天照打 Gen.G 的震驚表情（片段 c1 的 313s–317s）",
+      "no_context_ok": true,
+      "angle": "前 T1 教練 Tom 實況說出多少秘密？割 7 顆膽結石隔天照打 Gen.G、爆 Peyz 愛看 Shorts 想秀操作、Faker 世界賽變強的真相全曝光！",
+      "next_hook": "bXIuDeGhwLQ《這真的是職業比賽嗎？T1 紅牛盃 2 勝 1 敗笑點全紀錄》（或 Vsz2fNrdR58《T1 Zeus回家了》）",
+      "poll_question": "前 T1 教練 Tom 實況爆料中哪一則最讓你震驚？A. 割 7 顆膽結石隔天照打 Gen.G B. 爆 Peyz 看太多 Shorts 比賽忍不住想閃現 C. 證實 Faker 行程太忙只有國際賽有時間專心練",
+      "facts": [
+        {
+          "id": "F1",
+          "level": "report",
+          "text": "Caedrel 官方精華頻道 Caedrel Clips（UCU9Vd2lRheyB374OjW7iVJg）2026-12-07 上傳《T1 Tom's Thoughts On LCK 2027, Caedrel x Gotham Chess & Big Drama》（mNDHQgAo6nc，長 13:57，100,458 觀看）：Caedrel 實況逐條朗讀並評論 r/PedroPeepos 翻譯整理之前 T1 教練 Tom 近期個人實況內容。",
+          "url": "https://www.youtube.com/watch?v=mNDHQgAo6nc",
+          "time_tw": "2026-12-08 12:08"
+        },
+        {
+          "id": "F2",
+          "level": "report",
+          "text": "r/PedroPeepos 社群翻譯整理帖《Lots of interesting tidbits from Tom's recent stream. Some notable ones.》（1pfogw9，Caedrel 畫面網址欄與內文經 peek 5372／32356 核對一致）：① 2025 年中 Tom 開刀取出 7 顆膽結石，還拿給 Mata 看，隔天因 T1 要對決 Gen.G 便直接回崗位做 BP；② 評 Peyz 實力無庸置疑，但看太多 YouTube Shorts AD 精華常冒險走位想秀操作，Tom 連正式比賽都曾喊「拜託不要在這裡閃現」；③ 評 Keria 討論對線常代入自己操作，認為「只要我玩就贏」；④ 評 Faker 平常行程極度繁重，國際賽反而有更多時間專心打遊戲因此表現更好。",
+          "url": "https://www.reddit.com/r/PedroPeepos/comments/1pfogw9/lots_of_interesting_tidbits_from_toms_recent/",
+          "time_tw": "2026-12-08 12:08"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "url": "https://www.youtube.com/watch?v=mNDHQgAo6nc",
+          "start": 297.2,
+          "end": 313.8,
+          "sees": "（peek 5372 297s–313s）左上 Caedrel 視訊框單人出鏡朗讀右側 r/PedroPeepos 內文（滑鼠標亮「surgery to remove gallstones. He returned to work the next day」），310s 讀完直接驚訝瞪大眼張口吐槽",
+          "cam_face": "左上 Caedrel 單人視訊框（全程僅 Caedrel 一人說話，100% 符合新規 1）",
+          "speaker_on_audio": "Caedrel（朗讀翻譯帖＋即時反應）",
+          "speaker_rule_note": "全程單人講話，無多人混淆；請於開頭旁白／字卡明確標註「據前 T1 教練 Tom 實況英譯整理、Caedrel 實況轉述」，嚴禁寫成 T1 官方聲明；313s 後有髒話字眼，切點停在 313.5s 避開髒話。",
+          "says_en": "In mid-2025, Tom had to have surgery to remove his gallstones and returned to work the next day because they had to play against Gen.G. He showed Mata the seven stones, which prompted a joke from him. Oh my god, he had to get his gallstones removed!",
+          "says_zh": "2025 年中 Tom 開刀取出膽結石，因為隔天要對決 Gen.G 就直接回崗位工作，還把 7 顆結石拿給 Mata 看。天啊，他剛割完膽結石耶！",
+          "burned_subs": false,
+          "watermark": "無（畫面右側為 Reddit 內文與左下 Twitch 聊天室）",
+          "credit": "Caedrel Clips（官方 YouTube，2026-12-07）"
+        },
+        {
+          "id": "c2",
+          "url": "https://www.youtube.com/watch?v=mNDHQgAo6nc",
+          "start": 410.2,
+          "end": 422.0,
+          "sees": "（peek 32356 411s、419s）左上 Caedrel 邊讀邊笑出聲（419s 笑到往後仰），滑鼠反白 Peyz 段落「Tom thinks he watches too many AD highlight plays on YouTube Shorts」",
+          "cam_face": "左上 Caedrel 單人視訊框（100% 一致）",
+          "speaker_on_audio": "Caedrel",
+          "speaker_rule_note": "經 listen.py 410–423s 逐字核實；直譯不加油添醋。",
+          "says_en": "His skills are unquestionable, but he thinks he watches too many AD highlights on YouTube Shorts and takes risks in his positioning to make montage plays. Sometimes Tom has to yell at him, 'No, please don't flash in here,' even in competitive matches.",
+          "says_zh": "他的實力無庸置疑，但 Tom 覺得他看太多 YouTube Shorts 的 AD 精華，常為了打集錦操作冒險走位。Tom 有時甚至得在正式比賽裡大喊「不，拜託不要在這裡閃現！」",
+          "burned_subs": false,
+          "watermark": "無",
+          "credit": "Caedrel Clips（官方 YouTube，2026-12-07）"
+        },
+        {
+          "id": "c3",
+          "url": "https://www.youtube.com/watch?v=mNDHQgAo6nc",
+          "start": 443.0,
+          "end": 448.2,
+          "sees": "（peek 32356 443s）Caedrel 雙手攤開無奈大笑模擬 Keria 討論對線的語氣",
+          "cam_face": "左上 Caedrel 單人視訊框（100% 一致）",
+          "speaker_on_audio": "Caedrel",
+          "speaker_rule_note": "切點嚴格停在 448.1s 之前，避開 448.2s 英文髒話；英雄名採台灣官方中文名（亞歷斯塔、雷歐娜）。",
+          "says_en": "Oh, Alistar Leona, I think Alistar wins that. Oh, but what if you're playing Leona? Oh, then Leona wins that!",
+          "says_zh": "「喔亞歷斯塔打雷歐娜，我覺得亞歷斯塔贏。」「那如果是你玩雷歐娜呢？」「喔那雷歐娜贏！」",
+          "burned_subs": false,
+          "watermark": "無",
+          "credit": "Caedrel Clips（官方 YouTube，2026-12-07）"
+        },
+        {
+          "id": "c4",
+          "url": "https://www.youtube.com/watch?v=mNDHQgAo6nc",
+          "start": 460.0,
+          "end": 483.8,
+          "sees": "（peek 32356 459s、467s、475s、483s）Caedrel 朗讀 Faker 段落後正色點頭認證「Faker's schedule is the most inhuman schedule you could ever imagine」",
+          "cam_face": "左上 Caedrel 單人視訊框（100% 一致）",
+          "speaker_on_audio": "Caedrel",
+          "speaker_rule_note": "本段 23.8s 可與 c1（16.6s）、c2（11.8s）或 c3（5.2s）靈活取捨（建議 c1 14s＋c2 11.8s＋c3 5.2s＋c4 460–483s 精剪 18s ≈ 49–53 秒），搭配 1–2 張直式數據重點卡（inline: true）提升資訊密度與視覺變化！",
+          "says_en": "His schedule is rough, he often plays better at internationals for that reason when he has more time to focus. I've seen this a lot. Faker's schedule is so inhuman, it's the most inhuman schedule you could ever imagine, ever. And even Tom, his coach, speculates that's why he just gets better at internationals and he's just insane at Worlds, because he just has more time to play the game.",
+          "says_zh": "他的行程非常硬，也因此常在國際賽有更多時間專心時打得更好。我見過太多次了，Faker 的行程根本不是人過的，是你這輩子能想像最誇張的行程。連他的教練 Tom 都推測，這就是為什麼他一到世界賽就猛到不行，因為他終於有更多時間打遊戲。",
+          "burned_subs": false,
+          "watermark": "無",
+          "credit": "Caedrel Clips（官方 YouTube，2026-12-07）"
+        }
+      ],
+      "copyright_risk": "中：Caedrel 官方實況主精華頻道（無賽事轉播畫面，搭配原創繁中重點字卡與精準轉述；片長 ≤54 秒）",
+      "suggest": {
+        "mode": "highlight",
+        "intro_vo": "開頭最多一句台灣女聲 HsiaoChen +10%（≤2.5 秒，點明「據前 T1 教練 Tom 實況英譯整理」），其餘原聲配精準繁中字幕＋重點字卡（stream_stack 裁切上方 Reddit 重點文字＋下方 Caedrel 視訊框）",
+        "length": "48–54 秒（lck_news 標準）",
+        "look": "news",
+        "sub_font": "wenkai",
+        "bgm": "tension/Controlled Chaos"
+      }
+    }
+  ]
+}

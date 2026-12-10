@@ -1,0 +1,519 @@
+[
+  {
+    "aspect": "16:9",
+    "max_seconds": 660,
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+12%",
+    "orig_volume": 1.0,
+    "id": "youtube:zMLjeopmWwo@jensen_return_doc_9m",
+    "url": "data/cache/jensen_2026/msnow_reinstate.mp4",
+    "credit": "MS NOW／CNN／CNBC／NVIDIA／Lex Fridman／Cleo Abram／WSJ／DRM News",
+    "title": "11天蒸發2.9兆再暴衝漲停！|黃仁勳閃辭又奇蹟回歸全內幕",
+    "design": "最高製片等級 v2（生活化＋電影紀錄片升級版）：34 段快節奏交錯剪輯，大幅減少新聞棚畫面（僅保留 2 段美國突發原聲與 4 段關鍵證據畫面），全面換入 14 段生活化／實拍／電影感素材（Lex Fridman 台北寧夏夜市吃蚵仔煎、Cleo Abram 深度閒聊專訪、首爾街頭粉絲簽名合照、GTC 2026 進場與舞台、WSJ 輝達總部內部導覽、NVIDIA 總部空拍、CUDA 20 週年與 Blackwell AI 工廠）；嚴格維持零音軌衝突混音標準。",
+    "layout": "fit",
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.18,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "data/cache/jensen_2026/msnow_reinstate.mp4",
+        "start": 0.0,
+        "end": 11.2,
+        "transition": "cut",
+        "credit": "MS NOW（2026-11-23 突發直播）",
+        "mute": false,
+        "volume": 1.15,
+        "chapter": "開場：11 天蒸發 2.9 兆再暴衝漲停！",
+        "say": "",
+        "callout": {
+          "text": "美國直播突發：黃仁勳即刻復職！",
+          "at": 0.6,
+          "dur": 4.2,
+          "color": "rumor",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.2
+          }
+        ],
+        "note": "Cold Open 0-11.2s：純原聲美國主播驚呼 HOLY COW! Nvidia's board has reinstated Jensen Huang!"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4",
+        "start": 0.0,
+        "end": 17.2,
+        "transition": "cut",
+        "credit": "NVIDIA 官方（GTC 2026 實況精華）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "連美國新聞主播在鏡頭前都直接嚇到脫口尖叫！二零二六年十一月二十三日，全球科技業與金融市場上演了史無前例的超級大逆轉：辭職短短十一天的黃仁勳，竟然被輝達董事會全票請回，即刻復任執行長！",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
+        "note": "GTC 2026 現場人潮與黃仁勳皮衣登台破題"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c0_numbers.png",
+        "seconds": 12.6,
+        "transition": "cut",
+        "say": "消息一出，輝達盤前股價直接狂飆百分之三十到三十六，台指期夜盤更像火箭一樣垂直噴出超過三千六百點，首度衝破四萬零三百二十四點亮燈漲停！",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.5
+          }
+        ],
+        "note": "震撼數字總覽卡（15.5s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/wsj_inside_nvidia_hq.mp4",
+        "start": 14.0,
+        "end": 31.0,
+        "transition": "cut",
+        "credit": "WSJ（輝達矽谷總部內部實拍）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "但最讓人起雞皮疙瘩的問題來了：明明幾天前輝達董事長才把話說死、公開宣稱絕不考慮讓他回來，為什麼短短十一天後全體董事一百八十度大轉彎？今天熊博士帶你一口氣還原這場堪比好萊塢權謀大戲的完整內幕！",
+        "note": "輝達矽谷總部現代化中庭實拍＋核心懸念"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c1_scandal.png",
+        "seconds": 11.7,
+        "transition": "cut",
+        "bgm": "calm/Deliberate Thought",
+        "chapter": "第 1 章｜風暴起點：為何私生活演變成國安危機？",
+        "say": "故事要從二零二六年十月底說起！當時沒有人想得到，掌握全球人工智慧命脈的輝達帝國，竟然會被一場席捲華府與矽谷的私人風波逼進死角。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
+        "note": "第 1 章卡片（14.5s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/cleo_jensen_fireside.mp4",
+        "start": 0.0,
+        "end": 20.5,
+        "transition": "cut",
+        "credit": "Cleo Abram（黃仁勳深度訪談）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "根據紐約時報等多家美國權威外媒披露，黃仁勳捲入私人婚外情風波，其中一名往來密切的對象，是曾任新加坡雲端公司高層的女子黃樂。如果只是一般富豪緋聞，市場頂多震盪幾天，但這件事之所以瞬間引爆核彈，是因為踩到了美國最敏感的國安紅線！",
+        "note": "乾淨電影感 Podcast 訪談畫面帶入私生活風波"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_ai_factory.mp4",
+        "start": 6.0,
+        "end": 25.6,
+        "transition": "cut",
+        "credit": "NVIDIA 官方（Blackwell AI 晶片架構）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "外媒引述美國情報官員指出，美方高度疑慮這名對象可能涉及外國情資接觸，甚至擔憂輝達高階人工智慧晶片的機密與轉口流向面臨滲透風險；雖然北京方面明確否認這些指控，但同時又有媒體爆出黃仁勳還涉及一段與公司直屬下屬的不當關係。",
+        "callout": {
+          "text": "嚴格查核：美方疑慮 vs 北京否認",
+          "at": 1.0,
+          "dur": 3.5,
+          "color": "report",
+          "y": 0.78
+        },
+        "note": "Blackwell 與 GB200 高階晶片視覺呼應國安機密焦點"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/cleo_jensen_fireside.mp4",
+        "start": 26.0,
+        "end": 42.4,
+        "transition": "cut",
+        "credit": "Cleo Abram（黃仁勳深度訪談）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "面對美國國會、商務部與情報圈排山倒海的壓力，黃仁勳隨後向公司坦承個人私生活犯下嚴重錯誤。這場危機在一夜之間，從八卦新聞直接升級成攸關美國國家安全與企業治理的生死存亡戰！",
+        "note": "黃仁勳沉思低頭畫面呼應承擔壓力與認錯聲明"
+      },
+      {
+        "url": "data/cache/jensen_2026/cnn_resign.mp4",
+        "start": 0.0,
+        "end": 9.2,
+        "transition": "cut",
+        "bgm": "epic/Volatile Reaction",
+        "credit": "CNN News Central（2026-11-12 突發快訊）",
+        "mute": false,
+        "volume": 1.15,
+        "chapter": "第 2 章｜11/12 閃電請辭與董事長的強硬關門",
+        "say": "",
+        "callout": {
+          "text": "11/12 CNN 突發：黃仁勳宣布下台！",
+          "at": 0.4,
+          "dur": 3.8,
+          "color": "rumor",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.2
+          }
+        ],
+        "note": "純原聲 9.2s：CNN 主播宣布 Nvidia announcing Jensen Huang is OUT!"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c2_timeline.png",
+        "seconds": 14.3,
+        "transition": "cut",
+        "say": "二零二六年十一月十二日，震撼彈正式引爆！黃仁勳閃電宣布辭去輝達總裁、執行長與董事職務，結束超過三十年的掌舵生涯，由財務長克雷斯緊急出面暫代執行長。",
+        "note": "第 2 章時間軸卡（15s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/cnbc_interim_ceo.mp4",
+        "start": 10.0,
+        "end": 25.3,
+        "transition": "cut",
+        "credit": "CNBC Television（代理執行長克雷斯專訪）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "儘管代理執行長克雷斯火速登上美國財經台喊話安撫華爾街，強調輝達的客戶基礎依然穩固、訂單沒有流失，但在投資人眼裡，失去靈魂人物的輝達瞬間陷入群龍無首的巨大不確定性！",
+        "note": "CNBC 克雷斯專訪實拍（16s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4",
+        "start": 182.0,
+        "end": 203.7,
+        "transition": "cut",
+        "credit": "NVIDIA 官方（黃仁勳舞台近景）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "到了十一月十七日，神隱五天的黃仁勳終於首度發表公開聲明！他低頭坦承自己沒有達到輝達員工的期待，在私生活上犯下嚴重錯誤；但同時他也釋出強烈訊號，表示無數員工、客戶與合作夥伴都在呼喚他，只要董事會認為對公司與美國最有利，他非常榮幸願意回歸！",
+        "note": "黃仁勳皮衣近景呼應 11/17 首度發聲"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/wsj_inside_nvidia_hq.mp4",
+        "start": 36.0,
+        "end": 51.3,
+        "transition": "cut",
+        "credit": "WSJ（輝達總部建築與園區空拍）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "本來大家以為這是台階搭好了，準備迎接皆大歡喜的回鍋劇本；誰也沒有想到，隔天十一月十八日，輝達董事長哈維瓊斯竟然在財報會議與內部員工大會上，直接把門死死關上！",
+        "callout": {
+          "text": "11/18 董事長強硬關門：無意復職！",
+          "at": 4.0,
+          "dur": 3.5,
+          "color": "rumor",
+          "y": 0.78
+        },
+        "note": "輝達總部雙棟建築呼應董事長內部大會強硬關門"
+      },
+      {
+        "url": "data/cache/jensen_2026/cnn_resign.mp4",
+        "start": 10.0,
+        "end": 30.5,
+        "transition": "cut",
+        "credit": "CNN Business（股價重挫快訊）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "瓊斯當眾痛批黃仁勳在處理爭議時不夠坦誠，明確宣告董事會無意考慮讓他復職，而且已經正式啟動尋找新執行長的程序！這句強硬表態瞬間擊潰華爾街最後一絲幻想，十一月二十日黑色星期五，輝達單日暴跌約百分之十四、收在一百二十五點五三美元！",
+        "note": "CNN 紅字股價暴跌畫面（16.5s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_ai_factory.mp4",
+        "start": 78.0,
+        "end": 93.9,
+        "transition": "cut",
+        "credit": "NVIDIA 官方（AI 超級工廠資料中心）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "短短一週輝達重挫超過百分之二十三，從十月歷史高點算起，市值竟然蒸發將近二點九兆美元！整個美股科技板塊與台灣供應鏈一片哀鴻遍野，華爾街甚至開始高喊人工智慧泡沫要正式破滅了！",
+        "note": "32,000 顆 GPU AI 工廠視覺呼應兆元市值與 AI 泡沫激辯"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c3_forces.png",
+        "seconds": 14.2,
+        "transition": "cut",
+        "bgm": "epic/Heroic Age",
+        "chapter": "第 3 章｜誰逼董事會 180 度大翻盤？三大推力全拆解",
+        "say": "就在全世界都以為黃仁勳時代正式畫下句點的短短七十二小時內，這場矽谷權力大戲竟然迎來最戲劇化的逆轉！到底是什麼力量，逼得剛剛才把話說死的董事會全票改口？",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
+        "note": "第 3 章三大推力卡（14.5s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/jensen_fans_selfies.mp4",
+        "start": 42.0,
+        "end": 63.2,
+        "transition": "cut",
+        "credit": "DRM News（黃仁勳街頭為粉絲簽名實拍）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "第一股推力來自資本市場的極限失血：眼看兆元市值幾天內灰飛煙滅，大股東與華爾街機構對董事會的不滿瞬間炸鍋！第二股推力則是空前的科技圈聲援：網路上短短幾天湧入超過十八萬人連署要求黃仁勳回歸，連特斯拉執行長馬斯克都公開發聲力挺！",
+        "callout": {
+          "text": "全球逾 18 萬人連署＋馬斯克聲援！",
+          "at": 4.0,
+          "dur": 3.5,
+          "color": "report",
+          "y": 0.78
+        },
+        "note": "街頭粉絲團團包圍簽名呼應全球逾 18 萬人連署聲援"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c3_trump.png",
+        "seconds": 16.2,
+        "transition": "cut",
+        "say": "但真正一錘定音的第三股推力，來自白宮！十一月二十二日週日深夜，美國總統川普在社群平台直接發文向輝達董事會喊話：我希望輝達董事會重新聘回黃仁勳，這對輝達最好，也對美國最好！",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 1.0
+          }
+        ],
+        "note": "川普 Truth Social 原文引述卡（15.5s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/news_trump_surge30.mp4",
+        "start": 65.0,
+        "end": 84.2,
+        "transition": "cut",
+        "credit": "India Today（川普表態與董事會翻盤快訊）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "川普這篇深夜發文徹底改寫了局面！要知道，先前輝達董事會之所以對黃仁勳態度如此強硬，最核心的顧忌就是怕踩到華府的國安紅線；如今連美國總統本人都親自出面替黃仁勳背書，董事會最沉重的那顆大石頭瞬間消失了！",
+        "note": "新聞呈現川普力挺畫面（17s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4",
+        "start": 215.0,
+        "end": 235.9,
+        "transition": "cut",
+        "credit": "NVIDIA 官方（GTC 2026 實況）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "果然不到十二小時，美國時間十一月二十三日週一清晨，輝達董事會發布重磅官方聲明：在與黃仁勳多次深入對話、並徵詢美國政府高層官員意見後，確認黃仁勳復職不構成任何國家安全風險，全體董事一致投票通過，即刻恢復他的總裁、執行長與董事職務！",
+        "note": "黃仁勳穩健重返舞台呼應董事會全票復職"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/jensen_fans_selfies.mp4",
+        "start": 120.0,
+        "end": 135.5,
+        "transition": "cut",
+        "credit": "DRM News（黃仁勳親切與群眾握手互動）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "聲明一發布，川普馬上再補發第二篇貼文盛讚輝達董事會做出了正確且適當的決定，大讚黃仁勳是美國國寶，更強調美國政府沒有理由相信他的回歸會危及國安，美國經濟需要黃仁勳的領導！",
+        "note": "黃仁勳笑容滿面與群眾握手展現超高人氣"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c4_keyman.png",
+        "seconds": 12.6,
+        "transition": "cut",
+        "bgm": "epic/Crossing the Chasm",
+        "chapter": "第 4 章｜為什麼輝達不能沒有黃仁勳？（關鍵人風險）",
+        "say": "講到這裡，很多人一定好奇：輝達明明是全球市值頂尖、擁有數萬名頂尖工程師的超級科技帝國，為什麼少了黃仁勳短短十一天，股價跟信心就會崩成這樣？",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
+        "note": "第 4 章關鍵人風險卡（14.5s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/nvidia_official_short.mp4",
+        "start": 0.0,
+        "end": 19.5,
+        "transition": "cut",
+        "credit": "NVIDIA 官方影片（黃仁勳經典廚房端晶片）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "華爾街稱這叫做極致關鍵人風險！就像當年蘋果離不開賈伯斯一樣，輝達過去三十年幾乎沒有層層疊疊的傳統官僚，黃仁勳一個人直接統御幾十位高階副總裁，從軟體庫達生態系護城河，到一年一代的晶片架構節奏，全靠他的技術直覺拍板定案！",
+        "note": "黃仁勳廚房烤箱端出超級電腦經典畫面（16s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/lex_jensen_nightmarket.mp4",
+        "start": 62.0,
+        "end": 83.7,
+        "transition": "cut",
+        "credit": "Lex Fridman（台北寧夏夜市與黃仁勳實拍）",
+        "mute": false,
+        "say": "更無可取代的，是他跟台灣半導體與伺服器供應鏈長達數十年的深厚革命情感！從台積電先進製程產能調度，到鴻海、廣達、緯創的機櫃趕工，很多時候都是黃仁勳親自飛來台灣、跟大廠老闆一個擁抱就能定調的信任關係，這絕不是隨便找一位職業經理人就能複製的！",
+        "note": "超生活化台北寧夏夜市同桌吃台菜呼應台灣深厚情感",
+        "volume": 0.05
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c4_rebound.png",
+        "seconds": 17.6,
+        "transition": "cut",
+        "say": "所以當黃仁勳在復職聲明裡說出：將以最謙卑的態度承擔責任、迫不及待要重返工作崗位時，全球資金瞬間瘋了！輝達美股盤前狂飆百分之三十到三十六，一度衝上約一百六十八美元，單日拉回超過一兆美元市值！",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.6
+          }
+        ],
+        "note": "11/23 史詩噴出戰報卡（15.5s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/lex_jensen_nightmarket.mp4",
+        "start": 84.0,
+        "end": 104.1,
+        "transition": "cut",
+        "credit": "Lex Fridman（台北寧夏夜市 18 號桌實拍）",
+        "mute": false,
+        "say": "台灣金融市場更是見證了歷史性一夜！十一月二十三日晚間，台指期夜盤近乎垂直暴衝超過三千六百點，一舉衝破四萬點整數大關、最高觸及四萬零三百二十四點亮燈漲停，台積電期貨夜盤也同步鎖死漲停，讓全台灣股民徹底看傻眼！",
+        "callout": {
+          "text": "台指期夜盤首破 40,324 點漲停！",
+          "at": 2.0,
+          "dur": 3.8,
+          "color": "official",
+          "y": 0.78
+        },
+        "note": "夜市簽名牆與親切聊天畫面呼應台股沸騰歷史一夜",
+        "volume": 0.05
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c5_shackles.png",
+        "seconds": 13.0,
+        "transition": "cut",
+        "bgm": "epic/Five Armies",
+        "chapter": "第 5 章｜回歸代價：黃仁勳頭上的 3 道「隱形緊箍咒」",
+        "say": "不過冷靜下來看，千萬別以為黃仁勳這次是毫髮無傷、輕鬆贏回王位！仔細拆解輝達官方公告的每一個字，你會發現這次回歸其實綁上了三道超硬的隱形緊箍咒！",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
+        "note": "第 5 章 3 道緊箍咒總卡（14.5s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_hq_aerial.mp4",
+        "start": 26.0,
+        "end": 45.0,
+        "transition": "cut",
+        "credit": "NVIDIA 官方（矽谷總部空拍）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "第一道緊箍咒：調查根本沒有撤銷！輝達董事會白紙黑字強調，針對外國情報行動疑慮的獨立董事調查委員會，依然會持續推進直到正式結案，而且黃仁勳本人必須全力配合。換句話說，這把懸在頭頂的檢驗之劍並沒有收起來。",
+        "note": "輝達總部俯瞰空拍呼應獨立董事調查持續推進"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/wsj_inside_nvidia_hq.mp4",
+        "start": 67.0,
+        "end": 86.8,
+        "transition": "cut",
+        "credit": "WSJ（輝達總部內部與建築外觀）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "第二道緊箍咒：公司治理全面上鎖！董事會直接新成立一個全由獨立董事組成的國家安全與出口管制委員會，同時向外緊急招募全新高階職位法遵長。過去那位說一不二的矽谷教父，未來在合規與對外決策上，將受到前所未有的常設監督！",
+        "callout": {
+          "text": "新設國安委員會＋招募法遵長 CCO",
+          "at": 2.0,
+          "dur": 3.5,
+          "color": "report",
+          "y": 0.78
+        },
+        "note": "總部高層空間實拍呼應新設國安委員會與法遵長"
+      },
+      {
+        "url": "data/cache/jensen_2026/cnn_statement.mp4",
+        "start": 20.0,
+        "end": 45.7,
+        "transition": "cut",
+        "credit": "CNN Business（美國商務部出口管制快訊）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "第三道、也是對全球科技戰影響最深的一道緊箍咒：中國市場紅線徹底收死！為了換取華府高層的國安背書與復職空間，輝達已全面靠攏美國出口管制政策，宣布停售原本獲准的H兩百等資料中心晶片給中國，加上美國擴大封堵東南亞轉口算力，黃仁勳過去靠個人魅力在華府彈性遊說的空間，幾乎已經歸零！",
+        "note": "CNN 下方字幕亦顯示商務部收緊出口限制（17s）"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c5_taiwan.png",
+        "seconds": 13.9,
+        "transition": "cut",
+        "say": "對台灣來說，這同樣是一體兩面的關鍵訊號！短線上黃仁勳歸位，確實替台積電與所有台灣人工智慧伺服器大廠吃下超大定心丸，化解了訂單遞延與路線換軌的惡夢。",
+        "note": "美中台三角關係卡（15s）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_cuda_20yr.mp4",
+        "start": 45.0,
+        "end": 64.3,
+        "transition": "cut",
+        "credit": "NVIDIA 官方（CUDA 20 週年超級運算）",
+        "mute": false,
+        "say": "但中長線不能忽視的是，在這場風波期間，美國財政部長貝森特才公開點名晶片生產過度集中在台灣的戰略脆弱性！輝達越是深度綁定白宮的國安背書，未來在美國本土設廠、產能分散與出口審查上的要求，只會越來越嚴格！",
+        "note": "美國國家實驗室與航太算力視覺呼應產能分散壓力",
+        "volume": 0.05
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_cuda_20yr.mp4",
+        "start": 70.0,
+        "end": 90.4,
+        "transition": "cut",
+        "bgm": "epic/Heroic Age",
+        "chapter": "結尾：進入「白宮貼身監管」的輝達新時代",
+        "credit": "NVIDIA 官方（CUDA 全球算力俯瞰）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "回頭看這短短十一天，我們見證的不只是一位傳奇創辦人的跌落與翻盤，更是人工智慧時代最真實的縮影：當一家科技公司的市值與技術大到足以牽動整個國家的經濟命脈，它的執行長去留就不再只是董事會的家務事，而是華爾街、白宮與地緣政治共同博弈的結果。",
+        "note": "全球算力與太空俯瞰地球史詩收尾畫面"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c6_outro_q.png",
+        "seconds": 18.8,
+        "transition": "cut",
+        "say": "看完這場史詩級大反轉，你覺得這次董事會全票改口，是市場與川普救了輝達跟台股，還是反而讓企業治理與紅線全面失守？趕快在留言區說出你的看法！別忘了按讚訂閱熊博士，第一時間追蹤全球科技與電競最重磅的深度內幕！",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.5
+          }
+        ],
+        "note": "結尾互動問句＋訂閱呼籲（16.5s，後面無縫接 8 秒 YT 留空版動動熊熊片尾）"
+      }
+    ],
+    "emphasis": [
+      "黃仁勳",
+      "輝達",
+      "11天",
+      "2.9兆",
+      "台指期",
+      "40,324",
+      "漲停",
+      "川普",
+      "18萬",
+      "馬斯克",
+      "國安風險",
+      "緊箍咒",
+      "H200",
+      "台積電",
+      "熊博士"
+    ],
+    "facts": [
+      "2026-11-12 黃仁勳因私生活婚外情及外國情資接觸疑雲（涉新加坡 Megaspeed 前高層黃樂 Alice Huang，北京否認）辭去輝達總裁、CEO 與董事，CFO Colette Kress 暫代。",
+      "2026-11-17 黃仁勳公開認錯並表態願回任；11-18 董事長 Harvey C. Jones 強硬批不夠坦誠、無意考慮復職；11-20 輝達單日跌約 14% 收 $125.53、單週跌逾 23%、自高點蒸發近 2.9 兆美元。",
+      "2026-11-22 深夜川普於 Truth Social 發文力挺董事會請回黃仁勳，加上逾 18 萬人連署與馬斯克聲援；11-23 董事會徵詢美政府高層確認不構成國安風險後一致通過即刻復職。",
+      "2026-11-23 輝達盤前／早盤狂飆 30%–36%（最高觸約 $168）、台指期夜盤暴衝逾 3,600 點首度破 40,324 點漲停；同時輝達維持獨董情資調查、新設國安與出口管制委員會並招募法遵長 CCO、全面停售 H200 等對中資料中心晶片。"
+    ],
+    "yt_title": "11 天蒸發 2.9 兆再暴衝漲停！黃仁勳閃辭又奇蹟回歸內幕：川普一通發文逼董事會翻盤？代價竟是這 3 道緊箍咒！",
+    "description": "11 天前閃電請辭、董事長一度把話說死絕不復職，為什麼 2026 年 11 月 23 日輝達董事會竟突然 180 度全票大翻盤，宣布黃仁勳即刻回歸？\n消息一出，輝達盤前狂飆 30%–36%，台指期夜盤更垂直噴出逾 3,600 點、首度衝破 40,324 點亮燈漲停！今天熊博士用最完整的美國新聞突發原聲與查核時間軸，帶你一口氣看懂這場震動華爾街、白宮與台灣供應鏈的 11 天權謀大戲，以及黃仁勳回歸背後必須吞下的 3 道「隱形緊箍咒」！\n\n⏱️ 章節時間軸：\n00:00 突發開場：11 天蒸發 2.9 兆再暴衝漲停！\n00:58 第 1 章｜風暴起點：為何私生活演變成國安危機？\n02:06 第 2 章｜11/12 閃電請辭與董事長的強硬關門\n03:58 第 3 章｜誰逼董事會 180 度大翻盤？三大推力全拆解\n05:45 第 4 章｜為什麼輝達不能沒有黃仁勳？（關鍵人風險）\n07:17 第 5 章｜回歸代價：黃仁勳頭上的 3 道「隱形緊箍咒」\n09:07 結尾：進入「白宮貼身監管」的輝達新時代\n09:47 片尾：歡迎訂閱按讚、感謝大家投餵！\n\n💬 你覺得這次董事會大翻盤，是市場與川普救了輝達，還是埋下更大的企業治理隱憂？留言告訴熊博士！\n🔔 記得訂閱頻道，第一時間掌握全球 AI、科技與電競最重磅深度解析！\n\n---\n📌 聲明與出處：\n本片旁白為 AI 語音合成；所有新聞與演講畫面皆標註原始出處，資訊卡為本頻道依公開官方公告與主流媒體查證自製，嚴格區分官方聲明、外媒報導與指控內容。\n畫面來源：MS NOW、CNN、CNBC Television、India Today、NVIDIA 官方頻道、Lex Fridman、Cleo Abram、The Wall Street Journal、DRM News。\n\n🎵 音樂授權（CC BY 4.0）：\nVolatile Reaction, Deliberate Thought, Heroic Age, Crossing the Chasm, Five Armies, Happy Bee by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#黃仁勳 #輝達 #NVIDIA #台股 #台指期 #台積電 #AI #川普 #美股 #科技新聞",
+    "hashtags": [
+      "黃仁勳",
+      "輝達",
+      "NVIDIA",
+      "台股",
+      "台指期",
+      "AI",
+      "川普"
+    ]
+  }
+]

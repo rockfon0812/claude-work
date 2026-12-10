@@ -1,0 +1,14 @@
+[
+ {"out":"data/cards/2026-12-10_items/c1_grave.png","size":"1080x1920","inline":true,"title":"墓厄",
+  "rows":[["價格","2500 金","report"],["屬性","50 攻擊・15 穿甲","report"],["跑速","+5%","report"]],"note":"Gravescourge｜PBE 數值"},
+ {"out":"data/cards/2026-12-10_items/c2_wraith.png","size":"1080x1920","inline":true,"title":"主動：召喚霧魅",
+  "rows":[["數量","2 隻，追 6 秒","report"],["命中","緩速 35%＋顯形","report"],["擊殺","殺過每位敵人 +1 隻","report"]],"note":"冷卻 90 秒｜PBE 數值，以正式服為準"},
+ {"out":"data/cards/2026-12-10_items/c3_fate.png","size":"1080x1920","inline":true,"title":"命運奪取者",
+  "rows":[["價格","3200 金","report"],["屬性","40% 攻速・50 物防","report"],["被動","每 3 下：傷害＋緩速＋回血","report"]],"note":"Fatetaker｜PBE 數值"},
+ {"out":"data/cards/2026-12-10_items/c4_life.png","size":"1080x1920","inline":true,"title":"生命花之冠",
+  "rows":[["價格","3000 金","report"],["屬性","80 魔攻・10% 全能吸血","report"],["溢補","變妖精護盾（每隻最多 100）","report"]],"note":"Lifebloom Crown｜PBE 數值"},
+ {"out":"data/cards/2026-12-10_items/c5_rank.png","size":"1080x1920","inline":true,"title":"積分對戰衝刺",
+  "rows":[["牌階","全員重設鐵牌 IV","official"],["MMR","不變","official"],["LP","大幅提高","official"]],"note":"出處：Riot 2027 第一賽季開發新訊"},
+ {"out":"data/cards/2026-12-10_items/c6_date.png","size":"1080x1920","inline":true,"title":"預計 1 月 7 日上線",
+  "rows":[["版本","Patch 27.1","report"],["數值","PBE，以正式服為準","none"]],"note":"日期為外媒預估，Riot 尚未公布正式時程"}
+]

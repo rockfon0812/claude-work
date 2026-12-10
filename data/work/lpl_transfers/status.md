@@ -1,0 +1,31 @@
+- 11-30 Claude Code 派工：上下集，選題單 `data/briefs/2026-11-30_lpl-transfers.json`
+- 11-30 Antigravity 剪輯與自查完成（已登記 `docs/review_queue.md` 待審）：
+  - Plan：`data/plans/2026-11-30_lpl-transfers.json`（2 項，未改動任何鎖定念法）
+  - 直式卡片：`data/cards/2026-11-30_lpl-transfers/cards.json` → `lp1_departures.png`、`lp2_domino.png`（1080x1920、`inline: true`、`title` 留空、`scale: 0.92`）
+  - 上集：`output/2026-11-30/gaming/01_LPL大清洗_上集/short.mp4`
+    - 規格：45.7s｜15 段｜`news`｜`rounded` 白字黑框無黑底｜`zh-CN-YunxiNeural` (+16%)｜`epic/Killers` (CC BY 4.0)｜全片原片靜音｜無進度條｜無片尾｜白閃 3 次
+    - 自查：`say_check.py` 全過、`gap_check.py` 0 空洞、`audio_check.py` 無死寂段（片尾 2s -20.8 dB）、-14.5 LUFS（LRA 3.1 LU、True Peak -0.6 dBFS）；重算後已重新從 `short.mp4` 產出 46 格 `sheet.jpg` 逐格目視確認無裁臉、無文字重疊
+    - 待人耳驗收：Clearlove／Assum／Vampire 念法、Killers 配樂與旁白平衡、循環接點
+  - 下集：`output/2026-11-30/gaming/02_LPL自由市場_下集/short.mp4`
+    - 規格：51.8s｜19 段｜`classic`｜`wenkai` 白字黑框無黑底｜`zh-CN-YunxiNeural` (+16%)｜`epic/Volatile Reaction` (CC BY 4.0)｜全片原片靜音｜無進度條｜無片尾｜白閃 3 次
+    - 自查：`say_check.py` 全過、`gap_check.py` 0 空洞、`audio_check.py` 無死寂段（片尾 2s -15.0 dB）、-13.6 LUFS（LRA 4.1 LU、True Peak -1.3 dBFS）、`listen.py` 全段辨識完整（字幕「還沒」正確還原）；重算後已重新從 `short.mp4` 產出 52 格 `sheet.jpg` 逐格目視確認無裁臉、無韓文字幕、無重疊
+    - 事實口徑：Viper 合約到期日均標「據合約資料」，Viper／Creme／JiaQi／Tarzan 去向皆標「據報導／傳出」，絕未寫成官宣
+    - 待人耳驗收：Creme／ZUIAN／JiaQi／Tarzan 念法、Volatile Reaction 配樂與旁白平衡、循環接點
+  - 暫存清理：已刪除 `data/work/lpl_transfers/preview_*.mp4`；未上架、未碰帳號
+- 11-30 Claude Code 審完：上下集 PASS 15/16
+- 11-30 使用者要求改勁爆直播原話版 → v2 派工（agy_order_v2.md）
+- 11-30 Antigravity v2（直播原話版）重剪與自查完成（已登記 `docs/review_queue.md` 待審，舊 v1 兩列改為「作廢（v2 取代）」）：
+  - Plan：`data/plans/2026-11-30_lpl-transfers.json`（v1 備份於 `data/plans/2026-11-30_lpl-transfers_v1.json`；未動任何鎖定念法）
+  - 直式卡片：`data/cards/2026-11-30_lpl-transfers/cards_v2.json` → `lp1_v2.png`、`lp2_v2.png`（1080x1920、`inline: true`、`title` 留空、`scale: 0.92`）
+  - 上集 v2：`output/2026-11-30/gaming/01_AL老闆直播爆氣_上集/short.mp4`
+    - 規格：49.8s｜14 段｜`news`｜`rounded` 白字黑框無黑底｜`zh-CN-YunxiNeural` (+16%)＋菲姐五段本人原聲（`volume: 0.85`、`cover_subs: 0.16`＋繁中字幕）｜`epic/Killers` (CC BY 4.0，原聲段 sidechain 壓低)｜`loudnorm: linear`｜無進度條｜無片尾｜白閃 3 次
+    - 內容：開頭直接放菲姐「你們罵愛笑去嘛，不要罵我，我是給錢的人！」（取 193.6–197.3s 避開 16s 封面圖卡）→「一年花幾千萬（墨鏡）」→「下定決心重組」→「C位會換」→「買Elk有這個想法」→ WBG 官宣送別 Elk 等五人與 Clearlove、JDG 送走台灣中野 JunJia／HongQ 與 GALA → 直式整理卡 → 預告下集 Viper 之爭
+    - 自查：`say_check.py` 全過、`gap_check.py` 0 空洞、`audio_check.py` 無死寂段（片尾 2s -21.0 dB）、-14.2 LUFS（LRA 4.5 LU、True Peak -1.1 dBFS）、`listen.py` 全段辨識完整、50 格 `sheet.jpg` 與 `check.jpg` 重算後重新抽格目視確認零裁臉／零貼邊／零疊字
+    - 待人耳驗收：菲姐原聲與旁白／Killers 配樂音量平衡、Clearlove 念法、循環接點
+  - 下集 v2：`output/2026-11-30/gaming/02_Viper之爭_下集/short.mp4`
+    - 規格：51.8s｜13 段｜`classic`｜`wenkai` 白字黑框無黑底｜`zh-CN-YunxiNeural` (+16%)＋Viper 與 ON 本人原聲（`volume: 0.65`、`cover_subs: 0.16`＋繁中字幕）｜`calm/Inspired` (CC BY 4.0，原聲段 sidechain 壓低)｜`loudnorm: linear`｜無進度條｜無片尾｜白閃 3 次
+    - 內容：開頭 Viper 冠軍分享會原聲「帶我打一下世界冠軍，這成功了！」→ BLG 奪冠 → 合約資料改今年＋BLG 未宣布 → 三色分級直式卡（綠官方／黃合約與韓媒報導 KRX／紅網傳 BLG 接觸其他下路）→ ON 直播放大右側 ¥50 粉絲留言欄（`zoom: 1.95, focus: 1.0`，明確標示「粉絲留言」）→ 親眼 peek 確認發言者為 ON 的本人原聲（225.0–235.3s「拍拍我那個背，鼓勵我吧，就很感謝他」）→ 結尾拋問留白接回 Viper 循環
+    - 自查：`say_check.py` 全過、`gap_check.py` 0 空洞、`audio_check.py` 無死寂段（片尾 2s -17.4 dB）、-14.6 LUFS（LRA 5.2 LU、True Peak -1.3 dBFS）、`listen.py` 全段辨識完整（字幕「還沒」正確還原）、52 格 `sheet.jpg` 與 `check.jpg` 重算後重新抽格目視確認零殘留黃字／零錯切／零疊字
+    - 待人耳驗收：Viper／ON 原聲與旁白／Inspired 配樂音量平衡、KRX 念法、循環接點
+  - 未上架、未碰帳號、未改鎖定念法。
+- 11-30 晚 Claude Code 審 v2：上集 16、下集 15（改 2026年 重算）

@@ -1,0 +1,54 @@
+[
+  {
+    "out": "data/cards/2026-11-22/sh1_cap.png",
+    "title": "薪資帽逼瘋豪門",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "14120A",
+    "rows": [
+      ["衝擊", "豪華稅壓力迫使豪門重組", "official"],
+      ["GEN", "送走 Kiin/Canyon 啟用新人", "official"],
+      ["報導", "傳簽 18歲 Siwoo 省薪資", "report"]
+    ],
+    "note": "來源：LCK 薪資帽新規 / Sheep 11-22"
+  },
+  {
+    "out": "data/cards/2026-11-22/sh1_t1.png",
+    "title": "只有T1鎖死核心",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "1C0E10",
+    "rows": [
+      ["官方", "Faker/Keria 鎖約到 2029", "official"],
+      ["官方", "Oner/Peyz 鎖約到 2028", "official"],
+      ["報導", "Zeus 傳三年約回歸待官宣", "report"]
+    ],
+    "note": "你支持薪資帽大洗牌嗎？"
+  },
+  {
+    "out": "data/cards/2026-11-22/sh2_topjg1.png",
+    "title": "四大上野大對決",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "12141E",
+    "rows": [
+      ["T1", "傳 Zeus + Oner 冠軍組合", "report"],
+      ["HLE", "傳 Kiin + Canyon 冠軍上野", "report"],
+      ["DK", "官宣 Doran + Kanavi 合體", "official"]
+    ],
+    "note": "來源：各隊官方與主流媒體 11-22"
+  },
+  {
+    "out": "data/cards/2026-11-22/sh2_topjg2.png",
+    "title": "最強上野你投誰",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "0D171F",
+    "rows": [
+      ["GEN", "傳 18歲 Siwoo 領銜青春風暴", "report"],
+      ["NS", "官宣 Kingen + Pyosik 重聚", "official"],
+      ["投票", "2027 最強上野留言選一隊", "official"]
+    ],
+    "note": "追蹤「熊博士」看最新官宣"
+  }
+]

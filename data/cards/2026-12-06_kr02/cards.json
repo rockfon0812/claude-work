@@ -1,0 +1,20 @@
+[
+  {
+    "out": "data/cards/2026-12-06_kr02/c1_options.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "scale": 0.86,
+    "bg_frame": {
+      "video": "data/work/2026-12-06_kr02/src/w3_2970.mp4",
+      "t": 59.0
+    },
+    "bg_dim": 0.18,
+    "bg_blur": 16,
+    "rows": [
+      ["選項1", "張員瑛·Karina 漢江外送", "FF6B9D"],
+      ["選項2", "Faker·Caps 衝世界五排", "38BDF8"],
+      ["選項3", "黃仁勳·3會長 請吃炸雞", "00C853"]
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+[{"aspect": "16:9", "style": "gaming", "mode": "narrated", "look": "classic", "title": "頻道片尾示範", "title_seconds": 0.01,
+  "credit": "rockfon-kai 自製片尾", "url": "https://www.youtube.com/@rockfon-kai", "bgm": "epic/Heroic Age", "auto_sfx": false,
+  "voice": "zh-CN-YunyangNeural", "rate": "+10%",
+  "segments": [{"image": "assets/outro/endscreen_16x9.png", "seconds": 12, "mute": true, "chapter": "片尾",
+                "say": "喜歡今天的內容，記得訂閱、開小鈴鐺。下一支影片就在畫面上，點下去馬上看。",
+                "sfx": [{"name": "pop", "at": 0.2}]}]}]

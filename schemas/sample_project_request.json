@@ -1,0 +1,38 @@
+{
+  "project_id": "proj_jensen_mvp_20261124",
+  "job_id": "job_e2e_jensen_mvp",
+  "title": "黃仁勳11天奇蹟回歸｜夜市人氣與AI帝國速覽",
+  "platform": "youtube_long",
+  "aspect_ratio": "16:9",
+  "language": "zh-TW",
+  "target_duration_ms": 10000,
+  "style": "tech_documentary",
+  "audience": "台灣科技與財經觀眾",
+  "bgm_path": "assets/bgm/epic/Heroic Age.mp3",
+  "bgm_volume": 0.18,
+  "script_lines": [
+    "美國直播突發：輝達董事會全票請回黃仁勳",
+    "從台北夜市親民魅力到矽谷AI算力核心",
+    "按讚訂閱熊博士掌握完整深度解析"
+  ],
+  "assets": [
+    {
+      "asset_id": "clip_msnow",
+      "path": "data/cache/jensen_2026/msnow_reinstate.mp4",
+      "preferred_in_ms": 0,
+      "preferred_out_ms": 4000
+    },
+    {
+      "asset_id": "clip_nightmarket",
+      "path": "data/cache/jensen_2026/casual/lex_jensen_nightmarket.mp4",
+      "preferred_in_ms": 62000,
+      "preferred_out_ms": 66000
+    },
+    {
+      "asset_id": "clip_aifactory",
+      "path": "data/cache/jensen_2026/casual/nvidia_ai_factory.mp4",
+      "preferred_in_ms": 8000,
+      "preferred_out_ms": 12000
+    }
+  ]
+}

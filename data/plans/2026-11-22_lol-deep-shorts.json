@@ -1,0 +1,195 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+12%",
+    "id": "youtube:ICxw5WTa2pg@tax_math_short",
+    "url": "https://www.youtube.com/watch?v=ICxw5WTa2pg",
+    "credit": "LCK／Caedrel Clips／CN SoloMid",
+    "title": "80億只算28億|30秒看懂Faker條款",
+    "design": "全新硬核規則科普短片（非轉會新聞）：48 秒拆解 LCK 奢侈稅 40 億基準線、25% 起跳累進稅率，與忠誠 30% + 星級 50% 乘法疊加 65% 減免公式。",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.44,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=ICxw5WTa2pg",
+        "start": 22.0,
+        "end": 32.5,
+        "transition": "cut",
+        "credit": "LCK（YouTube @Caedrel Clips）",
+        "mute": true,
+        "say": "你知道在LCK裡面，八十億韓元的頂薪合約，竟然可以只算二十八億進薪資帽嗎？今天三十秒幫你算懂傳說中的Faker條款！",
+        "callout": {"text": "80億只算28億？", "at": 0.3, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.3}],
+        "note": "Faker + Peyz 實戰操作開場"
+      },
+      {
+        "image": "data/cards/2026-11-22/sh_tax_1.png",
+        "seconds": 12.0,
+        "transition": "cut",
+        "say": "首先，LCK前五高薪總和基準線是四十億韓元，超標先罰百分之二十五起跳，越花越貴，而且罰金會全部分給沒超標的低薪隊伍！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "9:16 算式卡 1：奢侈稅怎麼算"
+      },
+      {
+        "image": "data/cards/2026-11-22/sh_tax_2.png",
+        "seconds": 15.8,
+        "transition": "cut",
+        "say": "但只要符合冠軍榮譽的星級條款直接砍半減免百分之五十，同隊滿三季的忠誠條款再打七折減免百分之三十！兩條用乘法疊加，總共減免高達百分之六十五，八十億瞬間只算二十八億！",
+        "sfx": [{"name": "boom", "at": 0.4}],
+        "note": "9:16 算式卡 2：Faker條款疊加公式"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 160.0,
+        "end": 169.2,
+        "transition": "cut",
+        "credit": "YouTube @CN SoloMid（T1 實況畫面）",
+        "mute": true,
+        "say": "這也是為什麼自己養核心巨星比撒錢挖角划算太多！你覺得這條規則公平嗎？留言告訴我！",
+        "note": "T1 實況對決收尾"
+      }
+    ],
+    "emphasis": ["80億", "28億", "40億", "Faker條款", "65%"],
+    "facts": [
+      "LCK SFR 前五高薪基準 40 億韓元，超額 25% 起累進課稅並分給未超標戰隊；星級 50% + 忠誠 30% 乘法疊加共減免 65%（僅計 35%）。"
+    ],
+    "yt_title": "80億年薪只算28億？30秒算懂 LCK 奢侈稅「Faker條款」有多狂！ #shorts #lol #lck #faker #t1",
+    "description": "為什麼有的 LCK 豪門喊薪資帽爆表，有的卻能長留核心？30 秒帶你算懂 LCK 奢侈稅 40 億基準線、25% 起跳累進罰金，以及星級 50%＋忠誠 30% 乘法疊加 65% 減免的「Faker 條款」！\n（旁白為 AI 語音；算式為公開規則示意；畫面來源 LCK／Caedrel Clips／CN SoloMid。）",
+    "hashtags": ["英雄聯盟", "LOL", "LCK", "Faker", "T1", "奢侈稅", "Shorts"]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "pop",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+12%",
+    "id": "youtube:KFYQ6CRbHc0@x_gossip_short",
+    "url": "https://www.youtube.com/watch?v=KFYQ6CRbHc0",
+    "credit": "LoL Esports／subbingsu／Caedrel Clips",
+    "title": "外網吵翻|Faker超狂金句與反毒奶迷因",
+    "design": "全新 X／Reddit 網壇八卦與社群迷因短片（48 秒）：盤點 2026 世界賽外網最瘋傳三大名場面——Faker 賽前冷回「可惜 BLG 遇到 T1」、Reddit 瘋玩 T1 反毒奶迷因，以及 BLG 3:1 打破 Faker 對 LPL 13 年 Bo5 不敗魔咒、Knight 成為首位中國本土中路 FMVP 引爆 X 論戰。",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Heroic Age",
+    "bgm_volume": 0.44,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=KFYQ6CRbHc0",
+        "start": 12.0,
+        "end": 22.2,
+        "transition": "cut",
+        "credit": "LoL Esports（YouTube @subbingsu）",
+        "mute": true,
+        "say": "外網整個吵翻了！2026年世界賽在X跟Reddit上最火的三個八卦名場面，光第一句Faker的賽前採訪就霸氣到不行！",
+        "callout": {"text": "X 外網吵翻天！", "at": 0.3, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.3}],
+        "note": "T1 vs BLG 決勝團戰高光"
+      },
+      {
+        "image": "data/cards/2026-11-22/sh_gossip_1.png",
+        "seconds": 15.4,
+        "transition": "cut",
+        "say": "四強賽前被問到BLG有沒有冠軍相，Faker竟然冷冷丟出一句：他們確實具備奪冠實力，可惜他們遇到的是T1！同時Reddit還瘋傳T1粉絲每天集體裝弱的反毒奶迷因，笑翻一堆歐美網友！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "9:16 八卦卡 1：外網三大名場面"
+      },
+      {
+        "image": "data/cards/2026-11-22/sh_gossip_2.png",
+        "seconds": 18.6,
+        "transition": "cut",
+        "say": "結果劇情超展開！BLG在四強直接三比一擊敗T1，正式終結Faker長達十三年在世界賽BO5對LPL的不敗神話，決賽更擊敗GEN，讓Knight成為史上首位中國本土中路FMVP，X上直接掀起破萬則論戰！",
+        "sfx": [{"name": "boom", "at": 0.4}],
+        "note": "9:16 八卦卡 2：13 年魔咒破了"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=HjdJVfd7x3o",
+        "start": 45.0,
+        "end": 53.0,
+        "transition": "cut",
+        "credit": "LCK（YouTube @Caedrel Clips）",
+        "mute": true,
+        "say": "你覺得明年T1能討回顏面，還是LPL時代真的來了？留言區開戰！",
+        "note": "T1 高光畫面收尾"
+      }
+    ],
+    "emphasis": ["外網吵翻", "Faker", "可惜他們遇到T1", "反毒奶", "BLG", "13年魔咒", "Knight"],
+    "facts": [
+      "Faker 賽前受訪金句「BLG have what it takes... too bad they're facing T1」在 X 與外媒瘋傳。",
+      "2026 世界賽 BLG 四強 3:1 擊敗 T1 打破 Faker 世界賽 Bo5 對 LPL 13 年不敗紀錄，並於決賽 3:1 擊敗 GEN，Knight 奪下 FMVP。"
+    ],
+    "yt_title": "外網吵翻！Faker賽前冷回「可惜BLG遇到T1」與Reddit反毒奶迷因，結果13年魔咒破了？ #shorts #lol #faker #t1 #blg",
+    "description": "2026 世界賽在 X 與 Reddit 上最瘋傳的三大網壇八卦：Faker 霸氣賽前金句「他們有奪冠實力，可惜遇到的是 T1」、Reddit 爆紅的 T1 粉絲集體裝弱反毒奶迷因，以及 BLG 3:1 終結 Faker 對 LPL 13 年世界賽 Bo5 不敗魔咒、Knight 成為首位中國本土中路 FMVP！\n（旁白為 AI 語音；明確區分官方戰果與外網社群迷因；畫面來源 LoL Esports／subbingsu／Caedrel Clips。）",
+    "hashtags": ["英雄聯盟", "LOL", "Faker", "T1", "BLG", "Knight", "世界賽", "Shorts"]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+12%",
+    "id": "youtube:erw2I9q62OE@t1_funny_clip",
+    "url": "https://www.youtube.com/watch?v=erw2I9q62OE",
+    "credit": "T1 Stream（YouTube @Lovely Legends）",
+    "title": "Faker氣到無語|T1實況超爆笑名場面",
+    "design": "26 秒超精短爆笑實況小片段（鎖定頻道 25.77x ≤30s 爆款區間）：精準對齊 erw2I9q62OE 0–44s，對比 Faker 滿臉嚴肅認真爬韓服菁英 vs Oner 與 Zeus 旁邊玩超級兔子人笑到斷氣的反差喜劇！保留部分原聲笑聲讓效果拉滿。",
+    "layout": "zoom",
+    "zoom": 1.12,
+    "focus": 0.5,
+    "bgm": "funny/Sneaky Snitch",
+    "bgm_volume": 0.36,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=erw2I9q62OE",
+        "start": 0.5,
+        "end": 10.3,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @Lovely Legends）",
+        "mute": false,
+        "say": "這就是T1最真實的反差！畫面裡Faker一臉嚴肅認真打韓服菁英排位，結果耳機裡卻傳來隊友鬼吼鬼叫！",
+        "callout": {"text": "Faker：我太難了...", "at": 0.4, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}],
+        "note": "0.5-10.3s：Faker 滿臉嚴肅認真打 LoL 中路"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=erw2I9q62OE",
+        "start": 12.0,
+        "end": 21.5,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @Lovely Legends）",
+        "mute": false,
+        "say": "鏡頭一轉，原來Oner跟Zeus根本沒在練英雄，兩個人在排隊空檔狂玩超級兔子人，互相飛踢掉進坑裡笑到快斷氣！",
+        "callout": {"text": "Oner＋Zeus 笑瘋！", "at": 0.5, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "12-21.5s：Oner 與 Zeus 玩 Super Bunny Man 爆笑雙鏡頭"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=erw2I9q62OE",
+        "start": 34.5,
+        "end": 43.8,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @Lovely Legends）",
+        "mute": false,
+        "say": "玩到排位跳出來差點來不及按接受，難怪老李一臉心累！你最愛看T1誰開台？留言告訴我！",
+        "sfx": [{"name": "ding", "at": 0.5}],
+        "note": "34.5-43.8s：兩人一路胡鬧到 42s 排位跳出（避開 47s 原片片尾）"
+      }
+    ],
+    "emphasis": ["T1", "Faker", "韓服菁英", "Oner", "Zeus", "超級兔子人", "笑到快斷氣"],
+    "facts": [
+      "實況精華來源：YouTube @Lovely Legends（erw2I9q62OE，27.6 萬觀看），0–10s 為 Faker 韓服單排畫面，11–44s 為 Oner 與 Zeus 遊玩 Super Bunny Man 畫面。"
+    ],
+    "yt_title": "Faker認真打韓服，Oner跟Zeus竟在旁邊玩這遊戲笑瘋！T1實況超爆笑名場面 #shorts #lol #t1 #faker",
+    "description": "T1 最真實的隊內日常反差！一邊是 Faker 滿臉嚴肅認真爬韓服菁英，另一邊 Oner 跟 Zeus 卻在排隊空檔狂玩超級兔子人笑到差點漏按排位接受，難怪老李一臉心累！\n（旁白為 AI 語音；原實況剪輯來源：T1 Stream／YouTube @Lovely Legends。）",
+    "hashtags": ["英雄聯盟", "LOL", "T1", "Faker", "Oner", "Zeus", "實況精華", "Shorts"]
+  }
+]

@@ -1,0 +1,456 @@
+{
+ "date": "2026-12-05",
+ "for_upload": "2026-12-05（六）白天：kr01（12:00）、kr02（17:00 前，22:00 紅牛盃開打前上完；或 12-04 18:30 領導者改切 KRX 官宣版 kr03a）；2026-12-06（日）10:00–12:00：W49_S1（賽後導流 19:00 W49 長片）",
+ "domain": "gaming",
+ "topic_code": "kr-lol",
+ "checked_at_tw": "2026-12-04 15:25",
+ "leader_gate_applied": "完整依 Claude Code 2026-12-04 15:40 leader_gate 執行：1) 今日僅交 2 個可剪構想：kr01 Zeus 首播 Part 2（t1_live，E2=A 25–35s，嚴格 0 重疊 Part 1 秒數，僅切 8aZLkgHa61M 之 381.8–448.9s 全新看回歸片吐槽長髮與冠軍戒橋段）、kr02 t1_live 備案（E2=B 46–56s，採 T1 Faker 官方 11-29 破百萬新片 HgwGZ9JClRg，非 Zeus 首播、非買兩台車，導流 Faker 長片 1DsmJmlKfG8）；2) 另寫 W49_S1 紅牛盃賽後導流選題方向（standby，12-06 早領導者事實關核准賽果與官方 VOD 後才剪）；3) 全篇嚴禁「Zeus、Keria 缺席／Untara、Rekkles 補位」角度，亦不預寫任何比分或勝負；4) 12-04 18:30 KRX 官宣版 kr03a 沿用 2026-12-04_kr-lol.json 既有骨架。",
+ "ab_assignment_from_leader_gate": {
+  "kr01_1205_1200": "E1=B（零頻道名、零訂閱提示，純故事循環）／E2=A（25–35 秒單一爆笑瞬間）／E3=A（12-05 奇數日投票型置頂）",
+  "kr02_1205_before_1700": "E1=A（65–75% 高潮點 2 秒角落跳字或倒數第 2 句提熊博士＋指路長片，≤14 字不壓臉不破循環）／E2=B（46–56 秒多段串聯＋旁白鋪陳）／E3=A（12-05 奇數日投票型置頂）",
+  "W49_S1_1206_1000": "E1=A（指路 19:00 W49 紅牛盃復盤長片，≤14 字）／E2=null（lck_news 標準 46–55s）／E3=不列入（依 leader_gate 置頂直接指向 W49 長片）"
+ },
+ "news_scan_24h": {
+  "scanned_at_tw": "2026-12-04 15:10",
+  "sources": [
+   "Inven LoL (https://www.inven.co.kr/webzine/news/?site=lol)",
+   "T1 官方 YouTube (UCJprx3bX49vNl6Bcw01Cwfg) & T1 Faker 官方 YouTube (@T1_Faker)",
+   "Red Bull Gaming / Red Bull Esports YouTube & Leaguepedia 2026 API",
+   "find_videos.py gaming --range day (T1 STREAM HIGHLIGHTS / T1 페이커 방송 / LCK 오피셜)"
+  ],
+  "summary": [
+   "至 12-04 15:25 台灣時間，KRX（12-04 18:00 TW / 19:00 KST）尚未發表官宣；韓網熱度仍圍繞 Viper 離開 BLG（gbiwM_t5-Oc／OraEwor6l9c），未官宣前嚴守紅線不寫去向。",
+   "Inven 近 24–48 小時頭條為 SOOP 12/5 巴塞隆納紅牛盃韓國官方直播（news=324168）、Chzzk Cup 12/5–6 LoL Park 線下季後賽（news=324203，實況主賽事）、Riot 文化財展示（news=324201），無新 LCK 一軍轉會官宣。",
+   "T1 Faker 官方頻道 11-29 上傳《'울 밑 뱅 밑 페' 가 실존하는 게임》（HgwGZ9JClRg）已衝破 106 萬觀看，且尚未被本頻道使用（data/used.json 查無紀錄），為今日 kr02 t1_live B 組首選。"
+  ]
+ },
+ "items": [
+  {
+   "id": "kr01",
+   "priority": 1,
+   "urgent": true,
+   "series": "t1_live",
+   "length_class": "A",
+   "ab_notes": "依 leader_gate：E1=B（零頻道名、零訂閱提示，純故事循環）、E2=A（25–35 秒單一爆笑瞬間高密度直切）、E3=A（12-05 奇數日投票型置頂＋指路長片 Vsz2fNrdR58）；排 2026-12-05（六）12:00 上架。",
+   "related_long_video": {
+    "id": "Vsz2fNrdR58",
+    "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!"
+   },
+   "topic": "Zeus 首播偷看自己 T1 回歸大片！瘋狂吐槽長髮像廢人、誇自己手指可愛，看到「兩枚世界冠軍戒」當場害羞自招",
+   "why_now": "承接頻道 80,739 爆款 Part 1（eByMUW_xDtg，18.3h 再衝 +19,961）與外部 T1 Zeus 日均 19,890 熱度，啟動營利計畫「高速成長爆款做 Part 2 續集」；原片 8aZLkgHa61M 已逼近 300 萬觀看（2,989,242），本支嚴格只切 Part 1 完全未用之 381.8–448.9s「自看回歸官宣片＋吐槽長髮＋兩枚冠軍戒害羞反應」單一爆笑橋段，完美符合 E2 A 組 25–35 秒並導流 Vsz2fNrdR58。",
+   "first_frame": "第 1 格立刻有動作與聲音（不淡入、不放靜態標題卡）：381.8s Zeus 穿 T1 西裝抓著自己頭髮大笑＋左上角彈出過去蓬鬆長髮對比照「求留回屁股頭」，開頭 2 秒快速前提旁白或直進原聲。",
+   "no_context_ok": true,
+   "no_context_reason": "「剛拍完帥氣電影級回歸預告片的兩屆世界冠軍，直播看自己帥照卻全程瘋狂自黑：嫌頭髮像廢人、誇自己手指可愛、連戴兩枚世界賽冠軍戒都害羞說『是工作人員叫我從家裡帶來的』」——超強反差萌，零電競背景也能秒笑。",
+   "angle": "T1 幫 Zeus 拍的閃電回歸片帥到封神，本人首播開看卻一秒破功！先自爆拍片時頭髮太長活像廢人、隔天立刻衝去剪短；看到自己黑靴推門認真補充「這也是我的腳」，特寫兩枚世界冠軍戒居然嫌比例可惜、誇手指可愛，最後還臉紅坦白「戴兩枚有點害羞，是工作人員說需要我才從家裡翻出來帶的」！",
+   "title_ideas": [
+    "看自己 T1 回歸片一秒破功！Zeus 嫌長髮像廢人，戴兩枚世界冠軍戒竟害羞自招！ #Shorts",
+    "兩冠王看回歸大片超反差？Zeus 誇自己手指可愛，竟害羞招認冠軍戒從家裡翻出來！ #Shorts"
+   ],
+   "next_hook": "T1 Zeus回家了，明年誓言為LCK討回顏面!（自家 9 分鐘深度長片 Vsz2fNrdR58）",
+   "poll_question": "Zeus 首播看自己回歸片哪一句最反差萌？A. 自爆頭髮長到像廢人隔天衝去剪 / B. 看帥氣王座特寫卻誇自己「手指很可愛」 / C. 害羞坦白「兩枚世界冠軍戒是從家裡翻來帶的」",
+   "part1_overlap_check": "已逐段核對 data/plans/2026-12-01_kr-lol.json：Part 1 僅使用 8aZLkgHa61M 之 24.0–26.0s、27.7–29.8s、30.2–32.0s、72.6–75.8s、182.5–188.8s、233.0–239.0s、243.0–246.7s、264.8–266.8s、312.8–315.0s、322.4–329.8s、452.6–454.8s、469.5–478.6s。本支 Part 2 所有片段皆落在 381.8–448.9s，與 Part 1 重疊秒數為 0.0 秒！",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "T1 官方 YouTube 於 2026-11-30 上傳 Zeus 回歸後首次直播精華《우스가 왔스》（英文標題：Good Zeus, Everyone!⚡，長 494 秒，2026-12-04 實查觀看 2,989,242），為 T1 STREAM HIGHLIGHTS 2026 官方剪輯，內建同步韓英雙語字幕。",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "time_tw": "2026-12-04 15:20",
+     "checked_by": "yt-dlp metadata + transcript.py (ko) + listen.py (ko) + peek.py"
+    },
+    {
+     "id": "F2",
+     "level": "official",
+     "text": "片中 381.8–399.3s 原聲（經 listen.py --lang ko 與 peek 381–399s 官方燒錄韓英雙語字幕雙核確認）：粉絲留言要他留回「屁股頭（엉덩이 머리）」，Zeus 摸頭自嘲世界賽前剪完頭髮後就沒再剪過，一直過得「像個廢人一樣（폐인처럼 살고 있었거든요 / I was just living like a total hermit）」，拍 T1 閃電回歸片時覺得頭髮太長看起來很怪，隔天立刻去剪短了。（※注意：YouTube 自動字幕將 폐인처럼 誤辨識為 페이커처럼，官方內嵌韓英字幕與 listen.py 皆確認是 폐인처럼，嚴禁誤寫成 Faker！）",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "time_tw": "2026-12-04 15:22",
+     "checked_by": "listen.py --lang ko (380-404s) + peek.py (380-405s every 3s)"
+    },
+    {
+     "id": "F3",
+     "level": "official",
+     "text": "片中 408.0–448.9s 原聲（經 listen.py --lang ko 與 peek 406–418s、426–449s 逐秒抽格雙核確認）：Zeus 首播現場打開自己的 T1 回歸官宣片《Welcome Back Home, Zeus》一起看，看到推門黑靴特寫說「這也是我的腳（이것도 제 발이거든요）」，接著吐槽背影「頭髮真的好長（머리 많이 길다）」；看到手戴 2023、2024 兩枚世界賽冠軍戒指按在紅皮王座上，先說「比例有點可惜（비율 살짝 아쉽네）」，馬上笑誇「手指長得滿可愛的（손가락 귀엽게 생겼고）」；最後看到大螢幕奪冠畫面害羞坦言「戴兩枚戒指其實有點害羞（반지 두 개면 살짝 부끄럽긴 한데）」，自招「因為工作人員說需要，我就從家裡東翻西找帶過來了（주섬주섬 가져왔습니다 집에서, 필요하다 하셔 가지고）」。",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "time_tw": "2026-12-04 15:24",
+     "checked_by": "listen.py --lang ko (426-449s, 444-449s) + peek.py --every 1 (406-418s, 426-449s)"
+    },
+    {
+     "id": "F4",
+     "level": "official",
+     "text": "Zeus 所觀看之 T1 官方回歸官宣片《Welcome Back Home, Zeus》於 2026-11-25 發布，片中即呈現 Zeus 手戴兩枚世界賽冠軍戒指（2023、2024 T1 奪冠）走向紅皮王座與重溫奪冠畫面。",
+     "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+     "time_tw": "2026-12-04 15:10",
+     "checked_by": "T1 官方 YouTube 核對一致"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "start": 381.8,
+     "end": 388.1,
+     "sees": "381–384s Zeus 穿黑西裝別紅花伸手抓自己頭髮＋左上角彈出過去蓬鬆長髮照片與留言「엉덩이 머리로 돌아와 주세요（請留回屁股頭）」→ 387s Zeus 一臉認真說自己像廢人一樣過生活（peek 381、384、387s 格確認）。左上 T1 STREAM HIGHLIGHTS 標誌、右上 T1 浮水印、左下 Samsung Odyssey、下緣官方韓英雙語字幕。",
+     "says_ko": "제가 월즈 가기 전에 머리 자르고 한 번도 안 자르고 그냥 폐인처럼 살고 있었거든요",
+     "says_zh": "我世界賽前剪完頭髮後就沒再剪過，一直過得像個廢人一樣",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（381.8–388.1s）＋peek 384/387s 確認，原詞為 폐인처럼（廢人），非自動字幕誤辨之 Faker",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌（保留不遮蓋）",
+     "credit": "T1 官方 YouTube（2026-11-30《우스가 왔스》）",
+     "use": "第 1 段（約 6.3s；開頭可先用 381.0–383.2s 抓頭髮動作疊 2.2s 快節奏前提旁白「看自己回歸大片，Zeus 竟一秒破功！」，第 1 格直接有動作有聲，再接 383.2–388.1s 或直接進原聲）"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "start": 394.5,
+     "end": 399.3,
+     "sees": "Zeus 滿版近景對著鏡頭比劃自己頭髮、苦笑吐槽拍片時頭髮太長看起來怪怪的，隔天馬上衝去剪掉（peek 396、399s 格確認）。",
+     "says_ko": "그거 찍을 때 머리가 너무 길어서 이상해 보여 가지고, 그 다음 날에 바로 머리 자르고 왔어",
+     "says_zh": "拍那支片時頭髮太長看起來怪怪的，隔天就馬上跑去剪掉了",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（394.5–399.2s）確認切點完全對齊",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-11-30《우스가 왔스》）",
+     "use": "第 2 段（約 4.8s，緊接 c1，點出「拍完隔天就受不了去剪髮」笑點）"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "start": 408.0,
+     "end": 411.2,
+     "sees": "畫面切入暗黑電影感 T1 回歸片：黑靴推門踏入光束，右下角 Zeus 視訊框一臉正經盯螢幕補充「這也是我的腳」（peek --every 1 的 408、409、410、411s 確認；414.5–416.6s 可選加 2.1s 吐槽「머리 많이 길다 頭髮真的好長」）。",
+     "says_ko": "딱 문 열고, 이것도 제 발이거든요",
+     "says_zh": "門一打開，這也是我的腳喔",
+     "burned_subs": true,
+     "voice_located": "已用 transcript ko（408.1–411.2s）＋peek 408–411s 逐秒官方字幕確認",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-11-30《우스가 왔스》）",
+     "use": "第 3 段（約 3.2s，從單人談話瞬間切換成「電影感回歸片＋右下視訊反應」，視覺大變換；建議用 stream_stack.py 做上回歸片、下 Zeus 表情放大！）"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "start": 429.5,
+     "end": 434.2,
+     "sees": "430s 電影級大特寫：Zeus 手上戴著兩枚閃亮世界賽冠軍戒指輕撫暗紅皮王座→ 431–433s 側影與手背特寫，右下角 Zeus 微笑自評「比例稍微可惜、手指長得滿可愛的」（peek --every 1 的 429–434s 確認）。",
+     "says_ko": "비율 살짝 아쉽네, 손가락 귀엽게 생겼고",
+     "says_zh": "比例有點可惜，不過手指長得滿可愛的",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（426.8–436.4s）＋peek 430–433s 逐秒確認（427.0–429.5s 另有一句「아쉬운데?」可依總長決定是否併入）",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-11-30《우스가 왔스》）",
+     "use": "第 4 段（約 4.7s，兩枚世界賽冠軍戒特寫是全片最高視覺張力格，反差配「誇自己手指可愛」笑點！）"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "start": 436.6,
+     "end": 440.5,
+     "sees": "437–439s 巨型舞台螢幕亮起 2023／2024 世界賽奪冠擁抱畫面，右下角 Zeus 看著畫面抿嘴害羞微笑說「戴兩枚戒指其實有點害羞啦」（peek --every 1 的 437–440s 確認）。",
+     "says_ko": "반지 두 개면 살짝 부끄럽긴 한데",
+     "says_zh": "戴兩枚戒指其實有點害羞啦",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（436.4–440.4s）＋peek 437–439s 逐秒官方字幕確認",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-11-30《우스가 왔스》）",
+     "use": "第 5 段（約 3.9s，凡爾賽式害羞最高潮）"
+    },
+    {
+     "id": "c6",
+     "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+     "start": 444.9,
+     "end": 448.9,
+     "sees": "445–447s 大螢幕播 2024 世界賽高舉召喚師獎盃與 Zeus 燦笑特寫，右下角西裝 Zeus 認真坦白「因為工作人員說需要，我就從家裡東翻西找帶過來了」（peek --every 1 的 445–448s 確認，嚴格於 448.9s 切出，與 Part 1 的 452.6s 保持安全間距）。",
+     "says_ko": "주섬주섬 가져왔습니다 집에서, 필요하다 하셔 가지고",
+     "says_zh": "我就從家裡東翻西找帶過來了，他們說需要嘛",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（444.9–448.9s）＋peek 445–448s 逐秒官方字幕確認",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-11-30《우스가 왔스》）",
+     "use": "第 6 段爆笑反差收尾（約 4.0s，直接原聲收尾接回開頭循環，嚴禁超過 449.0s）"
+    }
+   ],
+   "cover": "強烈建議挑 c4 的 430.0s（兩枚閃亮世界賽冠軍戒特寫＋右下西裝 Zeus 微笑，視覺衝擊力滿分）或 c1 的 381.5s（Zeus 抓頭髮＋左上舊屁股頭照片反差）；tag 填「T1實況」（綠 #22C55E，照 series.json），大字「戴兩枚冠軍戒|Zeus竟喊害羞」（每行 ≤7 字不壓臉；下緣開 cover_subs 霧化原片字幕）。",
+   "copyright_risk": "中：T1 隊伍官方 YouTube 實況精華（標註出處、保留左上與右上 T1 浮水印、總長嚴控 25–35 秒）。",
+   "suggest": {
+    "mode": "highlight（開頭 2–3s 快速前提旁白＋中段 1 句 2s 轉折解說旁白，主體 c1–c6 保留韓文原聲＋繁中字幕，總長約 30–33 秒）",
+    "length": "25–35 秒（E2 A 組）",
+    "look": "pop（與 kr02 錯開）",
+    "sub_font": "huninn"
+   },
+   "editor_notes": [
+    "【營利審核新規必守】1) 第 1 格（0.0s）立刻要有動作與聲音，禁止淡入或靜態標題卡；2) 必須有自家加工：開頭簡短前提旁白＋中段過場解說＋≥3 個關鍵解說跳字（例「像廢人？」「兩枚世界冠軍戒」「凡爾賽自招」）＋6 段跨時間重組，絕不能只是原片直搬加翻譯；3) 結尾無縫接回開頭循環。",
+    "【A/B 規格】本支為 E1=B（零頻道名、零訂閱提示，純故事循環）、E2=A（嚴格控制在 25–35 秒，建議 30–33 秒）、E3=A（12-05 奇數日投票型置頂）。",
+    "【配音新規】開頭／過場旁白一律使用台灣男聲 zh-TW-YunJheNeural、Shorts 語速 +10%（不得碰 assets/tts_pronunciation.json 鎖定念法）。",
+    "【版面建議】c3–c6（408–448s）為 16:9 回歸片＋右下角 Zeus 視訊框，建議使用 tools/stream_stack.py 做成上回歸片、下 Zeus 臉部放大的 9:16 分割畫面，並對原片下緣韓英字幕開 cover_subs 霧化避免疊字。",
+    "【事實防呆】1) 嚴禁把 386s 的 폐인처럼（像廢人一樣）誤寫成 Faker；2) 8aZLkgHa61M 是 2026-11-30 上傳的回歸首播精華，旁白說「Zeus 回歸首播」即可，不要說「昨天剛直播」；3) 剪完務必跑 listen.py --file short.mp4 確認每段繁中字幕與韓文原聲對齊。"
+   ]
+  },
+  {
+   "id": "kr02",
+   "priority": 2,
+   "urgent": false,
+   "series": "t1_live",
+   "length_class": "B",
+   "ab_notes": "依 leader_gate：E1=A（65–75% 高潮點加 2 秒角落跳字「訂閱熊博士｜追T1日常」或倒數第 2 句提熊博士＋指路長片，≤14 字不壓臉不破循環）、E2=B（46–56 秒多段串聯＋旁白鋪陳，與 kr01 A 組 30s 對照）、E3=A（12-05 奇數日投票型置頂）；排 2026-12-05（六）17:00 前上架（22:00 紅牛盃開打前上完）。※註：若 12-04 18:30 KRX 官宣 Viper，由領導者決定此檔期改上 2026-12-04_kr-lol.json 之 kr03a。",
+   "related_long_video": {
+    "id": "1DsmJmlKfG8",
+    "title": "Faker 相關深度長片（目前 82 觀看，藉百萬級 Faker 話題直接灌流）"
+   },
+   "topic": "Faker 花 1.5 小時親手寫遊戲！叫 Wolf、Bang 來測試先偷嘴 Untara 光榮倒數第一，被逼下場竟「踩反拍偷吃步」把老隊友看傻！",
+   "why_now": "完全符合 leader_gate「非 Zeus 首播、非買兩台車」且為最新高爆款 T1 實況日常：T1 Faker 官方 YouTube 2026-11-29 上傳《'울 밑 뱅 밑 페' 가 실존하는 게임》（HgwGZ9JClRg）5 天已衝破 106 萬觀看（1,062,587），主角為 Faker＋老隊友 Wolf、Bang，還當場偷臭隔天要出征紅牛盃的 Untara，多段互動高密度反轉，非常適合 E2 B 組 46–56 秒多段串聯＋旁白鋪陳，並能替僅 82 觀看的自家 Faker 長片（1DsmJmlKfG8）灌流！",
+   "first_frame": "第 1 格立刻有動作與聲音（不淡入、不放靜態標題卡）：454–460s 左側《蓋高 T1 總部大樓》方塊疾速堆疊＋右側 Faker 認真操作、Bang 與 Wolf 抱胸在後面看傻眼喊「踩反拍？！」，或 151–156s Faker 突然問「做《拆掉 T1 總部》會怎樣？」工作人員笑回「伺服器會炸掉！」",
+   "no_context_ok": true,
+   "no_context_reason": "「電競神級選手 Faker 花 1.5 小時親手做了一款《蓋高 T1 總部大樓》小遊戲，找兩個老隊友來測，先嘴隊友誰會墊底、被工作人員吐槽『做成拆大樓伺服器會炸』，老隊友互相喊拍搞心態崩盤，最後逼開發者自己玩竟然靠踩反拍偷吃步破關」——全員綜藝感拉滿，不懂 LoL 也能從頭笑到尾。",
+   "angle": "Faker 不打 LoL 改行當遊戲開發者，只花 1.5 小時就做出《蓋高 T1 總部大樓》，還把老隊友 Wolf 跟 Bang 抓來當 QA！開玩前先點名 Untara 是「光榮的倒數第一」，又突發奇想問「做成《拆掉 T1 總部》會怎樣？」被工作人員秒回「伺服器會炸掉」；結果 Wolf 玩到 31 樓被 Bang 狂喊「喔！喔！」帶偏氣炸，最後逼 Faker 親自下場，嘴硬說開發和玩遊戲是兩回事的他，竟然靠「停一拍踩反拍」偷吃步蓋上 25 樓把老戰友徹底看傻！",
+   "title_ideas": [
+    "Faker 花 1.5 小時寫出 T1 蓋樓遊戲！先嘴 Untara 墊底，被逼試玩竟靠這招看傻 Wolf 和 Bang！ #Shorts",
+    "改成《拆掉 T1 總部》伺服器會炸？Faker 當遊戲開發者找老隊友測試，最後一招全場笑瘋！ #Shorts"
+   ],
+   "next_hook": "Faker 傳奇故事點左下角看長片（1DsmJmlKfG8）",
+   "poll_question": "Faker 開發的《蓋高 T1 總部大樓》番外哪一幕最爆笑？A. Faker 笑問「做成拆大樓會怎樣」工作人員秒回伺服器會炸 / B. Bang 全程狂喊「喔！喔！」把 Wolf 帶偏到 31 樓崩盤 / C. Faker 嘴硬不擅長玩結果靠「踩反拍偷吃步」看傻老隊友",
+   "used_check": "已查 data/used.json 全表（148 筆）：HgwGZ9JClRg 與 1oqzo5Huc94 皆從未使用過，與 Zeus 首播（8aZLkgHa61M）及 Oner×Peyz 買兩台車（YHHzLYWUFTA）完全無關。",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "T1 Faker 官方 YouTube 於 2026-11-28 上傳《T1 Everywhere : Faker Game Development EP.1》（1oqzo5Huc94，觀看 447,251），Faker 在限時 1.5 小時內親手開發粉絲向小遊戲《蓋高 T1 總部大樓（T1 사옥 쌓기）》；隔日 2026-11-29 上傳番外篇《'울 밑 뱅 밑 페' 가 실존하는 게임》（HgwGZ9JClRg，長 637 秒，2026-12-04 實查觀看 1,062,587，具官方人工繁中／英／越字幕），找來前隊友 Wolf（李宰完）與 Bang（裴俊植）擔任 QA 測試員。",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "url2": "https://www.youtube.com/watch?v=1oqzo5Huc94",
+     "time_tw": "2026-12-04 15:20",
+     "checked_by": "yt-dlp metadata + hotspots.py + transcript.py (zh) + peek.py"
+    },
+    {
+     "id": "F2",
+     "level": "official",
+     "text": "片中 20.4–45.1s 原聲（經 listen.py --lang ko 與 peek 19–43s 驗證）：Wolf、Bang 以「QA 專家」登場說要來幫 Faker 評鑑，Faker 面無表情小聲吐槽「不是我請來的（제가 모신 건 아닌데）」，並先提醒因為只有 1 個半小時製作時間，完成度可能沒那麼高。",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "time_tw": "2026-12-04 15:21",
+     "checked_by": "listen.py --lang ko (20-45s) + peek.py (15-45s every 3s)"
+    },
+    {
+     "id": "F3",
+     "level": "official",
+     "text": "片中 125.9–157.8s 原聲（經 listen.py --lang ko 與 peek 127–157s 驗證）：被問到誰會墊底時，Faker 先說「倒數第一…珉析（Keria）？不對珉析應該會玩得很好」，隨即點名「義進（Untara）！說不定會拿下光榮的倒數第一」，又連忙解釋「絕對不是貶低，是叫我硬選才選的」；接著突發奇想問「如果是《拆掉 T1 總部大樓（T1 사옥 부수기）》會怎樣？」，現場工作人員立刻笑回「應該會超火爆、伺服器會炸掉（폭발적이었을 것 같아요 / 서버가 터졌을 것 같아요）」，Faker 當場大笑。",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "time_tw": "2026-12-04 15:21",
+     "checked_by": "listen.py --lang ko (125-159s) + peek.py (102-160s every 3s)"
+    },
+    {
+     "id": "F4",
+     "level": "official",
+     "text": "片中 407–425s 原聲（經 listen.py --lang ko 417–427s 與 peek 406–427s 驗證）：Wolf 試玩蓋到 31 樓時，站在身後的 Bang 全程跟著節拍狂喊「喔！喔！（오! 어!）」，導致 Wolf 失誤崩盤止步 31 樓，Wolf 邊笑邊回頭大喊「被『喔喔』帶偏了！都是你害的，我快瘋了（당신 때문에 말려요 / 나 미치겠어요）」，Bang 抱胸淡定回「別怪別人（남탓하지 마시고요）」。",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "time_tw": "2026-12-04 15:24",
+     "checked_by": "listen.py --lang ko (417-427s) + peek.py (406-427s every 3s)"
+    },
+    {
+     "id": "F5",
+     "level": "official",
+     "text": "片中 444.9–491.0s 原聲（經 listen.py --lang ko 與 peek 444–492s 驗證）：Bang 邀開發者親自玩一次，Wolf 補刀「開發者要拿第一才行」，Faker 坐下前認真辯稱「開發和玩遊戲是兩回事（개발하는 거랑 게임하는 거랑 다릅니다）」，被 Wolf 吐槽「很可疑喔？（의심스럽거든요?）」；結果 Faker 一上場竟故意停一拍「踩反拍」對節奏（여기서 엇박으로? / 한 번 쉬었다가?）順利蓋到 25 樓完成大樓，下一局繼續偷吃步讓 Bang 與 Wolf 看傻吐槽「真的超會偷吃步／取巧（진짜 얍삽이시다 / 얍삽이 잘 쓰신다）」。",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "time_tw": "2026-12-04 15:25",
+     "checked_by": "listen.py --lang ko (443-493s, 480-492s) + peek.py (444-492s every 3s)"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "start": 33.6,
+     "end": 44.8,
+     "sees": "34s Faker 穿紅白 T1 外套坐電腦前一本正經吐槽「不是我請來的」→ 37s Wolf 與 Bang 在旁笑問「你不會傷心吧？」Faker 認真催「請直說」→ 40–43s Faker 舉手解釋「只有一個半小時製作時間」（peek 34、37、40、43s 確認）。畫面左上角有 T1 Everywhere 可愛標誌、下緣有官方韓文字幕。",
+     "says_ko": "[Faker] ...제가 모신 건 아닌데. [Wolf] 상처 안 받으시겠어요? [Faker] 진짜 해주세요, 피드백 무조건 해주셔야 돼요. 1시간 반밖에 만들 시간이 없어 가지고",
+     "says_zh": "（Faker）…其實不是我請來的。（Wolf）說實話你不會傷心吧？（Faker）請直說，一定要給回饋！先說一下，我只有一個半小時能做",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（33.6–45.1s）＋官方人工 zh 字幕（33.8–44.1s）雙核對齊",
+     "watermark": "左上 T1 Everywhere 標誌（保留不遮蓋）",
+     "credit": "T1 Faker 官方 YouTube（2026-11-29）",
+     "use": "第 1 段（約 9–11s，開頭 3s 快速前提旁白壓在 19s Wolf/Bang 登場或 176s 遊戲畫面後直切 c1，快速交代「Faker 1.5 小時寫遊戲＋找老隊友測」背景）"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "start": 126.5,
+     "end": 139.5,
+     "sees": "127–130s Faker 正面思考倒數第一先說 Keria 又改口 → 133–136s 畫面彈出戴提摩帽的 Untara 大頭照＋大字「의진이! / 영광의 꼴찌（光榮的倒數第一）」（peek 127、130、133、136s 確認）。",
+     "says_ko": "꼴찌는... 민석이? 아니 민석이는 잘할 것 같은데. 의진이! 의진이가 왠지 영광의 꼴찌 자리를 차지할 수도 있지 않을까",
+     "says_zh": "倒數第一的話…珉析（Keria）？不對他應該很強。義進（Untara）！總覺得光榮的倒數第一說不定會是他",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（125.9–139.5s）＋官方人工 zh 字幕（126.4–139.5s）雙核對齊",
+     "watermark": "左上 T1 Everywhere 標誌",
+     "credit": "T1 Faker 官方 YouTube（2026-11-29）",
+     "use": "第 2 段（約 10–12s，可精剪 131.8–139.5s 7.7s 直切 Untara 笑點，超緊扣明晚紅牛盃出賽成員話題！）"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "start": 150.8,
+     "end": 157.8,
+     "sees": "151s Faker 面無表情認真發問「如果做成《拆掉 T1 總部大樓》會怎樣？」→ 154–157s 工作人員齊聲笑喊「應該會超火爆、伺服器會炸掉」，Faker 露齒大笑回「喔真的嗎？」（peek 151、154、157s 確認）。",
+     "says_ko": "[Faker] <T1 사옥 부수기>였다면 어땠을까? [STAFF] 폭발적이었을 것 같아요, 서버가 터졌을 것 같아요. [Faker] 아 그래요?",
+     "says_zh": "（Faker）如果做成《拆掉 T1 總部大樓》會怎樣？（工作人員）應該會超火爆、伺服器會炸掉！（Faker）喔真的嗎哈哈？",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（150.9–157.8s）＋官方人工 zh 字幕（150.8–157.7s）雙核對齊",
+     "watermark": "左上 T1 Everywhere 標誌",
+     "credit": "T1 Faker 官方 YouTube（2026-11-29）",
+     "use": "第 3 段（約 7.0s，全片最有社群梗共鳴的爆笑金句，超適合放中段高潮或開頭前 3 秒預告鉤子！）"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "start": 412.5,
+     "end": 425.2,
+     "sees": "413–416s 左側遊戲塔疊到 22F→31F、右側 Bang 抱胸狂喊「어! 어!」，Faker 在旁偷笑 → 419s 31F 崩盤 Wolf 仰頭大笑喊被帶偏 → 422–425s Wolf 轉身指著 Bang 喊「都是你害的！我快瘋了！」Bang 笑回「別怪別人」（peek 413、416、419、422、425s 確認）。",
+     "says_ko": "[Bang] 어! 어! 어! [Wolf] 어이 어이에 말렸네;;; 당신 때문에 말려요, 나 미치겠어요! [Bang] 남탓하지 마시고요",
+     "says_zh": "（Bang）喔！喔！喔！（Wolf）被你「喔喔」帶偏了！都是你害的，我快瘋了！（Bang）別怪別人嘛",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（418.4–424.7s）＋官方人工 zh 字幕（412.9–426.9s）雙核對齊",
+     "watermark": "左上 T1 Everywhere 標誌",
+     "credit": "T1 Faker 官方 YouTube（2026-11-29）",
+     "use": "第 4 段（約 10–12s，老隊友互搞綜藝高潮；412.5–419.9s 左右雙欄構圖可用 tools/stream_stack.py 做成上遊戲塔、下三人實拍放大！）"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "start": 448.5,
+     "end": 463.4,
+     "sees": "448–451s Faker 坐下辯稱「開發跟玩遊戲是兩回事」，Wolf 皺眉吐槽「很可疑喔？」→ 454–463s 左右雙欄：Faker 表情超淡定靠「停一拍踩反拍」從 17F 飆到 24F，Bang 跟 Wolf 在後面直接看傻（peek 448、451、454、457、460、463s 確認）。",
+     "says_ko": "[Faker] 개발하는 거랑 게임하는 거랑 다릅니다. [Wolf] 의심스럽거든요? [Bang] 여기서 엇박으로? [Wolf] 한 번 쉬었다가? [Bang] 아 이렇게 하는 거구나?!",
+     "says_zh": "（Faker）開發和玩遊戲是兩回事。（Wolf）很可疑喔？（Bang）你在這踩反拍？（Wolf）還停一拍？！（Bang）蛤？原來是這樣玩的？！",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（448.5–463.3s）＋官方人工 zh 字幕（448.8–463.4s）雙核對齊",
+     "watermark": "左上 T1 Everywhere 標誌",
+     "credit": "T1 Faker 官方 YouTube（2026-11-29）",
+     "use": "第 5 段（約 12–14s，結尾反轉大高潮！並可選接 c6 的 485–489.5s 兩老隊友吐槽「真的超會偷吃步」做爆笑收尾）"
+    },
+    {
+     "id": "c6",
+     "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
+     "start": 484.5,
+     "end": 489.5,
+     "sees": "487s 左右雙欄：Faker 淡定繼續用反拍技巧蓋到 17F，身後 Bang 與 Wolf 笑著齊聲吐槽「真的超會偷吃步／取巧（진짜 얍삽이시다 / 얍삽이 잘 쓰신다）」（peek 484、487、490s 確認）。",
+     "says_ko": "[Bang] 진짜 얍삽이시다. [Wolf] 얍삽이 잘 쓰신다",
+     "says_zh": "（Bang）真的超會偷吃步！（Wolf）取巧招用得真順！",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（484.5–489.5s）＋官方人工 zh 字幕（485.7–489.5s）雙核對齊",
+     "watermark": "左上 T1 Everywhere 標誌",
+     "credit": "T1 Faker 官方 YouTube（2026-11-29）",
+     "use": "第 6 段收尾補刀（約 5.0s，接回開頭形成循環）"
+    }
+   ],
+   "cover": "建議挑 c3 的 154s（Faker 聽到「拆掉 T1 總部伺服器會炸」大笑特寫，極具反差）或 c5 的 451s（Faker 嘴硬「開發和玩遊戲是兩回事」＋Wolf 懷疑眼神同框），tag 填「T1實況」（綠 #22C55E，照 series.json），大字「Faker寫遊戲|踩反拍看傻隊友」或「做拆T1總部|伺服器會炸掉」（每行 ≤7 字不壓臉；下緣開 cover_subs 霧化）。",
+   "copyright_risk": "中：T1 Faker 官方 YouTube 頻道自製節目精華（標註出處、保留左上 T1 Everywhere 標誌、總長嚴控 46–56 秒）。",
+   "suggest": {
+    "mode": "highlight（開頭 3s 前提旁白＋中段 2 句 2–3s 轉折旁白串聯，主體 c1–c6 保留韓文原聲＋繁中字幕，總長 50–55 秒）",
+    "length": "46–56 秒（E2 B 組）",
+    "look": "classic 或 meme（與 kr01 的 pop 錯開）",
+    "sub_font": "wenkai"
+   },
+   "editor_notes": [
+    "【營利審核新規必守】1) 第 1 格（0.0s）立刻有動作與聲音，不淡入、不放靜態標題卡；2) 本支為 E2 B 組（46–56 秒多段串聯＋旁白鋪陳），必有開頭前提旁白＋中段轉折解說＋≥4 個解說跳字＋多段重組；3) 結尾無縫接回開頭循環。",
+    "【A/B 規格】依 leader_gate：E1=A（於 65–75% 高潮點約 35–40s 放 2 秒角落跳字「訂閱熊博士｜追T1日常」，或倒數第 2 句口播提熊博士＋指路長片，≤14 字不壓臉不破循環）、E2=B（46–56 秒，建議 52–55 秒）、E3=A（12-05 奇數日投票型置頂）。",
+    "【配音新規】旁白一律用 zh-TW-YunJheNeural（Shorts +10%）；不碰鎖定念法。",
+    "【版面建議】c4（412–419s）、c5（453–463s）、c6（484–489s）原片為「左遊戲塔＋右三人實拍」雙欄構圖，直接用 tools/stream_stack.py 切成上遊戲畫面、下三人實拍放大的 9:16 直式畫面，質感會超好！原片下緣有韓文字幕，請開 cover_subs 霧化。",
+    "【說話者核對】Wolf＝戴眼鏡穿黑 T 較圓潤（本名李宰完）、Bang＝沒戴眼鏡穿黑 T（本名裴俊植）、Faker＝穿紅白 T1 外套；剪完必跑 listen.py --file short.mp4 確認字幕同步。",
+    "【時效備註】原片 11-29 上傳，旁白說「Faker 最新親手開發遊戲影片」即可，勿寫「昨天直播」。"
+   ]
+  },
+  {
+   "id": "W49_S1",
+   "standby": true,
+   "do_not_edit_until_leader_decision": true,
+   "decision_time_tw": "2026-12-06 早上（巴塞隆納紅牛盃三戰結束後，由領導者過事實關確認官方賽果與 VOD 後再派 Scout 補實況秒數並交 Editor 開剪）",
+   "priority": 3,
+   "urgent": false,
+   "series": "lck_news",
+   "length_class": "std",
+   "ab_notes": "依 leader_gate：E1=A（高潮點 2 秒角落跳字「三場復盤點左下角看長片」或倒數第 2 句指路 19:00 W49 長片，≤14 字）；E2=null（lck_news 標準 46–55 秒）；E3=不列入（置頂留言直接指向 12-06 19:00 上架之 W49 巴塞隆納紅牛盃復盤長片）。",
+   "related_long_video": {
+    "id": "W49_TBD_1206_1900",
+    "title": "W49 巴塞隆納紅牛盃 T1 完整復盤長片（12-06 19:00 上架後補綁 ID）"
+   },
+   "topic": "【Standby 選題方向｜W49 長片導流 S1】12/5 巴塞隆納紅牛盃 T1 三戰賽果速報：最炸團戰瞬間與選手賽後真實反應（只講賽果／團戰／反應、不預寫勝負）",
+   "why_now": "2026-12-05 22:00（台灣時間）巴塞隆納紅牛盃開打、T1 三場於 12-06 凌晨登場，12-06 19:00 上架 W49 紅牛盃完整復盤長片；外部 Red Bull T1 日均熱度剛暴漲 10 倍至 16,854。本支排 12-06 10:00–12:00 作為 W49 長片第一波賽後導流 Short，今天僅定方向與預查官方事實，等 12-06 早上賽果與官方 VOD 出爐過領導者事實關後再填入確切比分與 peek 片段。",
+   "hard_redlines": [
+    "【禁用缺席角度】依 12-04 使用者裁示與 leader_gate avoid 第 1 條：標題、封面、開頭與主軸嚴禁再提「少了兩人」「Zeus、Keria 缺席」「Untara、Rekkles 補位」（頻道已有 RzybQZCmW4s、fPgPCYIjAS8、zJzrnTgprGk 三支），本支只聚焦『賽果、關鍵團戰、選手賽後反應』！",
+    "【嚴禁預寫勝負】12-05 賽前絕不假設或猜測任何比分、輸贏或 MVP。",
+    "【時間寫法紅線】依 12-03 leader_fact_gate 核對紅牛官網：只寫「台灣 12/5 晚上 10 點開打、T1 三場在 12/6 凌晨」，不寫單場幾點幾分。",
+    "【轉播版權紅線】賽事轉播畫面一律靜音、每段精短且全片嚴控 ≤58 秒（建議 46–55 秒），不遮浮水印、不用規避偵測手法。"
+   ],
+   "first_frame": "【待 12-06 賽後補齊】第 1 格直接切進巴塞隆納現場最具戲劇張力的一幕（關鍵團戰收割／主堡爆破／選手起立慶祝或錯愕表情，靜音轉播配開頭重擊旁白），不放靜態名單卡、不淡入。",
+   "no_context_ok": true,
+   "no_context_reason": "「世界冠軍 T1 遠征巴塞隆納單日連戰歐洲三強 KC、G2、地主 KOI，最新戰果＋全場最炸團戰＋選手場邊真實反應 50 秒一次看懂」——純戰報與名場面切角，完全不靠舊缺席話題。",
+   "angle": "【待 12-06 賽後擇一最大爆點定案】巴塞隆納紅牛盃剛剛落幕！T1 單日連戰 KC、G2 與地主 Movistar KOI，最終打出【待確認 X 勝 X 敗】——全場最炸裂的一幕出現在對決【待確認對手】的【待確認團戰／操作／Rekkles 碰 Caps／Untara 場上秀／Faker＋Peyz 配合】，賽後【待確認選手】的一句反應更是直接引爆現場！三場完整 BP 與復盤今晚 7 點長片見！",
+   "title_ideas": [
+    "【待賽果】巴塞隆納紅牛盃剛打完！T1 連戰歐洲三強打出 X 勝 X 敗，這波團戰全場沸騰！ #Shorts",
+    "【待賽果】T1 巴塞隆納紅牛盃最炸一幕！Faker 與 Peyz 聯手對決 G2／KC，賽後反應太真實！ #Shorts"
+   ],
+   "next_hook": "今晚 19:00 上架《巴塞隆納紅牛盃 T1 完整復盤》長片（W49，點左下角看三場全拆解）",
+   "poll_question": "【待賽果微調選項】巴塞隆納紅牛盃 T1 三戰你覺得最炸的是哪一幕？A. T1 vs KC【待補焦點操作】 / B. T1 vs G2【待補 Rekkles 對決 Caps 焦點】 / C. T1 vs 地主 MKOI【待補收官戰焦點】",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "Red Bull Gaming 官方 X（2026-09-20，status/2101717751211368519）與官網確認：2026 Red Bull League of Its Own 將於 2026-12-05（14:00 UTC＝台灣 12/5 22:00 開打，T1 三場於 12/6 凌晨登場）在西班牙巴塞隆納 Olímpic Arena（Badalona）舉行。",
+     "url": "https://x.com/redbullgaming/status/2101717751211368519",
+     "time_tw": "2026-12-04 15:20",
+     "checked_by": "Twitter oEmbed API HTTP 200（12-04 實測通過）"
+    },
+    {
+     "id": "F2",
+     "level": "report",
+     "text": "韓媒 Inven 2026-12-03 報導（news=324168，記者 윤서호）：SOOP 負責 12 月 5 日巴塞隆納紅牛盃韓國官方直播，確認參賽四支核心戰隊為 T1、Karmine Corp（KC）、Movistar KOI（MKOI）、G2 Esports。",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324168&site=lol",
+     "time_tw": "2026-12-04 15:20",
+     "checked_by": "Inven 324168 HTTP 200（12-04 實測通過）"
+    },
+    {
+     "id": "F3",
+     "level": "report",
+     "text": "Leaguepedia 2026 Red Bull League of Its Own TournamentPlayers API（2026-12-04 實查最新名單，供賽後對照英雄與選手名用，不炒作缺席）：T1（Untara、Oner、Faker、Peyz、Rekkles）、KC（Canna、SkewMond、kyeahoo、Caliste、Busio）、G2（Rooster、Lyncas、Caps、Hans Sama、Mikyx）、Movistar KOI（BrokenBlade、Elyoya、Jojopyun、Carzzy、Alvaro）。",
+     "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own",
+     "url2": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=TournamentPlayers&fields=Team,Player,Role&where=OverviewPage%3D%272026%20Red%20Bull%20League%20of%20Its%20Own%27",
+     "time_tw": "2026-12-04 15:17",
+     "checked_by": "Leaguepedia Cargo API 12-04 即時拉取核對"
+    },
+    {
+     "id": "F4_TBD",
+     "level": "official",
+     "text": "【待 12-06 早上賽後補齊】T1 vs KC、T1 vs G2、T1 vs Movistar KOI 三場正式比分、BP 英雄（一律核對英雄聯盟台灣官網中文名）、關鍵團戰時間與選手賽後受訪原話（查 Red Bull Esports YouTube VOD／T1 官方 X／Leaguepedia 2026 Scoreboards）。",
+     "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own",
+     "time_tw": "待 2026-12-06 早上補查",
+     "checked_by": "standby 占位，12-06 事實關前必補官方實證網址"
+    }
+   ],
+   "clips": [],
+   "post_match_capture_plan_1206": [
+    "1. Red Bull Esports 官方 YouTube（https://www.youtube.com/@RedBullEsports）：抓 2026 巴塞隆納全場 VOD 或單場精華（T1 vs KC／G2／MKOI），用 peek.py 親眼挑 3–4 段高張力團戰與主堡瞬間（靜音、每段 4–8s）。",
+    "2. Red Bull Gaming／T1 官方 X（@redbullgaming、@T1LoL）與 T1 官方 YouTube：抓巴塞隆納舞台慶祝／賽後受訪原聲（若有乾淨英文或韓文訪談，務必以 transcript.py＋listen.py 聲音定位 5–8s 原聲金句）。",
+    "3. Untara 個人頻道（@Untara）：檢查 12-06 早上是否釋出巴塞隆納現場花絮或隊內語音。",
+    "4. Leaguepedia 2026 條目：核對最終比分、實際出賽名單、所有登場英雄轉官方台灣中文名，並做 1 張直式賽果速報卡（card.py 1080x1920, inline: true, title 留空）。"
+   ],
+   "cover": "【待 12-06 賽後挑格】從巴塞隆納現場官方畫面挑最具情緒張力的一格（Faker／Peyz／Rekkles／Untara 賽場慶祝或關鍵對決特寫），tag 填「LCK快報」（紅 #E11D48，照 series.json），大字「紅牛盃剛打完！|T1三戰結果揭曉」（只聚焦賽果與操作，每行 ≤7 字）。",
+   "copyright_risk": "高：含 Red Bull Esports 官方賽事轉播（全片轉播段靜音、總長嚴控 46–55 秒且一律 ≤58 秒、不遮浮水印、配 Kevin MacLeod CC BY 4.0 音樂）。",
+   "suggest": {
+    "mode": "narrated（快節奏賽果速報＋1 張直式三戰戰績卡＋可選 1 段 5–8s 賽後原聲反應）",
+    "length": "46–55 秒（std，一律 ≤58 秒）",
+    "look": "news（與 kr01 pop、kr02 classic 錯開）",
+    "sub_font": "wenkai"
+   },
+   "editor_notes": [
+    "⚠️ 嚴禁在 12-06 早上領導者事實關核准賽果與官方片段前開剪本支！",
+    "【紅線】全片標題、封面、旁白、跳字嚴禁出現「Zeus、Keria 缺席／少了兩人／Untara、Rekkles 補位」角度，單純講巴塞隆納賽果、團戰與賽後選手反應。",
+    "配音一律用 zh-TW-YunJheNeural（Shorts +10%）；Rekkles／Untara／Hans Sama 沿用既有詞典（不得動鎖定念法）；所有 BP 英雄必對英雄聯盟台灣官網中文名。",
+    "結尾預告今晚 19:00 上架之 W49 紅牛盃復盤長片（E1=A 導流鉤子 ≤14 字，且最後一句接回開頭循環）。"
+   ]
+  }
+ ],
+ "leader_fact_gate": {
+  "time": "2026-12-04 16:05",
+  "by": "Claude Code（事實關）",
+  "kr01": "PASS。transcript.py 人工字幕 380–450s 核對：剪頭髮（382–388s）、拍片時頭髮太長所以隔天剪掉（394–399s）、「這也是我的腳」（409–411s）、「比例不太完美」「手指很可愛」（429–434s）、「戴兩枚戒指有點害羞」（436–440s）、「是被要求才從家裡拿來的」（445–449s）都對。條件：說「兩枚冠軍戒」可以，不要寫成他說了是哪兩年的戒指；原片有燒錄韓英字幕，用 cover_subs 蓋掉或避開，不能兩層字幕重疊。",
+  "kr02": "有條件 PASS。en 人工字幕核對：QA 專家 Wolf、Bang 登場與「不是我請來的」（33.8s）、只有 1.5 小時（41.9s）、Keria 會玩得好所以改點 Untara 光榮倒數第一（126–139s）、拆 T1 總部伺服器會炸（150–155s）、Wolf 被『Yoi Yoi』帶偏止步 31 樓（413–425s）、反拍偷吃步（456–491s）都對。修正：①「蓋上 25 樓」字幕裡查無此數字。除非 peek 親眼看到畫面分數，否則不寫樓層數；②Bang 喊的是節拍聲「Yoi！Yoi！」，字幕寫「嘿咻！嘿咻！」或「喲伊！」，不要寫「喔喔」；③字幕跟著聲音走，用 listen.py 定切點。",
+  "both": "第 1 格就有動作和聲音；每支至少一句我們的前提旁白；配音 zh-TW-YunJheNeural +10%；E1/E2/E3 照 directive leader_gate；Shorts 不加片尾。版權：kr01 中（T1 官方頻道），kr02 中（Faker／T1 官方頻道）。",
+  "W49_S1": "方向 OK（不用缺席角度）。12-06 早上賽果出來後再補。"
+ }
+}

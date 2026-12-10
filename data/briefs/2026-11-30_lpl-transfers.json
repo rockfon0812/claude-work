@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-30",
+  "for_upload": "2026-12-01",
+  "domain": "gaming",
+  "topic_code": "lpl-transfers",
+  "requested_by": "使用者 11-30：「製作lpl轉會大整理short 可以分上下級」",
+  "series_note": "上下兩集，各 ≤58 秒（官方轉播畫面有 Content ID 風險，一律靜音、不超過 60 秒）。上集講『已經官宣的離隊』，下集講『自由市場骨牌（合約資料＋報導）』。上集結尾預告下集，下集開頭一句接上集。",
+  "replaces": "output/2026-11-29/gaming/01_LPL轉會大地震_四大豪門全洗牌（Antigravity 11-27 自做、來源只有首頁網址且多傳聞，作廢不上）",
+  "items": [
+    {
+      "id": "lp1",
+      "part": "上集",
+      "topic": "AL 老闆菲姐直播爆氣「你們去罵愛笑，不要罵我，我是給錢的人」＋想買 Elk → 轉會期一開 WBG 真的送走 Elk、整隊大清洗",
+      "first_frame": "菲姐直播畫面＋原聲「你們罵愛笑去，不要罵我，我是給錢的人！」，大字「AL老闆直播爆氣」",
+      "angle": "轉會期開打不到兩週，兩支豪門幾乎清空陣容；台灣觀眾最有感的是 JDG 台灣中野雙雙離隊",
+      "script_draft": [
+        "【原聲】aUKVJwdKEhk 12.3–16.0：「你們罵愛笑去嘛，不要罵我，我是給錢的人」",
+        "旁白：這是LPL冠軍AL的老闆菲姐，世界賽AL一局沒贏就出局，她直播直接爆氣。",
+        "【原聲】203.8–207.4：「我一年花了幾千萬去做英雄聯盟」",
+        "【原聲】400.0–408.9：「這次世界賽確實沒有打好，我自己很失望也很傷心，所以我們還是下定決心要重組的」（可剪短）",
+        "【原聲】426.6–431.5：「英雄聯盟C位會換，我只把明確的跟你們說，C位會換」",
+        "【原聲】0.0–4.3 或 140.4–144.7：「買Elk有這個想法」",
+        "旁白：結果轉會期一開，WBG真的把Elk送走了，還一口氣送別五名選手跟教練Clearlove，JDG也送走台灣中野JunJia跟HongQ。",
+        "旁白：Elk自由了，AL老闆真的會出手嗎？下集看冠軍下路Viper之爭。"
+      ],
+      "facts": [
+        {
+          "id": "S1",
+          "level": "official",
+          "text": "AL 老闆菲姐直播原話（魄羅大聯盟 2026-11-12 剪輯上傳，片中有人工繁中字幕）：『買Elk有這個想法』『你們罵愛笑去，不要罵我，我是給錢的人』『我一年花了幾千萬去做英雄聯盟』『這次世界賽確實沒有打好…下定決心要重組』『C位會換』『我花一個億李哥都不會來』——原聲＝本人說的話，但出處是二手剪輯頻道",
+          "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+          "checked_by": "Claude Code transcript.py 11-30"
+        },
+        {
+          "id": "S2",
+          "level": "report",
+          "text": "DPM.LOL 11-19：AL 9 月 LPL 決賽 3-1 擊敗 BLG 奪冠；世界賽輸給 KC、TES、TL，一局未勝；AL 曾找過 GALA 與 Elk，談判據報沒有結果",
+          "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"
+        },
+        {
+          "id": "F1",
+          "level": "official",
+          "text": "WBG 官方微博 2026-11-26 送別 Zika（上）、Xiaohao（野）、Elk（下）、Jwei（輔）、Moham（輔）",
+          "url": "https://weibo.com/5937903233/5369835447125220",
+          "via": "Leaguepedia RosterChanges 引用（Claude Code 11-30 查；微博原文未親開）"
+        },
+        {
+          "id": "F2",
+          "level": "official",
+          "text": "WBG 官方微博 2026-11-27 送別 Clearlove、Shine、Tselin（Leaguepedia 未列選手位置＝教練組／工作人員）",
+          "url": "https://weibo.com/5937903233/RtluiyQhS",
+          "via": "Leaguepedia RosterChanges 引用"
+        },
+        {
+          "id": "F3",
+          "level": "official",
+          "text": "JDG 官方微博 2026-11-27 送別 JunJia（野）、xiaofang（野）、HongQ（中）、GALA（下）及 Xiaobai（工作人員）",
+          "url": "https://weibo.com/6174976862/Rtli7f1pt",
+          "via": "Leaguepedia RosterChanges 引用"
+        }
+      ],
+      "clips_candidates": [
+        {
+          "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+          "channel": "魄羅大聯盟（LOL Poro King）",
+          "title": "AL老闆菲姐開直播回應世界賽（11-12）",
+          "use": "主素材：原聲片段（時間見 script_draft）；要 peek 看畫面有沒有內嵌字幕，有的話我們不要再疊一層同樣的字（或用 cover_subs）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WiKZvGc-dPw",
+          "use": "v1 已 peek：WBG 列隊、Elk 特寫（708–719s、37–40s）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=TTkpozb7Fuw",
+          "use": "v1 已 peek：JDG 列隊、JunJia／HongQ 特寫"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=5vueEiSpPM0",
+          "use": "v1 已 peek：JDG TEAM ROSTER 定裝照 0.8–3.8s"
+        }
+      ],
+      "cards": [
+        "離隊總表直式卡（card.py inline）：WBG 11/26 五名選手、11/27 教練 Clearlove 等；JDG 11/27 四名選手；iG 11/28 Assum——綠色＝官方微博"
+      ],
+      "copyright_risk": "高（官方轉播／賽事精華頻道），全片靜音、≤58 秒"
+    },
+    {
+      "id": "lp2",
+      "part": "下集",
+      "topic": "Viper 之爭：Viper 親口說 ON 初見就說要帶他拿世界冠軍→真的做到；但合約到期日改今年、BLG 未宣布、韓媒報導 KRX、網傳 BLG 接觸其他下路；ON 直播停在粉絲留言「26年最強的冠軍下路，以後也要常聯繫」",
+      "first_frame": "Viper 在冠軍分享會說話的畫面＋原聲「他跟我說帶我打一下世界冠軍，這成功了」",
+      "angle": "上集清空的位置要補誰？答案卡在幾張骨牌：第一張是冠軍下路 Viper",
+      "script_draft": [
+        "【原聲】yykZIlkAjC8 250.9–259.1（Viper）：「第一次遇到他的時候他說，帶我打一下世界冠軍，這成功了」",
+        "旁白：Viper說，ON第一次見面就說要帶他拿世界冠軍，11月14日BLG真的做到了。",
+        "旁白：但據合約資料，Viper的合約到期日被改到今年，BLG到現在還沒宣布他的去留；韓媒報導KRX要簽他，網傳BLG也在接觸其他下路。",
+        "旁白＋畫面：ON直播時，畫面停在一則粉絲留言（NgVcuThm97E 約 48–52s）：「26年最強的冠軍下路，以後也要常聯繫，一直都是好朋友！」",
+        "【可選原聲】yykZIlkAjC8 223.5–235.3（需 peek 確認說話的是 ON）：「Viper總是在輸贏之後會拍拍我的背，鼓勵我」",
+        "旁白：Viper會留在BLG，還是回韓國？你希望他留下嗎？"
+      ],
+      "facts": [
+        {
+          "id": "S1",
+          "level": "official",
+          "text": "Viper 在 BLG 冠軍分享會（LPL TV 2026-11-21 上傳，人工簡中字幕）：『第一次遇到他的時候他說，他跟我說帶我打一下世界冠軍，這成功了』；也說最感謝 Daeny 教練和粉絲",
+          "url": "https://www.youtube.com/watch?v=yykZIlkAjC8",
+          "checked_by": "Claude Code transcript.py 11-30"
+        },
+        {
+          "id": "S2",
+          "level": "official",
+          "text": "ON 直播畫面（魄羅大聯盟 2026-11-27 剪輯）右側留言欄一則 ¥50 粉絲留言：『26年最強的冠軍下路，以後也要常聯繫，一直都是好朋友！』——是粉絲留言，不是 ON 自己說的；剪輯頻道稱 ON 把滑鼠停在這則（只能說『畫面停在』）",
+          "url": "https://www.youtube.com/watch?v=NgVcuThm97E",
+          "checked_by": "Claude Code peek 50s 11-30"
+        },
+        {
+          "id": "S3",
+          "level": "rumor",
+          "text": "中國主播轉述論壇爆料（魄羅大聯盟 11-21 上傳）：BLG 在接觸 Diable 等其他下路、KRX 與 BLG 爭 Viper——只能寫『網傳』",
+          "url": "https://www.youtube.com/watch?v=E8gd0qKy1Nk"
+        },
+        {
+          "id": "S4",
+          "level": "report",
+          "text": "韓媒報導 KRX（KIWOOM DRX）簽 Viper：DPM Esports 11-27 轉述 OSEN、魄羅大聯盟 11-25 轉述國民日報；DRX 未官宣（Leaguepedia 11-30 無紀錄）",
+          "url": "https://x.com/DPMEsports_"
+        },
+        {
+          "id": "F1",
+          "level": "official",
+          "text": "2026 世界賽決賽 BLG 3-1 Gen.G 奪冠（11-14，Brooklyn），Knight 獲決賽 MVP",
+          "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+          "url2": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"
+        },
+        {
+          "id": "F2",
+          "level": "report",
+          "text": "DPM.LOL 11-19：Viper 在 GCD 的合約到期日於 11-12 由 2027 改為今年；BLG 對 Bin、Viper 都還沒宣布；多支缺 ADC 的隊伍在等 Viper 的答案；回韓國（Kiwoom DRX）也被提及",
+          "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"
+        }
+      ],
+      "clips_candidates": [
+        {
+          "url": "https://www.youtube.com/watch?v=yykZIlkAjC8",
+          "channel": "LPL TV",
+          "title": "Viper 冠軍分享會談初見 ON（11-21）",
+          "use": "主素材：原聲；要 peek 確認說話者與內嵌字幕"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NgVcuThm97E",
+          "channel": "魄羅大聯盟",
+          "title": "ON／Viper 直播（11-27）",
+          "use": "48–52s 粉絲留言欄特寫（留言字要放大到看得清楚：zoom／focus 對準右側留言欄）；2–44s Viper 直播畫面"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+          "use": "v1 已 peek：12621–12643s BLG 舉盃、Viper 頒獎台"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=C0Ej-hkfgIk",
+          "use": "v1 已 peek：Viper vlog 1964–1974s 冠軍合照、51.5–53.4s VIPER 背影"
+        }
+      ],
+      "cards": [
+        "可選：『Viper 之爭』直式卡（inline）：BLG 未宣布／合約資料改今年到期／韓媒：KRX／網傳：BLG 接觸其他下路——綠官方、黃報導、紅傳聞"
+      ],
+      "copyright_risk": "高（LoL Esports 官方轉播、精華頻道），全片靜音、≤58 秒"
+    }
+  ],
+  "v2_note": "11-30 使用者：「LPL收視率會較低 因此這上下集要蒐集勁爆且特別的訊息 例如選手直播所說與互動等等」→ v2 改以直播原話／互動為主，原聲片段直接放（mute:false＋繁中字幕），官方離隊資訊當背景。v1 成品作廢。"
+}

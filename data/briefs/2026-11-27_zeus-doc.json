@@ -1,0 +1,183 @@
+{
+  "date": "2026-11-27",
+  "code": "zeus-doc",
+  "by": "shorts-scout（第 1 棒）",
+  "research": "data/work/zeus_doc/research.md",
+  "status": "研究包完成；畫面都還沒 peek，剪前要對秒；第 6 節的 Chrome 待補清單由主對話處理",
+  "project": {
+    "trend": [
+      {
+        "point": "爽點：回家。T1 官宣片 2 天 231.8 萬觀看，是這一波轉會期流量最高的單支",
+        "evidence": "T1《Welcome Back Home, Zeus》2026-11-25 上傳，11-27 查到 2,318,186 次觀看（公開數字，含重播），約每天 115 萬；HLE OFFICIAL #5（2025-11-23）1,049,876；韓國實況主 정글선생「Zeus 要回 T1？」483,052",
+        "urls": ["https://www.youtube.com/watch?v=gfVF1LRvluY", "https://www.youtube.com/watch?v=BnokuoGxgSc", "https://www.youtube.com/watch?v=TVcI-9YqUnM"]
+      },
+      {
+        "point": "爭議點：兩年前為什麼走、T1 為什麼道歉。觀眾想聽本人說法",
+        "evidence": "回歸記者會（쿠키뉴스）2 天 229,607、KNN 電視台版 166,529；T1 2025-07 道歉影片 386,751；Sheep 世界賽出局訪問 342,549（以上都是公開數字）",
+        "urls": ["https://www.youtube.com/watch?v=cBjG-LEISls", "https://www.youtube.com/watch?v=kjyhIGMTOYw", "https://www.youtube.com/watch?v=ZbceyjZpwT4", "https://www.youtube.com/watch?v=hs1rAgeB-kw"]
+      },
+      {
+        "point": "痛點→爽點的曲線：2022 決賽輸 DRX → 2023 FMVP → 2024 二連霸 → 離開 → 2026 在 HLE 拿 MSI FMVP → 世界賽瑞士輪出局 → 回家。起伏完整，撐得起紀錄片",
+        "evidence": "官方精華觀看：2024 決賽精華 1,124,970；2023 決賽 392,720；2022 決賽 382,255；MSI 2026 決賽直播 1,821,162（公開數字）",
+        "urls": ["https://www.youtube.com/watch?v=rZHrffKAc6k", "https://www.youtube.com/watch?v=g3NcF5Uv-w4", "https://www.youtube.com/watch?v=b56apBhNYkM", "https://www.youtube.com/watch?v=IW6UT0NY_ug"]
+      },
+      {
+        "point": "時效：12-5 紅牛盃是回歸首戰（報導），長片 12-3 前上架可吃到首戰搜尋",
+        "evidence": "Red Bull 官方活動頁：12-05 巴塞隆納，T1 vs G2／KC／KOI",
+        "urls": ["https://www.redbull.com/int-en/events/red-bull-league-of-its-own"]
+      }
+    ],
+    "materials": [
+      {"type": "官方宣傳片", "url": "https://www.youtube.com/watch?v=gfVF1LRvluY", "ranges": [[60.0, 65.5, "Zeus 穿 T1 隊服轉身比手勢"], [67.5, 73.5, "霓虹字 2027→2028→2029"]], "use": "長片開場／第 5 章；Shorts S2"},
+      {"type": "記者會（媒體錄影）", "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA", "ranges": [[60.5, 148.9, "Zeus：視野變廣、為什麼選 T1"], [427.8, 485.5, "Zeus：兩年前那些事、從小嚮往 T1"], [485.5, 503.7, "團長：3 年到 2029，因為他太強"], [644.4, 677.7, "Zeus：見面會尷尬"]], "use": "開場、第 3 章、第 5 章；Shorts S2"},
+      {"type": "比賽精華（官方）", "url": "https://www.youtube.com/watch?v=fZlupZFIEIw", "ranges": [[1969, 1980, "解說提到 Zeus 開團"], [2000, 2168, "2022 春季決賽終局"]], "use": "第 1 章"},
+      {"type": "比賽精華（官方）", "url": "https://www.youtube.com/watch?v=b56apBhNYkM", "ranges": [[1956, 1960, "Zeus 被抓"], [2088.8, 2133.5, "DRX 推掉主堡奪冠"]], "use": "第 2 章（痛點）"},
+      {"type": "比賽精華（官方）", "url": "https://www.youtube.com/watch?v=sClE_FbT4X8", "ranges": [[508.8, 561.1, "Jayce 收尾＋解說「God of Thunder」"]], "use": "第 2 章"},
+      {"type": "比賽精華（官方）", "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4", "ranges": [[613, 661, "2023 決賽 G3 終局＋「T1 will be your 2023 world champion」"], [672, 689, "舉盃（691 起有配樂，剪在 690 前）"]], "use": "第 2 章"},
+      {"type": "比賽精華（官方）", "url": "https://www.youtube.com/watch?v=rZHrffKAc6k", "ranges": [[1278, 1345.7, "2024 決賽 G5 終局＋「2024 World Champions」"]], "use": "第 2 章"},
+      {"type": "比賽全場（官方）", "url": "https://www.youtube.com/watch?v=jWjrdz-lLdU", "ranges": [[23237, 23400, "舉盃段（Zeus 敲頭秒數待 peek）"]], "use": "第 2 章結尾；Shorts S3"},
+      {"type": "官方道歉影片", "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4", "ranges": [[0.0, 11.6, "COO 開場道歉"], [78.6, 103.6, "首份提案不尊重、Zeus 優先考慮原隊"], [255.6, 263.3, "5 年付出的優秀選手"]], "use": "第 3 章"},
+      {"type": "比賽全場（官方）", "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug", "ranges": [[24501, 24547, "Mundo 舉盃、HLE 奪冠解說"], [24965.8, 25060.3, "FMVP 宣布＋本人感言「有想放棄的時候」"], [25079, 25102, "Swain 是國中第一次拿冠軍的英雄"]], "use": "第 4 章；Shorts S1"},
+      {"type": "賽事回顧（官方）", "url": "https://www.youtube.com/watch?v=7vOfscfR9WE", "ranges": [[943, 1000, "Swain 續命→HLE 逆轉→GG（zh-TW 字幕）"]], "use": "第 4 章；Shorts S1"},
+      {"type": "媒體訪問", "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw", "ranges": [[19.5, 52.5, "還無法接受出局"], [527.0, 568.0, "這麼早結束很抱歉"]], "use": "第 4 章結尾（低谷）"},
+      {"type": "創作者訪問", "url": "https://www.youtube.com/watch?v=juWt7MO2zMc", "ranges": [[71.2, 118.3, "PTSD 說"], [139.7, 171.5, "最後 3 秒鎖 Mundo"], [235.7, 252.4, "猶豫 300 次"]], "use": "第 4 章；Shorts S1"},
+      {"type": "比賽精華（電視台）", "url": "https://www.youtube.com/watch?v=_LuL0OzMRBY", "ranges": [], "use": "第 4 章（亞運，未定位）"},
+      {"type": "數據圖表（card.py 自製）", "search_terms": ["Leaguepedia Zeus tournament results", "Zeus Worlds finals KDA"], "ranges": [], "use": "各章：生涯獎盃牆、三屆世界賽決賽英雄表、MSI 決賽 1–2→3–2 比分卡"},
+      {"type": "官方公告圖", "search_terms": ["HLEofficial THANK YOU ZEUS", "T1LoL Zeus 2024 departure", "T1 Zeus 2029"], "ranges": [], "use": "第 3、5 章（X 貼文截圖待 Chrome）"}
+    ],
+    "transform": [
+      "旁白解說：熊博士用「回家→出道→封神→離開→另一邊→回家」倒敘串起 6 章，每段比賽畫面只放 5–15 秒，配旁白交代比數與意義，不放整段原音",
+      "畫面重組：同一章把「當年的痛（2022 G5）」和「一年後的答案（2023 FMVP）」前後對剪；記者會原話接回當年畫面（例：說「兩年前那些事」時切 2024-11-19 的 T1 公告圖）",
+      "數據卡：card.py 做生涯獎盃牆、三屆決賽英雄 KDA 表、MSI 1–2 落後翻盤比分卡、LCK 1,000 殺里程碑，這是原創畫面",
+      "局部放大：MSI FMVP 宣布時放大 Zeus 表情；記者會講到「見面會尷尬」時放大笑容；2024 舉盃敲頭用慢動作＋放大",
+      "加快節奏：比賽段落挑團戰爆點剪接，中間用熊博士串場（anim_bear.py）切章節，每 30 秒一個小高潮",
+      "原話字幕：韓文原話翻繁中字幕，並註明場合與日期；說話者要人耳核對後才上字"
+    ],
+    "tone": "熊博士熱血解說（使用者 11-27 指定；沿用標準模板男聲 YunJhe、等級跳字分色）"
+  },
+  "facts": [
+    {"id": "F01", "level": "report", "text": "Zeus 本名崔祐齊（최우제），2004 年 1 月 31 日生，舊 ID「Wooje」", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F02", "level": "report", "text": "2020 年 11 月 26 日從 T1 青訓升上一軍", "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"},
+    {"id": "F03", "level": "report", "text": "2021 年 2 月 3 日 LCK 出道，對 NS 獲勝，剛滿 17 歲", "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"},
+    {"id": "F04", "level": "report", "text": "2021 年世界賽 T1 先發上路是 Canna，Zeus 沒有上場（不可把 2021 世界賽四強算成 Zeus 的成績）", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F05", "level": "report", "text": "2022 LCK 春季 T1 例行賽 18 勝 0 敗，4 月 2 日決賽 3–1 勝 GEN 奪冠，是 Zeus 第一座冠軍", "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"},
+    {"id": "F06", "level": "report", "text": "2022 MSI 決賽輸 RNG 拿亞軍；2022 LCK 夏季決賽輸 GEN 拿亞軍", "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"},
+    {"id": "F07", "level": "report", "text": "2022 世界賽決賽 T1 2–3 輸 DRX，Zeus 第 5 局用 Gwen", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F08", "level": "report", "text": "Zeus 拿過 3 次 LCK 年度最佳上路（2022、2023、2024）", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F09", "level": "official", "text": "2023 世界賽決賽 T1 3–0 WBG 奪冠（LoL Esports 官方精華 653.8–661 秒解說：「T1 will be your 2023 world champion」）", "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4"},
+    {"id": "F10", "level": "report", "text": "Zeus 是 2023 世界賽決賽 MVP，三局用 Yone、Gwen、Aatrox", "url": "https://www.invenglobal.com/datalab/articles/18655/zeus-is-your-worlds-2023-finals-mvp"},
+    {"id": "F11", "level": "report", "text": "2023 年 11 月與 T1 續約", "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"},
+    {"id": "F12", "level": "report", "text": "2024 年 7 月 T1 拿下 Esports World Cup 冠軍", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F13", "level": "official", "text": "2024 世界賽決賽 T1 3–2 BLG 衛冕（LoL Esports 官方精華 1340.7–1345.7 秒：「2024 World Champions」）；T1 在 1–2 落後時連贏兩局", "url": "https://www.youtube.com/watch?v=rZHrffKAc6k"},
+    {"id": "F14", "level": "report", "text": "Zeus 是第一位世界賽二連霸的上路，也是唯一連續 3 屆打進世界賽決賽的上路；2024 舉盃時被獎盃敲到頭", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F15", "level": "official", "text": "2024 年 11 月 19 日 T1 官方 X 宣布 Zeus 離隊", "url": "https://x.com/T1LoL/status/1858878534296760535"},
+    {"id": "F16", "level": "report", "text": "2024 年 11 月 20 日 HLE 宣布 Zeus 加入", "url": "https://www.strafe.com/news/read/zeus-officially-joins-hanwha-life-esports-for-lck-2025/"},
+    {"id": "F17", "level": "official", "text": "2025 年 7 月 23 日 T1 營運長安雄基（Josh Ahn）在 T1 官方頻道向 Zeus、家人與經紀公司 ThePlay 道歉，承認首份提案讓選手覺得不受尊重、說過錯誤資訊", "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4"},
+    {"id": "F18", "level": "official", "text": "同一支道歉影片：T1 確認 Zeus 協商時優先考慮原隊，T1 從未懷疑過不當接觸（95.2–103.6、164.5–177.6 秒）", "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4"},
+    {"id": "F19", "level": "report", "text": "2025 年 2 月 HLE 拿下 LCK Cup 冠軍，Zeus 是決賽 MVP", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F20", "level": "report", "text": "2025 年 3 月 16 日 HLE 在 First Stand 決賽 3–1 勝 KC 奪冠", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F21", "level": "report", "text": "2025 年 HLE LCK 季後賽亞軍、世界賽 5–8 名；同年 T1 拿世界賽冠軍", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F22", "level": "report", "text": "2025 年 11 月 Zeus 啟動 1+1 合約的第 2 年留在 HLE；他說「One year felt too short」", "url": "https://esportsinsider.com/2025/11/hanwha-life-esports-zeus-zeka-2026"},
+    {"id": "F23", "level": "report", "text": "Zeus 2025-12 受訪：「It's true that I went through a tough period after the transfer.」、2026 目標「I want to win bigger events like MSI or Worlds.」", "url": "https://www.invenglobal.com/articles/19984/zeus-reflects-on-a-turbulent-2025-transfer-drama-geng-losses-and-building-hanwha-lifes-2026-superteam"},
+    {"id": "F24", "level": "official", "text": "2026 MSI 決賽 HLE 擊敗 BLG 奪冠，Zeus 獲選決賽 MVP（LoL Esports 官方轉播 24965.8–24996.7 秒宣布）", "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug"},
+    {"id": "F25", "level": "official", "text": "Zeus MSI FMVP 感言（官方轉播口譯，25023.4–25060.3 秒）：這屆 MSI 很難，有想放棄的時候；去年加入 HLE 後有不相信自己的時刻；粉絲一直相信他，他才能繼續努力", "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug"},
+    {"id": "F26", "level": "report", "text": "2026 MSI 決賽在大田舉行，HLE 3–2 BLG，是 HLE 隊史第一座 MSI；HLE 曾 1–2 落後，第 4 局 Zeus Swain、第 5 局 Mundo", "url": "https://www.koreaherald.com/article/10806995"},
+    {"id": "F27", "level": "official", "text": "Zeus 與 Zeka 成為第一批拿遍 Riot 全部國際賽的選手（官方轉播主持人 25006.6–25015.3 秒）", "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug"},
+    {"id": "F28", "level": "report", "text": "2026 年 10 月 2 日愛知・名古屋亞運決賽，韓國 3–0 中華台北全勝奪金；Zeus 第 2 面亞運金牌", "url": "https://www.koreajoongangdaily.com/sports/korea-claims-second-straight-lol-gold-at-asian-games/12902823"},
+    {"id": "F29", "level": "report", "text": "Zeus 入選 2026 LCK 年度一隊", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F30", "level": "report", "text": "2026 世界賽 HLE 在瑞士輪 0–2 輸 BLG 出局（9–11 名）", "url": "https://www.invenglobal.com/articles/28809/zeus-parts-ways-with-hanwha-life-esports-after-two-seasons"},
+    {"id": "F31", "level": "report", "text": "Zeus 世界賽出局後受訪：「到現在還無法接受出局」「這麼早結束真的很抱歉」（Sheep Esports 人工字幕 19.5–52.5、527.0–533.5 秒）", "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw"},
+    {"id": "F32", "level": "report", "text": "Inven 報導：世界賽前 Zeus 拒絕 HLE 續約提案、換了經紀人（動機屬外界推測，本人沒證實）", "url": "https://www.invenglobal.com/articles/28809/zeus-parts-ways-with-hanwha-life-esports-after-two-seasons"},
+    {"id": "F33", "level": "official", "text": "2026 年 11 月 19 日（台灣時間 08:21）HLE 官方 X 發文「THANK YOU, ZEUS」宣布合約結束，沒寫原因", "url": "https://x.com/HLEofficial/status/2123210041985761285"},
+    {"id": "F34", "level": "official", "text": "2026 年 11 月 25 日 T1 官方 YouTube 發布《Welcome Back Home, Zeus》，Zeus 回歸 T1", "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"},
+    {"id": "F35", "level": "official", "text": "回 T1 合約 3 年、到 2029 年（T1 官方影片 67.5–73.5 秒霓虹字 2027→2029；T1 團長記者會 487.5–503.7 秒親口說）", "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"},
+    {"id": "F36", "level": "report", "text": "回歸記者會 Zeus：「兩年前那些事，我和我的粉絲都吃了很多苦」「Joe Marsh 代表向我道歉很多次」「我從小嚮往 T1」（427.8–485.5 秒，自動字幕，說話者待人耳確認）", "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA"},
+    {"id": "F37", "level": "report", "text": "回歸記者會 Zeus：心態上當成新隊伍，比較擔心見面時會尷尬（644.4–677.7 秒）；T1 新總教練是退伍歸隊的 Roach（김강희）", "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA"},
+    {"id": "F38", "level": "official", "text": "Red Bull League of Its Own 2026 於 12 月 5 日在西班牙巴塞隆納 Olímpic Arena Badalona 舉行，T1 對 G2、KC、KOI", "url": "https://www.redbull.com/int-en/events/red-bull-league-of-its-own"},
+    {"id": "F39", "level": "report", "text": "紅牛盃預計是 Zeus 回 T1 後第一場線下賽（出賽名單以官方當日公告為準）", "url": "https://esport.vision/lol/news/red-bull-league-of-its-own-2026-teams-format-schedule"},
+    {"id": "F40", "level": "report", "text": "2025 年 4 月 4 日 Zeus 拿下 LCK 生涯第 1,000 殺（Jax，對 KT PerfecT），LCK 史上第 31 人、上路第 5 人", "url": "https://lol.fandom.com/wiki/Zeus"},
+    {"id": "F41", "level": "official", "text": "2023 世界賽八強對 LNG 第 3 局 Zeus 用 Jayce，官方解說：「It's the God of Thunder… Jayce was always his most iconic」（508.8–543.2 秒）", "url": "https://www.youtube.com/watch?v=sClE_FbT4X8"},
+    {"id": "F42", "level": "report", "text": "Zeus 在 MSI 奪冠後說決勝局 Mundo 是最後 3 秒才鎖、某波團戰「猶豫了大概 300 次」（自動字幕）", "url": "https://www.youtube.com/watch?v=juWt7MO2zMc"}
+  ],
+  "facts_summary": {"total": 42, "official": 13, "report": 29},
+  "segments": [
+    {"id": "s01", "chapter": "開場：回家", "url": "https://www.youtube.com/watch?v=gfVF1LRvluY", "channel": "T1", "start": 60.0, "end": 65.5, "what": "Zeus 穿白色 T1 隊服轉身比 T1 手勢、背後紅色 T1 標誌（上一輪親眼看縮圖）", "source_text": "無對白", "music_risk": true, "copyright": "中高（隊伍官方宣傳片）"},
+    {"id": "s02", "chapter": "開場：回家", "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA", "channel": "쿠키뉴스", "start": 427.8, "end": 485.5, "what": "記者會 Zeus 回答兩年前的事（畫面未 peek）", "source_text": "兩年前那些事我和粉絲都吃了很多苦…我從小嚮往 T1", "music_risk": false, "copyright": "中（媒體錄影）"},
+    {"id": "s03", "chapter": "第 1 章：出道與第一冠", "url": "https://www.youtube.com/watch?v=fZlupZFIEIw", "channel": "LCK Global", "start": 2000, "end": 2168, "what": "2022 春季決賽終局（未 peek）", "source_text": "英文解說", "music_risk": "待人耳", "copyright": "高（官方賽事轉播）"},
+    {"id": "s04", "chapter": "第 2 章：封神前的痛", "url": "https://www.youtube.com/watch?v=b56apBhNYkM", "channel": "LoL Esports", "start": 2088.8, "end": 2133.5, "what": "2022 決賽 G5 DRX 推主堡奪冠", "source_text": "the Cinderella story, DRX are pushing in… world champions", "music_risk": false, "copyright": "高"},
+    {"id": "s05", "chapter": "第 2 章：雷神", "url": "https://www.youtube.com/watch?v=sClE_FbT4X8", "channel": "LoL Esports", "start": 508.8, "end": 561.1, "what": "2023 八強 G3 Jayce 收尾", "source_text": "It's the God of Thunder, he loves his lightning champions, and Jayce was always his most iconic", "music_risk": false, "copyright": "高"},
+    {"id": "s06", "chapter": "第 2 章：首冠", "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4", "channel": "LoL Esports", "start": 613, "end": 689, "what": "2023 決賽 G3 終局＋宣告冠軍＋舉盃", "source_text": "T1 will be your 2023 world champion", "music_risk": "691 秒起有 [Music]，剪在 690 前", "copyright": "高"},
+    {"id": "s07", "chapter": "第 2 章：二連霸", "url": "https://www.youtube.com/watch?v=rZHrffKAc6k", "channel": "LoL Esports", "start": 1278, "end": 1345.7, "what": "2024 決賽 G5 終局", "source_text": "T1 are the past, the present and the future… 2024 World Champions", "music_risk": "1357 秒起有 [Music]，剪在 1350 前", "copyright": "高"},
+    {"id": "s08", "chapter": "第 2 章：二連霸", "url": "https://www.youtube.com/watch?v=jWjrdz-lLdU", "channel": "LoL Esports", "start": 23237, "end": 23400, "what": "舉盃段，Zeus 敲頭的確切秒數待 peek", "source_text": "they will lift the Summoner's Cup", "music_risk": "待人耳", "copyright": "高"},
+    {"id": "s09", "chapter": "第 3 章：離開", "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y", "channel": "T1", "start": 159.6, "end": 175.6, "what": "T1 送別片結尾字卡「Thank You, ZEUS」（畫面未 peek）", "source_text": "無對白", "music_risk": true, "copyright": "中高"},
+    {"id": "s10", "chapter": "第 3 章：道歉", "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4", "channel": "T1", "start": 78.6, "end": 103.6, "what": "T1 COO 對鏡頭道歉（未 peek）", "source_text": "首份提案讓選手覺得不受尊重…Zeus 優先考慮原隊", "music_risk": false, "copyright": "中"},
+    {"id": "s11", "chapter": "第 4 章：另一邊", "url": "https://www.youtube.com/watch?v=7vOfscfR9WE", "channel": "LoL Esports", "start": 943, "end": 1000, "what": "MSI 決賽 Swain 續命→HLE 逆轉→GG", "source_text": "第四局的斯溫都讓他們續命…HLE 將逆轉本局贏下整個系列賽（官方 zh-TW 字幕）", "music_risk": "蒙太奇剪輯，待人耳", "copyright": "高"},
+    {"id": "s12", "chapter": "第 4 章：MSI FMVP", "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug", "channel": "LoL Esports", "start": 24965.8, "end": 25060.3, "what": "MSI FMVP 宣布＋本人感言（口譯英文）", "source_text": "There were some moments where I really wanted to give up… the fans always kept on believing me", "music_risk": "待人耳（24519、24535 有 [music]）", "copyright": "高"},
+    {"id": "s13", "chapter": "第 4 章：低谷", "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw", "channel": "Sheep Esports", "start": 19.5, "end": 52.5, "what": "世界賽出局後受訪", "source_text": "到現在還無法接受出局…感到很大的責任、很抱歉", "music_risk": false, "copyright": "中（媒體）"},
+    {"id": "s14", "chapter": "第 5 章：回家", "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA", "channel": "쿠키뉴스", "start": 485.5, "end": 503.7, "what": "團長說合約 3 年到 2029", "source_text": "계약 기간은 3년으로 해서 2029년까지…제우스 선수가 너무 잘해서 오래오래 하고 싶었습니다", "music_risk": false, "copyright": "中"},
+    {"id": "s15", "chapter": "第 5 章：回家", "url": "https://www.youtube.com/watch?v=gfVF1LRvluY", "channel": "T1", "start": 67.5, "end": 73.5, "what": "霓虹字 2027→2028→2029（上一輪親眼看）", "source_text": "無對白", "music_risk": true, "copyright": "中高"},
+    {"id": "s16", "chapter": "第 5 章：12-5 首戰懸念", "url": "https://www.youtube.com/watch?v=DZDsrh-inWY", "channel": "Red Bull Esports", "start": 21.5, "end": 25.5, "what": "上屆紅牛盃 Faker 站上舞台（上一輪親眼看）", "source_text": "現場解說與歡呼", "music_risk": "待人耳", "copyright": "高"}
+  ],
+  "items": [
+    {
+      "id": "S1",
+      "priority": 1,
+      "topic": "MSI 決賽 1–2 落後，他最後 3 秒鎖下 Mundo，翻盤拿 FMVP",
+      "angle": "比賽名場面＋本人反轉：一開口就是「有想放棄的時候」，接 Mundo 舉盃。鉤子＝冠軍 MVP 說他差點放棄",
+      "why_now": "Zeus 11-25 回 T1，粉絲回頭看他在 HLE 的巔峰；MSI 決賽直播 1,821,162、MSI 回顧 78,324（公開數字）。長片第 4 章的導流",
+      "first_frame": "MSI FMVP 宣布瞬間 Zeus 上台（IW6UT0NY_ug 約 24988 秒，待 peek）",
+      "no_context": "是：獎盃＋MVP 字卡，不懂前情也看得懂「他贏了」",
+      "domain": "gaming",
+      "sources": [
+        {"url": "https://www.youtube.com/watch?v=IW6UT0NY_ug", "channel": "LoL Esports", "what": "FMVP 宣布與感言", "ranges": [[24965.8, 25060.3, "FMVP＋感言"], [24501, 24547, "Mundo 舉盃解說"]], "subs": "自動 en"},
+        {"url": "https://www.youtube.com/watch?v=7vOfscfR9WE", "channel": "LoL Esports", "what": "決賽關鍵團戰", "ranges": [[943, 1000, "Swain 續命→逆轉→GG"]], "subs": "人工 zh-TW"},
+        {"url": "https://www.youtube.com/watch?v=juWt7MO2zMc", "channel": "Caedrel Clips", "what": "本人解釋 Mundo 最後 3 秒鎖", "ranges": [[139.7, 171.5, "Mundo 選角理由"], [235.7, 252.4, "猶豫 300 次"]], "subs": "自動"}
+      ],
+      "facts": ["F24", "F25", "F26", "F27", "F42"],
+      "suggest": {"mode": "narrated", "look": "impact", "length": "50–56 秒"},
+      "transform": "旁白交代 1–2 落後與兩局翻盤；比分卡（card.py）；FMVP 感言翻繁中字幕；Mundo 舉盃局部放大；結尾回到「他差點放棄」接回開頭",
+      "risk": "高：官方賽事轉播；Moments 片段可能有配樂（音樂風險）；Caedrel 片段中",
+      "latest_publish": "2026-12-04（紅牛盃前）"
+    },
+    {
+      "id": "S2",
+      "priority": 1,
+      "topic": "T1 團長：簽他 3 年，因為「他太強了」——Zeus 回 T1 記者會",
+      "angle": "賽後反應／人物：團長一句「因為他太強，想一起走很久」＋Zeus 自己說「最擔心見面會尷尬」，反差有笑點",
+      "why_now": "記者會 11-25，쿠키뉴스完整版 2 天 229,607、KNN 166,529；T1 官宣片 2,318,186（公開數字）。事件已過 48 小時，要盡快",
+      "first_frame": "T1 官方影片霓虹字「2029」（gfVF1LRvluY 約 72 秒），疊大字「簽到 2029」",
+      "no_context": "是：T1 隊服＋2029 數字，一看就知道是長約",
+      "domain": "gaming",
+      "sources": [
+        {"url": "https://www.youtube.com/watch?v=gfVF1LRvluY", "channel": "T1", "what": "官宣片", "ranges": [[60.0, 65.5, "T1 手勢"], [67.5, 73.5, "2027→2029"]], "subs": "無"},
+        {"url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA", "channel": "쿠키뉴스", "what": "記者會", "ranges": [[485.5, 503.7, "團長：3 年到 2029"], [506.3, 533.1, "Zeus：想簽多年約"], [644.4, 677.7, "Zeus：見面會尷尬"]], "subs": "自動 ko"}
+      ],
+      "facts": ["F34", "F35", "F37"],
+      "suggest": {"mode": "highlight", "look": "classic", "length": "45–52 秒"},
+      "transform": "原音為主，韓文翻繁中字幕；中間插 card.py 數據卡（2023、2024 世界冠軍、MSI FMVP）讓新觀眾知道他多強；說話者要人耳核對後才上字",
+      "risk": "中：媒體錄影；T1 宣傳片 BGM 音樂風險，那段可靜音或配我們自己的 CC BY 配樂",
+      "latest_publish": "2026-11-29"
+    },
+    {
+      "id": "S3",
+      "priority": 2,
+      "topic": "世界冠軍舉盃，結果被獎盃敲到頭——這個人今天回 T1 了",
+      "angle": "迷因：2024 舉盃敲頭的單一瞬間，慢動作重播，最後一句帶到「兩年後他又穿回這身隊服」",
+      "why_now": "Caedrel 剪的敲頭片 240,458 觀看（公開數字），證明這一瞬間本身有量；搭回歸新聞",
+      "first_frame": "舉盃瞬間 Zeus 被獎盃敲到（jWjrdz-lLdU 約 23237–23400 秒，確切秒數待 peek）",
+      "no_context": "是：被獎盃敲到頭的動作本身好笑，不需要背景",
+      "domain": "gaming",
+      "sources": [
+        {"url": "https://www.youtube.com/watch?v=jWjrdz-lLdU", "channel": "LoL Esports", "what": "2024 決賽全場舉盃段", "ranges": [[23237, 23400, "舉盃（敲頭秒數待 peek）"]], "subs": "自動 en"},
+        {"url": "https://www.youtube.com/watch?v=rZHrffKAc6k", "channel": "LoL Esports", "what": "奪冠瞬間", "ranges": [[1327, 1345.7, "2024 World Champions"]], "subs": "自動 en"},
+        {"url": "https://www.youtube.com/watch?v=gfVF1LRvluY", "channel": "T1", "what": "回歸", "ranges": [[60.0, 65.5, "T1 手勢"]], "subs": "無"}
+      ],
+      "facts": ["F13", "F14", "F34"],
+      "suggest": {"mode": "highlight", "look": "meme", "length": "45–50 秒"},
+      "transform": "慢動作重播＋局部放大敲頭瞬間；短旁白交代「二連霸上路」；結尾接回歸片的 T1 手勢，再接回開頭的舉盃形成循環",
+      "risk": "高：官方賽事轉播；舉盃段若有現場歌曲＝音樂風險，要人耳確認；本週 meme 額度要先問統籌",
+      "latest_publish": "2026-12-04"
+    }
+  ],
+  "chrome_todo": "見 research.md 第 6 節（10 項）"
+}

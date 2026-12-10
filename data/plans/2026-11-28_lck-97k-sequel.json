@@ -1,0 +1,309 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+10%",
+    "loop": true,
+    "title": "出大事了！Zeus官宣後|LCK四大戰艦誰最強？",
+    "title_anim": false,
+    "url": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+    "id": "local:lck2027_4ships_97k_sequel_v3",
+    "credit": "T1／LCK／國民日報／Inven",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.92,
+    "auto_sfx": false,
+    "emphasis": [
+      "出大事了",
+      "Zeus",
+      "T1",
+      "Faker",
+      "Peyz",
+      "DK",
+      "Doran",
+      "Kanavi",
+      "ShowMaker",
+      "HLE",
+      "Gumayusi",
+      "Kiin",
+      "Canyon",
+      "DRX",
+      "Viper",
+      "Scout",
+      "2029",
+      "官方",
+      "報導"
+    ],
+    "yt_title": "出大事了！Zeus官宣回T1鎖到2029，2027 LCK四大宇宙戰艦誰最強？ #Shorts #LOL #T1 #LCK",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "Zeus",
+      "Faker",
+      "Viper",
+      "Gumayusi",
+      "Doran",
+      "轉會"
+    ],
+    "description": "【LCK 轉會大結局快報】出大事了！隨著 T1 正式官宣簽回雙冠神王 Zeus 直達 2029，2027 年 LCK 四大宇宙戰艦徹底成形！\n1. 【官方】T1：Zeus 簽 3 年長約回歸，聯手 Faker、Oner、Peyz、Keria 核心鎖到 2029！\n2. 【官方／報導】DK：官方簽下 Doran 與 Kanavi 搭檔 ShowMaker、監督 cvMax，外媒傳補進輔助 Delight！\n3. 【報導】HLE：三冠 AD Gumayusi 留隊，韓媒《國民日報》獨家報導前 GEN 上野 Kiin 與 Canyon 將加盟！\n4. 【報導】DRX：《國民日報》爆料剛奪 S16 世界冠軍的 Viper 將重返 LCK，攜手老戰友 Scout 與打野 Lucid 加盟 Kiwoom DRX！\nT1、DK、HLE、DRX 四大戰艦正面開轟，2027 年你最看好哪一隊拿下 LCK 冠軍？趕快在留言區投票，並訂閱熊博士追最新戰況！\n\n【事實出處】\n- T1 Zeus 3年約官宣：https://www.youtube.com/watch?v=gfVF1LRvluY\n- DK 官宣 Doran+Kanavi：https://www.inven.co.kr/webzine/news/?news=323666&site=lol\n- HLE Kiin+Canyon 報導（國民日報）：https://naver.me/5IfZYYlL\n- DRX Viper+Scout+Lucid 報導（國民日報 / Insider Gaming）：https://insider-gaming.com/\n（旁白為 AI 語音；所有未官宣消息均清楚標註【報導】。）",
+    "design": "100% 複刻本頻道歷史第 1 名 97,424 觀看爆款（dCya-bvE0co）全套基因：classic 全程雙行白黃懸念頂標＋zh-CN-YunyangNeural(+10%) 權威快報聲線＋0.0s boom 重擊開場＋Crossing the Chasm 推進配樂＋12 段每 4 秒『綠黃分級看板 ↔ 選手特寫影片』快切（全片硬切零閃頻）＋中段微訂閱跳字引導＋片尾 4 選 1 投票無縫循環。",
+    "facts": [
+      {
+        "level": "official",
+        "text": "T1 2026-11-25 正式官宣 Zeus 回歸簽約至 2029，與 Oner、Faker、Peyz、Keria 合體",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      },
+      {
+        "level": "official",
+        "text": "DK 官宣簽下 Doran 與 Kanavi，搭檔續約的 ShowMaker 與監督 cvMax；Inven 報導 Delight 接近加盟",
+        "url": "https://www.inven.co.kr/webzine/news/?news=323666&site=lol"
+      },
+      {
+        "level": "report",
+        "text": "韓國《國民日報》獨家報導前 GEN 上野 Kiin、Canyon 加盟 HLE 搭檔留隊的 Gumayusi",
+        "url": "https://naver.me/5IfZYYlL"
+      },
+      {
+        "level": "report",
+        "text": "韓國《國民日報》與 Insider Gaming 報導 S16 冠軍 AD Viper 將攜手 Scout、Lucid 加盟 Kiwoom DRX",
+        "url": "https://www.KookminIlbo.co.kr/"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "start": 61.0,
+        "end": 64.6,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "fx": "zoomin",
+        "say": "出大事了！隨著Zeus正式官宣重新回到T1，2027年LCK四大宇宙戰艦徹底大洗牌！",
+        "callout": {
+          "text": "官方：神王歸位",
+          "at": 0.2,
+          "dur": 1.8,
+          "color": "official",
+          "y": 0.34
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          }
+        ],
+        "note": "Zeus 白色 T1 新戰袍比 T1 手勢",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "data/cache/t1_zeus_2026/zeus_press_speaking_h264.mp4",
+        "start": 10.0,
+        "end": 15.0,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube KukiNews 11/25 記者會",
+        "mute": true,
+        "note": "Zeus 黑西裝記者會特寫（承接前句旁白）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-28/c1_t1_2029.png",
+        "seconds": 5.4,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "第一艘戰艦T1：Zeus簽下三年長約回歸，聯手Faker、Oner、Peyz跟Keria，核心全鎖到2029！",
+        "callout": {
+          "text": "全員官方鎖死",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "official",
+          "y": 0.80
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "note": "自製直式數據卡：第一艦 T1 全員鎖死",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "start": 28.5,
+        "end": 32.8,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Faker 簽名紅皮王座與雙冠戒指（承接 T1 旁白）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-28/c2_dk_official.png",
+        "seconds": 5.2,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "第二艘戰艦DK：官方簽下前T1功臣Doran與野王Kanavi，搭檔ShowMaker，還傳出補進輔助Delight！",
+        "callout": {
+          "text": "官方：上野加盟",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "official",
+          "y": 0.80
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.2
+          }
+        ],
+        "note": "自製直式數據卡：第二艦 DK 銀河戰艦",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "image": "data/cards/2026-11-28/c2_dk_stars.png",
+        "seconds": 4.6,
+        "transition": "cut",
+        "fx": "zoomout",
+        "note": "DK 三巨頭定裝照卡（承接 DK 旁白）",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "image": "data/cards/2026-11-28/c3_hle_guma.png",
+        "seconds": 5.2,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "第三艘戰艦HLE：留隊的前T1三冠王Gumayusi，韓媒報導將迎來前GEN王牌上野Kiin與Canyon！",
+        "callout": {
+          "text": "報導：Kiin+Canyon",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "report",
+          "y": 0.80
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "note": "自製直式數據卡：第三艦 HLE 大換血",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "image": "data/cards/2026-11-28/c3_hle_stars.png",
+        "seconds": 4.4,
+        "transition": "cut",
+        "fx": "zoomout",
+        "callout": {
+          "text": "訂閱追最新開戰",
+          "at": 0.4,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.80
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.4
+          }
+        ],
+        "note": "HLE 三星定裝照卡＋中段黃金訂閱微引導",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "image": "data/cards/2026-11-28/c4_drx_viper.png",
+        "seconds": 5.4,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "最震撼的第四艘：剛奪下S16世界冠軍的Viper，國民日報爆料傳出攜手老戰友Scout與Lucid空降DRX！",
+        "callout": {
+          "text": "報導：雙冠C重聚",
+          "at": 0.2,
+          "dur": 1.8,
+          "color": "report",
+          "y": 0.80
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.2
+          }
+        ],
+        "note": "自製直式數據卡：第四艦 DRX 雙C重聚",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "data/cache/viper_2026/viper_stage_intro.mp4",
+        "start": 2.0,
+        "end": 6.6,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.62,
+        "credit": "YouTube @LCK（官方）",
+        "mute": true,
+        "note": "Viper 2026 世界賽舞台特寫（承接 DRX 旁白）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-28/c5_four_ships_vote.png",
+        "seconds": 5.6,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "T1、DK、HLE、DRX正面開轟！明年你最看好誰奪冠？趕快留言投票，並訂閱熊博士！",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ],
+        "note": "自製直式數據卡：四大戰艦投票總表",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+        "start": 57.0,
+        "end": 61.2,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 走向 T1 紅翼背影（61.2s 無縫接回第 1 段 61.0s 正面比 T1 手勢形成完美 Loop！）",
+        "source_text": "原音靜音"
+      }
+    ]
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "name": "01_出大事了_Zeus官宣後_LCK四大戰艦誰最強",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-28\\gaming\\01_出大事了_Zeus官宣後_LCK四大戰艦誰最強\\short.mp4",
+    "seconds": 58,
+    "segments": 12,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @T1（官方）",
+        "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4"
+      ],
+      [
+        "YouTube KukiNews 11/25 記者會",
+        "data/cache/t1_zeus_2026/zeus_press_speaking_h264.mp4"
+      ],
+      [
+        "YouTube @LCK（官方）",
+        "data/cache/viper_2026/viper_stage_intro.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 61,
+    "auto_window": false,
+    "title": "出大事了！Zeus官宣後|LCK四大戰艦誰最強？",
+    "credit": "T1／LCK／國民日報／Inven",
+    "url": "data/cache/t1_zeus_2026/welcome_back_zeus_h264.mp4",
+    "id": "local:lck2027_4ships_97k_sequel_v3",
+    "yt_title": "出大事了！Zeus官宣回T1鎖到2029，2027 LCK四大宇宙戰艦誰最強？ #Shorts #LOL #T1 #LCK",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "classic",
+    "avg_seg": 4.8,
+    "callouts": 6,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 307,
+    "first_say": "出大事了！隨著Zeus正式官宣重新回到T1，2027年LCK四大宇宙戰艦徹底大洗牌！"
+  },
+  {
+    "name": "01_T1團長_簽他到2029_因為他太強了",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-28\\gaming\\01_T1團長_簽他到2029_因為他太強了\\short.mp4",
+    "seconds": 46,
+    "segments": 10,
+    "mode": "narrated",
+    "bgm": "Inspired",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube",
+        "data/cache/kr_20261127/t1_zeus_home.mp4"
+      ],
+      [
+        "Kukinews（T1 記者會 2026-11-25）",
+        "data/cache/zeus_s2/press_gm_wide.mp4"
+      ],
+      [
+        "Kukinews（T1 記者會 2026-11-25）",
+        "data/cache/zeus_s2/press_gm_tight.mp4"
+      ],
+      [
+        "Kukinews（T1 記者會 2026-11-25）",
+        "data/cache/zeus_s2/press_zeus_all.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 71,
+    "auto_window": false,
+    "title": "T1團長：簽他到2029|因為他太強了！",
+    "credit": "Kukinews（T1 回歸記者會 2026-11-25）",
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "id": "youtube:8Cvj3EjwJbA@487.3_s2",
+    "yt_title": "T1團長親口揭密：簽Zeus到2029「因為他太強了！」本人笑回最怕見面會尷尬 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "look": "classic",
+    "avg_seg": 4.6,
+    "callouts": 5,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 75,
+    "first_say": "簽到二零二九！"
+  },
+  {
+    "name": "01_T1紅牛盃少了兩個人_Zeus與Keria缺席",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-28\\gaming\\01_T1紅牛盃少了兩個人_Zeus與Keria缺席\\short.mp4",
+    "seconds": 51,
+    "segments": 13,
+    "mode": "narrated",
+    "bgm": "Volatile Reaction",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @Red Bull Esports",
+        "https://www.youtube.com/watch?v=81lnMlAp_NM"
+      ],
+      [
+        "YouTube @Untara",
+        "https://www.youtube.com/watch?v=9RuODM44Kpc"
+      ],
+      [
+        "YouTube @T1",
+        "https://www.youtube.com/watch?v=aHQkoccinj0"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "T1紅牛盃少了兩個人|Zeus與Keria缺席",
+    "credit": "Red Bull Gaming／Red Bull Esports／T1／Untara",
+    "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+    "id": "youtube:81lnMlAp_NM@26019",
+    "yt_title": "T1紅牛盃少了兩個人！Zeus、Keria因行程缺席，Untara打上路、Rekkles回歸聯手Faker迎戰G2！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.18,
+    "look": "news",
+    "avg_seg": 3.9,
+    "callouts": 6,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 314,
+    "first_say": "T1紅牛盃名單公布，竟然少了Zeus跟Keria！"
+  }
+]

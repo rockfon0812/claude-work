@@ -1,0 +1,967 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+10%",
+    "title": "出大事了！四大上路|竟只有一隊官宣？",
+    "title_anim": false,
+    "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+    "id": "youtube:hs1rAgeB-kw@108_1121",
+    "credit": "Sheep Esports／THIRD／T1／Lolmin Ilbo",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.95,
+    "auto_sfx": false,
+    "emphasis": [
+      "出大事了",
+      "Doran",
+      "Zeus",
+      "Kiin",
+      "Siwoo",
+      "Kanavi",
+      "T1",
+      "HLE",
+      "GEN",
+      "DK",
+      "官方",
+      "報導",
+      "3年約"
+    ],
+    "yt_title": "出大事了！LCK 四大上路大風吹：Doran 官宣去 DK，T1 粉絲都在等 Zeus 官宣！ #Shorts",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LCK",
+      "T1",
+      "Zeus",
+      "Doran",
+      "DK",
+      "轉會"
+    ],
+    "description": "【T1 與 LCK 轉會快報】尊貴的 T1 與 LCK 粉絲們注意，轉會市場出大事了！\n【官方】四大頂尖上路『離隊』全部已由官方確認：GEN 送走 Kiin（11/17）、HLE 送走 Zeus（11/19）、T1 送別三連霸功臣 Doran（11/19）、DK 送走 18 歲青訓上路 Siwoo（11/20）。\n【官方】新東家截至台灣時間 11/21 中午，只有 DK 正式官宣簽下 Doran 與前 HLE 隊長 Kanavi，與續約的 ShowMaker、Smash、監督 cvMax 合體！\n【報導】另外三隊上路新東家目前仍為具名媒體報導、官方尚未公告：OSEN 與 Sheep Esports 報導 18 歲 Siwoo 將加入 GEN 接替 Kiin；韓國國民日報獨家報導 Kiin 與 Canyon 加盟 HLE；Sheep Esports 報導 Zeus 將以 3 年約回鍋 T1，與 Oner、Faker、Peyz、Keria 組隊。\n出處：Inven [오피셜] https://www.inven.co.kr/webzine/news/?news=323666&site=lol ；Strafe https://www.strafe.com/news/read/siwoo-reportedly-set-to-replace-kiin-at-geng-for-lck-2027/ ；國民日報 https://naver.me/5IfZYYlL ；Sheep Esports https://x.com/Sheep_Esports/status/2123119301636825115 。畫面：Sheep Esports、THIRD、T1 官方、Lolmin Ilbo。旁白為 AI 語音。",
+    "design": "11-21 新片 1（classic、Crossing the Chasm）：參考『T1粉絲資訊交流俱樂部』風格與製片邏輯——開場第一秒直接用『出大事了！T1與LCK粉絲們注意！』破題抓取粉絲注意力，以 T1 核心懸念（送別三連霸 Doran → 隔天 Doran+Kanavi 空降 DK → 連動 Zeus、Kiin、Siwoo 四大上路骨牌 → T1 全員就位只差 Zeus 一紙官宣）為主軸，高密度數據卡＋選手特寫每 3 秒快切，結尾對粉絲拋出核心互動提問並無縫接回第一格。",
+    "facts": [
+      "【官方】四人的離隊全部已由官方確認：①GEN 11-17 08:00 官宣 Kiin 約滿（https://x.com/GenG/status/2122479835192918393 ）；②HLE 11-19 08:21 官宣 Zeus 約滿（https://x.com/HLEofficial/status/2123210041985761285 ）；③T1 11-19 17:00 官宣 Doran 約滿（https://x.com/T1LoL/status/2123340508978454951 ）；④DK 11-20 官宣與 18 歲上路 Siwoo 結束合約（esport.vision、Strafe Tracker）。",
+      "【官方】四人的新東家截至 11-21 中午，只有 Doran 加盟 DK 是官方正式宣布（與 Kanavi 一起加盟，搭檔 ShowMaker、Smash、監督 cvMax；Inven 323666 [오피셜]）。",
+      "【報導】另外三人的新東家皆為具名媒體報導、尚未官宣：①18 歲前 DK 上路 Siwoo 傳加盟 GEN 接替 Kiin（OSEN 11-19／Sheep Esports／Strafe）；②Kiin 傳與 Canyon 一起加盟 HLE（國民日報 [단독] 11-19 https://naver.me/5IfZYYlL ）；③Zeus 傳與 T1 達成 3 年協議回鍋（Sheep Esports [SOURCES] 11-19）。"
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 108.0,
+        "end": 111.0,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.43,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "fx": "zoomin",
+        "say": "出大事了！LCK四大上路大風吹，竟只有一隊官宣？",
+        "callout": {
+          "text": "四大上路",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "official",
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          }
+        ],
+        "note": "Zeus 正面特寫（Sheep Esports 108–111）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 100.0,
+        "end": 102.9,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.75,
+        "cover_subs": 0.18,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "Zeus 背影 ZEUS 10 揮手（THIRD 100–102.9）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-21/l2_leave_c.png",
+        "seconds": 4.8,
+        "transition": "cut",
+        "credit": "資料：GEN、HLE、T1、DK 官方公告",
+        "say": "先看離隊：GEN送走Kiin、HLE送走Zeus、T1送別Doran、DK送走Siwoo。",
+        "callout": {
+          "text": "全部官方",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "official",
+          "y": 0.72
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "自製直式數據卡 l2_leave_c（離隊全部官方）",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 104.0,
+        "end": 107.6,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.75,
+        "cover_subs": 0.18,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "Zeus 比賽席抵嘴（THIRD 104–107.6），承接上一句旁白",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-21/l2_dk_c.png",
+        "seconds": 5.8,
+        "transition": "flash",
+        "credit": "資料：Inven 轉述 DK 官方公告 11/20",
+        "say": "新東家呢？20號DK率先官宣：簽下Doran和Kanavi！",
+        "callout": {
+          "text": "官方加盟",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "official",
+          "y": 0.68
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "note": "自製直式數據卡 l2_dk_c（全片唯一白閃）",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "image": "data/cards/2026-11-20/d2_1121_c.png",
+        "seconds": 4.2,
+        "transition": "cut",
+        "credit": "資料：DK 官方公告 11/19–20",
+        "say": "和續約的ShowMaker、監督cvMax正式合體。",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "自製直式數據卡 d2_1121_c",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 22.2,
+        "end": 25.4,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.5,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "另外三塊呢？韓媒報導，18歲Siwoo將加入GEN；",
+        "callout": {
+          "text": "報導",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "report",
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "T1 時期選手畫面（pVou 22.2–25.4）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 40.0,
+        "end": 42.0,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.5,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "隊友擁抱（pVou 40.0–42.0），承接上一句旁白",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 10.0,
+        "end": 11.8,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.5,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "fx": "zoomin",
+        "say": "國民日報報導，Kiin和Canyon簽了HLE；",
+        "callout": {
+          "text": "報導",
+          "at": 0.2,
+          "dur": 1.4,
+          "color": "report",
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "Zeus 近景（pVou 10.0–11.8）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 82.1,
+        "end": 84.0,
+        "transition": "cut",
+        "zoom": 1.4,
+        "focus": 0.55,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "比賽席 ZEUS（pVou 82.1–84.0），承接上一句旁白",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 115.5,
+        "end": 117.6,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.4,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "而T1粉絲最關心的Zeus，Sheep報導將以3年約回鍋T1！",
+        "callout": {
+          "text": "報導",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "report",
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "Zeus 戴口罩近景（pVou 115.5–117.6）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-21/t1_club_m.png",
+        "seconds": 2.4,
+        "transition": "cut",
+        "credit": "資料：Sheep Esports 11/19",
+        "note": "自製直式數據卡 t1_club_m，承接上一句旁白",
+        "source_text": "無（自製卡）",
+        "review_note": "統籌 11-21：原 t2_1121_m 是 meme 版高度（下移 200px），在 classic 版型下標題會撞上方大標 → 換已下移 380px 的 t1_club_m"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 67.8,
+        "end": 69.8,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.8,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 受訪（pVou 67.8–69.8）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-21/l2_domino_c.png",
+        "seconds": 5.2,
+        "transition": "cut",
+        "credit": "截至台灣時間 11/21 中午",
+        "say": "四大上路骨牌繞一圈；但除了DK，另外三隊官方都還沒公告。",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 0.2
+          }
+        ],
+        "note": "自製直式數據卡 l2_domino_c（四大上路骨牌 1 官方 3 報導）",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 13.7,
+        "end": 15.5,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.4,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "四隊上路大洗牌，你最期待哪一隊官宣？",
+        "note": "Zeus 穿 T1 紅色隊服走進練習室（pVou 13.7–15.5）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 106.4,
+        "end": 107.95,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.43,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "note": "第一格那一鏡的前 1.55 秒（原片 106.4–107.95 與 108.0 連續），接回第一格無縫循環",
+        "source_text": "原音靜音"
+      }
+    ]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+10%",
+    "title": "GTA6快報|首日37.9億 破終局之戰",
+    "title_anim": false,
+    "url": "https://www.youtube.com/watch?v=qsBU0bcpONA",
+    "id": "youtube:qsBU0bcpONA@2851_1121",
+    "credit": "Rockstar Games 官方預告／Digital Foundry",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "focus": 0.5,
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.95,
+    "auto_sfx": false,
+    "emphasis": [
+      "GTA6",
+      "37.9億美元",
+      "終局之戰",
+      "24小時",
+      "5倍",
+      "3250萬套",
+      "61%",
+      "8小時",
+      "官方"
+    ],
+    "yt_title": "GTA6 首日狂賣 37.9 億美元！24 小時超越《復仇者聯盟：終局之戰》終身票房 #Shorts",
+    "hashtags": [
+      "Shorts",
+      "GTA6",
+      "GTAVI",
+      "GTA6快報",
+      "終局之戰",
+      "紀錄"
+    ],
+    "description": "【官方／報導】據 Take-Two 官方新聞稿與英國衛報（The Guardian 2026-11-21）報導，GTA6 11/19 上市首日全球零售額達 37.9 億美元，僅用 24 小時就超越電影《復仇者聯盟：終局之戰》的終身全球總票房（約 27.9 億美元），更是 GTA5 首日 8 億美元的近 5 倍！上市前預購達 3,250 萬套；Circana 數據顯示首日 61% 美國活躍 PS5 玩家、56% Xbox Series 玩家啟動 GTA6，首日平均遊玩時間超過 8 小時。\n出處：Take-Two IR https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records ；The Guardian https://www.theguardian.com/games/2026/nov/21/a-new-record-for-entertainment-grand-theft-auto-vi-sales-hit-38bn-on-first-day-of-release-developer-says \n畫面：Rockstar Games 官方預告（rz1B4B2yBZY）、Digital Foundry 技術評測（qsBU0bcpONA）；數據卡為本頻道自製。旁白為 AI 語音。",
+    "design": "11-21 新片 2（classic、Volatile Reaction）：數據核彈敘事——開場首張數據卡＋罪惡城 GTA VI 主視覺直接砸出『首日 37.9 億美元、24 小時超越《終局之戰》終身票房』；中段穿插官方預告與 DF 實測畫面、g6_pre_c（預購 3,250 萬套）、g6_play_c（Circana 61% PS5／56% Xbox／平均逾 8 小時）；結尾問句無縫接回開頭。",
+    "facts": [
+      "【官方／報導】Take-Two 官方新聞稿與英國衛報（The Guardian 2026-11-21）報導：GTA6 於 11-19 上市首日全球零售額達 37.9 億美元。",
+      "【報導】37.9 億美元在 24 小時內即超越電影《復仇者聯盟：終局之戰》的終身全球總票房（約 27.9–29 億美元），也是 GTA5 首日 8 億美元的近 5 倍（The Guardian 2026-11-21）。",
+      "【官方／報導】GTA6 上市前預購達 3,250 萬套（Take-Two／The Guardian 2026-11-21）。",
+      "【報導】Circana 數據顯示：上市首日 61% 美國活躍 PS5 玩家、56% Xbox Series 玩家啟動 GTA6，首日平均遊玩時間超過 8 小時（The Guardian 2026-11-21）。"
+    ],
+    "segments": [
+      {
+        "image": "data/cards/2026-11-21/g6_379_c.png",
+        "seconds": 4.2,
+        "transition": "cut",
+        "credit": "資料：Take-Two 官方新聞稿、英國衛報 11/21",
+        "say": "GTA6上市首日，狂賣37.9億美元！",
+        "callout": {
+          "text": "官方",
+          "at": 0.2,
+          "dur": 1.5,
+          "color": "official",
+          "y": 0.68
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          },
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "自製直式數據卡 g6_379_c",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+        "start": 23.9,
+        "end": 25.4,
+        "transition": "flash",
+        "mute": true,
+        "credit": "Rockstar Games 官方預告",
+        "fx": "zoomin",
+        "say": "24小時，就超越電影《終局之戰》的終身總票房！",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "note": "粉紫色罪惡城水岸＋GTA VI 標誌（23.9–25.4，全片唯一白閃）",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+        "start": 25.7,
+        "end": 27.3,
+        "transition": "cut",
+        "mute": true,
+        "credit": "Rockstar Games 官方預告",
+        "focus": 0.4,
+        "note": "Lucia 趴在敞篷車窗、Jason 開車（25.7–27.3），承接旁白",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+        "start": 54.2,
+        "end": 56.0,
+        "transition": "cut",
+        "mute": true,
+        "credit": "Rockstar Games 官方預告",
+        "fx": "zoomout",
+        "note": "海灘雙翼機（54.2–56.0），承接旁白",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+        "start": 4.2,
+        "end": 7.4,
+        "transition": "cut",
+        "mute": true,
+        "credit": "Rockstar Games 官方預告",
+        "fx": "zoomin",
+        "say": "是GTA5首日8億的將近5倍。",
+        "callout": {
+          "text": "GTA5 近5倍",
+          "at": 0.4,
+          "dur": 1.8,
+          "color": "report",
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.4
+          }
+        ],
+        "note": "Brian's Marina 空拍（4.2–7.4）",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-11-21/g6_pre_c.png",
+        "seconds": 6.0,
+        "transition": "cut",
+        "credit": "資料：Take-Two 官方、英國衛報 11/21",
+        "say": "Take-Two與英國衛報報導，上市前預購就達3250萬套。",
+        "callout": {
+          "text": "官方數據",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "official",
+          "y": 0.68
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "自製直式數據卡 g6_pre_c（預購 3,250 萬套）",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "start": 2851.5,
+        "end": 2855.0,
+        "transition": "cut",
+        "mute": true,
+        "credit": "YouTube @DigitalFoundry",
+        "focus": 1.0,
+        "fx": "zoomin",
+        "say": "玩家有多瘋？Circana數據顯示：",
+        "callout": {
+          "text": "報導",
+          "at": 0.2,
+          "dur": 1.5,
+          "color": "report",
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "DF 實測畫面（2851.5–2855.0）",
+        "source_text": "原音靜音"
+      },
+      {
+        "start": 313.2,
+        "end": 316.6,
+        "transition": "cut",
+        "mute": true,
+        "credit": "YouTube @DigitalFoundry",
+        "say": "首日全美61%的活躍PS5玩家、56%的Xbox玩家，都啟動了GTA6！",
+        "callout": {
+          "text": "61% PS5玩家",
+          "at": 0.4,
+          "dur": 1.8,
+          "color": "report",
+          "y": 0.33
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.4
+          }
+        ],
+        "note": "DF 實測畫面（313.2–316.6）",
+        "source_text": "原音靜音"
+      },
+      {
+        "start": 337.2,
+        "end": 340.2,
+        "transition": "cut",
+        "mute": true,
+        "credit": "YouTube @DigitalFoundry",
+        "fx": "zoomout",
+        "note": "DF 實測畫面（337.2–340.2），承接上一句旁白",
+        "source_text": "原音靜音"
+      },
+      {
+        "start": 331.4,
+        "end": 334.6,
+        "transition": "cut",
+        "mute": true,
+        "credit": "YouTube @DigitalFoundry",
+        "note": "DF 實測畫面（331.4–334.6）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-21/g6_play_c.png",
+        "seconds": 4.4,
+        "transition": "cut",
+        "credit": "資料：Circana 數據（英國衛報 11/21 報導）",
+        "say": "而且首日平均遊玩時間，超過8個小時！",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 0.2
+          },
+          {
+            "name": "boom",
+            "at": 1.8
+          }
+        ],
+        "note": "自製直式數據卡 g6_play_c（首日玩家數據）",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "start": 2858.0,
+        "end": 2861.2,
+        "transition": "cut",
+        "mute": true,
+        "credit": "YouTube @DigitalFoundry",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "say": "等了13年，一出手就破紀錄。",
+        "note": "DF 實測畫面（2858.0–2861.2）",
+        "source_text": "原音靜音"
+      },
+      {
+        "start": 352.2,
+        "end": 355.5,
+        "transition": "cut",
+        "mute": true,
+        "credit": "YouTube @DigitalFoundry",
+        "fx": "zoomin",
+        "say": "這37.9億裡，也有你的一份嗎？",
+        "note": "DF 實測畫面（352.2–355.5）",
+        "source_text": "原音靜音"
+      },
+      {
+        "start": 355.6,
+        "end": 358.8,
+        "transition": "cut",
+        "mute": true,
+        "credit": "YouTube @DigitalFoundry",
+        "note": "DF 實測畫面（355.6–358.8），承接收尾並接回開頭",
+        "source_text": "原音靜音"
+      }
+    ]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "meme",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+10%",
+    "title": "T1粉絲快報|Doran去DK 等Zeus官宣",
+    "title_anim": false,
+    "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+    "id": "youtube:hs1rAgeB-kw@109_1121",
+    "credit": "Sheep Esports／THIRD／T1",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "focus": 0.5,
+    "bgm": "epic/Heroic Age",
+    "bgm_volume": 0.95,
+    "auto_sfx": false,
+    "emphasis": [
+      "T1",
+      "Doran",
+      "Kanavi",
+      "DK",
+      "Zeus",
+      "Faker",
+      "Oner",
+      "Peyz",
+      "Keria",
+      "ShowMaker",
+      "cvMax",
+      "Delight",
+      "官方",
+      "報導"
+    ],
+    "yt_title": "T1 粉絲快報：Doran 與 Kanavi 官宣加入 DK！T1 2027 全員只差 Zeus 一紙官宣！ #Shorts",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "T1",
+      "LCK",
+      "Faker",
+      "Zeus",
+      "Doran",
+      "DK"
+    ],
+    "description": "【T1 粉絲資訊快報】尊貴的全球總冠軍 T1 粉絲們好！上路轉會大地震最新進度：\n【官方】T1 於 11/19 送別一起締造三連霸的 Doran，隔天（11/20）DK 正式官宣簽下 Doran 與前 HLE 隊長 Kanavi，與續約的 ShowMaker、前 T1 下路 Smash、監督 cvMax 合體（網友熱議 Doran+Kanavi 縮寫剛好就是 DK！）。\n【報導】Inven 獨家報導前 HLE 輔助 Delight 有望加盟 DK（尚未官宣）。\n【報導】至於 T1 2027 陣容，Sheep Esports 報導 Zeus 將以 3 年約回鍋擔任先發上路，搭配 Oner、Faker、Peyz、Keria；截至台灣時間 11/21 中午，只差 T1 官方正式發布 Welcome Zeus 公告！\n出處：Inven [오피셜] https://www.inven.co.kr/webzine/news/?news=323666&site=lol ；Inven [단독] https://www.inven.co.kr/webzine/news/?news=323659&site=lol ；Sheep Esports https://x.com/Sheep_Esports/status/2123149325358473300 。畫面：Sheep Esports、THIRD、T1 官方。旁白為 AI 語音。",
+    "design": "11-21 新片 3（meme、Heroic Age）：參考『T1粉絲資訊交流俱樂部』風格與製片邏輯——開場以標誌性 T1 粉絲快報口吻破題，聚焦 T1 粉絲最關心的兩件事：①剛離開 T1 的三連霸功臣 Doran 隔天火速與 Kanavi 一起官宣空降 DK（還跟前 T1 小將 Smash、ShowMaker、cvMax 組銀河戰艦，連縮寫都是 DK）；②T1 自己的 2027 五人名單（Zeus/Oner/Faker/Peyz/Keria）萬事俱備，只差 T1 官方的 Welcome Zeus！結尾邀請 T1 粉絲留言集氣，無縫接回第一格。",
+    "facts": [
+      "【官方】T1 11-19 17:00 送別 Doran；DK 11-20 晚間正式官宣簽下 Doran 與 Kanavi，搭配續約的 ShowMaker、Smash、監督 cvMax（Inven 323666 [오피셜]）。",
+      "【報導】Inven 11-20 16:01 [단독] 獨家報導前 HLE 輔助 Delight 有望加盟 DK，進入合約最後階段（尚未官宣）。",
+      "【報導】Sheep Esports 11-19 報導 Zeus 將與 T1 達成 3 年協議回鍋，2027 陣容為 Zeus／Oner／Faker／Peyz／Keria。",
+      "【未公告】截至 11-21 中午，T1 官方尚未正式發布 Welcome Zeus 公告。"
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 108.0,
+        "end": 111.2,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.43,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "fx": "zoomin",
+        "say": "T1粉絲們注意！上路轉會出大事了！",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          }
+        ],
+        "note": "Zeus 正面特寫（Sheep 108.0–111.2）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 30.0,
+        "end": 31.8,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.84,
+        "cover_subs": 0.18,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "callout": {
+          "text": "官方",
+          "at": 0.1,
+          "dur": 1.5,
+          "color": "official",
+          "y": 0.32
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.1
+          }
+        ],
+        "note": "T1 五人站台（THIRD 30.0–31.8），承接第一句旁白",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-21/dk_club_m.png",
+        "seconds": 5.8,
+        "transition": "cut",
+        "credit": "資料：Inven 轉述 DK 公告與獨家報導 11/20",
+        "say": "離開T1的Doran正式官宣：和Kanavi一起加入DK，搭檔ShowMaker和Smash！",
+        "note": "自製直式數據卡 dk_club_m",
+        "source_text": "無（自製卡）",
+        "review_note": "統籌 11-21：拿掉卡片上的 fx zoomin（推近會讓卡片標題頂到 meme 白底橫幅）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 80.2,
+        "end": 83.0,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.6,
+        "cover_subs": 0.18,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "Faker 受訪正面（THIRD 80.2–83.0），承接上一句旁白",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 22.2,
+        "end": 25.4,
+        "transition": "whoosh",
+        "zoom": 1.5,
+        "focus": 0.5,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "網友笑稱：Doran加Kanavi，縮寫剛好就是DK！",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "Zeus 穿 T1 隊服（pVou 22.2–25.4）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 82.1,
+        "end": 84.0,
+        "transition": "cut",
+        "zoom": 1.4,
+        "focus": 0.55,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "比賽席 ZEUS（pVou 82.1–84.0）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 150.6,
+        "end": 153.2,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.45,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "fx": "zoomout",
+        "say": "兩年前他拿完二連霸離隊；",
+        "note": "Zeus 抱世界賽獎盃（pVou 150.6–153.2）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 100.0,
+        "end": 102.9,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.84,
+        "cover_subs": 0.18,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "say": "現在HLE送走Zeus，",
+        "callout": {
+          "text": "官方",
+          "at": 0.2,
+          "dur": 1.5,
+          "color": "official",
+          "y": 0.32
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "Zeus 背影 ZEUS 10（THIRD 100.0–102.9）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 17.1,
+        "end": 20.3,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.84,
+        "cover_subs": 0.18,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "say": "幫T1拿三連冠的Doran也已經在DK就位；",
+        "callout": {
+          "text": "官方",
+          "at": 0.2,
+          "dur": 1.5,
+          "color": "official",
+          "y": 0.32
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "Doran 正面（THIRD 17.1–20.3）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 38.2,
+        "end": 40.6,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.93,
+        "cover_subs": 0.32,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "Doran 持麥受訪（THIRD 38.2–40.6）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-21/t1_club_m.png",
+        "seconds": 5.6,
+        "transition": "flash",
+        "credit": "截至台灣時間 11/21 中午",
+        "say": "Sheep報導T1陣容是Zeus、Oner、Faker、Peyz、Keria！",
+        "callout": {
+          "text": "報導",
+          "at": 0.2,
+          "dur": 1.6,
+          "color": "report",
+          "y": 0.68
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "note": "自製直式數據卡 t1_club_m（全片唯一白閃）",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 97.0,
+        "end": 100.0,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.43,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "say": "只差T1官方一則Welcome公告！",
+        "callout": {
+          "text": "等官宣",
+          "at": 0.2,
+          "dur": 1.5,
+          "color": "8A94A6",
+          "y": 0.32
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "Zeus 正面（Sheep 97.0–100.0）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 13.7,
+        "end": 15.5,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.4,
+        "cover_subs": 0.2,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 穿 T1 紅色隊服走進練習室（pVou 13.7–15.5）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 88.2,
+        "end": 89.6,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.6,
+        "cover_subs": 0.18,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "Faker 笑照（THIRD 88.2–89.6）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 104.0,
+        "end": 107.6,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.75,
+        "cover_subs": 0.18,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "fx": "zoomin",
+        "say": "T1粉絲們，你準備好迎接Zeus回家了嗎？",
+        "note": "Zeus 比賽席抵嘴（THIRD 104.0–107.6）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 106.4,
+        "end": 107.95,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.43,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "note": "第一格那一鏡的前 1.55 秒（原片 106.4–107.95 與 108.0 連續），接回第一格無縫循環",
+        "source_text": "原音靜音"
+      }
+    ]
+  }
+]

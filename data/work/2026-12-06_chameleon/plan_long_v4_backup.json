@@ -1,0 +1,753 @@
+[
+  {
+    "aspect": "16:9",
+    "max_seconds": 600,
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+0%",
+    "orig_volume": 1.0,
+    "bgm": "upbeat/Carefree",
+    "bgm_volume": 0.45,
+    "auto_sfx": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "progress_bar": false,
+    "sub_font": "wenkai",
+    "sub_size": 66,
+    "sub_margin": 222,
+    "title_seconds": 2.6,
+    "title_y": 0.24,
+    "id": "youtube:idea5zqo020@924.2",
+    "url": "data/work/idea5zqo020.mp4",
+    "source_url": "https://www.youtube.com/watch?v=idea5zqo020",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "title": "Faker的繪畫教室|T1躲貓貓偽裝笑瘋",
+    "yt_title": "你能 3 秒找到 Faker 嗎？熊博士拆解 T1 繪畫教室 5 大神級偽裝排行：肉牌貓咪掉漆破功、金教練機器人笑瘋全隊！",
+    "description": "T1 官方 2026 年 12 月 6 日實況《페이커의 그림 교실》（Faker 的繪畫教室）熊博士深度拆解排行版！\n\nZeus、Oner、Faker、Keria、教練 Roach，加上老朋友 Peanut 與 Untara 一起玩塗色躲貓貓《Meccha Chameleon》！本片依「偽裝難度 × 隊友反應」精選 5 大名場面，結合「3 秒找人挑戰」兩段式紅框放大拆解、兩段熊博士觀點圖解，以及精選韓文原聲精華一次看懂：\n・第 5 名 糖果屋：Untara 退伍軍人潛伏姿勢狂送躲藏者分數＆當鬼自白\n・第 4 名 農場地圖：3 秒找人挑戰、貼圖融合 vs 心理戰拆解＆Oner 開場被抓怒喊看台\n・第 3 名 廚房大廳：Keria 破千分立旗秒被抓、Oner 天花板窗簾、Faker 暗架生牛肉\n・第 2 名 玩具屋：金教練藍白機器人笑瘋全隊、Faker 2,319 分遇 Untara 2,711 分壓哨逆轉\n・第 1 名 居酒屋壓軸：Faker「肉」牌貓咪封神，竟因頭頂油漆掉了破功！\n\n延伸看：看同系列爆笑短片精華（金教練藍白機器人／Faker 掉漆破功／Keria 破千分）\n訂閱熊博士，每週持續更新 T1／LCK 深度電競拆解與實況精華！",
+    "hashtags": [
+      "T1",
+      "Faker",
+      "Oner",
+      "Keria",
+      "Zeus",
+      "Roach",
+      "Peanut",
+      "Untara",
+      "LCK",
+      "英雄聯盟",
+      "MecchaChameleon",
+      "T1實況"
+    ],
+    "emphasis": [
+      "生牛肉",
+      "1,000 分",
+      "心理戰",
+      "騙人的吧",
+      "偷看實況",
+      "看台",
+      "佩服",
+      "退伍軍人",
+      "熊博士",
+      "藍白機器人",
+      "掉漆",
+      "兩千七百一十一分"
+    ],
+    "design": "v4 依 2026-12-08 shorts-director 15 條必修全面重剪：T1 動態畫面共 17 段原聲短段合計 107.9s（42.6% ≤50%，靜音 B-roll 0 秒徹底無雙層字幕）；6 張 fx=none 零劇透問題卡（12.9%，每張 ≤5.8s、c01 4.9s ≤5s）；5 段 3.0s 不暴雷倒數兩段式紅框放大＋2 段單格定格拆解（21.5%）；4 段原創多階段動畫圖解含 2 段 ≥16s 熊博士觀點推論與兩階段投票總結（19.8%，卡＋圖解合計 32.7% ≤35%）；零規避手法、避開所有 T1 角標、固定 8 秒熊熊片尾。",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 於 2026-12-06 上傳《페이커의 그림 교실》（idea5zqo020，長 19:45），遊玩《Meccha Chameleon》塗色偽裝躲貓貓，參與人員含 Zeus、Oner、Faker、Keria、Roach、Peanut、Untara；全片原聲字幕、分數（Faker 2,319→Untara 2,711）與 5 處紅框定格座標均經逐格查證，距離計分規則明標為從對話推得。",
+        "url": "https://www.youtube.com/watch?v=idea5zqo020"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 924.2,
+        "end": 928.55,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "bgm": "upbeat/Carefree",
+        "chapter": "開場：喊第一次玩的 Faker，怎麼把 T1 躲貓貓玩成精？",
+        "note": "冷開場 4.35s：Oner 怒喊旺乎哥看台（零劇透挑戰題答案）",
+        "source_text": "924.20-928.55s Oner 怒喊看台",
+        "subs": [
+          [
+            924.2,
+            926.1,
+            "（Oner）啊等一下，旺乎哥…"
+          ],
+          [
+            926.1,
+            928.5,
+            "（Oner）你偷看實況（看台）啦！！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 577.2,
+        "end": 581.5,
+        "transition": "flash",
+        "mute": false,
+        "volume": 1.15,
+        "note": "冷開場第二擊 4.30s：Untara 看到 1,000 分傻眼（零劇透躲藏點）",
+        "source_text": "577.20-581.50s Untara 驚呼 1,000 分",
+        "subs": [
+          [
+            577.2,
+            579.0,
+            "（Untara）喂，1,000 分？！"
+          ],
+          [
+            579.0,
+            581.5,
+            "怎麼可能拿到 1,000 分啦哈哈"
+          ]
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-06_chameleon_long_v4/c01_cast_rules.png",
+        "seconds": 4.9,
+        "fx": "none",
+        "transition": "cut",
+        "mute": true,
+        "sfx": "whoosh",
+        "credit": "",
+        "say": "T1七人躲貓貓，依難度與反應排五強！",
+        "note": "5.2s 規則、評分標準與 7 人陣容（僅寫 ID）",
+        "source_text": "熊博士原創開場解說"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 142.3,
+        "end": 146.5,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "4.20s 原聲呼應：從 142.3s 彩色標題起跳，無黑桌面",
+        "source_text": "142.30-146.50s Faker 說第一次玩",
+        "subs": [
+          [
+            142.3,
+            143.55,
+            "（Faker）這遊戲我第一次玩"
+          ],
+          [
+            143.55,
+            145.1,
+            "這要幹嘛的？"
+          ],
+          [
+            145.1,
+            146.5,
+            "我聽過這遊戲"
+          ]
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-06_chameleon_long_v4/c02_rank5_candy.png",
+        "seconds": 5.2,
+        "fx": "none",
+        "transition": "cut",
+        "mute": true,
+        "sfx": "whoosh",
+        "credit": "",
+        "bgm": "funny/Sneaky Snitch",
+        "chapter": "第 5 名：糖果屋當鬼為何反而狂送分？",
+        "say": "第五名糖果屋，當鬼的 Untara 為何被全場狂虧？",
+        "note": "5.0s 第 5 名糖果屋問題卡（不劇透結局）",
+        "source_text": "熊博士原創解說"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 1051.8,
+        "end": 1059.5,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "7.70s 原聲：Oner 虧退伍軍人潛伏姿勢＋Untara 回應看視野（對時精修）",
+        "source_text": "1051.8-1059.5s 退伍軍人潛伏",
+        "subs": [
+          [
+            1051.8,
+            1054.8,
+            "喂，提摩（Untara）這潛伏姿勢很到位喔"
+          ],
+          [
+            1054.8,
+            1056.2,
+            "（Oner）不愧是退伍軍人！"
+          ],
+          [
+            1056.2,
+            1058.1,
+            "提摩在幹嘛啦？"
+          ],
+          [
+            1058.1,
+            1059.5,
+            "（Untara）不是，我現在在看視野啦"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_anim/an01_candy_rule.mp4",
+        "start": 0.0,
+        "end": 6.5,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "pop",
+        "credit": "",
+        "say": "從對話推得越靠近鬼跳分越快，慢搜反幫躲藏者狂送分！",
+        "note": "6.5s 原創距離計分動畫圖解（取代靜音 B-roll，稱躲藏者不寫 Oner）",
+        "source_text": "熊博士原創規則圖解"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 1099.3,
+        "end": 1106.8,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "7.50s 原聲：Untara 當鬼自白（補上 1101.2s 我不太熟這張圖）",
+        "source_text": "1099.3-1106.8s Untara 自白",
+        "subs": [
+          [
+            1099.3,
+            1101.2,
+            "（Untara）不是，但我真的可以說這句話嗎？"
+          ],
+          [
+            1101.2,
+            1102.5,
+            "（Untara）我不太熟這張圖"
+          ],
+          [
+            1102.5,
+            1104.0,
+            "（Untara）我徹底悟了…"
+          ],
+          [
+            1104.0,
+            1106.8,
+            "（Untara）要當鬼我還需要更多經驗…"
+          ]
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-06_chameleon_long_v4/c03_rank4_farm.png",
+        "seconds": 5.5,
+        "fx": "none",
+        "transition": "cut",
+        "mute": true,
+        "sfx": "whoosh",
+        "credit": "",
+        "bgm": "upbeat/Carefree",
+        "chapter": "第 4 名：農場貼臉都抓不到人？",
+        "say": "第四名農場地圖，偽裝升級，考考你的眼力！",
+        "note": "5.0s 第 4 名農場問題卡（零劇透）",
+        "source_text": "熊博士原創解說"
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_freeze/fz03_farm_cow.mp4",
+        "start": 0.0,
+        "end": 8.0,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "ding",
+        "say": "三秒盯緊農場藏了幾個？三二一！乳牛和草堆藏了兩個！",
+        "note": "8.0s 互動找人挑戰 #1（3.0s 不暴雷倒數 → 雙目標兩段式放大）",
+        "source_text": "熊博士互動找人挑戰 #1"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 905.4,
+        "end": 913.6,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "8.20s 原聲：鬼貼臉找不到乳牛崩潰喊騙人的吧",
+        "source_text": "905.4-913.6s 乳牛崩潰",
+        "subs": [
+          [
+            905.4,
+            907.8,
+            "該不會是你吧？"
+          ],
+          [
+            907.8,
+            910.0,
+            "哇超傻眼，我剛剛居然找不到這個？"
+          ],
+          [
+            910.0,
+            911.8,
+            "真的假的？這騙人的吧？"
+          ],
+          [
+            911.8,
+            913.6,
+            "哇這真的太誇張了！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_anim/an02_viewpoint1_farm.mp4",
+        "start": 0.0,
+        "end": 17.1,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "pop",
+        "credit": "",
+        "say": "熊博士觀點推論：這遊戲分貼圖融合和心理戰兩派。融圖派像乳牛立牌，貼臉都能躲過；Oner 上一局才喊玩心理戰，一旦被盯上幾乎零容錯！下一局會怎樣？",
+        "note": "16.0s 原創動畫圖解：熊博士觀點 #1（4 階段動畫，取代 2 段靜音 B-roll）",
+        "source_text": "熊博士觀點 #1"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 919.2,
+        "end": 923.6,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "4.40s 原聲：下一局一開場就被抓（改「好，這個…」忠實還原原文）",
+        "source_text": "919.2-923.6s 下一局開場被抓",
+        "subs": [
+          [
+            919.2,
+            920.2,
+            "（Oner）好，這個…"
+          ],
+          [
+            920.2,
+            921.5,
+            "啊就是這個這個這個！"
+          ],
+          [
+            921.5,
+            923.6,
+            "喔抓到了抓到了！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 924.2,
+        "end": 928.55,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "4.35s 原聲回收冷開場：Oner 怒喊旺乎哥偷看實況",
+        "source_text": "924.2-928.55s Oner 喊看台",
+        "subs": [
+          [
+            924.2,
+            926.1,
+            "（Oner）啊等一下，旺乎哥…"
+          ],
+          [
+            926.1,
+            928.5,
+            "（Oner）你偷看實況（看台）啦！！"
+          ]
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-06_chameleon_long_v4/c04_rank3_kitchen.png",
+        "seconds": 5.8,
+        "fx": "none",
+        "transition": "flash",
+        "mute": true,
+        "sfx": "whoosh",
+        "credit": "",
+        "bgm": "funny/Fluffing a Duck",
+        "chapter": "第 3 名：廚房破千分後還有哪兩大驚喜？",
+        "say": "第三名廚房，開局破千分，後面還有兩大驚喜！",
+        "note": "5.0s 中段二次鉤子 #1＋第 3 名問題卡（零劇透）",
+        "source_text": "熊博士中段二次鉤子 #1"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 574.0,
+        "end": 578.8,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "4.80s 原聲：Keria 分數快破 1,000 分",
+        "source_text": "574.0-578.8s Keria 破千分",
+        "subs": [
+          [
+            574.0,
+            577.2,
+            "你看 Keria 的分數，快破千分了！"
+          ],
+          [
+            577.2,
+            578.8,
+            "（Untara）喂，1,000 分？！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_freeze/fz00_keria_table.mp4",
+        "start": 0.0,
+        "end": 6.5,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "pop",
+        "say": "放大看，Keria 變餐桌綠水果貼鬼狂刷，這招撐得住嗎？",
+        "note": "6.0s 兩段式定格拆解 Keria 餐桌綠水果（不暴雷被抓，取代靜音 B-roll）",
+        "source_text": "熊博士拆解 Keria 藏點"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 584.2,
+        "end": 590.4,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "6.20s 原聲：Keria 立旗秒被抓",
+        "source_text": "584.2-590.4s Keria 被抓",
+        "subs": [
+          [
+            584.2,
+            586.6,
+            "（Keria）通常都會先看桌子底下吧"
+          ],
+          [
+            586.7,
+            588.0,
+            "喔喔嚇死我！"
+          ],
+          [
+            588.0,
+            589.4,
+            "找到了嗎？"
+          ],
+          [
+            589.4,
+            590.4,
+            "對，抓到一個了！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_freeze/fz02_curtain.mp4",
+        "start": 0.0,
+        "end": 8.5,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "ding",
+        "say": "抬頭看！三秒找得到 Oner 嗎？三二一！就在天花板窗簾！",
+        "note": "8.0s 互動找人挑戰 #2（3.0s 不暴雷倒數 → 兩段式 2.2x→3.0x 放大）",
+        "source_text": "熊博士互動找人挑戰 #2"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 601.5,
+        "end": 609.4,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "7.90s 原聲：Keria 狂讚 Oner，旁邊還有 Zeus",
+        "source_text": "601.5-609.4s Oner 窗簾＆Zeus",
+        "subs": [
+          [
+            601.5,
+            604.2,
+            "（Keria）啊這裡是什麼？哇 Oner 超強耶！"
+          ],
+          [
+            604.5,
+            607.5,
+            "這要怎麼抓啦？"
+          ],
+          [
+            607.6,
+            609.4,
+            "旁邊還有 Zeus 喔！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_freeze/fz01_steak.mp4",
+        "start": 0.0,
+        "end": 8.3,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "ding",
+        "say": "再一題！三秒找得到 Faker 嗎？三二一！竟然變生牛肉！",
+        "note": "8.0s 互動找人挑戰 #3（3.0s 不暴雷倒數 → 626.5s 放大 → 627.2s 紅框現形）",
+        "source_text": "熊博士互動找人挑戰 #3"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 624.0,
+        "end": 630.5,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "6.50s 原聲：腳前揭曉生牛肉，Oner 傻眼 Faker 燦笑",
+        "source_text": "624.0-630.5s 生牛肉揭曉",
+        "subs": [
+          [
+            624.0,
+            625.2,
+            "就在你腳前面！"
+          ],
+          [
+            625.2,
+            627.4,
+            "（Oner）哇，這是什麼鬼？（居然偽裝成生牛肉）"
+          ],
+          [
+            627.4,
+            630.5,
+            "（Oner）喂，那塊生牛肉怎麼找得到啦！"
+          ]
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-06_chameleon_long_v4/c05_rank2_toy.png",
+        "seconds": 5.5,
+        "fx": "none",
+        "transition": "flash",
+        "mute": true,
+        "sfx": "whoosh",
+        "credit": "",
+        "bgm": "upbeat/Carefree",
+        "chapter": "第 2 名：玩具屋誰笑翻全隊、誰又壓哨逆轉？",
+        "say": "第二名玩具屋，笑翻 Faker，最後竟然大逆轉！",
+        "note": "5.0s 中段二次鉤子 #2＋第 2 名問題卡（零劇透）",
+        "source_text": "熊博士中段二次鉤子 #2"
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_freeze/fz04_robot.mp4",
+        "start": 0.0,
+        "end": 8.0,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "ding",
+        "say": "三秒看這角落哪個是假的？三二一！右邊機器人是玩家！",
+        "note": "8.0s 互動找人挑戰 #4（3.0s 不暴雷倒數 → 兩段式 2.2x→3.0x 放大）",
+        "source_text": "熊博士互動找人挑戰 #4"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 935.2,
+        "end": 939.8,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "4.60s 原聲：Faker 看到金教練當場笑瘋（從冷開場移至此處，新鮮回收！）",
+        "source_text": "935.2-939.8s Faker 笑翻金教練",
+        "subs": [
+          [
+            935.6,
+            939.8,
+            "（Faker）金教練（Roach）真的超好笑哈哈哈"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 956.3,
+        "end": 967.2,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "10.90s 原聲：延至 967.2s 完整收錄 Oner 說「我真的超佩服這位哥！」（修除無聲字幕）",
+        "source_text": "956.3-967.2s Oner 狂讚金教練",
+        "subs": [
+          [
+            956.3,
+            960.5,
+            "（Oner 大笑）這到底怎麼想出來的啦！"
+          ],
+          [
+            960.6,
+            963.2,
+            "（Oner）哇這個人真的太扯了哈哈哈"
+          ],
+          [
+            964.6,
+            967.2,
+            "（Oner）我真的超佩服這位哥！"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_anim/an03_viewpoint2_toy.mp4",
+        "start": 0.0,
+        "end": 16.0,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "pop",
+        "credit": "",
+        "say": "熊博士觀點推論：金教練拿兩百八十七分卻笑果滿分，Faker 靠棋盤格飆到兩千三百一十九分，沒想到有人低調貼鬼，壓哨反超兩千七百一十一分！",
+        "note": "16.5s 原創動畫長條圖：熊博士觀點 #2（287 vs 2,319 → 2,711 數據拆解，取代靜音 B-roll）",
+        "source_text": "熊博士觀點 #2"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 1011.0,
+        "end": 1018.5,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "7.50s 原聲：Untara 壓哨逆轉衝上第一名",
+        "source_text": "1011.0-1018.5s Untara 衝上第一",
+        "subs": [
+          [
+            1011.0,
+            1013.2,
+            "哇提摩（Untara）分數狂飆！"
+          ],
+          [
+            1013.2,
+            1015.6,
+            "哇提摩這個居然找不到喔？"
+          ],
+          [
+            1015.6,
+            1016.9,
+            "提摩衝上第一名了！"
+          ],
+          [
+            1016.9,
+            1018.5,
+            "不過提摩真的藏得超好"
+          ]
+        ]
+      },
+      {
+        "image": "data/cards/2026-12-06_chameleon_long_v4/c06_rank1_izakaya.png",
+        "seconds": 5.7,
+        "fx": "none",
+        "transition": "flash",
+        "mute": true,
+        "sfx": "whoosh",
+        "credit": "",
+        "bgm": "funny/Sneaky Snitch",
+        "chapter": "第 1 名壓軸：公認最強的偽裝為何突然破功？",
+        "say": "第一名居酒屋壓軸！第一次玩的 Faker 看傻全隊！",
+        "note": "5.0s 第 1 名問題卡（零劇透）",
+        "source_text": "熊博士壓軸拆解"
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_freeze/fz05_cat.mp4",
+        "start": 0.0,
+        "end": 8.5,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "ding",
+        "say": "壓軸三秒！Faker 融入哪裡？三二一！就在貓咪招牌頂端！",
+        "note": "8.0s 互動找人挑戰 #5（3.0s 不暴雷倒數 → 兩段式 2.2x→3.0x 放大）",
+        "source_text": "熊博士互動找人挑戰 #5"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 1117.6,
+        "end": 1125.7,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "8.10s 原聲：Keria 與隊友狂讚相赫哥超神",
+        "source_text": "1117.6-1125.7s 全員看傻 Faker",
+        "subs": [
+          [
+            1117.6,
+            1121.4,
+            "（Keria）哇這什麼啦？相赫哥超神耶！"
+          ],
+          [
+            1121.5,
+            1123.3,
+            "這把真的畫超好"
+          ],
+          [
+            1123.3,
+            1125.7,
+            "這怎麼可能找得到？我絕對找不到"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_freeze/fz06_paint_peel.mp4",
+        "start": 0.0,
+        "end": 6.6,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "pop",
+        "say": "連隊友都說絕對找不到，但放大一看，頭頂突然露出破綻！",
+        "note": "6.0s 1129.0s 單格定格拆解（取代 1125.0-1132.1s 靜音 B-roll，徹底零重複影格）",
+        "source_text": "熊博士拆解掉漆瞬間"
+      },
+      {
+        "url": "data/work/idea5zqo020.mp4",
+        "start": 1131.6,
+        "end": 1138.0,
+        "transition": "cut",
+        "mute": false,
+        "volume": 1.15,
+        "note": "6.40s 原聲：Faker 笑認頭頂油漆掉了（止於 1138.0s 改譯「搞砸了…」，零無聲字幕）",
+        "source_text": "1131.6-1138.0s Faker 笑認掉漆",
+        "subs": [
+          [
+            1131.6,
+            1133.3,
+            "（Faker）啊我頭上的油漆…"
+          ],
+          [
+            1133.3,
+            1134.8,
+            "（Faker）突然掉了啦…"
+          ],
+          [
+            1134.8,
+            1136.6,
+            "（Faker）原本完美無缺的說"
+          ],
+          [
+            1136.6,
+            1138.0,
+            "（Faker）搞砸了…"
+          ]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-06_chameleon/v4_anim/an04_conclusion_vote.mp4",
+        "start": 0.0,
+        "end": 10.5,
+        "transition": "cut",
+        "mute": true,
+        "sfx": "whoosh",
+        "credit": "",
+        "bgm": "upbeat/Carefree",
+        "chapter": "總結投票：誰才是 T1 繪畫教室偽裝冠軍？",
+        "say": "熊博士觀點：金教練綜藝第一、Faker 技術第一！留言投票，點旁邊看下一支，訂閱熊博士！",
+        "note": "10.5s 兩階段動畫總結＋投票面板（0-4.2s 熊博士觀點評選 → 4.2-10.5s A/B/C/D 選項與訂閱 CTA）",
+        "source_text": "熊博士總結與投票引導"
+      },
+      {
+        "url": "assets/outro/bear_outro_16x9.mp4",
+        "start": 0.0,
+        "end": 8.0,
+        "transition": "cut",
+        "mute": false,
+        "volume": 0.6,
+        "bgm": "none",
+        "credit": "",
+        "note": "固定 8 秒熊熊片尾（Studio 放短片＋訂閱）",
+        "source_text": "片尾自帶音效"
+      }
+    ]
+  }
+]

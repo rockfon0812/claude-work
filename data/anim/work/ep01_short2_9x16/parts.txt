@@ -1,0 +1,4 @@
+file 'D:/Projects/lol-shorts-agent/data/anim/work/ep01_short2_9x16/part00.mp4'
+file 'D:/Projects/lol-shorts-agent/data/anim/work/ep01_short2_9x16/part01.mp4'
+file 'D:/Projects/lol-shorts-agent/data/anim/work/ep01_short2_9x16/part02.mp4'
+file 'D:/Projects/lol-shorts-agent/data/anim/work/ep01_short2_9x16/part03.mp4'

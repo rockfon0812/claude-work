@@ -1,0 +1,36 @@
+[
+  {
+    "out": "data/cards/2026-11-29_kr04/c1_g2_roster_mystery.png",
+    "title": "", "size": "1080x1920", "bg": "0E1116", "inline": true,
+    "rows": [
+      ["上路", "？", "FFD600"],
+      ["打野", "？", "FFD600"],
+      ["中路", "Caps", "official"],
+      ["下路", "Hans Sama", "official"],
+      ["輔助", "？", "FFD600"]
+    ],
+    "note": "出處：G2 官方 X"
+  },
+  {
+    "out": "data/cards/2026-11-29_kr04/c2_rekkles_caps_2021.png",
+    "title": "", "size": "1080x1920", "bg": "0E1116", "inline": true,
+    "rows": [
+      ["2021", "同隊效力 G2", "report"],
+      ["中路", "Caps 代表 G2", "official"],
+      ["輔助", "Rekkles 代表 T1", "official"],
+      ["重逢", "12/5 巴塞隆納", "official"]
+    ],
+    "note": "出處：Leaguepedia／Red Bull"
+  },
+  {
+    "out": "data/cards/2026-11-29_kr04/c3_t1_vs_g2_compare.png",
+    "title": "", "size": "1080x1920", "bg": "0E1116", "inline": true,
+    "rows": [
+      ["T1核心", "Faker、Oner、Peyz", "official"],
+      ["T1補位", "Untara、Rekkles", "FFD600"],
+      ["G2已宣", "Caps、Hans Sama", "official"],
+      ["G2未宣", "上路？打野？輔助？", "FF4D4D"]
+    ],
+    "note": "出處：Red Bull Gaming 官方 X"
+  }
+]

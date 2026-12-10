@@ -1,0 +1,301 @@
+{
+  "_note": "2026-11-21 中午查證更新：嚴格區分 official（隊伍官方公告，經 Inven [오피셜]、Strafe 官方追蹤表與多家媒體交叉確認）、report（具名媒體獨家或引述消息來源，如 Inven [단독]、國民日報 [단독]、Sheep Esports [SOURCES]）與 rumor（社群傳聞）。注意：本機沙盒無外網 DNS，尚未對 11-20 新上傳的韓國新聞影片跑 peek.py，剪輯部門開剪前務必對新影片補跑 peek 確認畫面秒數，或優先使用下方已驗證過時間軸的選手採訪與比賽鏡頭＋自製 card.py 數據卡。",
+  "as_of": "2026-11-21 台灣時間中午 12:55",
+  "project": {
+    "title_working": "Doran 不但沒失業還組超級戰隊？DK 官宣 Doran＋Kanavi，LCK 四大上路大風吹全解析（長片 16:9，8–10 分鐘）＋ 3 支 Shorts",
+    "tone": "熱血激昂（使用者指定）。熱血是節奏與情緒，但每條消息必須先喊等級章（【官方】綠／【報導】黃／【傳聞】紅），絕不把還沒官宣的報導講成已官宣。",
+    "trend": {
+      "summary": "11-20 晚間 Dplus KIA 突然連發官方公告簽下前 T1 上路 Doran 與前 HLE 打野 Kanavi，瞬間引爆韓網與台灣巴哈姆特。韓國 YouTube 新聞頻道『붐바야』影片 r7Es2UFtRcE 上傳不到一天衝破 40 萬觀看、『THIRD』兩支整理片合計超過 33.8 萬觀看。觀眾最買單的是『原本以為離開 T1 的 Doran 去向成謎，結果直接空降 DK 與 ShowMaker、cvMax 重聚』以及『Zeus、Kiin、Doran、Siwoo 四大上路連環大風吹』。",
+      "pain_points": [
+        "T1 11-19 官宣送走 Doran 後，粉絲一方面擔心 Doran 去哪裡，一方面焦慮 T1 遲遲還沒官宣 Zeus、GEN 也還沒官宣新上野。",
+        "DK 2026 年中曾傳出售與欠薪風波，粉絲原本擔心 ShowMaker 續約後陣容縮水，沒想到一日反轉（붐바야 r7Es2UFtRcE 標題『危機的 DK 一天之內震撼整個 LoL 圈』40 萬觀看）。"
+      ],
+      "thrill_points": [
+        "【官方】DK 官宣 Doran＋Kanavi 加盟！加上前一天官宣續留的 ShowMaker、Smash 與監督 cvMax（麥哥），昔日 Griffin 師徒（cvMax＋Doran＋Kanavi）與前 T1 隊友（Doran＋Smash）在 DK 大合體！網友更發現『D』oran＋『K』anavi 剛好縮寫就是『DK』（Reddit 與巴哈姆特熱議）。",
+        "四大名門上路連環換位：T1 送走 Doran（傳迎回 Zeus）→ HLE 送走 Zeus（傳簽下 Kiin＋Canyon）→ GEN 送走 Kiin（傳簽下 DK 18 歲天才上路 Siwoo）→ DK 送走 Siwoo 正式官宣簽下 Doran！一條完整的食物鏈正式閉環。",
+        "【官方】退伍的 Deft 正式官宣加盟農心 NS，與 Pyosik、Kingen 三位 2022 DRX 世界冠軍成員在 LCK 重聚（Inven 323613、323617）。"
+      ],
+      "controversy": [
+        "截至 11-21 中午，DK、KT、NS、BNK 都已經發了正式加盟官宣，反觀三大豪門 T1（Zeus）、HLE（Kiin／Canyon）、GEN（Siwoo）全部還停留在【報導】階段、官方帳號靜悄悄！誰在等誰？",
+        "巴哈姆特與韓網熱議 DK 2027 陣容（Doran＋Kanavi＋ShowMaker＋Smash＋監督 cvMax，外加 Inven 獨家爆料接近加盟的輔助 Delight）：這套陣容進攻性拉滿，被玩家戲稱是『煞車壞掉、只會一路往前衝的浪漫戰隊』。"
+      ]
+    },
+    "materials": [
+      {
+        "type": "選手採訪與背影（Doran 正面、Zeus 背影，已驗證秒數）",
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "channel": "THIRD[롤 백과사전]",
+        "ranges": [
+          [16, 30, "Doran 正面採訪（T1 外套，清楚認人）"],
+          [30, 36, "T1 五人在舞台上"],
+          [98, 106, "Zeus 背影（外套 ZEUS 10）"]
+        ],
+        "peek": "舊選題單已確認",
+        "use": "Shorts L1、L2 開場 Doran 主角畫面＋長片 CH1",
+        "risk": "新聞頻道二創（中高），下方字幕條與左上標誌需用 zoom 裁切"
+      },
+      {
+        "type": "比賽精華（Doran 特寫名牌，LCK 官方，已驗證秒數）",
+        "url": "https://www.youtube.com/watch?v=EZC69nAoOMs",
+        "channel": "LCK",
+        "ranges": [
+          [582, 588, "左下選手鏡頭名牌 DORAN"]
+        ],
+        "peek": "舊選題單已確認",
+        "use": "Shorts L1 點名 Doran",
+        "risk": "官方轉播（高），單段 ≤10 秒"
+      },
+      {
+        "type": "比賽精華（Kanavi 特寫名牌，LCK 官方，已驗證秒數）",
+        "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+        "channel": "LCK",
+        "ranges": [
+          [2082, 2088, "左下選手鏡頭名牌 KANAVI"]
+        ],
+        "peek": "舊選題單已確認",
+        "use": "Shorts L1 點名 Kanavi",
+        "risk": "官方轉播（高），單段 ≤10 秒"
+      },
+      {
+        "type": "選手採訪（ShowMaker 正面，已驗證秒數）",
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "channel": "롤민일보",
+        "ranges": [
+          [22, 35, "ShowMaker 穿 DK 外套正面受訪"],
+          [361, 374, "ShowMaker 談明年展望（人工韓文字幕）"]
+        ],
+        "peek": "舊選題單已確認",
+        "use": "Shorts L1 DK 重聚段＋長片 CH1",
+        "risk": "媒體頻道（中）"
+      },
+      {
+        "type": "選手採訪（Kiin 正面，已驗證秒數）",
+        "url": "https://www.youtube.com/watch?v=BpO1u-s2JUg",
+        "channel": "롤민일보",
+        "ranges": [
+          [24, 30, "Kiin 穿 GEN 外套正面受訪"]
+        ],
+        "peek": "舊選題單已確認",
+        "use": "Shorts L2 四大上路大風吹（Kiin 段）",
+        "risk": "媒體頻道（中）"
+      },
+      {
+        "type": "選手採訪（Zeus 正面，已驗證秒數）",
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "channel": "Sheep Esports",
+        "ranges": [
+          [22, 30, "Zeus 穿 HLE 外套正面中景"],
+          [97, 104, "Zeus 正面（適合結尾循環）"]
+        ],
+        "peek": "舊選題單已確認",
+        "use": "Shorts L2 四大上路大風吹（Zeus 段）",
+        "risk": "媒體採訪（中）"
+      },
+      {
+        "type": "記者會（Deft 正面拿麥克風，已驗證秒數）",
+        "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+        "channel": "이포커스",
+        "ranges": [
+          [14, 34, "右邊 Deft 拿麥克風正面說話"]
+        ],
+        "peek": "11-18 已確認",
+        "use": "Shorts L3 Deft 退伍加盟 NS＋長片 CH4",
+        "risk": "媒體頻道（中），左上角標與下方字卡需裁切"
+      },
+      {
+        "type": "11-20 最新韓國新聞整理片（含 DK 官方 Welcome Doran/Kanavi 公告圖、Siwoo 動向）",
+        "url": "https://www.youtube.com/watch?v=r7Es2UFtRcE",
+        "channel": "붐바야",
+        "ranges": [],
+        "peek": "未 peek（上傳不到 1 天 40.0 萬觀看，長 489 秒；剪輯前請跑 peek.py 抽取 DK 官方公告圖與 Siwoo 畫面格，每段只取官方圖 ≤4 秒）",
+        "use": "Shorts L1、L2 補 DK 官方公告圖與 Siwoo 照片",
+        "risk": "新聞二創頻道（中高），嚴禁直接用他的韓文字卡編排，只局部放大官方公告圖"
+      },
+      {
+        "type": "11-20 最新韓國新聞整理片（含 Doran/Kanavi/Delight DK 與 Siwoo 젠지）",
+        "url": "https://www.youtube.com/watch?v=YpbrmPUBGd0",
+        "channel": "THIRD[롤 백과사전]",
+        "ranges": [],
+        "peek": "未 peek（11-20 上傳，19.5 萬觀看，長 181 秒；同頻道另一支 UDQegLpKIwA 14.2 萬觀看，長 175 秒；剪輯前可 peek 取畫面）",
+        "use": "Shorts L1、L2 備用畫面",
+        "risk": "新聞二創頻道（中高）"
+      },
+      {
+        "type": "原創數據卡（card.py 自製，佔畫面 40–50%）",
+        "what": "①DK 2027 陣容卡（【官方】Doran／Kanavi／ShowMaker／Smash／監督 cvMax＋【報導】輔助 Delight？＋『D』oran『K』anavi＝DK 彩蛋）；②LCK 四大上路大風吹閉環圖（T1 送走 Doran〔官方〕/傳迎 Zeus〔報導〕 → HLE 送走 Zeus〔官方〕/傳簽 Kiin〔報導〕 → GEN 送走 Kiin〔官方〕/傳簽 18 歲 Siwoo〔報導〕 → DK 送走 Siwoo〔官方〕/官宣簽下 Doran〔官方〕）；③已官宣 vs 尚未官宣對照表（DK、NS、KT、BNK 已官宣；T1、HLE、GEN 截至 11-21 中午仍未官宣新援）；④NS 2027 陣容卡（【官方】Kingen／Pyosik／Calix／Deft／Andil，2022 DRX 冠軍三人重聚）",
+        "use": "全片與 3 支 Shorts 核心視覺"
+      }
+    ],
+    "long_video": {
+      "title_idea": "Doran 沒失業還組銀河戰艦！DK 官宣 Doran＋Kanavi，LCK 四大上路大風吹全解析",
+      "length": "8–10 分鐘",
+      "chapters": [
+        "黃金前 30 秒鉤子：T1 才剛對 Doran 說謝謝，24 小時後他直接空降 DK！而且身邊是 Kanavi、ShowMaker 和恩師 cvMax！",
+        "CH1（0:30–2:45）【官方】DK 一日震撼彈：Doran＋Kanavi 正式官宣加盟！Griffin 師徒重聚、前 T1 下路 Smash 合體，加上 Inven 獨家爆料輔助 Delight 接近加盟，為什麼被叫『煞車壞掉的浪漫戰隊』？",
+        "CH2（2:45–5:00）四大上路連環大風吹：一張圖看懂 Zeus → Kiin → Siwoo → Doran 的食物鏈！為什麼 GEN 放走 Kiin 後，媒體爆料會選 18 歲的 DK 青訓上路 Siwoo？",
+        "CH3（5:00–6:45）三大豪門的沉默：截至 11-21 中午，為什麼 DK 都官宣完了，T1（Zeus）、HLE（Kiin＋Canyon）、GEN（Siwoo）官方還是一聲不吭？（嚴格區分官方離隊 vs 媒體報導加盟）",
+        "CH4（6:45–8:30）【官方】下半區大洗牌：Deft 退伍加盟 NS 與 Kingen、Pyosik 重聚 2022 冠軍班底！KT 簽下 Raptor＋Kellin、BNK 迎回 Noah、Lucid 傳轉戰 DRX",
+        "高潮反轉與 CTA（8:30–9:00）：『D』oran＋『K』anavi＝DK！2027 LCK 哪一隊的上野最強？留言投票＋12 秒片尾宣傳（endscreen_16x9.png）"
+      ]
+    },
+    "transform": [
+      "旁白解說：每講一個名字先亮等級章（【官方】Doran 去 DK、【報導】Siwoo 去 GEN、【報導】Delight 去 DK），幫台灣觀眾把韓媒 Inven [오피셜] 與 [단독] 整理得一清二楚。",
+      "畫面重組：把 Doran（vfkLAOq-bxA）、Kanavi（UEGOFxU0-zk）、ShowMaker（NvhFJnGucak）三段不同來源的鏡頭，搭配我們自製的 DK 陣容卡剪成『新 DK 上中野集結』。",
+      "數據卡視覺化：四大上路（Zeus、Kiin、Siwoo、Doran）用 card.py 做成四格換位箭頭圖，每格標註『離隊＝官方、加盟＝官方或報導』，解決單純看選手臉搞不懂誰換誰的痛點。",
+      "局部放大與節奏：選手名牌（DORAN、KANAVI）1.5 倍推近；每 3–4 秒切換選手鏡頭與自製字卡；同一來源鏡頭全片不超過 2 次（遵守統籌部第 8 條規定）。"
+    ]
+  },
+  "items": [
+    {
+      "id": "L1",
+      "priority": 1,
+      "topic": "Doran 去向揭曉！離開 T1 僅一天，官宣與 Kanavi 一起加入 DK 重聚 ShowMaker、cvMax！",
+      "angle": "反轉爽點：11-19 T1 發出 Thank you Doran 時大家還在問他去哪，結果 11-20 晚間 DK 直接官宣簽下 Doran＋Kanavi！不但和 ShowMaker、前 T1 隊友 Smash 組隊，還跟昔日 Griffin 監督 cvMax 重聚，連縮寫『D』oran＋『K』anavi 都剛好是 DK！結尾拋出『最後一塊拼圖輔助傳是 Delight？』接回開頭循環。",
+      "why_now": "11-20 台灣時間 21:05 最新官宣！韓國 붐바야 整理片 r7Es2UFtRcE 不到一天衝上 40 萬觀看、巴哈姆特與 Reddit 討論炸裂，是當下 LCK 流量第一的官方核彈。",
+      "latest_upload": "2026-11-21 22:00（台灣時間，官宣後黃金 24 小時內）",
+      "domain": "gaming",
+      "first_frame": "Doran 正面特寫（vfkLAOq-bxA 16 秒，裁去原片下方字幕）＋綠色【官方】大章＋大字『Doran 新戰隊揭曉！』",
+      "no_context": "是：第一格直接給選手正臉＋『新戰隊揭曉』，第 2 秒接『前一天才離開 T1，24 小時後空降 DK』，不懂背景的人也看得懂是明星選手火速找到新東家的爽片。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+          "channel": "THIRD[롤 백과사전]",
+          "what": "Doran 正面受訪鏡頭",
+          "ranges": [[16, 30, "Doran 正面（需 zoom 裁切下方字幕條與左上角標）"]],
+          "subs": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=EZC69nAoOMs",
+          "channel": "LCK",
+          "what": "Doran 比賽選手鏡頭名牌",
+          "ranges": [[582, 588, "左下選手名牌 DORAN"]],
+          "subs": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+          "channel": "LCK",
+          "what": "Kanavi 比賽選手鏡頭名牌",
+          "ranges": [[2082, 2088, "左下選手名牌 KANAVI"]],
+          "subs": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+          "channel": "롤민일보",
+          "what": "ShowMaker 穿 DK 外套正面受訪",
+          "ranges": [[22, 35, "ShowMaker 正面（DK 外套）"]],
+          "subs": true
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=r7Es2UFtRcE",
+          "channel": "붐바야",
+          "what": "11-20 DK 官宣整理（含 DK 官方公告圖）",
+          "ranges": [],
+          "subs": "未 peek；剪輯部若要取 DK 官方 Welcome 公告圖，請先 peek 確認秒數並只取公告圖局部 ≤4 秒；不取也可直接用 card.py 自製陣容卡"
+        }
+      ],
+      "facts": [
+        "【官方】T1 於 2026-11-19 17:00（台灣時間）官宣與上路 Doran 合約結束（https://x.com/T1LoL/status/2123340508978454951 ；Inven 323612）。",
+        "【官方】HLE 於 2026-11-19 09:37（台灣時間）官宣與打野隊長 Kanavi 合約結束（https://x.com/HLEofficial/status/2123229103595860182 ；Inven 323583）。",
+        "【官方】Dplus KIA（DK）於 2026-11-19 晚間官宣中路 ShowMaker、下路 Smash 與總教練 cvMax（金大浩）續留 2027（Inven 2026-11-19 23:41 KST [오피셜] https://www.inven.co.kr/webzine/news/?news=323623&site=lol ）。",
+        "【官方】Dplus KIA 於 2026-11-20 晚間透過官方 SNS 正式官宣簽下上路 Doran（崔賢晙）與打野 Kanavi（徐進赫），並與原 18 歲青訓上路 Siwoo 結束合約分道揚鑣（Inven 2026-11-20 22:05 KST [오피셜] https://www.inven.co.kr/webzine/news/?news=323666&site=lol ；esport.vision https://esport.vision/lol/news/doran-kanavi-join-dplus-kia-lck-2027 ；品傳媒 https://pinnews.com.tw/archives/134379 ）。",
+        "【報導】DK 剩下的輔助位置，Inven 記者 신연재 [단독] 獨家報導前 HLE 輔助 Delight（유환중）有望加盟 DK 搭檔 Smash，已進入合約最後階段（Inven 2026-11-20 17:01 KST https://www.inven.co.kr/webzine/news/?news=323659&site=lol ，注意：截至 11-21 中午 DK 尚未官宣 Delight，必須標【報導】）。"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "classic（本週 pop 額度已滿，優先用 classic 或 elegant）",
+        "length": "48–55 秒",
+        "note": "熱血男聲旁白；每段選手畫面 ≤4 秒，搭配 card.py 自製『DK 2027 五人＋教練陣容卡』（Doran/Kanavi/ShowMaker/Smash/cvMax 標綠【官方】，輔助 Delight? 標黃【報導】）；結尾問句『這套煞車壞掉的陣容能衝進世界賽嗎？』接回開頭 Doran 特寫。"
+      },
+      "transform": "我們加的原創價值：①把 T1 送走 Doran → HLE 送走 Kanavi → DK 24 小時內雙雙簽下的時間軸濃縮成一張清晰數據卡；②點出 Griffin 師徒（cvMax＋Doran＋Kanavi）與『D』oran＋『K』anavi＝DK 的社群彩蛋；③嚴格區分已官宣的四人與【報導】中的輔助 Delight。",
+      "risk": "版權：LCK 官方轉播（高，單段 ≤6 秒）、新聞與採訪頻道（中～中高）。事實合規：Delight 去 DK 一定要標【報導（Inven 獨家）】，不可講成已官宣；不可使用最高級誇大詞。"
+    },
+    {
+      "id": "L2",
+      "priority": 1,
+      "topic": "LCK 四大上路大風吹！Doran 官宣去 DK、18 歲天才 Siwoo 傳接棒 GEN Kiin！",
+      "angle": "全局骨牌效應：為什麼 DK 會簽 Doran？因為原 DK 18 歲青訓上路 Siwoo 提前解約離開了！而 Siwoo 為什麼離開？外媒與韓媒爆料 GEN 在放走 Kiin 後，看中了這位今年拿下 EWC 冠軍的 18 歲新星！一張圖看懂 T1、HLE、GEN、DK 四大上路怎麼像骨牌一樣連環換位，而且截至 11-21 中午『只有 DK 官宣了，另外三隊還在憋』！",
+      "why_now": "11-20 晚 DK 官宣 Doran 加盟與 Siwoo 離隊後，四大上路（Zeus、Kiin、Siwoo、Doran）的轉會拼圖第一次出現官方確認的閉環！THIRD 整理片 YpbrmPUBGd0 單支 19.5 萬觀看。",
+      "latest_upload": "2026-11-21 22:00（趁 T1、HLE、GEN 還沒正式官宣前的懸念最高峰）",
+      "domain": "gaming",
+      "first_frame": "card.py 自製『四大上路大風吹』四宮格卡（Zeus／Kiin／Siwoo／Doran，中間旋轉箭頭）或 Kiin 正面（BpO1u-s2JUg 24 秒）＋大字『四大上路全換隊？』",
+      "no_context": "是：『四個頂尖選手互換東家，卻只有一隊敢公開』的骨牌概念非常直觀，搭配四宮格箭頭圖，不熟 LCK 的觀眾也能看懂這場搶人大戰。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+          "channel": "THIRD[롤 백과사전]",
+          "what": "Doran 正面與 Zeus 背影",
+          "ranges": [[16, 24, "Doran 正面"], [98, 104, "Zeus 背影 ZEUS 10"]],
+          "subs": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+          "channel": "Sheep Esports",
+          "what": "Zeus 正面受訪",
+          "ranges": [[22, 30, "Zeus 正面（HLE 外套）"]],
+          "subs": true
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=BpO1u-s2JUg",
+          "channel": "롤민일보",
+          "what": "Kiin 正面受訪",
+          "ranges": [[24, 30, "Kiin 正面（GEN 外套）"]],
+          "subs": true
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+          "channel": "Cielo-聯盟精華",
+          "what": "GEN 決賽離席背影（KIIN、CANYON）",
+          "ranges": [[3978, 3984, "GEN 起身離席，外套背面 KIIN、CANYON"]],
+          "subs": false
+        }
+      ],
+      "facts": [
+        "【官方】四人的『離隊』全部已經官方確認：①GEN 11-17 08:00 官宣 Kiin 約滿（https://x.com/GenG/status/2122479835192918393 ）；②HLE 11-19 08:21 官宣 Zeus 約滿（https://x.com/HLEofficial/status/2123210041985761285 ）；③T1 11-19 17:00 官宣 Doran 約滿（https://x.com/T1LoL/status/2123340508978454951 ）；④DK 11-20 官宣與 18 歲上路 Siwoo 結束合約（esport.vision、Strafe Tracker）。",
+        "【官方】四人的『新東家』截至 11-21 中午，**只有 Doran 加盟 DK 是官方正式宣布**（Inven 323666 [오피셜]）。",
+        "【報導】另外三人的新東家目前皆為具名媒體報導、**尚未官宣**：①Zeus 傳與 T1 達成 3 年協議回鍋（Sheep Esports [SOURCES] 11-19）；②Kiin 傳與 Canyon 一起加盟 HLE（國民日報 [단독] 11-19 https://naver.me/5IfZYYlL ）；③18 歲前 DK 上路 Siwoo（2022 入 DK 青訓、2025 升一軍、2026 隨 DK 奪 EWC 冠軍）傳加盟 GEN 接替 Kiin，與 Chovy、Ruler、Duro（合約皆至 2027）組隊（OSEN 11-19／Sheep Esports／Strafe https://www.strafe.com/news/read/siwoo-reportedly-set-to-replace-kiin-at-geng-for-lck-2027/ ）。",
+        "【報導】與 Siwoo 一起離開 DK 的打野 Lucid，Inven 記者 신연재 [단독] 報導他提前與 DK 解約後有望加盟 Kiwoom DRX（Inven 323654 https://www.inven.co.kr/webzine/news/?news=323654&site=lol ）。"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "elegant（與 L1 的 classic 錯開）",
+        "length": "50–56 秒",
+        "note": "用骨牌推進的敘事：先亮『四張官方 Thank You 離隊卡』→ 亮唯一的綠色【官方】『Doran → DK』→ 亮三張黃色【報導】『Siwoo → GEN、Kiin → HLE、Zeus → T1』；結尾問『四隊上路大洗牌，誰才是最大贏家？』接回開頭四宮格。"
+      },
+      "transform": "我們加的原創價值：把散落在 4 天內的 4 隊官方離隊公告、1 則官方加盟公告與 3 家媒體獨家報導，整合成一張『離隊全官方 vs 加盟 1 官方 3 報導』的骨牌圖表，資訊密度極高。",
+      "risk": "版權：採訪與轉播二創（中～高，轉播段 ≤6 秒）。事實合規：Siwoo 去 GEN、Kiin 去 HLE、Zeus 回 T1 截至 11-21 中午都還沒官宣，旁白與字卡必須明確標示【報導】，不可說『GEN 已經簽下 Siwoo』。"
+    },
+    {
+      "id": "L3",
+      "priority": 2,
+      "topic": "Deft 退伍隔天官宣重返 LCK！加盟農心 NS 與 Kingen、Pyosik 重聚 2022 冠軍班底！",
+      "angle": "情懷爽點：11-18 才剛退伍的 Deft（金赫奎），11-19 立刻被農心 RedForce（NS）正式官宣加盟！更誇張的是 NS 同步官宣簽下打野 Pyosik（洪暢賢）與輔助 Andil，加上續約至 2028 的上路 Kingen——2022 年上演奇蹟奪冠的 DRX 世界冠軍成員，居然有三個（Kingen、Pyosik、Deft）在 2027 年的 NS 重聚了！",
+      "why_now": "11-19 晚間 NS 正式官宣五人名單完成（Inven 323613、323617 雙雙衝上 Inven 熱門排行榜第 7、8 名），台灣觀眾對 Deft『最後一舞』與 2022 DRX 奇蹟有極強情懷。",
+      "latest_upload": "2026-11-22 22:00",
+      "domain": "gaming",
+      "first_frame": "Deft 拿麥克風正面說話（FbveTaX6RgE 18 秒，裁去左上與下方韓文字卡）＋綠色【官方】大章＋大字『剛退伍就回 LCK！』",
+      "no_context": "是：『當完兵隔天立刻回歸賽場，還找回當年一起奪冠的老戰友』，不看比賽的人也能被這種熱血重聚打動。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+          "channel": "이포커스",
+          "what": "Deft 正面拿麥克風受訪",
+          "ranges": [[14, 34, "右邊 Deft 拿麥克風正面（需 zoom 對準右半邊 Deft，裁掉左邊監督與上下字卡）"]],
+          "subs": false
+        }
+      ],
+      "facts": [
+        "【官方】農心 RedForce（NS）於 2026-11-19 正式官宣完成兵役退伍的 Deft（金赫奎）加盟，重返 LCK 舞台（Inven 2026-11-19 19:01 KST [오피셜] https://www.inven.co.kr/webzine/news/?news=323613&site=lol ）。",
+        "【官方】NS 同日官宣簽下打野 Pyosik（洪暢賢）與輔助 Andil（文官斌），加上前一日（11-18）官宣續約至 2028 年的上路 Kingen（黃星勳）與中路 Calix（宣炫斌），NS 2027 先發五人正式完成（Inven 2026-11-19 20:39 KST [오피셜] https://www.inven.co.kr/webzine/news/?news=323617&site=lol ；Sheep Esports [OFFICIAL] https://x.com/Sheep_Esports/status/2123417413270094092 ）。",
+        "【官方】Kingen、Pyosik、Deft 三人曾於 2022 年在 DRX 並肩奪下英雄聯盟世界大賽冠軍（品傳媒 https://pinnews.com.tw/archives/134379 標題亦點出『2022世界冠軍三人組重聚LCK』）。"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "impact（或 classic）",
+        "length": "45–50 秒",
+        "note": "因為目前已驗證的畫面只有 Deft 記者會一段，剪輯時請拆成 2 個不同鏡位縮放（≤8 秒），並搭配 3 張 card.py 原創數據卡（①11-18 退伍 → 11-19 官宣時間卡；②NS 2027 五人完整陣容卡；③2022 DRX 冠軍三人重聚對照卡），或從 THIRD YpbrmPUBGd0 補 peek Deft 官宣圖。"
+      },
+      "transform": "我們加的原創價值：把 Deft 退伍時間線與 NS 連續兩天的 4 則官方公告整合，提煉出『2022 世界冠軍上、野、AD 三人重聚』的核心爽點。",
+      "risk": "版權：媒體記者會（中）。事實合規：全部為【官方】確認事實，無傳聞風險；注意 FbveTaX6RgE 原片是 2024 選拔賽記者會，畫面不可標錯年份，只當 Deft 本人資料畫面。"
+    }
+  ]
+}

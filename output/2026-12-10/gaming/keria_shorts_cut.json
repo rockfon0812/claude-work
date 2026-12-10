@@ -1,0 +1,38 @@
+{
+ "kf01": {
+  "dir": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\gaming\\01_他答應過_Deft的世界冠軍",
+  "seconds": 49.8,
+  "src_seconds": [
+   215.0,
+   264.8
+  ],
+  "rows": "R24–R28"
+ },
+ "kf02": {
+  "dir": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\gaming\\02_一個開一個收_Keria與Peyz",
+  "seconds": 53.93,
+  "src_seconds": [
+   431.1,
+   485.03
+  ],
+  "rows": "R41–R45"
+ },
+ "kf03": {
+  "dir": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\gaming\\03_四歲在網咖_Keria從哪裡來",
+  "seconds": 52.43,
+  "src_seconds": [
+   41.5,
+   93.93
+  ],
+  "rows": "R06–R10"
+ },
+ "kf04": {
+  "dir": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\gaming\\04_可以走卻留下_Keria續約到2029",
+  "seconds": 52.17,
+  "src_seconds": [
+   364.4,
+   416.57
+  ],
+  "rows": "R36–R39"
+ }
+}

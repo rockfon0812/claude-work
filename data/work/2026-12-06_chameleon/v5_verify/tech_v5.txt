@@ -1,0 +1,44 @@
+long.mp4：261.7 秒，數位靜音空洞（≥5 毫秒）0 個
+  256.0s  -23.2 dB ############
+  257.0s  -22.5 dB ############
+  258.0s  -22.9 dB ############
+  259.0s  -22.8 dB ############
+  260.0s  -23.4 dB ############
+  261.0s  -28.9 dB ##########
+沒有死寂段。
+片尾 2 秒平均 -25.1 dB
+     連隊友都說絕對找不到，但放大一看，頭頂突然露出破綻！
+  33. 片段  6.4s｜（無旁白：接著播前一段的旁白）
+  34. 片段 18.5s｜旁白  9.2s｜44 字｜OK（片段多出 9.1s 沒有旁白，可考慮縮短片段或加一句）
+     熊博士觀點：金教練綜藝第一、Faker 技術第一！留言投票，點旁邊看下一支，訂閱熊博士！
+  35. 片段  8.0s｜（無旁白：接著播前一段的旁白）
+  總長 261.7s
+D:\Projects\lol-shorts-agent\output\2026-12-06\gaming\01_Faker的繪畫教室_T1躲貓貓偽裝笑瘋\sheet.jpg（53 格，每 5 秒一格）
+    Threshold: -24.7 LUFS
+
+  Loudness range:
+    LRA:         6.9 LU
+    Threshold: -34.7 LUFS
+    LRA low:   -18.2 LUFS
+    LRA high:  -11.3 LUFS
+
+  True peak:
+    Peak:       -1.2 dBFS
+[out#0/null @ 000002ae98db2bc0] video:3251KiB audio:49067KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 7851 fps=701 q=-0.0 Lsize=N/A time=00:04:21.70 bitrate=N/A speed=23.4x elapsed=0:00:11.19    
+[Parsed_ebur128_0 @ 0000027d337bef00] Summary:
+
+  Integrated loudness:
+    I:         -14.0 LUFS
+    Threshold: -24.7 LUFS
+
+  Loudness range:
+    LRA:         6.9 LU
+    Threshold: -34.7 LUFS
+    LRA low:   -18.2 LUFS
+    LRA high:  -11.3 LUFS
+
+  True peak:
+    Peak:       -1.2 dBFS
+[out#0/null @ 0000027d31975000] video:3251KiB audio:49067KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 7851 fps=701 q=-0.0 Lsize=N/A time=00:04:21.70 bitrate=N/A speed=23.4x elapsed=0:00:11.20    

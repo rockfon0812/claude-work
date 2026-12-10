@@ -1,0 +1,991 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "rounded",
+    "sub_size": 68,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "AL老闆直播爆氣|上集",
+    "title_anim": false,
+    "id": "youtube:aUKVJwdKEhk@193.6_v2",
+    "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+    "credit": "2026-11-12 菲姐直播｜魄羅大聯盟",
+    "layout": "zoom",
+    "zoom": 1.65,
+    "focus": 0.5,
+    "bgm": "epic/Killers",
+    "bgm_volume": 0.62,
+    "orig_volume": 1.0,
+    "auto_sfx": false,
+    "yt_title": "AL老闆直播爆氣「不要罵我，我是給錢的人！」放話想買Elk，WBG真的送走了 #Shorts",
+    "hashtags": [
+      "Shorts",
+      "LPL",
+      "英雄聯盟",
+      "LOL",
+      "AL",
+      "Elk",
+      "WBG",
+      "JDG",
+      "轉會期"
+    ],
+    "description": "LPL 冠軍 AL 世界賽一局未勝出局，老闆菲姐開直播回應粉絲：「你們罵愛笑去嘛，不要罵我，我是給錢的人！」「我一年花了幾千萬去做英雄聯盟」「C位會換」「買Elk有這個想法」。結果轉會期一開，WBG 官方真的宣布送別 Elk 等五名選手與教練 Clearlove，JDG 也送走台灣中野 JunJia、HongQ 與下路 GALA。Elk 成為自由人，AL 老闆會出手嗎？下集：冠軍下路 Viper 基本確定回韓國。",
+    "design": "上集 v2（直播原話版）：news 風格（紅底白字新聞橫幅）＋rounded 無黑底白字黑框字幕＋Killers 緊湊配樂（原聲段 sidechain 自動壓低，原聲音量 0.85 平衡旁白）。開頭 3 秒直接放 AL 老闆菲姐直播原聲重擊（mute:false＋cover_subs 霧化原片底字＋自家繁中字幕），串聯「一年花幾千萬」「下定決心重組」「C位會換」「想買Elk」四段本人原聲，轉折切入 WBG 官宣送別 Elk 等五人與教練、JDG 送走台灣中野與 GALA，配直式 1080x1920 官方整理卡與 3 次白閃，結尾預告下集 Viper 之爭並無縫循環。",
+    "emphasis": [
+      "愛笑",
+      "給錢的人",
+      "AL",
+      "菲姐",
+      "一局沒贏",
+      "幾千萬",
+      "重組",
+      "C位會換",
+      "Elk",
+      "WBG",
+      "五名選手",
+      "Clearlove",
+      "JDG",
+      "JunJia",
+      "HongQ",
+      "GALA",
+      "Viper"
+    ],
+    "facts": [
+      {
+        "id": "S1",
+        "level": "official",
+        "text": "AL 老闆菲姐直播原話（魄羅大聯盟 2026-11-12 剪輯上傳，片中有人工繁中字幕）：「買Elk有這個想法」「你們罵愛笑去嘛，不要罵我，我是給錢的人」「我一年花了幾千萬去做英雄聯盟」「這次世界賽確實沒有打好…下定決心要重組」「C位會換」——本人直播原聲",
+        "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk"
+      },
+      {
+        "id": "S2",
+        "level": "report",
+        "text": "DPM.LOL 11-19：AL 9 月 LPL 決賽 3-1 擊敗 BLG 奪冠；世界賽輸給 KC、TES、TL，一局未勝；AL 曾找過 GALA 與 Elk，談判據報沒有結果",
+        "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"
+      },
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "WBG 官方微博 2026-11-26 送別 Zika（上）、Xiaohao（野）、Elk（下）、Jwei（輔）、Moham（輔）",
+        "url": "https://weibo.com/5937903233/5369835447125220"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "WBG 官方微博 2026-11-27 送別 Clearlove、Shine、Tselin（教練組／工作人員）",
+        "url": "https://weibo.com/5937903233/RtluiyQhS"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "JDG 官方微博 2026-11-27 送別 JunJia（野）、xiaofang（野）、HongQ（中）、GALA（下）及 Xiaobai（工作人員）",
+        "url": "https://weibo.com/6174976862/Rtli7f1pt"
+      }
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+        "start": 193.6,
+        "end": 197.3,
+        "mute": false,
+        "volume": 0.85,
+        "layout": "zoom",
+        "zoom": 1.75,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-12 菲姐直播｜魄羅大聯盟",
+        "note": "AL 老闆菲姐手機直式直播特寫（peek 193–197s，避開 16s 封面圖卡，cover_subs 霧化原片底字）",
+        "source_text": "你們罵愛笑去嗎，不要罵我，我是給錢的人",
+        "callout": {
+          "text": "AL老闆直播",
+          "at": 0.15,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.3
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=lasvi7iK_gE",
+        "start": 74.7,
+        "end": 77.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.65,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 LPL 第三賽段決賽｜呆梦demo",
+        "note": "AL 選手 Tarzan 穿 AL 隊服走上 2026 LPL 決賽舞台正面近景（v1 已 peek 75–77.5s）",
+        "source_text": "無對白（官方轉播靜音）",
+        "say": "AL是LPL冠軍，世界賽卻一局沒贏，老闆直播直接爆氣。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=lasvi7iK_gE",
+        "start": 69.2,
+        "end": 72.1,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.78,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 LPL 第三賽段決賽｜呆梦demo",
+        "note": "2026 LPL 決賽舞台螢幕顯示 AL 選手頭像與隊徽（72.1s 前切走避開後續 BLG 畫面）",
+        "source_text": "無對白（官方轉播靜音）",
+        "callout": {
+          "text": "報導｜一局未勝",
+          "at": 0.15,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.34
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+        "start": 203.7,
+        "end": 207.5,
+        "mute": false,
+        "volume": 0.85,
+        "layout": "zoom",
+        "zoom": 1.75,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "2026-11-12 菲姐直播｜魄羅大聯盟",
+        "note": "菲姐直播說一年花幾千萬，205s 臉上套出像素墨鏡濾鏡（peek 203–207s，cover_subs 霧化底字）",
+        "source_text": "我我一年花了幾千萬去做英雄聯盟",
+        "callout": {
+          "text": "一年花幾千萬",
+          "at": 0.25,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+        "start": 401.4,
+        "end": 408.7,
+        "mute": false,
+        "volume": 0.85,
+        "layout": "zoom",
+        "zoom": 1.85,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026-11-12 菲姐直播｜魄羅大聯盟",
+        "note": "菲姐直播神情低落表示世界賽沒打好、很失望傷心，下定決心重組（peek 401–408s，cover_subs 霧化底字）",
+        "source_text": "這次確實世界賽沒有打好，我自己又很失望也很傷心，所以我們還是下定決心要重組的"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+        "start": 426.4,
+        "end": 431.6,
+        "mute": false,
+        "volume": 0.85,
+        "layout": "zoom",
+        "zoom": 1.75,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-12 菲姐直播｜魄羅大聯盟",
+        "note": "菲姐直視鏡頭明確表態英雄聯盟 C 位會換（peek 427–432s，cover_subs 霧化底字）",
+        "source_text": "好，英雄聯盟C位會換，我只把我明確的跟你們說，C位會換",
+        "callout": {
+          "text": "C位會換！",
+          "at": 0.25,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+        "start": 140.2,
+        "end": 144.4,
+        "mute": false,
+        "volume": 0.85,
+        "layout": "zoom",
+        "zoom": 1.85,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomout",
+        "transition": "flash",
+        "credit": "2026-11-12 菲姐直播｜魄羅大聯盟",
+        "note": "菲姐笑著回應買 Elk 有這個想法（peek 140–144s，cover_subs 霧化底字）",
+        "source_text": "買ELK有這個想法",
+        "callout": {
+          "text": "想買 Elk！",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=WiKZvGc-dPw",
+        "start": 37.0,
+        "end": 40.3,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.65,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "note": "WBG 下路 Elk 穿白紅隊服舞台正面特寫（v1 已 peek 37–40s）",
+        "source_text": "無對白（官方轉播靜音）",
+        "say": "結果轉會期一開，WBG真的把Elk送走了，還一口氣送別五名選手跟教練Clearlove，",
+        "callout": {
+          "text": "官方｜WBG送5人",
+          "at": 0.15,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.34
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=WiKZvGc-dPw",
+        "start": 708.8,
+        "end": 711.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.55,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "note": "WBG 五名選手列隊在 Weibo Gaming 標誌前鞠躬（v1 已 peek 708–712s）",
+        "source_text": "無對白（官方轉播靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TTkpozb7Fuw",
+        "start": 11.4,
+        "end": 13.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.55,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "note": "WBG 教練團拿著筆記板站在選手身後討論 BP（v1 已 peek 11–15s）",
+        "source_text": "無對白（官方轉播靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5vueEiSpPM0",
+        "start": 0.8,
+        "end": 3.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.6,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 LPL 第一賽段｜NLF賽事精華",
+        "note": "官方 LPL 轉播 JDG TEAM ROSTER 五人定裝照（v1 已 peek 0.8–3.8s）",
+        "source_text": "無對白（官方轉播靜音）",
+        "say": "JDG也送走四名選手，包括台灣中野JunJia跟HongQ，還有下路GALA。",
+        "callout": {
+          "text": "官方｜JDG送4人",
+          "at": 0.15,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.62
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5vueEiSpPM0",
+        "start": 19.6,
+        "end": 22.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.75,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 LPL 第一賽段｜NLF賽事精華",
+        "note": "JDG 台灣打野 JunJia 舞台正面特寫（v1 已 peek 19–23s）",
+        "source_text": "無對白（官方轉播靜音）"
+      },
+      {
+        "image": "data/cards/2026-11-30_lpl-transfers/lp1_v2.png",
+        "seconds": 3.4,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "note": "直式 1080x1920 整理卡（AL 菲姐想買 Elk、WBG 11/26 送別 Elk 等五人、11/27 Clearlove、JDG 11/27 台灣中野等四人，綠標官方）",
+        "source_text": "自製數據卡（依據 S1、F1–F3）",
+        "say": "Elk自由了，AL老闆會出手嗎？下集，Viper回韓國！",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          },
+          {
+            "name": "riser",
+            "at": 1.7
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TTkpozb7Fuw",
+        "start": 523.5,
+        "end": 526.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.55,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 LPL 第一賽段季後賽｜呆梦demo",
+        "note": "WBG 與 JDG 選手賽後握手畫面（v1 已 peek 523–527s）",
+        "source_text": "無對白（官方轉播靜音）",
+        "callout": {
+          "text": "下集：Viper回韓國",
+          "at": 0.2,
+          "dur": 2.3,
+          "y": 0.34
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      }
+    ],
+    "subs": [
+      [
+        193.6,
+        195.1,
+        "（AL老闆菲姐）你們罵愛笑去嘛"
+      ],
+      [
+        195.1,
+        195.8,
+        "不要罵我"
+      ],
+      [
+        195.8,
+        197.3,
+        "我是給錢的人！"
+      ],
+      [
+        203.7,
+        205.5,
+        "（菲姐）我一年花了幾千萬"
+      ],
+      [
+        205.5,
+        207.4,
+        "去做英雄聯盟！"
+      ],
+      [
+        401.4,
+        403.9,
+        "（菲姐）這次確實世界賽沒有打好"
+      ],
+      [
+        403.9,
+        406.4,
+        "我自己很失望、也很傷心"
+      ],
+      [
+        406.4,
+        408.7,
+        "所以我們還是下定決心要重組的"
+      ],
+      [
+        426.4,
+        428.2,
+        "（菲姐）英雄聯盟 C 位會換"
+      ],
+      [
+        428.2,
+        430.3,
+        "我只把我明確的跟你們說"
+      ],
+      [
+        430.3,
+        431.6,
+        "C 位會換！"
+      ],
+      [
+        140.2,
+        144.3,
+        "（菲姐）買 Elk 有這個想法"
+      ]
+    ],
+    "cover": {
+      "url": "https://www.youtube.com/watch?v=aUKVJwdKEhk",
+      "t": 427.3,
+      "text": "AL老闆爆氣|別罵我！",
+      "tag": "上集",
+      "tag_color": "FF4D4D",
+      "focus": 0.5,
+      "focus_y": 0.5,
+      "cover_subs": 0.13,
+      "zoom": 1.0,
+      "lift": 0.2
+    }
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "wenkai",
+    "sub_size": 68,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "Viper回韓國｜下集",
+    "title_anim": false,
+    "id": "youtube:yykZIlkAjC8@250.8_v2",
+    "url": "https://www.youtube.com/watch?v=yykZIlkAjC8",
+    "credit": "2026 BLG 冠軍分享會｜LPL TV",
+    "layout": "zoom",
+    "zoom": 1.65,
+    "focus": 0.5,
+    "bgm": "calm/Inspired",
+    "bgm_volume": 0.62,
+    "orig_volume": 1.0,
+    "auto_sfx": false,
+    "yt_title": "Viper確定回韓國？親手按讚轉隊新聞，KRX預告12/4公布！ #Shorts",
+    "hashtags": [
+      "Shorts",
+      "LPL",
+      "英雄聯盟",
+      "LOL",
+      "Viper",
+      "ON",
+      "BLG",
+      "KRX",
+      "轉會期"
+    ],
+    "description": "BLG 11 月 14 日拿下 2026 世界冠軍，Viper 在冠軍分享會親口說：ON 第一次見面就說要帶他打世界冠軍，「這成功了！」\n\n但這位冠軍下路基本確定要回韓國：韓國媒體 11 月下旬報導，Viper 推掉 BLG 的挽留，以一年約、隊內最高待遇加入 KIWOOM DRX（KRX），KRX 對確認要求只回「無法回答」。官方雖未公布，Viper 本人對自己轉隊的新聞按了讚，經紀公司也貼出在 KTX 月台比讚的合照；KRX 官方帳號則預告 12 月 4 日 19:00 公布新消息。\n\n11 月 26 日 Viper 開了可能是最後一次以 BLG 選手身分的直播，收到 ON 送的巧克力：「這麼貴的，我很開心」；ON 直播間也刷滿粉絲留言「2026 年最強的冠軍下路，以後也要常聯繫」。\n\n（KRX、BLG 截至 12-01 均未正式公布 Viper 轉隊。）\n資料來源：LPL TV（冠軍分享會）、魄羅大聯盟（直播剪輯）、붐바야（韓媒報導整理）、Strafe／Esportnow（引用國民日報）。\n旁白為 AI 語音。資訊截至 2026-12-01。",
+    "design": "下集 v2（直播原話與互動版）：classic 風格（霧化背景＋白黃常駐雙行大標）＋wenkai 無黑底白字黑框字幕＋Inspired 溫情帶節奏配樂（原聲段 sidechain 自動壓低，原聲音量 0.65 消除削波並平衡旁白）。開頭直接以 Viper 冠軍分享會原聲重擊（「帶我打一下世界冠軍，這成功了」），接 BLG 奪冠實拍與合約資料／韓媒報導／網傳分級直式卡，中段放大 ON 直播右側粉絲留言欄並明確標示「粉絲留言」，高潮接上已 peek 確認之 ON 本人原聲（「拍拍我背鼓勵我」），結尾拋問接回開頭循環，全片 3 次白閃。",
+    "emphasis": [
+      "Viper",
+      "ON",
+      "世界冠軍",
+      "成功了",
+      "BLG",
+      "據合約資料",
+      "還沒",
+      "韓媒報導",
+      "KRX",
+      "網傳",
+      "粉絲留言",
+      "冠軍下路",
+      "好朋友",
+      "拍拍我那個背",
+      "感謝他",
+      "韓國"
+    ],
+    "facts": [
+      {
+        "id": "S1",
+        "level": "official",
+        "text": "Viper 在 BLG 冠軍分享會（LPL TV 2026-11-21 上傳，人工簡中字幕）：「第一次遇到他的時候他說，他跟我說帶我打一下世界冠軍，這成功了」；同場 ON 亦表示「Viper 總是在輸贏之後會拍拍我那個背，鼓勵我吧，就很感謝他」",
+        "url": "https://www.youtube.com/watch?v=yykZIlkAjC8"
+      },
+      {
+        "id": "S2",
+        "level": "official",
+        "text": "ON 直播畫面（魄羅大聯盟 2026-11-27 剪輯）右側留言欄一則 ¥50 粉絲留言：「26年最強的冠軍下路，以後也要常聯繫，一直都是好朋友！」——是粉絲留言，不是 ON 自己說的；僅描述為「畫面停在」",
+        "url": "https://www.youtube.com/watch?v=NgVcuThm97E"
+      },
+      {
+        "id": "S3",
+        "level": "rumor",
+        "text": "中國主播轉述論壇爆料（魄羅大聯盟 11-21 上傳）：BLG 在接觸 Diable 等其他下路、KRX 與 BLG 爭 Viper——只能寫「網傳」",
+        "url": "https://www.youtube.com/watch?v=E8gd0qKy1Nk"
+      },
+      {
+        "id": "S4",
+        "level": "report",
+        "text": "韓媒報導 KRX（KIWOOM DRX）簽 Viper：DPM Esports 11-27 轉述 OSEN、魄羅大聯盟 11-25 轉述國民日報；DRX 未官宣（Leaguepedia 11-30 無紀錄）",
+        "url": "https://x.com/DPMEsports_"
+      },
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "2026 世界賽決賽 BLG 3-1 Gen.G 奪冠（11-14，Brooklyn），Knight 獲決賽 MVP",
+        "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "DPM.LOL 11-19：Viper 在 GCD 的合約到期日於 11-12 由 2027 改為今年；BLG 對 Bin、Viper 都還沒宣布；多支缺 ADC 的隊伍在等 Viper 的答案；回韓國（Kiwoom DRX）也被提及",
+        "url": "https://dpm.lol/news/lpl-free-agency-2027-every-expiring-contract-team-by-team"
+      },
+      {
+        "id": "S5",
+        "level": "report",
+        "text": "韓國媒體 11-27 報導（붐바야 整理，26 萬觀看）：Viper 推掉 BLG 的挽留選擇回韓國，一年約、隊內最高待遇加入 KIWOOM DRX；KRX 對確認要求回「無法回答」；Viper 本人對自己加入 KRX 的新聞貼文按讚；經紀公司 shadowcorporation 貼出 KTX 月台與 Viper 比讚照；KRX 官方帳號公開 12.04 19:00 NEWS 預告圖；11-26 晚 Viper 可能是最後一次以 BLG 選手身分直播，收到 ON 送的巧克力",
+        "url": "https://www.youtube.com/watch?v=99qTpnrM5GU",
+        "checked_by": "Claude Code transcript.py＋peek 12-01"
+      },
+      {
+        "id": "S6",
+        "level": "report",
+        "text": "Strafe 11-24、Esportnow 11-25 引用國民日報：KRX 與 Viper、Scout 達成協議／簽約；三家都寫 DRX、BLG、Viper 尚未證實；Leaguepedia 12-01 無紀錄",
+        "url": "https://www.strafe.com/news/read/viper-and-scout-reportedly-set-to-join-drx-for-the-2027-lck-season/"
+      }
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=yykZIlkAjC8",
+        "start": 250.8,
+        "end": 259.2,
+        "mute": false,
+        "volume": 0.65,
+        "layout": "zoom",
+        "zoom": 1.65,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026 BLG 冠軍分享會｜LPL TV",
+        "note": "Viper 戴眼鏡與耳麥在 BLG 冠軍分享會連線，257–259s 笑著說「這成功了」（peek 251–259s，cover_subs 霧化原片簡中字幕）",
+        "source_text": "第一次遇到他的時候他說，他跟我說帶我打一下世界冠軍，這成功了",
+        "callout": {
+          "text": "Viper談初見ON",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.3
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+        "start": 12621.0,
+        "end": 12624.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "2026 世界賽決賽｜LoL Esports",
+        "note": "BLG 五名選手在環形螢幕前高舉 2026 世界賽召喚師獎盃（v1 已 peek 12621–12624s）",
+        "source_text": "無對白（官方轉播靜音）",
+        "say": "ON第一次見面就說要帶Viper拿世界冠軍，11月14日他們真的做到了！",
+        "callout": {
+          "text": "官方｜世界冠軍",
+          "at": 0.15,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.34
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+        "start": 12630.6,
+        "end": 12633.1,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 世界賽決賽｜LoL Esports",
+        "note": "金色煙火下 Bin、Viper 戴眼鏡微笑捧著召喚師獎盃（v1 已 peek 12631–12634s）",
+        "source_text": "無對白（官方轉播靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=C0Ej-hkfgIk",
+        "start": 50.9,
+        "end": 53.4,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.25,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 世界賽決賽｜YouTube @바이퍼 Viper",
+        "note": "Viper 穿印有 VIPER 字樣的白色 BLG 隊服走過走廊背影，無字幕條（v1 已 peek 51.5–53.4s）",
+        "source_text": "無對白（靜音）",
+        "say": "但他基本確定要回韓國！",
+        "callout": {
+          "text": "報導｜回韓國",
+          "at": 0.1,
+          "dur": 2.0,
+          "color": "report",
+          "y": 0.3
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=99qTpnrM5GU",
+        "start": 38.0,
+        "end": 44.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.25,
+        "focus": 0.3,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-27 韓媒報導整理｜YouTube 붐바야",
+        "say": "韓媒報導，Viper推掉BLG挽留，以一年約、隊內最高待遇加入KRX。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "붐바야 整理卡：키움 DRX 사실 확인 요청에 '답해 줄 수 없다'，背景 Viper 舉盃（peek 38s）",
+        "source_text": "韓文旁白（我們靜音）：見選題單 S5",
+        "callout": {
+          "text": "報導｜一年約最高待遇",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.3
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=99qTpnrM5GU",
+        "start": 44.0,
+        "end": 52.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.22,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-27 韓媒報導整理｜YouTube 붐바야",
+        "say": "官方還沒公布，但Viper親手按讚了自己轉隊的新聞，經紀公司還貼出他在KTX月台比讚的照片！",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "Viper IG 按讚截圖（新聞貼文『바이퍼 박도현 LCK 컴백 2027시즌 DRX와 새 출발』）＋經紀公司 shadowcorporation 限動 KTX 月台與 Viper 比讚（peek 44–52s）",
+        "source_text": "韓文旁白（我們靜音）：見選題單 S5",
+        "callout": {
+          "text": "本人按讚",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.3
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=99qTpnrM5GU",
+        "start": 54.0,
+        "end": 59.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.2,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-27 韓媒報導整理｜YouTube 붐바야",
+        "say": "KRX也預告，12月4日晚上七點公布新消息。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "note": "KRX 官方帳號預告圖 12.04 19:00 NEWS（peek 54–62s）",
+        "source_text": "韓文旁白（我們靜音）：見選題單 S5",
+        "callout": {
+          "text": "12/4 19:00",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.3
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NgVcuThm97E",
+        "start": 16.0,
+        "end": 21.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-27 Viper 直播｜魄羅大聯盟",
+        "note": "Viper 穿白 T 戴白耳機直播特寫，cover_subs 霧化底字（peek 22s）",
+        "source_text": "無對白（靜音）",
+        "say": "11月26日，Viper可能最後一次以BLG身分直播，收到ON送的巧克力。",
+        "callout": {
+          "text": "BLG最後一播？",
+          "at": 0.15,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.34
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NgVcuThm97E",
+        "start": 4.0,
+        "end": 6.3,
+        "mute": false,
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-27 Viper 直播｜魄羅大聯盟",
+        "note": "Viper 直播收到巧克力（peek 2–14s，Viper 笑）",
+        "source_text": "（Viper）喔這麼貴的……我很開心呢",
+        "callout": {
+          "text": "Viper：這麼貴的",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.34
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ],
+        "volume": 1.1
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NgVcuThm97E",
+        "start": 9.8,
+        "end": 11.6,
+        "mute": false,
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.5,
+        "cover_subs": 0.16,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-27 Viper 直播｜魄羅大聯盟",
+        "note": "Viper 直播收到巧克力（peek 2–14s，Viper 笑）",
+        "source_text": "（Viper）喔這麼貴的……我很開心呢",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.15
+          }
+        ],
+        "volume": 1.1
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NgVcuThm97E",
+        "start": 54.0,
+        "end": 60.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.95,
+        "focus": 1.0,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "2026-11-27 ON 直播｜魄羅大聯盟",
+        "note": "放大特寫右側留言欄 ¥50 粉絲留言「26年最强的冠军下路，以后也要常联系，一直都是好朋友！」（peek 54–60s，focus 1.0 對準右欄）",
+        "source_text": "右側 ¥50 粉絲留言（非 ON 本人發言）",
+        "callout": {
+          "text": "粉絲留言",
+          "at": 0.2,
+          "dur": 3.2,
+          "color": "official",
+          "y": 0.28
+        },
+        "say": "ON直播間也刷滿粉絲留言：2026年最強的冠軍下路，以後也要常聯繫。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI",
+        "start": 12640.5,
+        "end": 12644.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "2026 世界賽決賽｜LoL Esports",
+        "note": "2026 世界賽決賽頒獎台 Viper 微笑鼓掌（v1 peek 12642s）；結尾問句接回開頭 Viper 原聲",
+        "source_text": "無對白（官方轉播靜音）",
+        "say": "12月4日，Viper會穿上KRX戰袍嗎？",
+        "callout": {
+          "text": "12/4 揭曉？",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "yellow",
+          "y": 0.3
+        }
+      }
+    ],
+    "subs": [
+      [
+        250.8,
+        253.4,
+        "（Viper）第一次遇到他的時候他說"
+      ],
+      [
+        253.4,
+        257.6,
+        "他跟我說帶我打一下世界冠軍"
+      ],
+      [
+        257.6,
+        259.2,
+        "這成功了！"
+      ],
+      [
+        4.0,
+        6.0,
+        "（Viper）喔，這麼貴的"
+      ],
+      [
+        9.8,
+        11.5,
+        "我很開心呢"
+      ]
+    ],
+    "cover": {
+      "url": "https://www.youtube.com/watch?v=lasvi7iK_gE",
+      "t": 41.0,
+      "text": "Viper|回韓國了？",
+      "tag": "下集",
+      "tag_color": "FF4D4D",
+      "focus": 0.48,
+      "focus_y": 0.42,
+      "zoom": 1.12
+    }
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "out": "data/cards/2026-11-29_kr01/c1_hle_zeka_guma.png",
+    "title": "",
+    "size": "1080x1920",
+    "bg": "0E1116",
+    "scale": 1.0,
+    "rows": [
+      ["官方", "Gumayusi 2025年官宣加入", "official"],
+      ["資料", "據電競百科 合約至2027", "report"],
+      ["官方", "Zeka 2025年官方宣布續約", "official"],
+      ["報導", "據外媒報導 合約至2027", "report"]
+    ],
+    "note": ""
+  },
+  {
+    "out": "data/cards/2026-11-29_kr01/c2_hle_2027_roster.png",
+    "title": "",
+    "size": "1080x1920",
+    "bg": "0E1116",
+    "scale": 1.0,
+    "rows": [
+      ["上路", "Kiin（11/26 跳傘官宣）", "official"],
+      ["打野", "Canyon（11/24 鍛刀官宣）", "official"],
+      ["中路", "Zeka（據報導約至2027）", "report"],
+      ["下路", "Gumayusi（據資料約至2027）", "report"],
+      ["輔助", "Career（11/28 夾克官宣）", "official"]
+    ],
+    "note": ""
+  }
+]

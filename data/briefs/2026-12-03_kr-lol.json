@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-03",
+  "for_upload": "2026-12-04 起",
+  "domain": "gaming",
+  "topic_code": "kr-lol",
+  "leader_gate_applied": "依 Claude Code 2026-12-03 方向關調整：本日交 2 個構想（kr01 t1_live E2 A 組 25–35 秒、kr02 esports_lore 48–55 秒）；lck_news 名額保留給 12-04 19:00 KRX 官宣，另附 standby_asset_pack_krx_1204 時效素材包（不算構想，不先開剪）。",
+  "items": [
+    {
+      "id": "kr01",
+      "priority": 1,
+      "urgent": true,
+      "series": "t1_live",
+      "length_class": "A",
+      "ab_notes": "E2 A 組（25–35 秒：單一爆笑瞬間、3 秒鉤子、原聲收尾循環）；E1／E3 依 Growth Ops 上架順序與日期奇偶指派",
+      "topic": "Zeus 回歸 T1 發表會幕後反差：表面超淡定登場，事後自爆「一走出去大腦當機，整個人僵成 NPC！」",
+      "why_now": "T1 官方 2026-12-02 上傳《2027 T1 발표식 비하인드》（udLyFMK6jpQ），不到 24 小時衝破 51 萬觀看；接續本頻道 5.55 萬爆款 eByMUW_xDtg（Zeus 西裝首播），Analyst 權重 3、leader_gate 指定 E2 A 組 25–35 秒。",
+      "first_frame": "Zeus 穿黑西裝站在紅色閃電牆旁樓梯口僵立如雕像、接著 90 度硬梆梆鞠躬（c1 的 301–303 秒格），疊大字「表面超帥 其實大腦當機？」",
+      "no_context_ok": true,
+      "no_context_reason": "「隆重登場表面淡定、下台自爆大腦一片空白變機器人」是所有人都秒懂的反差笑點，完全不需要懂電競前情；T1 粉絲再加一層 Zeus 回歸情懷。",
+      "angle": "全場尖叫迎接 Zeus 回家，看起來帥到不行——結果下台秒破功，他親口承認走出去那秒大腦直接藍屏當機，整個人僵成 NPC！",
+      "title_ideas": [
+        "Zeus 回 T1 發表會表面超淡定，下台竟自爆「大腦直接當機變 NPC」！ #Shorts",
+        "看起來超帥其實慌到爆？Zeus 回歸 T1 幕後自爆登場瞬間大腦藍屏！ #Shorts"
+      ],
+      "next_hook": "回家了！Zeus 離開 T1 的兩年完整始末（自家長片 Vsz2fNrdR58）／12/5 巴塞隆納紅牛盃 T1 實戰看點",
+      "poll_question": "Zeus 回歸 T1 發表會這波表現你給幾分？A. 表面超帥其實僵成 NPC 太反差 / B. 根本影帝級淡定完全看不出來 / C. 舉起 T1 球衣那秒直接破防",
+      "facts": [
+        {
+          "id": "F1",
+          "level": "official",
+          "text": "T1 官方 YouTube 於 2026-12-02 上傳《2027 T1 발표식 비하인드》（2027 T1 Announcement: Behind the Scenes，長 8:35，12-03 查公開觀看 510,936），記錄 2027 T1 發表會幕後花絮，Zeus 與新總教練 Kim 'Roach' Kang-hee 一同出席。",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "time_tw": "2026-12-03 10:15",
+          "checked_by": "hotspots.py + transcript.py (manual en + auto ko) + peek.py"
+        },
+        {
+          "id": "F2",
+          "level": "official",
+          "text": "Zeus 登場前在後台受訪表示，感覺現場演出都在替他拉高期待，坦言「有點擔心自己會失誤」（韓文原音：좀 제가 실수를 하지 않을까 좀 걱정하고 있습니다；官方人工英文字幕 79.6–84.2s：I'm kinda worried I'll slip up）。",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "time_tw": "2026-12-03 10:16",
+          "checked_by": "transcript.py (en/ko) + peek.py 70-88s"
+        },
+        {
+          "id": "F3",
+          "level": "official",
+          "text": "發表會現場主持人裴惠智（Bae Hye-ji）介紹 Zeus 入場，Zeus 穿黑西裝自階梯現身、鞠躬並沿走道與粉絲擊掌，登台拿麥克風自我介紹「大家好，我是重新扛起 T1 上路的 Zeus」，並於召喚師獎盃旁舉起白色 T1 ZEUS 球衣（299.8–325.0s）。",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "time_tw": "2026-12-03 10:20",
+          "checked_by": "peek.py 298-328s + 300-308s (1s) + listen.py 299-320s"
+        },
+        {
+          "id": "F4",
+          "level": "official",
+          "text": "活動後 Zeus 在後台受訪自爆：一入場剛好開始播影片，心裡想著「我現在該進去了嗎？」結果大腦有點當機，整個人變得很僵硬（韓文原音 listen.py 447.5–463.8s：일단 입장하자마자 일단 그 영상 커지면서 들어가는데 사실 제가 그때 지금 들어가는 건가라는 생각... 약간 뇌정지가 오더라고요. 그래서 조금 뭐랄까 뚝딱이었던 것 같아요；官方人工英文字幕：made my brain blue-screen, so I kinda went full NPC mode）。工作人員回應「但你看起來超淡定耶」，Zeus 笑著回「我盡量不表現出來」（463.8–469.5s：최대한 티 안 보여주려고 노력했습니다）。",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "time_tw": "2026-12-03 10:21",
+          "checked_by": "listen.py --lang ko 442-472s + transcript.py (en/ko) + peek.py 442-472s"
+        },
+        {
+          "id": "F5",
+          "level": "official",
+          "text": "T1 官方 2026-11-25 影片《Welcome Back Home, Zeus》官宣 Zeus 回歸，標示合約期 2027–2029。",
+          "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+          "time_tw": "2026-12-03 10:31",
+          "checked_by": "peek.py 50-82s"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "start": 300.0,
+          "end": 307.5,
+          "sees": "Zeus 穿黑西裝僵立於 T1 基地二樓透明護欄旁，右側巨幅紅色閃電特效牆（300–302s）；303s 突兀 90 度鞠躬；305–307s 走下走道與粉絲擊掌、直面鏡頭走來（peek 300–307s 逐秒格確認）。無內嵌字幕，右上角有白色 T1 浮水印。",
+          "says_ko": "（現場粉絲尖叫歡呼＋主持人喊 Zeus 入場）",
+          "says_zh": "（現場歡呼聲，適合配開頭 1 句短旁白）",
+          "burned_subs": false,
+          "watermark": "右上角 T1 標誌（保留不遮蓋）",
+          "credit": "T1 官方 YouTube（2026-12-02）",
+          "use": "第一格開場＋高燃反差鋪陳（約 3–4 秒快剪 301–303.5s＋305–306.5s）"
+        },
+        {
+          "id": "c2",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "start": 319.5,
+          "end": 324.5,
+          "sees": "舞台中央，Zeus 與總經理在巨大的世界賽召喚師獎盃旁展開白色「ZEUS」T1 球衣供全場拍照（peek 320s、323s 格確認）。無內嵌字幕，右上角 T1 浮水印。",
+          "says_ko": "유니폼을 들고 현장 팬분들을 향해서 포즈 한번 부탁드리겠습니다.",
+          "says_zh": "（舉起 T1 球衣畫面，約 2.5–3 秒靜音配旁白轉折「看起來超淡定，結果一下台——」）",
+          "burned_subs": false,
+          "watermark": "右上角 T1 標誌",
+          "credit": "T1 官方 YouTube（2026-12-02）",
+          "use": "開頭反差轉折（與 c1 合計約 6–7 秒）"
+        },
+        {
+          "id": "c3",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "start": 447.5,
+          "end": 463.8,
+          "sees": "後台受訪：Zeus 穿黑西裝戴金框眼鏡正對鏡頭坦承大腦當機（449s、455s、458s、461s 表情生動）；官方原片在 452s 自動回切他剛才在樓梯口像 NPC 僵站的那一幕（peek 443–461s 確認）。無內嵌字幕，右上角 T1 浮水印。",
+          "says_ko": "일단 입장하자마자 그 영상 켜지면서 들어가는데, 사실 제가 그때 '지금 들어가는 건가?'라는 생각하니까 약간 뇌정지가 오더라고요. 그래서 조금 뭐랄까 뚝딱이었던 것 같아요.",
+          "says_zh": "一入場剛好影片放下去，我那時候心想「我現在該進去了嗎？」大腦直接當機，所以整個人超僵、像 NPC 一樣。",
+          "burned_subs": false,
+          "voice_located": "已用 listen.py --lang ko（447.5–463.8s）與人工英文字幕交叉確認切點",
+          "watermark": "右上角 T1 標誌",
+          "credit": "T1 官方 YouTube（2026-12-02）",
+          "use": "核心原聲爆點（mute: false＋繁中字幕＋強調『大腦當機』『僵成 NPC』）"
+        },
+        {
+          "id": "c4",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "start": 463.8,
+          "end": 469.5,
+          "sees": "鏡頭切到側面近景：工作人員誇他看起來很淡定，Zeus 嘴角失守害羞偷笑回「我盡量不表現出來」（peek 464s、467s 格確認）。無內嵌字幕，右上角 T1 浮水印。",
+          "says_ko": "[STAFF] 아니 근데 엄청 의연하게 잘하시던데요? / [Zeus] 최대한 티 안 보여주려고 노력했습니다.",
+          "says_zh": "（工作人員）但你看起來超淡定耶！／（Zeus）我盡量不表現出來。",
+          "burned_subs": false,
+          "voice_located": "已用 listen.py --lang ko（463.8–469.5s）確認切點",
+          "watermark": "右上角 T1 標誌",
+          "credit": "T1 官方 YouTube（2026-12-02）",
+          "use": "原聲收尾 punchline，直接無縫 loop 回 c1 樓梯僵立畫面！"
+        },
+        {
+          "id": "c5_optional",
+          "url": "https://www.youtube.com/watch?v=udLyFMK6jpQ",
+          "start": 155.0,
+          "end": 163.5,
+          "sees": "（可選備用，不一定要用，避免超過 35 秒）後台造型師幫整理領口、Zeus 笑著拿出一條亮紅色波點領帶（背景展示櫃為 2004 年 SKT T1 白色隊服，peek 155s、158s、161s 格確認）。",
+          "says_ko": "아 골라주실 거예요? 이미 골랐는데... 이렇게 세 개...",
+          "says_zh": "喔要幫我挑嗎？但我已經選好了……",
+          "burned_subs": false,
+          "voice_located": "已用 listen.py --lang ko（155.5–161.7s）確認",
+          "credit": "T1 官方 YouTube（2026-12-02）",
+          "use": "備用（E2 A 組嚴格控制 25–35 秒，優先只用 c1+c2+c3+c4 ≈ 29 秒即可）"
+        }
+      ],
+      "cover": "建議挑 udLyFMK6jpQ 的 302s（樓梯紅閃電牆僵立）或 467s（黑西裝偷笑特寫）或 323s（獎盃旁舉 T1 ZEUS 球衣），tag 填「T1實況」（綠 #22C55E，照 series.json），大字「表面超帥|其實大腦當機」或「回T1登場|竟僵成NPC」（每行 ≤7 字、不壓臉）。",
+      "copyright_risk": "中：T1 隊伍官方 YouTube 幕後花絮（標註出處、保留右上角 T1 浮水印、片長 ≤35 秒）。",
+      "suggest": {
+        "mode": "highlight（開頭 1 句 5–6 秒短旁白破題，主體 c3+c4 全程原聲＋繁中字幕收尾，總長嚴控 27–33 秒）",
+        "length": "25–35 秒（E2 A 組）",
+        "look": "pop 或 classic（與 kr02 錯開）",
+        "sub_font": "huninn"
+      },
+      "editor_notes": [
+        "嚴格控制總片長 25–35 秒（E2 A 組實驗要求）：c1（3.5s）+ c2（3s）+ c3（16.3s）+ c4（5.7s）≈ 28.5 秒，不要為了湊秒數硬塞 c5。",
+        "c3、c4 為原聲段（mute: false），切點已由 listen.py 聲音定位，剪完自查必跑 listen.py --file short.mp4 驗證繁中字幕對齊韓文語音。",
+        "右上角有 T1 白色浮水印，zoom 構圖時留意保留、不遮蓋；原片無內嵌字幕，不需 cover_subs。",
+        "E1 若本支抽中 A 組：在 65–75% 高潮點（約 c3 458–462s 講『大腦當機變 NPC』時）加 2 秒角落跳字『訂閱熊博士｜追T1新陣容』，不壓臉、結尾 c4 原聲說完立刻接回 c1 循環。"
+      ]
+    },
+    {
+      "id": "kr02",
+      "priority": 2,
+      "urgent": false,
+      "series": "esports_lore",
+      "length_class": "std",
+      "ab_notes": "esports_lore 標準片長 48–55 秒；E1／E3 依 Growth Ops 指派；直接導流既有長片 f6IOyW-OdvM（80億年薪只算28億？LCK 奢侈稅與 Faker 條款）",
+      "topic": "世界冠軍太多反被砍？揭秘 LCK 2026-09 官方大改奢侈稅新規：「成績減免每隊限 2 人」＋「世界賽升 3 分」＋「7 月 19 日舊約紅線」",
+      "why_now": "接續本頻道 1.95 萬長尾爆款 bRqJIm3AeZ0（近 17.5h 再漲 +3,521）並搶救僅 10 觀看的同題長片 f6IOyW-OdvM；對標頻道同題（Zeus 回歸＋奢侈稅）日均 4,790。本集講舊片未拆解的 2026-09-08 官方規章改制細則（全官方＋具名韓媒，零金額傳聞），補齊本週 esports_lore 20% 配額。",
+      "first_frame": "2026 世界賽召喚師獎盃在布魯克林大橋前閃耀特寫（c1 的 357 秒格），疊紅藍對比大字「世界冠軍太多 竟被 LCK 懲罰？」",
+      "no_context_ok": true,
+      "no_context_reason": "「拿冠軍拿太多反而不能減稅、每隊最多只准 2 個名額」像職業運動薪資帽八卦，一般觀眾秒懂衝突點；電競粉再對號入座 GEN、T1 的 2027 陣容洗牌。",
+      "angle": "為什麼 2027 LCK 豪門幾乎拆光、沒辦法再囤五個世界冠軍？答案藏在 LCK 2026 年 9 月剛生效的新規裡：50% 成績減免從「無上限」直接砍成「每隊限 2 人」，世界賽積分還飆升到 3 分！",
+      "title_ideas": [
+        "世界冠軍太多反被罰？LCK 奢侈稅新規「每隊限 2 人」有多狠！ #Shorts",
+        "為何 2027 LCK 豪門大洗牌？拆解 LCK 剛改的「2 人限額＋60% 奢侈稅」新規！ #Shorts"
+      ],
+      "next_hook": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！（自家長片 f6IOyW-OdvM，點左下角看完整算法）",
+      "poll_question": "LCK 奢侈稅新規「成績減免每隊限 2 人」，你挺哪邊？A. 支持！防止單隊囤積超級戰艦 / B. 反對！不該懲罰自己培養冠軍的強隊",
+      "facts": [
+        {
+          "id": "F1",
+          "level": "official",
+          "text": "LCK 官方 2026-09-08 於 LoL Esports 發布《2026 LCK 규정집 업데이트 안내》，公告修訂「別添 3. 平衡支出制度（균형 지출 제도／SFR）」：成績優秀選手減免條款改為「依近 3 年成績計算」、並將「成績優秀選手減免適用人數限制為每隊最多 2 名」，同時更新奢侈稅課徵級距與相關資料未提交應對措施。",
+          "url": "https://lolesports.com/ko-KR/lolesports/news/2026-lck-rulebook-update-notice",
+          "url_pdf": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/8c9ad280285258393a7117e58a663446938ad063.pdf?accountingTag=lol_esports",
+          "time_tw": "2026-12-03 10:23",
+          "checked_by": "直接抓取 lolesports.com 官方公告 HTML 驗證內文與官方 PDF 連結"
+        },
+        {
+          "id": "F2",
+          "level": "report",
+          "text": "韓媒 Newstoon（2026-09-10，記者 박현규）報導：該次 LCK 規章修訂於 2026 LCK 決賽結束後的 2026 年 9 月 18 日起施行。舊制須同時滿足「國內 5 分＋國際 4 分」或「國內 3 分＋國際 6 分」且無人數上限；新制改為不分國內外、結算日前「近 3 年合計滿 6 分」即享 50% 薪資帽減免，但每隊最多限 2 人，超過 2 人時由戰隊自行指定 2 人通報 LCK 事務局。",
+          "url": "http://www.newstoon.co.kr/news/articleView.html?idxno=80551",
+          "time_tw": "2026-12-03 10:20",
+          "checked_by": "直接讀取 Newstoon 全文確認"
+        },
+        {
+          "id": "F3",
+          "level": "report",
+          "text": "韓媒 GameVu 與 Newstoon 報導新規冠軍積分與基礎規則：LCK 盃 1 分、First Stand（FST）1 分、2024 年以前 LCK 1.5 分、2025 年起 LCK 2 分、MSI 2 分、世界賽（Worlds）從舊制 2 分調高為 3 分。同隊連續簽約滿 3 季以上另享 30% 長期效力減免（與 50% 乘法疊加，最低計入 35%）。",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=60682",
+          "url2": "http://www.newstoon.co.kr/news/articleView.html?idxno=80551",
+          "time_tw": "2026-12-03 10:20",
+          "checked_by": "直接讀取 GameVu 與 Newstoon 全文交叉確認"
+        },
+        {
+          "id": "F4",
+          "level": "report",
+          "text": "韓媒 GameVu 報導：LCK 平衡支出制度以隊內薪資前 5 高選手合計 40 億韓元為基準線，超額採累進奢侈稅：40–60 億區間 25%、60–80 億 35%、80–100 億 50%、100 億以上 60%。另設有舊約過渡條款：在 2026 年 7 月 19 日 17:00 前簽訂並獲核准、有效至 11 月 16 日後且符合舊制條件的既有合約，在原約期間不受 2 人上限限制；但續約或合約變更產生的新期間與薪資不適用豁免。",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=60682",
+          "time_tw": "2026-12-03 10:20",
+          "checked_by": "直接讀取 GameVu 全文確認"
+        },
+        {
+          "id": "F5",
+          "level": "report",
+          "text": "韓媒 GameVu 報導社群熱議焦點：舊制下 Gen.G 原可同時對 Canyon、Chovy、Ruler 三人套用 50% 成績減免，改制後新約／續約原則上只能三選二；而世界賽積分升為 3 分讓近年世界賽奪冠選手更易達標（GameVu 同時強調選手實際薪資不公開，無法單憑公開資訊認定針對特定戰隊）。",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=60682",
+          "time_tw": "2026-12-03 10:20",
+          "checked_by": "直接讀取 GameVu 全文確認"
+        },
+        {
+          "id": "F6",
+          "level": "report",
+          "text": "據 4Gamers（2026-11-25）與 Leaguepedia 選手合約表（2026-12-03 查）：T1 2027 先發五人合約期為 Faker、Keria、Zeus 至 2029-11-19，Oner、Peyz 至 2028-11-20（無公開薪資數字，旁白嚴禁提任何猜測金額）。",
+          "url": "https://www.4gamers.com.tw/news/detail/83504/t1-welcome-back-home-zeus",
+          "url2": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID,Team,Role,Contract&where=Team%3D%27T1%27",
+          "time_tw": "2026-12-03 10:34",
+          "checked_by": "4Gamers 報導＋Leaguepedia API 實查"
+        },
+        {
+          "id": "F7",
+          "level": "official",
+          "text": "T1 官方 2026-11-25 影片《Welcome Back Home, Zeus》公布 Zeus 回歸並標示 2027–2029。",
+          "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+          "time_tw": "2026-12-03 10:31",
+          "checked_by": "peek.py 50-82s"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+          "start": 355.0,
+          "end": 360.0,
+          "sees": "夜色下的布魯克林大橋與金色閃耀的世界賽召喚師獎盃大特寫（peek 357s 格確認，無內嵌字幕、無 HUD）。",
+          "says_ko": "（配樂，靜音配旁白）",
+          "says_zh": "無對白",
+          "burned_subs": false,
+          "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+          "use": "開場 3–4 秒鉤子畫面（標註 2026 Worlds）"
+        },
+        {
+          "id": "c2",
+          "url": "https://www.youtube.com/watch?v=MiUAC8ukAFQ",
+          "start": 1356.0,
+          "end": 1366.5,
+          "sees": "2026 世界賽決賽奪冠瞬間：BLG 五人舞台相擁（1357s）→ 走向獎盃台（1361s）→ 合力高舉召喚師獎盃（1365s）（peek 1357s、1361s、1365s 確認，無內嵌字幕）。",
+          "says_ko": "（配樂與歡呼，靜音配旁白）",
+          "says_zh": "無對白",
+          "burned_subs": false,
+          "credit": "LoL Esports 官方 YouTube（2026 世界賽回顧）",
+          "use": "講「世界賽冠軍積分從 2 分調高到 3 分、近 3 年滿 6 分即達標」時切入（標註 2026 Worlds）"
+        },
+        {
+          "id": "c3",
+          "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+          "start": 216.0,
+          "end": 220.0,
+          "sees": "Gen.G 中路 Chovy 穿白色隊服正面特寫，身後為隊友剪影（peek 217s 格確認，無內嵌字幕）。",
+          "says_ko": "（配樂，靜音配旁白）",
+          "says_zh": "無對白",
+          "burned_subs": false,
+          "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+          "use": "講韓媒 GameVu 報導「GEN 舊制原可 3 人減免，新規改限 2 人」時切入（標註 2026 Worlds）"
+        },
+        {
+          "id": "c4",
+          "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+          "start": 236.0,
+          "end": 243.0,
+          "sees": "Canyon 穿 GEN 白色隊服背面露出「CANYON」字樣側臉回眸（237s）→ Chovy 與 GEN 隊友並排站立（241s）（peek 237s、241s 確認，無內嵌字幕）。",
+          "says_ko": "（配樂，靜音配旁白）",
+          "says_zh": "無對白",
+          "burned_subs": false,
+          "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+          "use": "接續 c3，視覺呈現 GEN 冠軍核心面臨 2 人名額上限（標註 2026 Worlds）"
+        },
+        {
+          "id": "c5",
+          "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+          "start": 58.0,
+          "end": 73.5,
+          "sees": "Zeus 背對鏡頭穿白色 T1「ZEUS」球衣（59s）→ 轉身正面比出 T1 手勢（63s）→ 黑底巨幅霓虹紅字「2027」（67s）跳轉「2029」（71s）（peek 59s、63s、67s、71s 確認，無內嵌字幕）。",
+          "says_ko": "（配樂，靜音配旁白）",
+          "says_zh": "無對白",
+          "burned_subs": false,
+          "credit": "T1 官方 YouTube（Welcome Back Home, Zeus）",
+          "use": "講「7 月 19 日舊約過渡條款＋T1 核心長約簽到 2028–2029」與收尾導流長片"
+        }
+      ],
+      "cards": [
+        "直式卡 1（card.py 1080x1920, inline: true, title 留空）：2026-09 LCK 奢侈稅大改制｜名額：無上限→每隊限 2 人｜計算：生涯累計→近 3 年滿 6 分｜世界賽：2 分→3 分｜來源：LCK 官方／GameVu",
+        "直式卡 2（card.py 1080x1920, inline: true, title 留空）：超額累進奢侈稅＋紅線｜40–60 億：25%｜60–80 億：35%｜80–100 億：50%｜100 億以上：60%｜舊約豁免紅線：2026/7/19 17:00（來源：GameVu）"
+      ],
+      "cover": "建議挑 YH8EfCcgxHs 的 357s（布魯克林大橋世界賽獎盃）或 gfVF1LRvluY 的 63s（Zeus 比 T1 手勢），tag 填「電競科普」（藍 #3B82F6，照 series.json），大字「冠軍太多反被罰？|LCK 2人限額新規」（每行 ≤7 字）。",
+      "copyright_risk": "高：含 LoL Esports／LCK 官方影片（全片靜音配我們自己的配樂＋旁白，片長嚴控 ≤56 秒，舊賽季畫面標『2026 Worlds』）。",
+      "suggest": {
+        "mode": "narrated（理性節奏科普＋2 張直式數據卡交錯官方畫面）",
+        "length": "48–55 秒（std）",
+        "look": "news 或 impact（與 kr01 錯開）",
+        "sub_font": "kai"
+      },
+      "editor_notes": [
+        "嚴禁寫任何選手實際薪資或猜測金額（leader_gate.2 硬規則）：只講官方規章的 40 億基準線、25%–60% 稅率級距、2 人上限、近 3 年滿 6 分、世界賽 3 分、7 月 19 日 17:00 紅線與 T1 合約年份（2028/2029）。",
+        "講 GEN 時一定要加「據韓媒 GameVu 報導」，且不得說「LCK 故意針對 GEN」——維持客觀規則解說。",
+        "所有官方轉播／預告片段一律 mute: true、總長 ≤56 秒；2026 世界賽畫面加小標『2026 Worlds』。",
+        "直式數據卡照 11-29 規範：1080x1920、inline: true、title 留空、scale: 0.9（若用 impact）、每欄 ≤12 字。",
+        "結尾導流自家長片 f6IOyW-OdvM（80億年薪只算28億？），順接二選一投票問題。"
+      ]
+    }
+  ],
+  "standby_asset_pack_krx_1204": {
+    "not_an_item": true,
+    "do_not_edit_until_official": true,
+    "series_reserved": "lck_news",
+    "purpose": "依 leader_gate.1_lck_news 預備之 2026-12-04 19:00 KRX（KIWOOM DRX）時效插隊素材包（不算本日構想，未官宣前不開剪；若 12-04 19:00 官宣 Viper，2 小時內插隊產出 46–56 秒官宣速報）。",
+    "trigger_time_tw": "2026-12-04 18:00（韓國時間 19:00 KST；注意韓文預告寫 12.04 19:00，須確認是 KST＝台灣時間 18:00）",
+    "official_channels_to_watch": [
+      "KIWOOM DRX 官方 YouTube：https://www.youtube.com/channel/UC5WN-znPsJK0BbA8aHxZHWQ（12-03 10:22 查最新影片與 Shorts 皆尚未官宣 Viper）",
+      "KIWOOM DRX 官方網站：https://www.drx.gg/news/",
+      "KIWOOM DRX 官方 X（由領導者 Chrome 確認）：@DRX_LCK"
+    ],
+    "verified_facts_ready": [
+      {
+        "id": "K1",
+        "level": "official",
+        "text": "2026-03-19 DRX 官方公告與韓國代表券商 Kiwoom 證券（키움증권）於首爾 DRX 大樓簽署冠名贊助 MOU，推動戰隊品牌升級為「KIWOOM DRX（키움 DRX）」（DRX 隊史最著名事蹟為 2022 世界賽自入圍賽一路逆襲奪冠）。",
+        "url": "https://www.drx.gg/news/?bmode=view&idx=170456386",
+        "time_tw": "2026-12-03 10:31"
+      },
+      {
+        "id": "K2",
+        "level": "report",
+        "text": "Leaguepedia 選手資料表（2026-12-03 查）：Kiwoom DRX 目前一軍選手欄位完全清空（僅列經理 cCarter、Dopani 與教練 Saroo），BLG 頁面上 Viper（Park Do-hyeon）合約到期日標示為 2026-11-17。",
+        "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID,Team,Role,Contract&where=Team%3D%27Kiwoom%20DRX%27",
+        "url2": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID,Team,Role,Contract,Name&where=Team%3D%27Bilibili%20Gaming%27",
+        "time_tw": "2026-12-03 10:35"
+      },
+      {
+        "id": "K3",
+        "level": "report",
+        "text": "KIWOOM DRX 發布「12.04 19:00 NEWS」藍色吉祥物預告圖（韓國整理頻道 붐바야 11-27 影片 54–60s 與 롤고리즘 11-27 Shorts AryrnM47ciU 引用轉載）；OSEN／國民日報等韓媒早前報導 Viper 可望回歸 LCK 加盟 KRX，但截至 12-03 仍未官宣（官宣前嚴禁寫「已確定」）。",
+        "url": "https://www.youtube.com/watch?v=99qTpnrM5GU",
+        "url2": "https://www.youtube.com/shorts/AryrnM47ciU",
+        "time_tw": "2026-12-03 10:32"
+      },
+      {
+        "id": "K4",
+        "level": "official",
+        "text": "Viper 隨 BLG 於 2026-11-14 美國布魯克林奪下 2026 世界賽冠軍（決賽 3-1 擊敗 Gen.G）；Viper 在 BLG 冠軍分享會親口談及搭檔 ON 初見便約定奪冠（yykZIlkAjC8 250.9–259.1s）。",
+        "url": "https://www.youtube.com/watch?v=huFH_r9JjPA",
+        "url2": "https://www.youtube.com/watch?v=yykZIlkAjC8",
+        "time_tw": "2026-12-03 10:35"
+      },
+      {
+        "id": "K5",
+        "level": "report",
+        "text": "韓媒 Inven 2026-11-30 報導：19 歲新人 Diable 傳出與 BLG 簽 1 年約接替 Viper（本頻道已於 12-03 上架 Short HoEkEdQZkDA 並破 1,300 觀看，官宣後可直接串聯導流）。",
+        "url": "https://www.inven.co.kr/webzine/news/?news=323996&site=lol",
+        "time_tw": "2026-12-03 10:15"
+      }
+    ],
+    "peeked_clips_ready": [
+      {
+        "id": "vx1",
+        "role": "Viper 2026 奪冠名場面（視覺鉤子）",
+        "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+        "start": 340.0,
+        "end": 355.0,
+        "sees": "Knight 與 Viper 背面印有「VIPER 朴到贤」望向巨幅 WORLDS 銀幕（341s）→ 正面俯視（345s）→ Viper 站在藍光 WORLDS 看板前電影級側臉特寫（353s）（12-03 已 peek 確認，極適合封面與開場）。",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）"
+      },
+      {
+        "id": "vx2",
+        "role": "Viper 2026 決賽實戰推主堡＋奪冠笑容",
+        "url": "https://www.youtube.com/watch?v=huFH_r9JjPA",
+        "start": 761.0,
+        "end": 785.0,
+        "sees": "2026 世界賽決賽第 4 局 42:53 BLG 推爆 GEN 主堡（762s，Viper 在左側輸出）→ BLG 隊員相擁、Viper 開懷大笑，畫面左下標「Bilibili Gaming - WORLDS 2026 CHAMPION」（772s、782s）（12-03 已 peek 確認）。",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽 G4）"
+      },
+      {
+        "id": "vx3",
+        "role": "Viper 2026 捧盃高光（乾淨無 HUD）",
+        "url": "https://www.youtube.com/watch?v=MiUAC8ukAFQ",
+        "start": 1356.0,
+        "end": 1366.5,
+        "sees": "BLG 五人舞台相擁（1357s）與合力舉起召喚師獎盃（1365s）（12-03 已 peek 確認；另可備用 c5ZgeZ0QdDI 12621–12643s）。",
+        "credit": "LoL Esports 官方 YouTube（2026 世界賽回顧）"
+      },
+      {
+        "id": "vx4",
+        "role": "Viper 正臉受訪（可配轉隊旁白）",
+        "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+        "start": 244.0,
+        "end": 248.0,
+        "sees": "Viper 穿白色 BLG 隊服正對鏡頭受訪近景（12-03 已 peek 245s 確認）。",
+        "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）"
+      },
+      {
+        "id": "vx5",
+        "role": "KRX 12.04 19:00 官方預告圖",
+        "url": "https://www.youtube.com/watch?v=99qTpnrM5GU",
+        "start": 54.0,
+        "end": 59.5,
+        "sees": "畫面左側為 KIWOOM DRX 藍色官方預告圖「키움증권 12.04 19:00 NEWS」與舉牌吉祥物，右側與底部有韓文解說字樣（12-03 已 peek 54–60s 確認；若官宣當天 DRX 官方發影片／X 圖卡，優先改用官方原圖）。",
+        "credit": "KIWOOM DRX 官方預告（經 YouTube 붐바야 轉載）"
+      },
+      {
+        "id": "vx6",
+        "role": "Viper 2026 世界賽決賽 G4 實戰團戰（可選）",
+        "url": "https://www.youtube.com/watch?v=ti1EwTZyfN8",
+        "start": 188.0,
+        "end": 199.0,
+        "sees": "BLG 帶巴龍進逼 GEN 高地與主堡團戰，BLG Viper 左側走位輸出（12-03 已 peek 189s、193s、197s 確認）。",
+        "credit": "LoL Esports 官方 YouTube（Worlds 2026 Iconic Plays）"
+      }
+    ],
+    "funnel_links": {
+      "diable_short_live": "HoEkEdQZkDA（《五殺過 Viper、傳接他 BLG 位子》，已於 12-03 上架並破 1,300 觀看，可直接於旁白回扣「上一集我們講 19 歲 Diable 傳接替他，今天 Viper 自己官宣落腳處！」）",
+      "related_long_videos": [
+        "x3cyx2HiMeg（BLG 奪冠慶功宴大翻車…Viper 感性致詞更被網喊像散夥飯！）",
+        "1AXm7_ubuRU（2027 LCK 五大豪門戰力總體檢）"
+      ]
+    },
+    "draft_poll_if_official": "世界冠軍 Viper 官宣回歸 LCK 加盟 KRX，你看好他們 2027 拿幾強？A. 直接殺進世界賽爭冠 / B. 季後賽強隊但難撼動 T1、HLE / C. 看隊友化學反應再說",
+    "fallback_if_no_viper_on_1204": "若 12-04 19:00 KST（台灣 18:00）KIWOOM DRX 未官宣 Viper（或僅公布其他選手／贊助活動），不硬剪傳聞，改由 12-04 當天最新官方新聞補位（候選：1. KRX 實際官宣陣容；2. 12-05 巴塞隆納紅牛盃 T1 賽前官方最新動態／對戰表；3. 2026 KeSPA 電競名人堂官方票選新聞）。"
+  },
+  "leader_fact_gate": {
+    "by": "Claude Code 2026-12-03 事實關：kr01、kr02 通過",
+    "kr01": "已用 transcript.py 對 T1 官方人工英文字幕：447.4–464.2『Wait, am I supposed to go in now? … made my brain blue-screen … I kinda went full NPC mode』、464.2–469.4『But you looked so composed』『I tried my best not to let it show』，與 c3／c4 切點一致 ✅。字幕翻譯照官方字幕意思（大腦當機／變 NPC／盡量不表現出來），不加料。",
+    "kr02": "lolesports 官方公告、Newstoon、GameVu 三個網址 200 可開，Newstoon 標題『LCK, 단기 계약 허용·성적 우수 선수 감면 요건 정비』相符 ✅。GameVu 是記者專欄（report）。限制：①不能說新規『針對 T1／Gen.G』（GameVu 明說無法認定），Gen.G 三選二只能說『據韓媒分析』；②全片不出現任何選手薪資金額；③標題『世界冠軍太多反被砍？』保留問號，內文要講清楚是『成績減免人數上限』而不是砍薪。",
+    "editor_ab": "12-04 上架順序：kr01 先（E1=A、E3=B 偶數日）、kr02 後（E1=B、E3=B）",
+    "time_note": "KRX 預告 12.04 19:00 是韓國時間＝台灣 18:00"
+  }
+}

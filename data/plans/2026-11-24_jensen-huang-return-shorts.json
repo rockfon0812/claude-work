@@ -1,0 +1,205 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+10%",
+    "orig_volume": 1.0,
+    "id": "youtube:zMLjeopmWwo@funnel_jensen_1_market",
+    "url": "data/cache/jensen_2026/msnow_reinstate.mp4",
+    "credit": "MS NOW／Lex Fridman",
+    "title": "11天蒸發2.9兆再暴噴漲停！|黃仁勳奇蹟回歸內幕",
+    "design": "導流短片 #1（28s，打台股／美股投資人）：前 7.5 秒直接甩 MS NOW 主播驚呼 HOLY COW 突發復職純原聲（無旁白、1.15）→ 緊接 10 秒暴跌 2.9 兆 vs 台指期首破 40,324 漲停震撼數據（原音 0.05）→ 末段拋出「回歸背後的 3 道白宮緊箍咒」強導點左下角相關影片看完整 9 分鐘深度長片！",
+    "layout": "fit",
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.14,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "data/cache/jensen_2026/msnow_reinstate.mp4",
+        "start": 0.0,
+        "end": 7.6,
+        "transition": "cut",
+        "credit": "MS NOW（2026-11-23 突發直播）",
+        "mute": false,
+        "volume": 1.15,
+        "say": "",
+        "callout": {
+          "text": "美媒直播驚呼：黃仁勳復職！",
+          "at": 0.4,
+          "dur": 3.4,
+          "color": "rumor",
+          "y": 0.64
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.2
+          }
+        ],
+        "note": "0–7.6s：純原聲美國主播驚呼 HOLY COW! Nvidia's board has reinstated Jensen Huang!"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/lex_jensen_nightmarket.mp4",
+        "start": 62.0,
+        "end": 74.8,
+        "transition": "cut",
+        "credit": "Lex Fridman（台北寧夏夜市實拍）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "十一天前請辭才害輝達蒸發近二點九兆美元，昨晚董事會竟全票請回黃仁勳！輝達盤前狂飆超過三成，台指期夜盤直接衝破四萬點漲停！",
+        "callout": {
+          "text": "台指期衝破 40,324 漲停！",
+          "at": 5.0,
+          "dur": 3.0,
+          "color": "official",
+          "y": 0.62
+        },
+        "note": "7.6–20.4s：美媒驚呼秒切黃仁勳台北寧夏夜市吃台菜反差畫面（原音 0.05）"
+      },
+      {
+        "image": "data/cards/2026-11-24/j_c5_shackles.png",
+        "seconds": 10.3,
+        "transition": "cut",
+        "layout": "fit",
+        "say": "但這場奇蹟回歸竟然暗藏三道白宮緊箍咒！想看完整十一天內幕與台股影響，立刻點左下角相關影片看完整長片！",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.4
+          }
+        ],
+        "note": "18.1–27.9s：亮 3 道緊箍咒卡＋左下角長片導流"
+      }
+    ],
+    "emphasis": [
+      "11天",
+      "2.9兆",
+      "黃仁勳",
+      "台指期",
+      "漲停",
+      "緊箍咒",
+      "左下角"
+    ],
+    "facts": [
+      "2026-11-23 輝達宣布全票復職黃仁勳，盤前飆 30%–36%，台指期夜盤衝破 40,324 點漲停。"
+    ],
+    "yt_title": "台指期衝破4萬點漲停！黃仁勳閃辭11天奇蹟回歸，背後竟藏3道白宮緊箍咒！點左下角看完整長片！ #shorts #黃仁勳 #輝達 #台股",
+    "description": "美國新聞主播直接在鏡頭前驚呼 HOLY COW！11 天前閃辭才讓輝達蒸發近 2.9 兆美元，11/23 董事會竟然全票宣布黃仁勳即刻回歸，輝達盤前飆逾 30%、台指期夜盤更衝破 40,324 點亮燈漲停！\n\n👉 但回歸不是免費的！點擊左下角「相關影片」看熊博士 10 分鐘完整深度拆解！\n🔔 記得訂閱熊博士！\n（旁白為 AI 語音；畫面來源：MS NOW／Lex Fridman；音樂：Volatile Reaction — Kevin MacLeod, CC BY 4.0。）",
+    "hashtags": [
+      "黃仁勳",
+      "輝達",
+      "台股",
+      "台指期",
+      "AI",
+      "Shorts"
+    ]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+10%",
+    "orig_volume": 1.0,
+    "id": "youtube:gCwpCPZeIGQ@funnel_jensen_2_palace",
+    "url": "data/cache/jensen_2026/casual/cleo_jensen_fireside.mp4",
+    "credit": "Cleo Abram／DRM News／NVIDIA",
+    "title": "董事長剛說死絕不復職！|為何3天後全票大翻盤？",
+    "design": "導流短片 #2（28.5s，零重複切角，主打矽谷宮鬥與白宮逼宮內幕）：從 11/18 董事長打臉拒絕開場 → 拆解 18 萬連署＋馬斯克＋川普深夜發文逼宮 → 拋出「輝達停售對中 H200＋新設國安委員會」代價導流左下角 9 分鐘完整長片！",
+    "layout": "fit",
+    "bgm": "epic/Heroic Age",
+    "bgm_volume": 0.16,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "data/cache/jensen_2026/casual/cleo_jensen_fireside.mp4",
+        "start": 8.0,
+        "end": 18.1,
+        "transition": "cut",
+        "credit": "Cleo Abram（黃仁勳深度訪談）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "上週輝達董事長才當眾打臉黃仁勳不夠坦誠、宣告絕不考慮復職，為什麼短短幾天後董事會突然全票改口請他回來？",
+        "callout": {
+          "text": "11/18 才把話說死！",
+          "at": 0.3,
+          "dur": 2.6,
+          "color": "rumor",
+          "y": 0.64
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "0–10.1s：電影感黃仁勳近景開場（原音 0.05）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/jensen_fans_selfies.mp4",
+        "start": 46.0,
+        "end": 57.5,
+        "transition": "cut",
+        "credit": "DRM News（黃仁勳街頭為粉絲簽名）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "三大壓力直接逼宮：股價單週重挫超過兩成、全球十八萬人連署加馬斯克聲援，最後川普深夜發文力挺、白宮確認無國安風險！",
+        "callout": {
+          "text": "川普＋18萬連署＋馬斯克逼宮",
+          "at": 1.2,
+          "dur": 3.0,
+          "color": "report",
+          "y": 0.62
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 1.0
+          }
+        ],
+        "note": "10.1–21.6s：粉絲包圍簽名呼應 18 萬人連署與逼宮翻盤（原音 0.05）"
+      },
+      {
+        "url": "data/cache/jensen_2026/casual/nvidia_ai_factory.mp4",
+        "start": 8.0,
+        "end": 18.1,
+        "transition": "cut",
+        "credit": "NVIDIA 官方（Blackwell AI 晶片）",
+        "mute": false,
+        "volume": 0.05,
+        "say": "只是代價超硬，輝達停售對中高階晶片還新設國安監督委員會！想一次看懂這場權謀大戲，點左下角看完整長片！",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.4
+          }
+        ],
+        "note": "21.6–31.7s：Blackwell 晶片呼應對中停售高階晶片代價＋左下角導流"
+      }
+    ],
+    "emphasis": [
+      "董事長",
+      "黃仁勳",
+      "18萬",
+      "馬斯克",
+      "川普",
+      "國安風險",
+      "左下角"
+    ],
+    "facts": [
+      "11/18 董事長 Harvey Jones 拒復職；11/22 川普 Truth Social 發文＋18 萬人連署＋馬斯克聲援；11/23 董事會確認無國安風險全票復職並新設國安與出口管制委員會。"
+    ],
+    "yt_title": "董事長剛說死絕不復職，為何3天後全票大翻盤？川普＋馬斯克＋18萬連署逼宮內幕！點左下角看長片！ #shorts #黃仁勳 #川普 #馬斯克",
+    "description": "11/18 輝達董事長才公開批黃仁勳「不夠坦誠、不考慮復職」，為什麼短短幾天後董事會竟 180 度全票改口？三大逼宮推力與輝達必須吞下的國安緊箍咒一次拆解！\n\n👉 點擊左下角「相關影片」看完整 10 分鐘紀錄片深度解析！\n🔔 記得訂閱熊博士！\n（旁白為 AI 語音；畫面來源：Cleo Abram／DRM News／NVIDIA 官方頻道；音樂：Heroic Age — Kevin MacLeod, CC BY 4.0。）",
+    "hashtags": [
+      "黃仁勳",
+      "輝達",
+      "川普",
+      "馬斯克",
+      "AI",
+      "Shorts"
+    ]
+  }
+]

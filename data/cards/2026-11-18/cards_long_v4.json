@@ -1,0 +1,20 @@
+[
+  {"out": "data/cards/2026-11-18/expire.png", "title": "兩人合約　同一天到期",
+   "rows": [["報導", "Zeus（HLE）合約　11/16 到期", "report"], ["報導", "Doran（T1）合約　11/16 到期", "report"]],
+   "note": "出處：韓媒 etoday 2026-11-13（依 Riot 全球合約資料庫）"},
+  {"out": "data/cards/2026-11-18/teaser.png", "title": "Zeus 回 T1：是哪一級？",
+   "rows": [["官方", "？", "official"], ["報導", "？", "report"], ["傳聞", "？", "rumor"]],
+   "note": "答案在本片揭曉（資料截至台灣時間 11/18 上午）"},
+  {"out": "data/cards/2026-11-18/rule_3.png", "title": "規則：到期　→　開市",
+   "rows": [["到期", "11/16　23:59（UTC 世界時間）", "4FC3F7"], ["台灣", "＝ 11/17　早上 07:59", "FF8A00"], ["開市", "台灣 11/17　08:00（韓國 09:00）", "FF8A00"]],
+   "note": "出處：韓媒 etoday 2026-11-13，引用 Riot《2026 全球規章》"},
+  {"out": "data/cards/2026-11-18/level_3.png", "title": "消息分三級", "scale": 0.85,
+   "rows": [["官方", "隊伍親自公告，我們看到原公告", "official"], ["報導", "具名媒體寫的（例：韓媒 Inven）", "report"], ["傳聞", "匿名爆料、社群轉述，沒人證實", "rumor"]],
+   "note": "本頻道標法：媒體寫「官方」但原公告沒看到的，一律標「報導」"},
+  {"out": "data/cards/2026-11-18/t1.png", "title": "T1：開市後的官方公告",
+   "rows": [["T1", "二軍 3 人：合約結束", "official"], ["T1", "一軍（含 Doran）：沒有任何公告", "none"]],
+   "note": "出處：T1 官方 X（查詢時間：台灣 11/18）"},
+  {"out": "data/cards/2026-11-18/count_2.png", "title": "開市第一天（11/17）",
+   "rows": [["加盟", "明星選手「加盟」官方公告：0 條", "rumor"]],
+   "note": "統計到台灣時間 11/18 上午；Zeus、Kanavi、Doran、ShowMaker 所屬隊伍都還沒公告"}
+]

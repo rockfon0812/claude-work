@@ -1,0 +1,259 @@
+{
+  "updated": "2026-12-05",
+  "source": "data/analytics/snapshots/2026-12-05.json",
+  "note": "已更新至 2026-12-04 14:56 公開觀看數（snapshots/2026-12-05.json），收錄全數 10 支破萬觀看 LoL Shorts（tier=10k_backfill），另收錄 12-02 上架之 g01 v1（S_LgITUc2A4）、12-03 上架之 Diable（HoEkEdQZkDA）、Keria Pacify（CwVar-Kl_iQ，標題已由使用者修正為「膽小上輔」）、Zeus NPC（b_Rwhk3lmws），以及 12-04 提早上架之 Oner×Peyz 買兩台車（XBVSBXjeGzo，7h 7,847 觀看）與 Zeus vs Kiin Bo5（modVWBpYCVs，3h 773 觀看）。長片 Vsz2fNrdR58 18.3h 跳增 +52 達 152 觀看、9tdQOEO11Vg 破百達 100。相關影片由使用者於 YouTube Studio 手動綁定，綁完後將 status 改為「已綁定」。",
+  "shorts": [
+    {
+      "yt_id": "dCya-bvE0co",
+      "title": "出大事了！LCK 四大上路大風吹：Doran 官宣去 DK，T1 粉絲都在等 Zeus 官宣！ #shorts  #lol #t1",
+      "views": 98326,
+      "series": "lck_news",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "Vsz2fNrdR58",
+        "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!"
+      },
+      "reason": "本片收在「等 Zeus 官宣」，直接導去 9:18 Zeus 回歸紀錄片銜接完整結局；6rvRN-XDuSE 為官宣前整理已略過時。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "eByMUW_xDtg",
+      "title": "Zeus 穿回兩年前 T1 西裝回歸首播！舊斗內梗重現、自嘲「我是新人叫我去哪就去哪」 #Shorts #LOL #LCK #T1 #Zeus #Peyz #Oner #T1回歸",
+      "views": 80739,
+      "series": "t1_live",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "Vsz2fNrdR58",
+        "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!"
+      },
+      "reason": "最高優先：已衝破 8 萬觀看（80,739，18.3h +19,961）的 Zeus 回歸首播，直導 9:18 Zeus 紀錄片打通漏斗。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "iTkIoAb7FQk",
+      "title": "faker就愛欺負隊友？！帶小學弟Peyz聯手霸凌Oner和Keria，老李秒殺自家打野竟然笑開花！ #shorts #lol #t1 #faker",
+      "views": 56888,
+      "series": "t1_live",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "1DsmJmlKfG8",
+        "title": "敢在神面前囂張？盤點 Faker 生涯最恐怖的 5 大絕境逆轉名場面，連對手賽後都直接破防！"
+      },
+      "reason": "主角同為 Faker，符合計畫行動 2 配對；待 W51 T1 新五人實況長片上線後可評估改綁。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "6MFQVIqc4Wo",
+      "title": "出大事了！HLE竟直接高空跳傘官宣Kiin！打包Gen.G冠軍上野組超級戰艦硬剛T1，2027誰能奪冠？ #shorts #lol #lck #hle #t1",
+      "views": 50274,
+      "series": "lck_news",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "1AXm7_ubuRU",
+        "title": "2027 LCK 五大豪門戰力總體檢：T1、HLE、DK、GEN、KT 全面大洗牌。明年誰看起來最強?"
+      },
+      "reason": "HLE vs T1 2027 戰力對比，與五大豪門戰力總體檢長片主題完全對口（已破 5 萬觀看、43 留言全頻道最高）。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "m2ivexeDpdc",
+      "title": "熟悉的上野最對味！Oner跟Zeus竟在旁邊玩這遊戲笑瘋！T1實況超爆笑名場面#shorts #lol #t1 #faker",
+      "views": 21856,
+      "series": "t1_live",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "Vsz2fNrdR58",
+        "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!"
+      },
+      "reason": "同以 Zeus 為主角；待 W51 T1 新五人實況合集長片上線後可改綁。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "bRqJIm3AeZ0",
+      "title": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！65% 超扯減免公式全解析 #lol #t1 #highlights #薪資 #lck",
+      "views": 20947,
+      "series": "esports_lore",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "f6IOyW-OdvM",
+        "title": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！"
+      },
+      "reason": "最高優先：100% 同題長片，Short 已破 2 萬播（20,947）而長片仍僅 10 播，補綁立即可見效。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "KuG36Ib2yYs",
+      "title": "T1有多愛海底撈？！從2016吃到變官方聯名，Faker竟說想吃健康點就選海底撈？揭秘T1御用食堂十年淵源！ #shorts #t1 #faker #lol #海底撈",
+      "views": 19476,
+      "series": "esports_lore",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "1DsmJmlKfG8",
+        "title": "敢在神面前囂張？盤點 Faker 生涯最恐怖的 5 大絕境逆轉名場面，連對手賽後都直接破防！"
+      },
+      "reason": "同為 T1／Faker 十年長線科普故事，承接對 Faker 感興趣的觀眾。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "RzybQZCmW4s",
+      "title": "T1紅牛盃少了兩個人！Zeus、Keria因行程缺席，Untara打上路、Rekkles回歸聯手Faker迎戰G2！ #shorts  #lol #redbull #t1",
+      "views": 17776,
+      "series": "lck_news",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "1DsmJmlKfG8",
+        "title": "敢在神面前囂張？盤點 Faker 生涯最恐怖的 5 大絕境逆轉名場面，連對手賽後都直接破防！"
+      },
+      "reason": "目前缺紅牛盃長片，先導 Faker 長片；W49（12/06）紅牛盃復盤長片上線後請立即改綁。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "T83tCg5Qolw",
+      "title": "GEN全面大洗牌！引進T1二軍MVP輔助Cloud、放行Duro，對比T1鎖死到2029誰更穩？  #lol #t1 #highlights",
+      "views": 16201,
+      "series": "lck_news",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "1AXm7_ubuRU",
+        "title": "2027 LCK 五大豪門戰力總體檢：T1、HLE、DK、GEN、KT 全面大洗牌。明年誰看起來最強?"
+      },
+      "reason": "GEN vs T1 2027 陣容穩定度對比，與五大豪門戰力總體檢長片完全對口。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "Rir1Ob-0q7k",
+      "title": "2026lol世界賽決賽開場（下）：True Damage 7 年後回歸，Soyeon魅力無法擋! #shorts  #lol #遊戲 #world",
+      "views": 10751,
+      "series": "esports_lore",
+      "tier": "10k_backfill",
+      "link_to": {
+        "yt_id": "1DsmJmlKfG8",
+        "title": "敢在神面前囂張？盤點 Faker 生涯最恐怖的 5 大絕境逆轉名場面，連對手賽後都直接破防！"
+      },
+      "reason": "2026 世界賽決賽開場秀破萬 Short（播放清單歸《Faker 與世界賽經典名場面》）；目前無世界賽開場／音樂類長片，先導世界賽主題長片 1DsmJmlKfG8。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "XBVSBXjeGzo",
+      "title": "為什麼買兩台車？T1 Oner 聽完 Peyz 回答直接當機，排位撞車還狂嘴他笑翻！ #Shorts #英雄聯盟 #LOL #LCK #T1 #Oner #Peyz #T1實況 #電競",
+      "views": 7847,
+      "series": "t1_live",
+      "tier": "2026-12-04_conversion",
+      "link_to": {
+        "yt_id": "Vsz2fNrdR58",
+        "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!"
+      },
+      "reason": "12-04 08:00 上架僅 7h 爆衝 7,847 觀看、517 讚（6.59% 全頻道最高），先綁成長最快的 T1 深度長片 Vsz2fNrdR58；待 W51 T1 實況合集長片上線後可評估改綁。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "S_LgITUc2A4",
+      "title": "T1 Oner直播精華 與粉絲玩畫畫遊戲越畫越歪  #Shorts #英雄聯盟 #LOL #LCK #T1 #Oner #Doran #Faker #GarticPhone #傳話畫畫",
+      "views": 7179,
+      "series": "t1_live",
+      "tier": "2026-12-02_conversion",
+      "link_to": {
+        "yt_id": "iTkIoAb7FQk",
+        "title": "faker就愛欺負隊友？！帶小學弟Peyz聯手霸凌Oner和Keria，老李秒殺自家打野竟然笑開花！ #shorts #lol #t1 #faker"
+      },
+      "reason": "目前缺 Oner／T1 實況合集長片，依規則先綁同系列最高觀看片（同樣有 Oner＋Faker 實況笑點）；備選長片 1DsmJmlKfG8，待 W51 實況合集長片上線後改綁。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "b_Rwhk3lmws",
+      "title": "Zeus 回 T1 發表會表面超淡定，下台竟自爆「大腦當機變 NPC」！ #shorts #t1 #lck #lol #zeus",
+      "views": 7172,
+      "series": "t1_live",
+      "tier": "2026-12-03_conversion",
+      "link_to": {
+        "yt_id": "Vsz2fNrdR58",
+        "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!"
+      },
+      "reason": "12-03 17:00 上架 22h 衝上 7,172 觀看（+6,106），Zeus 回歸 T1 發表會幕後 100% 對口 9:18 Zeus 回歸紀錄長片。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "CwVar-Kl_iQ",
+      "title": "膽小上輔 T1 Keria&Zeus 玩恐怖遊戲 Pacify精華，帶大家重溫兩年前相處時光。#Shorts #keria #zeus #t1 #lck",
+      "views": 3090,
+      "series": "t1_live",
+      "tier": "2026-12-03_conversion",
+      "link_to": {
+        "yt_id": "9tdQOEO11Vg",
+        "title": "為什麼 Keria 被公認是史上最強怪物輔助？從派克、巴德到黑科技選角，一口氣看懂他的統治力！"
+      },
+      "reason": "12-03 10:08 上架 29h 達 3,090 觀看、讚率 1.97%，以 Keria 實況怕鬼 vs 賽場怪物輔助反差直導自家長片 9tdQOEO11Vg（該長片已破百達 100）。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "HoEkEdQZkDA",
+      "title": "在 Viper 面前拿五殺的 19 歲新人，如今傳出簽約世界冠軍 BLG 接替他的位置？#Shorts #英雄聯盟 #LOL #LPL #LCK #BLG #Diable #Viper  #轉會期",
+      "views": 1525,
+      "series": "lck_news",
+      "tier": "2026-12-03_conversion",
+      "link_to": {
+        "yt_id": "x3cyx2HiMeg",
+        "title": "BLG 奪冠慶功宴大翻車？現場驚見「DORAN OUT」卡車全體臉垮，Viper 感性致詞更被網喊像散夥飯！"
+      },
+      "reason": "12-03 新上架達 1,525 觀看，與本長片同為 BLG 奪冠後 Viper 離隊去向脈絡；待 W50《Viper 轉會大結局》長片上線後可升級改綁。",
+      "status": "待使用者綁定"
+    },
+    {
+      "yt_id": "modVWBpYCVs",
+      "title": "Zeus 回 T1、Kiin 接管 HLE，2027 誰才是 LCK 第一上路？ #Shorts",
+      "views": 773,
+      "series": "esports_lore",
+      "tier": "2026-12-04_conversion",
+      "link_to": {
+        "yt_id": "Vsz2fNrdR58",
+        "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!"
+      },
+      "reason": "12-04 12:00 上架 3h 達 773 觀看、讚率 1.55%、留言率 0.129%，主角同為 Zeus，直導 9:18 Zeus 回歸紀錄長片 Vsz2fNrdR58。",
+      "status": "待使用者綁定"
+    }
+  ],
+  "longs": [
+    {
+      "yt_id": "6rvRN-XDuSE",
+      "title": "Zeus 回 T1 了嗎？2027 LCK 轉會期開市整理：官方、報導、傳聞一次分清楚 #t1 #zeus #轉會 #lol",
+      "views": 494,
+      "duration": 323
+    },
+    {
+      "yt_id": "x3cyx2HiMeg",
+      "title": "BLG 奪冠慶功宴大翻車？現場驚見「DORAN OUT」卡車全體臉垮，Viper 感性致詞更被網喊像散夥飯！",
+      "views": 156,
+      "duration": 205
+    },
+    {
+      "yt_id": "Vsz2fNrdR58",
+      "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!",
+      "views": 152,
+      "duration": 558
+    },
+    {
+      "yt_id": "9tdQOEO11Vg",
+      "title": "為什麼 Keria 被公認是史上最強怪物輔助？從派克、巴德到黑科技選角，一口氣看懂他的統治力！",
+      "views": 100,
+      "duration": 219
+    },
+    {
+      "yt_id": "1DsmJmlKfG8",
+      "title": "敢在神面前囂張？盤點 Faker 生涯最恐怖的 5 大絕境逆轉名場面，連對手賽後都直接破防！",
+      "views": 82,
+      "duration": 237
+    },
+    {
+      "yt_id": "1AXm7_ubuRU",
+      "title": "2027 LCK 五大豪門戰力總體檢：T1、HLE、DK、GEN、KT 全面大洗牌。明年誰看起來最強?",
+      "views": 58,
+      "duration": 218
+    },
+    {
+      "yt_id": "f6IOyW-OdvM",
+      "title": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！",
+      "views": 10,
+      "duration": 218
+    }
+  ]
+}

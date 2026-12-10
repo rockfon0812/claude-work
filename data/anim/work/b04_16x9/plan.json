@@ -1,0 +1,158 @@
+{
+ "W": 1920,
+ "H": 1080,
+ "fps": 30,
+ "aspect": "16:9",
+ "total": 21.959020833333334,
+ "frames": 659,
+ "bgm": null,
+ "title": "b04",
+ "character": "plush",
+ "glasses": false,
+ "scenes": [
+  {
+   "background": "gradient",
+   "realistic_bg": false,
+   "say": "我是熊博士。這本筆記研究 Keria。他有多強，大家都知道；我們要講的，是他怎麼變成現在這樣。三條線索：一間網咖、一個承諾、一座到現在還缺的獎盃。還有，有人看著他哭，想起了 2017 年的 Faker。",
+   "say_delay": 0.15,
+   "tail": 0.6,
+   "transition": "cut",
+   "subtitles": false,
+   "bear": {
+    "plush": {
+     "x": 0.22,
+     "y": 0.8,
+     "height": 0.8
+    },
+    "x": 0.22,
+    "y": 0.86,
+    "height": 0.8,
+    "enter": "none",
+    "poses": [
+     {
+      "t": 0,
+      "pose": "wave"
+     },
+     {
+      "t": 2.5,
+      "pose": "explain"
+     },
+     {
+      "t": 10.975,
+      "pose": "point"
+     },
+     {
+      "t": 17.099999999999998,
+      "pose": "think"
+     }
+    ]
+   },
+   "elements": [
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/bear_desk.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0,
+     "in": "none",
+     "layer": "world"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b04_title.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 2.2375,
+     "in": "fade",
+     "layer": "overlay"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b04_i0.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 12.262500000000001,
+     "in": "pop",
+     "sfx": "pop",
+     "layer": "overlay"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b04_i1.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 13.35,
+     "in": "pop",
+     "sfx": "pop",
+     "layer": "overlay"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b04_i2.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 14.4125,
+     "in": "pop",
+     "sfx": "pop",
+     "layer": "overlay"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b04_q.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 17.875,
+     "in": "pop",
+     "sfx": "pop",
+     "layer": "overlay"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b04_qc.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 19.8375,
+     "in": "wipe",
+     "sfx": "notebook/pen_circle",
+     "layer": "overlay"
+    }
+   ],
+   "_start": 0.0,
+   "_dur": 21.959020833333334,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 0,
+   "_cues": [],
+   "_char": "plush",
+   "_glasses": false
+  }
+ ]
+}

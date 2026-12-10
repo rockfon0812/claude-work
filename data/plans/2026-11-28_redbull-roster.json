@@ -1,0 +1,444 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "rounded",
+    "loop": true,
+    "progress_bar": false,
+    "title": "T1紅牛盃少了兩個人|Zeus與Keria缺席",
+    "title_anim": false,
+    "id": "youtube:81lnMlAp_NM@26019",
+    "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+    "credit": "Red Bull Gaming／Red Bull Esports／T1／Untara",
+    "layout": "zoom",
+    "zoom": 1.18,
+    "focus": 0.5,
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.95,
+    "orig_volume": 0.0,
+    "auto_sfx": false,
+    "design": "風格設計：news 視覺（深色底＋紅色新聞橫幅大標＋源泉圓體白字黑框無黑底字幕），搭 zh-CN-YunxiNeural 熱血語氣與 epic/Volatile Reaction（0 秒直入高能，無前奏空拍）。開頭以原創 tools/card.py 製作的 T1 五人名單字卡（Zeus、Keria 打紅叉）0 秒重擊，接官方缺席原因原文（不猜測行程）、再交錯剪入 Untara 提莫實況／T1 淵源、Rekkles 官方歡迎片與 2024 巴黎紅牛盃舞台實拍，最後以巴塞隆納對戰卡與提問無縫循環接回開頭。全程原片靜音（無第三方音樂外洩），白閃僅用於 2 處大段落轉折，其餘皆硬切。F14 經 1080p 抽格確認 2024 紅牛盃 T1 vs G2 場上 Rekkles 操作希維爾（下路第 4 格、CS 197）而 Faker 操作巴德輔助（第 5 格、CS 25），畫面上未見 Rekkles 打輔助，依事實紀律不採用 F14。",
+    "emphasis": [
+      "T1",
+      "紅牛盃",
+      "Zeus",
+      "Keria",
+      "個人行程",
+      "Untara",
+      "Rekkles",
+      "提莫",
+      "SKT",
+      "12月5日",
+      "巴塞隆納",
+      "Faker",
+      "Oner",
+      "Peyz",
+      "G2",
+      "KC",
+      "KOI"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "Red Bull Gaming 2026-11-27 公布 Red Bull League of Its Own 的 T1 名單：Untara、Oner、Faker、Peyz、Rekkles",
+        "url": "https://x.com/redbullgaming/status/2126257247974039763"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "Zeus、Keria 因個人行程無法出賽：Zeus 的行程在加入 T1 前就排定，Keria 的行程在比賽日期確定前就排定（不猜測行程內容）",
+        "url": "https://x.com/redbullgaming/status/2126257247974039763"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "官方貼文寫「our favorite Teemo player enters the top lane」，即 Untara 打上路",
+        "url": "https://x.com/redbullgaming/status/2126257247974039763"
+      },
+      {
+        "id": "F4",
+        "level": "official",
+        "text": "比賽 2026-12-05 在巴塞隆納（Olímpic Arena Badalona），對手 G2、KC、KOI",
+        "url": "https://www.redbull.com/int-en/events/red-bull-league-of-its-own"
+      },
+      {
+        "id": "F5",
+        "level": "report",
+        "text": "Leaguepedia 的 2026 紅牛盃名單同樣列 T1：Untara（上）、Oner、Faker、Peyz、Rekkles（輔助）",
+        "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own"
+      },
+      {
+        "id": "F6",
+        "level": "report",
+        "text": "Untara 2017-05 加入 SK Telecom T1 打上路，2018-11 離隊",
+        "url": "https://lol.fandom.com/wiki/Untara"
+      },
+      {
+        "id": "F8",
+        "level": "report",
+        "text": "Untara 2021-08～2022-06 擔任 T1 Rookies 教練，2023-12 起以實況主身分加入 T1",
+        "url": "https://lol.fandom.com/wiki/Untara"
+      },
+      {
+        "id": "F9",
+        "level": "official",
+        "text": "T1 官方 2023-12 發布〈Welcome, Rekkles〉，Rekkles 以輔助身分加入 T1 Esports Academy（LCK CL）",
+        "url": "https://www.youtube.com/watch?v=aHQkoccinj0"
+      },
+      {
+        "id": "F10",
+        "level": "report",
+        "text": "Rekkles 2024 世界賽列入 T1 一軍名單當替補，沒有上場",
+        "url": "https://cache.esports.gg/news/league-of-legends/t1-rekkles-worlds-2024"
+      },
+      {
+        "id": "F11",
+        "level": "report",
+        "text": "Rekkles 2024-11 離開 T1 Academy",
+        "url": "https://www.esports.net/news/lol/rekkles-leaving-t1-ahead-of-2025-season"
+      },
+      {
+        "id": "F12",
+        "level": "official",
+        "text": "上屆有兩人的紅牛盃是 2024-12-15 巴黎 Accor Arena",
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM"
+      },
+      {
+        "id": "F13",
+        "level": "report",
+        "text": "2024 紅牛盃 T1 名單有 Rekkles 與 Untara（該屆有換位置玩法，Leaguepedia 列多個位置）",
+        "url": "https://lol.fandom.com/wiki/2024_Red_Bull_League_of_Its_Own"
+      },
+      {
+        "id": "F15",
+        "level": "official",
+        "text": "Untara 本人頻道常態上傳提莫影片，例：〈페이커 상대로 \"지면 티모 접음\"〉146 萬次觀看（公開數字）",
+        "url": "https://www.youtube.com/watch?v=9RuODM44Kpc"
+      }
+    ],
+    "segments": [
+      {
+        "image": "data/cards/2026-11-28_rb01/c1_t1_missing.png",
+        "seconds": 3.5,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "say": "T1紅牛盃名單公布，竟然少了Zeus跟Keria！",
+        "note": "原創數據卡（tools/card.py 製作＋紅叉標記）：T1 五人名單中 Zeus、Keria 兩列打上醒目紅叉，大字「T1 紅牛盃少了兩個人」",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-11-28_rb01/c2_official_reason.png",
+        "seconds": 4.4,
+        "layout": "fill",
+        "fx": "zoomout",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.1
+          }
+        ],
+        "say": "紅牛官方說明，Zeus是加入T1前就排定的個人行程，Keria則是比賽日期確定前就排定的行程。",
+        "note": "原創數據卡（tools/card.py）：逐字對照官方公告的兩人缺席原因與補位名單（不猜測行程內容）",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26019.5,
+        "end": 26023.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "callout": {
+          "text": "2024 巴黎紅牛盃",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.86
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports",
+        "note": "2024 巴黎紅牛盃官方轉播 T1 五人名單圖卡（GUMAYUSI／DORAN／ONER／REKKLES／FAKER，peek 26019s 確認無韓文字幕）；接續前段旁白",
+        "source_text": "現場解說與背景音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26035.0,
+        "end": 26039.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.2,
+        "focus": 0.45,
+        "fx": "zoomout",
+        "transition": "flash",
+        "callout": {
+          "text": "兩張老面孔補位",
+          "at": 0.25,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports",
+        "say": "補上兩張老面孔：上路Untara、輔助Rekkles！",
+        "note": "2024 巴黎紅牛盃現場：身穿 REKKLES 隊服的 Rekkles 坐在 T1 選手席與隊友交談（peek 26035s 確認）",
+        "source_text": "現場音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=9RuODM44Kpc",
+        "start": 1.8,
+        "end": 5.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "focus": 0.58,
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "credit": "YouTube @Untara",
+        "say": "官方稱Untara是最愛的提莫玩家，據電競百科記載，他打過SKT上路、當過青訓教練，現任T1實況主。",
+        "note": "Untara 頻道提莫影片（peek 1s–4s 確認）：右下角 Untara 戴標誌性提莫帽與 Faker 同框，畫面上方乾淨無韓文大字幕",
+        "source_text": "實況對話（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=9RuODM44Kpc",
+        "start": 794.0,
+        "end": 798.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.18,
+        "focus": 0.62,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "報導｜前 SKT 上路",
+          "at": 0.25,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "credit": "YouTube @Untara",
+        "note": "Untara 戴提莫帽與 Faker 對線實況對決畫面（peek 794s–797s 確認無韓文大字覆蓋）；接續前段旁白",
+        "source_text": "實況對話（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aHQkoccinj0",
+        "start": 100.3,
+        "end": 103.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.2,
+        "focus": 0.52,
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "credit": "YouTube @T1",
+        "say": "Rekkles在2023年底以輔助加入T1二隊，據外媒報導，隔年世界賽還曾列名一軍替補。",
+        "note": "T1 官方〈Welcome, Rekkles〉（peek 100s–103s 精切，徹底避開頭尾韓文字幕）：Rekkles 在 T1 二隊訓練室與隊友互動",
+        "source_text": "T1 宣傳片旁白與配樂（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aHQkoccinj0",
+        "start": 115.3,
+        "end": 119.7,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.24,
+        "focus": 0.5,
+        "cover_subs": 0.14,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "前 T1 二隊",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "credit": "YouTube @T1",
+        "note": "T1 官方〈Welcome, Rekkles〉結尾正面鏡頭（peek 116s–118s）：Rekkles 穿 T1 隊服面對鏡頭，下緣黑邊小英文字用 cover_subs 霧化，無韓文；接續前段旁白",
+        "source_text": "T1 宣傳片英語口白與配樂（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26050.5,
+        "end": 26054.1,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.2,
+        "focus": 0.42,
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports",
+        "say": "雖然2024年11月離開二隊，但同年12月的巴黎紅牛盃，Rekkles跟Untara都代表T1出賽！",
+        "note": "2024 巴黎紅牛盃現場：Rekkles 戴耳機坐在 T1 比賽席調整鍵盤（peek 26051s 確認）",
+        "source_text": "現場音（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 27114.5,
+        "end": 27118.1,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.15,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "callout": {
+          "text": "2024 巴黎同框",
+          "at": 0.25,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports",
+        "note": "2024 巴黎紅牛盃 T1 vs G2 實戰畫面，下方選手鏡頭為 Rekkles（peek 27117s 確認）；接續前段旁白（不提及未驗證的 F14）",
+        "source_text": "賽事解說（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26105.0,
+        "end": 26109.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.2,
+        "focus": 0.45,
+        "fx": "zoomin",
+        "transition": "flash",
+        "callout": {
+          "text": "12/5 巴塞隆納",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.78
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "riser",
+            "at": 1.2
+          }
+        ],
+        "credit": "YouTube @Red Bull Esports",
+        "say": "12月5日巴塞隆納紅牛盃，兩人將聯手Faker、Oner跟Peyz，正面迎戰G2、KC與KOI！",
+        "note": "紅牛盃官方轉播 G2 選手 BrokenBlade 與 Hans Sama 連續明亮特寫（peek 26107s 確認無暗場跳切）",
+        "source_text": "宣傳片音軌（靜音）"
+      },
+      {
+        "image": "data/cards/2026-11-28_rb01/c3_redbull_matchup.png",
+        "seconds": 4.2,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.05
+          }
+        ],
+        "note": "原創數據卡（tools/card.py）：12/5 巴塞隆納紅牛盃 T1 出賽名單、歐洲三強對手與場館資訊；接續前段旁白",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26009.8,
+        "end": 26013.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.18,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "YouTube @Red Bull Esports",
+        "say": "這套少了Zeus跟Keria的陣容，你看好嗎？",
+        "note": "2024 紅牛盃 Accor Arena 現場滿場觀眾高舉 Faker 頭像應援（peek 26011s 確認，26013.4s 避開尾格過場標誌）；結尾問句接回開頭 T1 五人名單紅叉卡形成無縫循環",
+        "source_text": "現場歡呼（靜音）"
+      }
+    ],
+    "yt_title": "T1紅牛盃少了兩個人！Zeus、Keria因行程缺席，Untara打上路、Rekkles回歸聯手Faker迎戰G2！ #Shorts",
+    "description": "Red Bull Gaming 官方（2026-11-27）正式公布 2026 Red Bull League of Its Own 巴塞隆納紅牛盃的 T1 出賽名單：上路 Untara、打野 Oner、中路 Faker、下路 Peyz、輔助 Rekkles！\n\n官方說明 Zeus 與 Keria 因個人行程無法出賽：Zeus 的行程在加入 T1 前就已排定，Keria 的行程則在比賽日期確定前就已排定。\n\n補位的兩位都是 T1 熟面孔：曾效力 SKT 上路、擔任 T1 Rookies 教練並現任 T1 實況主的 Untara，以及曾效力 T1 Esports Academy 並於 2024 世界賽列入一軍替補的 Rekkles——兩人去年 2024 巴黎紅牛盃也都曾披上 T1 戰袍出賽。\n\n12 月 5 日西班牙巴塞隆納奧林匹克體育館，這套陣容將正面迎戰 G2、KC 與 KOI，你看好嗎？\n\n畫面出處：Red Bull Esports 官方直播、T1 官方頻道、Untara 官方頻道；名單與公告資料來源：Red Bull Gaming 官方 X、Red Bull 官方活動頁、Leaguepedia、esports.gg、esports.net。\n旁白為 AI 語音。資訊截至 2026-11-28。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "T1",
+      "紅牛盃",
+      "Zeus",
+      "Keria",
+      "Rekkles",
+      "Untara",
+      "Faker"
+    ],
+    "loudness": -14,
+    "revision": "；Claude Code 審片 11-28：「去年巴黎」改「2024 年巴黎」（事實錯誤）；2024 名單畫面跳字改「2024 巴黎紅牛盃」；3 張卡改直式 fill；loudness -14"
+  }
+]

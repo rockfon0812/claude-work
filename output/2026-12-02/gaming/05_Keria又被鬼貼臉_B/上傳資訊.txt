@@ -1,0 +1,37 @@
+【YouTube Shorts】
+標題：Keria 玩恐怖遊戲 Pacify：開局門打不開，最後只想洗澡 #Shorts
+說明：
+T1 Keria 2026-11-30 直播玩恐怖遊戲《Pacify》，喊著 Wooje（Zeus）、Suhwan（Peyz）一起找路。從門打不開、被衝出來的隊友嚇到，到隊友被抓變成娃娃、自己兩次被鬼臉貼臉；通關後說頭好痛、全身是汗、好想洗澡。
+字幕依韓文原音翻譯，聽不清楚的句子不翻。
+出處：2026-11-30 Keria 直播（SOOP）｜YouTube 새벽 오브 轉載 https://www.youtube.com/watch?v=DAX2vJ15Fps
+音樂：Killers、Fluffing a Duck — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+版權風險：中（個人直播轉載）
+#Shorts #Keria #T1 #Pacify #恐怖遊戲 #英雄聯盟
+
+【TikTok】
+文案：
+Keria 玩恐怖遊戲 Pacify：開局門打不開，最後只想洗澡 #Shorts #Keria #T1 #Pacify #恐怖遊戲 #英雄聯盟
+（來源：2026-11-30 Keria 直播（SOOP）｜YouTube 새벽 오브 轉載 https://www.youtube.com/watch?v=DAX2vJ15Fps｜音樂：Killers、Fluffing a Duck — Kevin MacLeod, CC BY 4.0）
+
+【置頂留言建議】
+換你玩，你敢一個人玩到通關嗎？
+
+【檢查】
+長度：53 秒｜片段數：21｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】（B 組 v3，2026-12-02；剪輯部門 shorts-editor；未審核，待統籌複查。v2 備份：short_v2.mp4、cover_v2.jpg、data/plans/2026-12-02_keria-v3b_v2.json、data/work/keria_pacify/stack_b/上傳資訊_v2.txt〔含 v2 逐句核對表〕）
+版權風險：中（個人直播轉載，53.0 秒）。
+v3 只改版面（使用者 12-02「Keira鬼片遊戲畫面可以大一點」）：
+- 素材改用 data/work/keria_pacify/stack_big/（stream_stack --game 10,0,690,478 --game-y 190 --cam-w 560）：遊戲區 1080×748（190–938，原本 1080×506），視訊框寬 560（962–1424）。
+  逐段掃描遊戲區下緣：原片燒錄英文字幕都在裁切範圍外（亮白像素偵測＋抽格，只有遊戲內白牆、白衣、地磚）；右下視訊框不在遊戲區。
+- reel 改成 reel_b_big.mp4（每個瞬間的 reel 秒數和 v2 完全相同，所以切點、字幕時間都沒變）。m19／m20 大廳選單霧化照舊。
+- 鉤子段不再另外排版：大標用 title_y 0.025 放在最上方空帶，第 0 格鬼臉完整；跳字 y 0.05（上方空帶）、逐詞字幕 word_y 0.775（視訊框下方，不壓臉也不壓遊戲區的鬼）、出處 credit_y 0.85；下方空區約 13%。
+- 內容、字幕、切點、故事線、配樂、白閃、封面（cover.jpg 與 v2 同）都不動。
+技術：53.0 秒、21 段、ebur128 -14.0 LUFS（LRA 4.4、峰值 -1.5 dBFS）、silencedetect(-45dB／0.8s) 0 段、gap_check 0、白閃 3 次（2.27／30.57／43.60 秒）、無進度條、無片尾、不鏡像不變速。
+截圖：data/work/keria_pacify/stack_b/v3_shot_0s.jpg、2s、10s、20s、30s、42s、52s。
+對齊抽查（成品逐字聽寫）：3.2s「야 왜 안열려」、6.4s「우재야」、9.1s「뭐야」、15.0s「손에 땀이 너무 나」、17.4s「수환아 어떻게」、22.7s「진짜 개무섭다」、28.7s「근데 이거 너무 쉬운데 게임이」、35.9s「인형 됐어」、37.4s「살구색 인형을 귀신한테 주면 된다는데」、43.7s「귀신 죽었다」、45.4s「머리 너무 아파 지금」、47.2s「그만해도 되는거 아닌가」——和字幕同一句、時間與 v2 相同，沒有跑掉。
+無法驗證（要人耳）：換曲聽感、尖叫段音量、Yunxi 旁白與原聲比例。

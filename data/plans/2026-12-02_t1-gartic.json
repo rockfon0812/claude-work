@@ -1,0 +1,552 @@
+[
+ {
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "meme",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+16%",
+  "sub_font": "huninn",
+  "sub_size": 70,
+  "loop": true,
+  "progress_bar": false,
+  "loudness": -14,
+  "loudnorm": "linear",
+  "title_anim": false,
+  "id": "youtube:NrO8g5n5W0A@645",
+  "bgm": "funny/Monkeys Spinning Monkeys",
+  "bgm_volume": 0.95,
+  "orig_volume": 0.55,
+  "auto_sfx": false,
+  "hashtags": [
+   "Shorts",
+   "英雄聯盟",
+   "LOL",
+   "LCK",
+   "T1",
+   "Oner",
+   "Doran",
+   "Faker",
+   "GarticPhone",
+   "傳話畫畫"
+  ],
+  "cover": {
+   "url": "https://www.youtube.com/watch?v=NrO8g5n5W0A",
+   "t": 647.0,
+   "fit": true,
+   "cover_subs": 0.0,
+   "text": "T1傳話畫畫|越畫越歪打起來",
+   "tag": "T1直播",
+   "tag_color": "official"
+  },
+  "title": "T1傳話畫畫越畫越歪",
+  "title_y": 0.02,
+  "sub_margin": 830,
+  "credit_y": 0.915,
+  "url": "data/work/gartic_v2/stack/c01.mp4",
+  "source_url": "https://www.youtube.com/watch?v=NrO8g5n5W0A",
+  "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+  "layout": "fit",
+  "yt_title": "Oner 傳話畫畫越畫越歪，最後畫到戴拳套 #Shorts",
+  "description": "T1 官方 10 月 14 日釋出的直播精華裡，打野 Oner 和觀眾玩 Gartic Phone（傳話畫畫），題目全是 T1 隊友，結果一路越傳越歪笑到崩潰！\n\n・題目「吃 Pepero 巧克力棒的 Doran」：先被畫得像抽菸竟然還猜對，最後 Oner 自己看錯猜成「喝蛋白粉的 Oner」\n・題目「互相甩鍋的 Oner 和 Doran」：Oner 自誇畫超好，結果從吵架一路升級成「Doran 和 Oner 大打出手」，連拳擊手套都畫出來，Oner 笑彎腰喊「這也太超過了吧」\n・題目「對 Faker 吐舌頭的 Oner」：被觀眾看成「擦口紅的 Oner」，直接畫成全妝\n・題目「Wish Run 10 分鐘跑完的 Oner」：Oner 畫了 10:00，竟被猜成「早上 10 點才起床的 Oner」\n\n如今 Doran 已轉戰 DK，明年 Oner 和 Doran 真的要在 LCK 賽場上正面對決了！\n\n資料來源：T1 官方 YouTube《스타, 발로란트, 그리고 갈틱폰 도오페는 언제나 아름답다 [꿀잼.zip #38]》（2026-10-14）、T1 官方《Thank you, Choi 'Doran' Hyeon-Jun》、Dplus KIA 官方加盟公告（Inven 報導 2026-11-20）。\n開頭與結尾旁白為 AI 語音，中段保留 T1 官方直播原聲與繁中翻譯字幕。資訊截至 2026-12-01。",
+  "emphasis": [
+   "Oner",
+   "Doran",
+   "Faker",
+   "DK",
+   "Pepero",
+   "蛋白粉",
+   "互相甩鍋",
+   "打起來",
+   "拳擊手套",
+   "擦口紅",
+   "10 點起床"
+  ],
+  "facts": [
+   {
+    "id": "F1",
+    "level": "official",
+    "text": "T1 官方 YouTube 2026-10-14《스타, 발로란트, 그리고 갈틱폰 도오페는 언제나 아름답다 [꿀잼.zip #38]》（T1 STREAM HIGHLIGHTS 2026，756 秒，內嵌官方韓英字幕）；420–738s 為 Oner 直播與觀眾玩 Gartic Phone 精華",
+    "url": "https://www.youtube.com/watch?v=NrO8g5n5W0A"
+   },
+   {
+    "id": "F2",
+    "level": "official",
+    "text": "逐秒抽格（peek --every 1）與語音核對四條獨立傳話鏈：① 590–620s『빼빼로 먹는 도란』[Doran eating Pepero]→被畫成像抽菸卻還猜對→吃巧克力→Oner 自己誤猜成『프로틴 마시는 오너』[Oner drinking protein]；② 621–658s『서로 탓 하는 현준듀오』[The HJ duo blaming each other]→Oner 自畫 ONER vs doran 誇自己畫超神→一路升級成『결국 주먹다짐을 하는 도란과 오너』[Fight]→戴拳擊手套『(스파링 시작)』，Oner 笑彎腰喊『아 에반데』；③ 667–681s『상혁이한테 메롱 하는 오너』[Oner sticking his tongue out at Faker]→Oner 的圖被猜成『립스틱 칠한 오너..?』[Oner wearing lipstick..?]→畫成全妝擦口紅；④ 722–731s『위시런 10분컷한 오너』[Oner finishing WISH RUN in 10 minutes]→Oner 畫 10:00 被猜成『아침 10시에 일어난 오너』[Oner waking up at 10 AM]",
+    "url": "https://www.youtube.com/watch?v=NrO8g5n5W0A"
+   },
+   {
+    "id": "F3",
+    "level": "official",
+    "text": "T1 官方《Thank you, Choi 'Doran' Hyeon-Jun》確認 Doran 離開 T1（Doran 與 Oner 本名皆為 Hyeon-jun）",
+    "url": "https://www.youtube.com/watch?v=geP1C28wCeE"
+   },
+   {
+    "id": "F4",
+    "level": "official",
+    "text": "Dplus KIA（DK）2026-11-20 官方公告簽下上路 Doran（Inven [오피셜] 報導確認）",
+    "url": "https://www.inven.co.kr/webzine/news/?news=323666&site=lol"
+   }
+  ],
+  "design": "v2（12-02 使用者「畫畫那片的畫面可以調整嗎? 另外○○這個稱呼換掉」，舊稱呼改成 Oner 和 Doran）：改成直式上下分割——上方畫布＋題目（每段依 T1 當下鏡頭各自裁切），下方 Oner 視訊框放大；Oner 全螢幕臉兩段不拆格、只放大。meme 白條大標移到最上方，跳字與字幕放在畫布和視訊框之間的字帶，出處在視訊框下方。其餘（故事線、翻譯、配樂 Monkeys Spinning Monkeys、白閃 3 次、開頭結尾旁白、封面）沿用 v1。",
+  "segments": [
+   {
+    "url": "data/work/gartic_v2/stack/c01.mp4",
+    "start": 0.0,
+    "end": 4.0,
+    "mute": true,
+    "fx": "zoomin",
+    "transition": "cut",
+    "say": "Oner直播玩傳話畫畫，越傳越歪竟然打起來！",
+    "sfx": [
+     {
+      "name": "pop",
+      "at": 0.0
+     },
+     {
+      "name": "boom",
+      "at": 0.05
+     }
+    ],
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [],
+    "note": "[c01 原片 645.0–649.0s｜裁切 game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)] 開頭重擊：放大版『결국... VS Fight』Doran 與 Oner 揮拳互打圖＋左下 Oner 笑到仰頭大笑（peek 645–648s 確認，無底字幕）",
+    "source_text": "결국 주먹다짐을 하는 도란과 오너（開頭旁白段靜音）"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c02.mp4",
+    "start": 0.0,
+    "end": 5.3,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomout",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     },
+     {
+      "name": "ding",
+      "at": 0.15
+     }
+    ],
+    "callout": {
+     "text": "題目：吃Pepero",
+     "at": 0.15,
+     "dur": 2.3,
+     "color": "official",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.1,
+      2.8,
+      "欸怎麼突然抽起菸來哈哈"
+     ],
+     [
+      3.4,
+      5.2,
+      "蛤？這樣居然猜對 Pepero？！"
+     ]
+    ],
+    "note": "[c02 原片 593.5–598.8s｜裁切 game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)] 第一條傳話鏈：放大版『빼빼로 먹는 도란』，BENGI 畫得像在抽菸，下家居然還猜對『吃 Pepero 的 Doran』（peek 594–598s 確認）",
+    "source_text": "어 담배를 갑자기 피우는데ㅋㅋ / 어 뭐야? 이거 빼빼로 맞혔다고? (Oh, he's smoking out of nowhere / Oh, what? This guy got Pepero from that?)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c03.mp4",
+    "start": 0.0,
+    "end": 4.2,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.3
+     }
+    ],
+    "callout": {
+     "text": "猜成：喝蛋白粉",
+     "at": 0.3,
+     "dur": 2.4,
+     "color": "report",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.05,
+      1.7,
+      "可是從 Doran……"
+     ],
+     [
+      1.75,
+      4.1,
+      "變成 Oner 了哈哈"
+     ]
+    ],
+    "note": "[c03 原片 611.8–616.0s｜裁切 game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)] 放大版『???? 초콜릿 먹는 도란』圖旁跳出『(오너의 정답) 프로틴 마시는 오너』，Oner 自己笑到噴出來（peek 612–615s 確認）",
+    "source_text": "근데 도란에서... 오너ㅋㅋ (But from Doran... to Oner)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c04.mp4",
+    "start": 0.0,
+    "end": 1.65,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomout",
+    "transition": "cut",
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.05,
+      1.6,
+      "啊，真的太好笑了！"
+     ]
+    ],
+    "note": "[c04 原片 619.15–620.8s｜裁切 face (600, 300, 752, 780, 885)] Oner 全螢幕特寫捂嘴狂笑『아.. 진짜 웃기네』（peek 619–620s 確認）",
+    "source_text": "아.. 진짜 웃기네 (Man, this is too funny.)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c05.mp4",
+    "start": 0.0,
+    "end": 3.8,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomin",
+    "transition": "flash",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     },
+     {
+      "name": "boom",
+      "at": 0.05
+     }
+    ],
+    "callout": {
+     "text": "題目：互相甩鍋",
+     "at": 0.15,
+     "dur": 2.3,
+     "color": "official",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.1,
+      2.2,
+      "這張我畫得超神的吧！"
+     ],
+     [
+      2.25,
+      3.75,
+      "（互相甩鍋的 Oner 和 Doran）"
+     ]
+    ],
+    "note": "[c05 原片 621.0–624.8s｜裁切 game=(940, 250, 950, 639) cam=(0, 756, 414, 324)] 第二條傳話鏈：題目『서로 탓 하는 현준듀오』，Oner 畫出 ONER vs doran 並自誇畫得超神（peek 621–624s 確認，focus 0.72 避開左側廣告）",
+    "source_text": "아 이거 내가 지렸지 / 이거 내가 지리게 잘 그렸지 (Oh, this one I killed / I drew this one SO well)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c06.mp4",
+    "start": 0.0,
+    "end": 2.0,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomout",
+    "transition": "cut",
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.1,
+      1.95,
+      "還不錯，照這樣下去就好！"
+     ]
+    ],
+    "note": "[c06 原片 626.8–628.8s｜裁切 game=(940, 250, 950, 639) cam=(0, 756, 414, 324)] 下家猜『싸우는 현준이들』，Oner 滿意喊還不錯就保持這樣（peek 627–628s 確認）",
+    "source_text": "나쁘지 않아 / 이.. 이대로만 가면 돼 (Not bad / Just... keep it right there.)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c07.mp4",
+    "start": 0.0,
+    "end": 2.8,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.2
+     }
+    ],
+    "callout": {
+     "text": "畫風開始走鐘",
+     "at": 0.2,
+     "dur": 2.0,
+     "color": "report",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.6,
+      2.75,
+      "欸？有吵到這麼兇喔？！"
+     ]
+    ],
+    "note": "[c07 原片 638.0–640.8s｜裁切 game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)] 放大版 BENGI 畫出兩人大罵『xxx』，Oner 笑問吵到這麼兇喔（peek 638–640s 確認）",
+    "source_text": "이렇게까지 싸운다고? (Fighting THIS hard?)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c08.mp4",
+    "start": 0.0,
+    "end": 2.8,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomout",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.1
+     }
+    ],
+    "callout": {
+     "text": "猜成：大打出手",
+     "at": 0.15,
+     "dur": 2.2,
+     "color": "rumor",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.1,
+      2.75,
+      "不是，怎麼會走到這一步啊！"
+     ]
+    ],
+    "note": "[c08 原片 650.0–652.8s｜裁切 game=(940, 250, 950, 639) cam=(0, 756, 414, 324)] 畫面顯示『결국 주먹다짐을 하는 도란과 오너』Fight 圖與下家猜『야차뜨는 도란 오너』，Oner 傻眼問怎麼會演變到這樣（peek 650–652s 確認）",
+    "source_text": "아니 왜 이렇게까지 가는 거야 (Why is it escalating this far?)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c09.mp4",
+    "start": 0.0,
+    "end": 3.0,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomin",
+    "transition": "cut",
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.2,
+      2.95,
+      "（連拳擊手套都畫出來了）"
+     ]
+    ],
+    "note": "[c09 原片 653.8–656.8s｜裁切 game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)] 放大版『Doran VS ONER』戴紅色拳擊手套對打圖『(스파링 시작)』，Oner 左下笑到拍腿（peek 654–656.5s 確認）",
+    "source_text": "(스파링 시작) [Sparring begins]"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c10.mp4",
+    "start": 0.0,
+    "end": 0.88,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomout",
+    "transition": "cut",
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.03,
+      0.86,
+      "這也太超過了吧！"
+     ]
+    ],
+    "note": "[c10 原片 657.42–658.3s｜裁切 face (50, 70, 1048, 1010, 885)] Oner 全螢幕笑到彎腰直呼『아 에반데』（peek 657.5–658.0s 確認，658.3 前切出避開下局切換）",
+    "source_text": "아 에반데 (Okay, that's just too much.)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c11.mp4",
+    "start": 0.0,
+    "end": 5.0,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomin",
+    "transition": "flash",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     },
+     {
+      "name": "ding",
+      "at": 0.15
+     }
+    ],
+    "callout": {
+     "text": "題目：對Faker吐舌",
+     "at": 0.15,
+     "dur": 2.2,
+     "color": "official",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.2,
+      2.7,
+      "（Oner 畫對 Faker 吐舌頭）"
+     ],
+     [
+      2.8,
+      4.95,
+      "被猜成擦口紅的 Oner？！"
+     ]
+    ],
+    "note": "[c11 原片 668.2–673.2s｜裁切 game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)] 第三條傳話鏈：放大版題目『상혁이한테 메롱 하는 오너』，Oner 畫 FAKER 哭哭＋ONER 吐紅舌頭，下家竟猜『립스틱 칠한 오너..?』（peek 668–673s 確認，無底部口白字幕）",
+    "source_text": "상혁이한테 메롱 하는 오너 -> (오너의 작품) -> 립스틱 칠한 오너..? [Oner sticking his tongue out at Faker -> Oner wearing lipstick..?]"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c12.mp4",
+    "start": 0.0,
+    "end": 3.5,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomout",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.15
+     }
+    ],
+    "callout": {
+     "text": "猜成：擦口紅?!",
+     "at": 0.15,
+     "dur": 2.0,
+     "color": "rumor",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.1,
+      2.15,
+      "（觀眾直接畫上全妝口紅）"
+     ],
+     [
+      2.2,
+      3.45,
+      "欸這到底是什麼鬼啦！"
+     ]
+    ],
+    "note": "[c12 原片 678.0–681.5s｜裁切 game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)] 放大版粉絲畫出 Oner 塗紅口紅『(풀메이크업 ON)』，Oner 笑到掩面大喊這什麼鬼（peek 678–681s 確認）",
+    "source_text": "(풀메이크업 ON) / 야 뭐야 이게 (Full makeup ON / WTH is this?!)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c13.mp4",
+    "start": 0.0,
+    "end": 5.0,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomin",
+    "transition": "flash",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     },
+     {
+      "name": "ding",
+      "at": 0.15
+     }
+    ],
+    "callout": {
+     "text": "題目：10分跑完",
+     "at": 0.15,
+     "dur": 2.2,
+     "color": "official",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.1,
+      2.8,
+      "（10 分跑完→Oner 畫 10:00）"
+     ],
+     [
+      2.9,
+      4.95,
+      "被猜成 10 點起床的 Oner！"
+     ]
+    ],
+    "note": "[c13 原片 723.8–728.8s｜裁切 game=(640, 20, 1250, 840) cam=(0, 600, 615, 480)] 第四條傳話鏈：放大版題目『위시런 10분컷한 오너』，Oner 畫了大大的 10:00，下家竟猜『아침 10시에 일어난 오너』（peek 724–728s 確認）",
+    "source_text": "위시런 10분컷한 오너 -> 아침 10시에 일어난 오너 [Oner finishing WISH RUN in 10 minutes -> Oner waking up at 10 AM]"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c14.mp4",
+    "start": 0.0,
+    "end": 2.2,
+    "mute": false,
+    "volume": 1.0,
+    "fx": "zoomout",
+    "transition": "cut",
+    "callout": {
+     "text": "猜成：10點起床",
+     "at": 0.15,
+     "dur": 1.8,
+     "color": "report",
+     "y": 0.492
+    },
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [
+     [
+      0.1,
+      2.15,
+      "早上 10 點起床哈哈！"
+     ]
+    ],
+    "note": "[c14 原片 729.6–731.8s｜裁切 game=(940, 250, 950, 639) cam=(0, 756, 414, 324)] 畫面顯示粉絲畫出 10:00 AM 鬧鐘，Oner 大笑吐槽早上 10 點起床（peek 730–731s 確認）",
+    "source_text": "아침 10시ㅋㅋ (10 AM 😂)"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c15.mp4",
+    "start": 0.0,
+    "end": 2.8,
+    "mute": true,
+    "fx": "zoomin",
+    "transition": "cut",
+    "say": "現在 Doran 去了 DK，明年 Oner 和 Doran 要在場上真的打起來了！",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ],
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [],
+    "note": "[c15 原片 437.8–440.6s｜裁切 game=(630, 200, 980, 659) cam=(0, 770, 380, 297)] 結尾第一鏡：Oner 在白畫布上親手畫出 ONER vs doran 互相指責（peek 438–440s 確認，cover_subs 0.16 霧化底部 SAMSUNG，focus 0.56 避開廣告）",
+    "source_text": "서로 탓 하는 현준듀오（結尾旁白段靜音）"
+   },
+   {
+    "url": "data/work/gartic_v2/stack/c16.mp4",
+    "start": 0.0,
+    "end": 2.3,
+    "mute": true,
+    "fx": "zoomout",
+    "transition": "cut",
+    "credit": "T1 官方 YouTube（2026-10-14 直播精華）",
+    "subs": [],
+    "note": "[c16 原片 440.9–443.2s｜裁切 game=(640, 40, 1270, 853) cam=(0, 600, 615, 480)] 結尾第二鏡：放大版『ONER vs doran』完成圖＋左下 Oner 燦笑（peek 441–442s 確認），承接結尾旁白後半句並無縫循環回開頭 Fight 圖",
+    "source_text": "서로 탓 하는 현준듀오（結尾旁白段靜音）"
+   }
+  ]
+ }
+]

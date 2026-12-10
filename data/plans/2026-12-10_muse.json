@@ -1,0 +1,376 @@
+[
+  {
+    "style": "knowledge",
+    "mode": "narrated",
+    "look": "pop",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "id": "topic:muse-taiwan@2026-12-10",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "credit": "資料：Meta 官方新聞稿",
+    "title": "Meta AI 代理|新手 3 步驟",
+    "design": "風格設計：pop（桃紅底開場大標＋逐詞大字幕），頻道最近幾支是 classic／elegant／meme／news，pop 近期沒用；沒有影片素材，畫面全部自製：本機 FLUX 氛圍圖（手機發光、筆電、雲端機房、鎖）＋同一套卡片系統（深色半透明圓角面板、桃紅／青色徽章、黃字重點）。節奏：鉤子 2.6 秒發光手機大字卡「Muse 台灣能用了！」推近＋boom → 『不用 VPN』卡 → 四個例子 1.15 秒快切（每格 pop 一聲）→ 轉折『等等！會不會亂刷卡？』白閃＋riser＋boom → 安心兩點 → STEP 1/2/3 → 10 億 Token → 邀請碼大字卡停 6 秒。亮點手法是四格快切與轉折問句卡；循環：最後一格是發光手機底的邀請碼卡，接回第一格同一支發光手機。",
+    "layout": "fill",
+    "bgm": "upbeat/Wallpaper",
+    "bgm_volume": 0.85,
+    "auto_sfx": false,
+    "loop": true,
+    "word_y": 0.75,
+    "emphasis": [
+      "Muse",
+      "台灣",
+      "免費",
+      "18",
+      "48",
+      "10億",
+      "先問你",
+      "X、D、X、G、C、E"
+    ],
+    "facts": [
+      "[official] Muse 是 Meta 推出的個人 AI 代理，不只回答問題，會實際完成事情：開瀏覽器、填表單、寄信、訂機票；關掉 App 後任務繼續；寄信或購買前先問使用者；跑在專屬雲端虛擬機，看不到密碼與付款資料；大部分功能免費，另有付費訂閱：https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "[official] 入口：網頁 muse.ai/join；iOS 搜「Muse from Meta」；Android 在 Google Play：https://muse.ai/join",
+      "[report] 台灣 12 月起可直接下載註冊、不用 VPN；App Store 台灣區已上架，限 18 歲以上：https://laplusda.com/posts/meta-muse-taiwan-available-app-signup/ ；https://electrify.tw/meta-muse-taiwan-guide/",
+      "[report] 邀請碼：新帳號加入 48 小時內到「設定 → 一般 → 兌換邀請代碼」輸入，雙方各得 10 億 Token，每個新帳號只能兌換一次；10 億 Token 約等於付費 Power 方案兩週用量：https://laplusda.com/posts/meta-muse-taiwan-available-app-signup/ ；https://electrify.tw/meta-muse-taiwan-guide/",
+      "[user] 邀請碼 XDXGCE 由使用者 12-10 提供（頻道主本人的碼，說明欄做利益揭露）"
+    ],
+    "original_value": [
+      "自寫解說旁白（全片）",
+      "自製步驟卡三張＋安心點卡＋免費卡",
+      "轉折問句『會不會亂刷卡？』與回答",
+      "10 億 Token 換算成 Power 方案兩週用量"
+    ],
+    "segments": [
+      {
+        "image": "data/cards/2026-12-10_muse/c00_hook.png",
+        "seconds": 2.6,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "Meta的AI代理 Muse，台灣現在能直接用了！",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "note": "鉤子卡：發光手機（AI 圖，不模糊）＋『Meta 的 AI 代理／Muse／台灣能用了！』；pop 開場大標『Meta AI 代理｜新手 3 步驟』",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c01_novpn.png",
+        "seconds": 2.2,
+        "transition": "cut",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.1
+          }
+        ],
+        "note": "卡：台灣 12 月起／不用 VPN／直接下載／App Store 台灣區已上架",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/work/2026-12-10_muse/img/laptop.png",
+        "seconds": 3.4,
+        "transition": "flash",
+        "fx": "zoomout",
+        "say": "它不只回答問題，會直接幫你做事。",
+        "callout": {
+          "text": "直接幫你做事",
+          "at": 1.2,
+          "dur": 2.0
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 1.2
+          }
+        ],
+        "note": "AI 圖：桌上筆電與咖啡（無字）",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c02_browser.png",
+        "seconds": 1.15,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "開瀏覽器、填表單、寄信，連機票都能訂。",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "快切卡 例 1 開瀏覽器",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c03_form.png",
+        "seconds": 1.15,
+        "transition": "cut",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "快切卡 例 2 填表單",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c04_mail.png",
+        "seconds": 1.15,
+        "transition": "cut",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "快切卡 例 3 寄信",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c05_plane.png",
+        "seconds": 1.3,
+        "transition": "cut",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "快切卡 例 4 訂機票（飛機窗外雲海）",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/work/2026-12-10_muse/img/server.png",
+        "seconds": 3.5,
+        "transition": "flash",
+        "fx": "zoomin",
+        "say": "你關掉App，它還在雲端繼續做。",
+        "callout": {
+          "text": "關掉也繼續",
+          "at": 1.0,
+          "dur": 2.0
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 1.0
+          },
+          {
+            "name": "riser",
+            "at": 2.2
+          }
+        ],
+        "note": "AI 圖：雲端機房走道（無字）",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c06_question.png",
+        "seconds": 2.4,
+        "transition": "flash",
+        "fx": "zoomin",
+        "say": "但它會不會亂刷卡？",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          }
+        ],
+        "note": "轉折卡：等等！它會不會亂刷卡？",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c07_ask.png",
+        "seconds": 3.0,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "寄信或購買之前，它會先問你。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 1.3
+          }
+        ],
+        "note": "卡：安心點 1／寄信、購買前／先問你",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/work/2026-12-10_muse/img/lock.png",
+        "seconds": 4.8,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "它跑在專屬的雲端虛擬機，看不到你的密碼和付款資料。",
+        "callout": {
+          "text": "看不到密碼",
+          "at": 2.4,
+          "dur": 2.0,
+          "color": "official"
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 2.4
+          }
+        ],
+        "note": "AI 圖：發光的鎖與盾（無字）",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c08_free.png",
+        "seconds": 3.2,
+        "transition": "cut",
+        "fx": "zoomout",
+        "say": "大部分功能免費，另有付費訂閱。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "note": "卡：大部分功能／免費／另有付費訂閱",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c09_step1.png",
+        "seconds": 5.1,
+        "transition": "flash",
+        "fx": "zoomin",
+        "say": "怎麼開始？第一步，下載Muse from Meta，或用網頁版。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "pop",
+            "at": 0.6
+          }
+        ],
+        "note": "卡：STEP 1 下載 App／iOS 搜「Muse from Meta」／Android：Google Play／網頁：muse.ai/join",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c10_step2.png",
+        "seconds": 3.4,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "第二步，註冊帳號，要滿18歲。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "pop",
+            "at": 0.1
+          }
+        ],
+        "note": "卡：STEP 2 註冊帳號／限 18 歲以上",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c11_step3.png",
+        "seconds": 3.8,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "第三步，48小時內，輸入邀請碼。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "pop",
+            "at": 0.1
+          }
+        ],
+        "note": "卡：STEP 3 48 小時內／兌換邀請碼／設定 → 一般 → 兌換邀請代碼",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c12_token.png",
+        "seconds": 4.2,
+        "transition": "flash",
+        "fx": "zoomin",
+        "say": "雙方各拿10億Token，約等於Power方案兩週的用量。",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          }
+        ],
+        "note": "卡：雙方各得／10 億 Token／≈ Power 方案兩週用量",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_muse/c13_code.png",
+        "seconds": 6.4,
+        "transition": "flash",
+        "fx": "none",
+        "say": "我的邀請碼是，X、D、X、G、C、E。",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 1.0
+          }
+        ],
+        "note": "邀請碼大字卡：六格白底黑字 XDXGCE、兌換路徑、雙方各拿 10 億 Token、新帳號 48 小時內・每帳號限兌一次、活動規則以 App 內顯示為準；不推近（字母要穩定好抄）；最後一格接回開頭發光手機",
+        "source_text": "無對白"
+      }
+    ],
+    "cover": {
+      "image": "data/work/2026-12-10_muse/img/phone.png",
+      "text": "Meta AI 代理|台灣能用了",
+      "tag": "新功能",
+      "tag_color": "FF2D75"
+    },
+    "yt_title": "Meta 的 AI 代理 Muse，台灣能直接用了！三步驟開始",
+    "yt_title_alt": "會幫你做事的 AI：Muse 台灣上手教學＋邀請碼",
+    "description": "我的 Muse 邀請碼：XDXGCE\n【利益揭露】使用我的邀請碼，我和你都會拿到 Token 獎勵（依報導，雙方各 10 億 Token）。新帳號加入後 48 小時內，到 App 或網頁「設定 → 一般 → 兌換邀請代碼」輸入；每個新帳號只能兌換一次。活動規則以 App 內顯示為準。\n\nMuse 是 Meta 推出的個人 AI 代理：不只回答問題，會實際幫你開瀏覽器、填表單、寄信、訂機票；寄信或購買前會先問你，跑在專屬雲端虛擬機、看不到你的密碼和付款資料。大部分功能免費，另有付費訂閱。\n入口：網頁 https://muse.ai/join ／ iOS 搜「Muse from Meta」／ Android 在 Google Play（限 18 歲以上）。\n\n資料來源：\n[官方] Meta 新聞稿 https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/\n[官方] https://muse.ai/join\n[報導] https://laplusda.com/posts/meta-muse-taiwan-available-app-signup/\n[報導] https://electrify.tw/meta-muse-taiwan-guide/\n\n畫面為自製字卡與 AI 生成的示意圖，不是 App 實際畫面；本片非 Meta 官方內容，旁白為 AI 語音。",
+    "hashtags": [
+      "Shorts",
+      "Muse",
+      "Meta",
+      "AI",
+      "AI代理",
+      "邀請碼",
+      "科技"
+    ],
+    "title_anim": false,
+    "title_y": 0.085
+  }
+]

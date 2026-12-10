@@ -1,0 +1,102 @@
+[
+  {
+    "name": "01_Zeus爆Peyz首播彩蛋",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-08\\gaming\\01_Zeus爆Peyz首播彩蛋\\short.mp4",
+    "seconds": 34,
+    "segments": 4,
+    "mode": "narrated",
+    "bgm": "Life of Riley",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-04）",
+        "data/work/2026-12-08_scout/stack_1208/z01_hook.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-04）",
+        "data/work/2026-12-08_scout/stack_1208/z02_20min.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-04）",
+        "data/work/2026-12-08_scout/stack_1208/z03_chair_peyz.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-04）",
+        "data/work/2026-12-08_scout/stack_1208/z04_glasses.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Zeus爆Peyz首播彩蛋",
+    "credit": "T1 官方 YouTube（2026-12-04）",
+    "url": "data/work/2026-12-08_scout/stack_1208/z01_hook.mp4",
+    "id": "youtube:NsNrkN_SqMY@670.1",
+    "yt_title": "見面 20 分鐘就講平語！Zeus 爆回歸首播「坐椅子」全是 Peyz 主意，原本還要戴我眼鏡冒充我？ #Shorts",
+    "layout": "fill",
+    "zoom": 1.0,
+    "look": "classic",
+    "avg_seg": 8.5,
+    "callouts": 0,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 23,
+    "first_say": "回T1才見面，Zeus竟想讓Peyz假扮自己？"
+  },
+  {
+    "name": "02_T1語音對決台灣CFO",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-08\\gaming\\02_T1語音對決台灣CFO\\short.mp4",
+    "seconds": 55,
+    "segments": 7,
+    "mode": "narrated",
+    "bgm": "Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026 世界賽）",
+        "data/work/2026-12-08_scout/stack_1208/c01_hook_fight.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026 世界賽）",
+        "data/work/2026-12-08_scout/stack_1208/c02_kaisa_fed.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026 世界賽）",
+        "data/work/2026-12-08_scout/stack_1208/c03_peak_engage.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026 世界賽）",
+        "data/work/2026-12-08_scout/stack_1208/c04_macro_calm.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026 世界賽）",
+        "data/work/2026-12-08_scout/stack_1208/c05_final_fight.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026 世界賽）",
+        "data/work/2026-12-08_scout/stack_1208/c06_victory.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "T1語音對決台灣CFO",
+    "credit": "T1 官方 YouTube（2026 世界賽）",
+    "url": "data/work/2026-12-08_scout/stack_1208/c01_hook_fight.mp4",
+    "id": "youtube:2Y7n348Lbdg@224.3",
+    "yt_title": "台灣 CFO 凱莎肥到讓 T1 語音直喊要小心！聽 2026 世界賽隊內語音：T1 如何 27 分鐘逆轉？ #Shorts",
+    "layout": "fill",
+    "zoom": 1.0,
+    "look": "news",
+    "avg_seg": 7.9,
+    "callouts": 1,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 72,
+    "first_say": "凱莎超肥，T1語音直喊要小心！"
+  }
+]

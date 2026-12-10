@@ -1,0 +1,126 @@
+{
+  "project_id": "proj_20261124_asa_vfx_short",
+  "job_id": "job_20261124_asa_wokeup_vfx_short_44s",
+  "title": "02_ASA_Woke_Up_In_Tokyo_酷炫特效卡點Short",
+  "category": "entertainment",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 44000,
+  "style": "kpop_velocity_edit",
+  "language": "zh-TW",
+  "audience": "BABYMONSTER 與 K-Pop Shorts 觀眾",
+  "assets": [
+    {"asset_id": "official_audio", "path": "data/cache/asa_wokeup/01_official_live.mp4"},
+    {"asset_id": "kanagawa_pro", "path": "data/cache/asa_wokeup/02_kanagawa_pro.mp4"},
+    {"asset_id": "seoul_fancam", "path": "data/cache/asa_wokeup/03_seoul_asa_fancam.mp4"},
+    {"asset_id": "japan_solo", "path": "data/cache/asa_wokeup/04_japan_asa_solo.mp4"},
+    {"asset_id": "oakland_4k", "path": "data/cache/asa_wokeup/05_oakland_4k.mp4"}
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261124_asa_vfx_short",
+      "job_id": "job_20261124_asa_wokeup_vfx_short_44s",
+      "title": "02_ASA_Woke_Up_In_Tokyo_酷炫特效卡點Short",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 44000,
+      "style": "kpop_velocity_edit",
+      "audience": "BABYMONSTER 與 K-Pop Shorts 觀眾"
+    },
+    "assets": [
+      {"asset_id": "official_audio", "path": "data/cache/asa_wokeup/01_official_live.mp4", "media_type": "video", "credit": "BABYMONSTER Official Live"},
+      {"asset_id": "kanagawa_pro", "path": "data/cache/asa_wokeup/02_kanagawa_pro.mp4", "media_type": "video", "credit": "Yakisoba Studio"},
+      {"asset_id": "seoul_fancam", "path": "data/cache/asa_wokeup/03_seoul_asa_fancam.mp4", "media_type": "video", "credit": "Even (Seoul 4K)"},
+      {"asset_id": "japan_solo", "path": "data/cache/asa_wokeup/04_japan_asa_solo.mp4", "media_type": "video", "credit": "CrushMixes (Japan 4K)"},
+      {"asset_id": "oakland_4k", "path": "data/cache/asa_wokeup/05_oakland_4k.mp4", "media_type": "video", "credit": "fermat the kat (Oakland 4K)"}
+    ],
+    "timeline": {
+      "duration_ms": 44000,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": ["video_main", "audio_main", "audio_bgm", "subtitle_main"]
+    },
+    "clips": [
+      {"clip_id": "c01_hook", "asset_id": "seoul_fancam", "source_in_ms": 40500, "source_out_ms": 42700, "timeline_start_ms": 0, "track": "video_main", "purpose": "hook", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "beat_zoom", "flash_hit"], "note": "Ichi ni look at me LED"},
+      {"clip_id": "c02_slowmo_flip", "asset_id": "japan_solo", "source_in_ms": 41200, "source_out_ms": 42810, "timeline_start_ms": 2200, "track": "video_main", "purpose": "intro", "mute": true, "speed": 0.7, "effects": ["fill_vertical", "glow_pop"], "note": "Velocity 0.7x slow-mo hair flip"},
+      {"clip_id": "c03_fast_build", "asset_id": "oakland_4k", "source_in_ms": 29500, "source_out_ms": 32500, "timeline_start_ms": 4500, "track": "video_main", "purpose": "intro", "mute": true, "speed": 1.5, "effects": ["fill_vertical", "glow_pop", "rgb_split"], "note": "Velocity 1.5x buildup RGB split"},
+      {"clip_id": "c04_pre_drop", "asset_id": "japan_solo", "source_in_ms": 90500, "source_out_ms": 92500, "timeline_start_ms": 6500, "track": "video_main", "purpose": "intro", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "Fierce gaze pre-drop"},
+      {"clip_id": "c05_lets_go_drop", "asset_id": "oakland_4k", "source_in_ms": 41000, "source_out_ms": 43000, "timeline_start_ms": 8500, "track": "video_main", "purpose": "climax", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "shake", "rgb_split", "flash_hit"], "note": "LET'S GO heavy drop shake + RGB + flash"},
+      {"clip_id": "c06_seoul_smile", "asset_id": "seoul_fancam", "source_in_ms": 52500, "source_out_ms": 54900, "timeline_start_ms": 10500, "track": "video_main", "purpose": "main", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "Seoul purple neon smile"},
+      {"clip_id": "c07_kanagawa_hit", "asset_id": "kanagawa_pro", "source_in_ms": 66500, "source_out_ms": 68600, "timeline_start_ms": 12900, "track": "video_main", "purpose": "b_roll", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "shake", "flash_hit"], "note": "Kanagawa stairs hit"},
+      {"clip_id": "c08_japan_vel", "asset_id": "japan_solo", "source_in_ms": 66500, "source_out_ms": 68110, "timeline_start_ms": 15000, "track": "video_main", "purpose": "main", "mute": true, "speed": 0.7, "effects": ["fill_vertical", "glow_pop"], "note": "0.7x slow-mo close-up"},
+      {"clip_id": "c09_oakland_rgb", "asset_id": "oakland_4k", "source_in_ms": 53500, "source_out_ms": 55700, "timeline_start_ms": 17300, "track": "video_main", "purpose": "b_roll", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "rgb_split", "shake"], "note": "Oakland side rap RGB shake"},
+      {"clip_id": "c10_seoul_groove", "asset_id": "seoul_fancam", "source_in_ms": 64500, "source_out_ms": 66800, "timeline_start_ms": 19500, "track": "video_main", "purpose": "main", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "beat_zoom", "flash_hit"], "note": "Seoul center groove punch"},
+      {"clip_id": "c11_rocknroll", "asset_id": "japan_solo", "source_in_ms": 102000, "source_out_ms": 104200, "timeline_start_ms": 21800, "track": "video_main", "purpose": "climax", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "shake", "rgb_split", "flash_hit"], "note": "Arigato rock and roll explosion"},
+      {"clip_id": "c12_kanagawa_walk", "asset_id": "kanagawa_pro", "source_in_ms": 91500, "source_out_ms": 94800, "timeline_start_ms": 24000, "track": "video_main", "purpose": "b_roll", "mute": true, "speed": 1.5, "effects": ["fill_vertical", "glow_pop"], "note": "1.5x runway speed ramp"},
+      {"clip_id": "c13_oakland_dance", "asset_id": "oakland_4k", "source_in_ms": 18000, "source_out_ms": 20300, "timeline_start_ms": 26200, "track": "video_main", "purpose": "main", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "Oakland PLAYER ASA LED"},
+      {"clip_id": "c14_seoul_fierce", "asset_id": "seoul_fancam", "source_in_ms": 76000, "source_out_ms": 78400, "timeline_start_ms": 28500, "track": "video_main", "purpose": "main", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "shake"], "note": "In Tokyo call-and-response"},
+      {"clip_id": "c15_japan_beam", "asset_id": "japan_solo", "source_in_ms": 114500, "source_out_ms": 116180, "timeline_start_ms": 30900, "track": "video_main", "purpose": "b_roll", "mute": true, "speed": 0.7, "effects": ["fill_vertical", "glow_pop"], "note": "0.7x slow-mo glow smile"},
+      {"clip_id": "c16_pre_asa", "asset_id": "oakland_4k", "source_in_ms": 65000, "source_out_ms": 67200, "timeline_start_ms": 33300, "track": "video_main", "purpose": "main", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "Build into ASA rap shoutout"},
+      {"clip_id": "c17_asa_rap_boom", "asset_id": "seoul_fancam", "source_in_ms": 100500, "source_out_ms": 102600, "timeline_start_ms": 35500, "track": "video_main", "purpose": "climax", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "shake", "rgb_split", "flash_hit"], "note": "ASA!! explosive rap drop"},
+      {"clip_id": "c18_oakland_rapid", "asset_id": "oakland_4k", "source_in_ms": 101500, "source_out_ms": 103700, "timeline_start_ms": 37600, "track": "video_main", "purpose": "climax", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "shake", "flash_hit"], "note": "Yum yum yum / run and gun"},
+      {"clip_id": "c19_japan_rap", "asset_id": "japan_solo", "source_in_ms": 125500, "source_out_ms": 127700, "timeline_start_ms": 39800, "track": "video_main", "purpose": "climax", "mute": true, "speed": 1.0, "effects": ["fill_vertical", "glow_pop", "rgb_split", "beat_zoom"], "note": "Pew pew rapid rap"},
+      {"clip_id": "c20_finale_wink", "asset_id": "kanagawa_pro", "source_in_ms": 116500, "source_out_ms": 117900, "timeline_start_ms": 42000, "track": "video_main", "purpose": "cta", "mute": true, "speed": 0.7, "effects": ["fill_vertical", "glow_pop", "flash_hit"], "note": "0.7x slow-mo iconic finale smile"}
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Impact",
+      "font_size": 24,
+      "entries": [
+        {"index": 1, "start_ms": 200, "end_ms": 4300, "text": "ICHI • NI • LOOK AT ME"},
+        {"index": 2, "start_ms": 4500, "end_ms": 8300, "text": "MY NAME IS ASA"},
+        {"index": 3, "start_ms": 8500, "end_ms": 14800, "text": "LET'S GO!! WOKE UP IN TOKYO"},
+        {"index": 4, "start_ms": 18500, "end_ms": 24000, "text": "ARIGATO ROCK & ROLL"},
+        {"index": 5, "start_ms": 28500, "end_ms": 35000, "text": "IN TOKYO!"},
+        {"index": 6, "start_ms": 35500, "end_ms": 40000, "text": "ASA!! YUM YUM YUM"},
+        {"index": 7, "start_ms": 40200, "end_ms": 43800, "text": "PEW PEW • LEVEL UP GOKU"}
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "master_official_live_audio",
+        "asset_id": "official_audio",
+        "source_in_ms": 43000,
+        "source_out_ms": 87000,
+        "timeline_start_ms": 0,
+        "volume": 1.0,
+        "fade_in_ms": 80,
+        "fade_out_ms": 450,
+        "loop": false
+      }
+    ],
+    "transitions": [
+      {"from_clip_id": "c04_pre_drop", "to_clip_id": "c05_lets_go_drop", "type": "flash", "duration_ms": 120},
+      {"from_clip_id": "c16_pre_asa", "to_clip_id": "c17_asa_rap_boom", "type": "flash", "duration_ms": 120}
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261124_asa_wokeup_vfx_short_44s/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261124_asa_wokeup_vfx_short_44s/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 18,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

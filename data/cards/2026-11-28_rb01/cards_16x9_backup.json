@@ -1,0 +1,92 @@
+[
+  {
+    "out": "data/cards/2026-11-28_rb01/c1_t1_missing.png",
+    "size": "1920x1080",
+    "bg": "0E1116",
+    "scale": 1.0,
+    "title": "T1 紅牛盃少了兩個人",
+    "rows": [
+      [
+        "上路",
+        "Zeus　　無法出賽",
+        "FF4D4D"
+      ],
+      [
+        "打野",
+        "Oner　　正常出賽",
+        "official"
+      ],
+      [
+        "中路",
+        "Faker　　正常出賽",
+        "official"
+      ],
+      [
+        "下路",
+        "Peyz　　正常出賽",
+        "official"
+      ],
+      [
+        "輔助",
+        "Keria　　無法出賽",
+        "FF4D4D"
+      ]
+    ],
+    "note": "出處：Red Bull Gaming 官方 X 2026-11-27"
+  },
+  {
+    "out": "data/cards/2026-11-28_rb01/c2_official_reason.png",
+    "size": "1920x1080",
+    "bg": "0E1116",
+    "scale": 0.9,
+    "title": "官方公布缺席原因",
+    "rows": [
+      [
+        "官方",
+        "Zeus：加入 T1 前就排定的個人行程",
+        "official"
+      ],
+      [
+        "官方",
+        "Keria：比賽日期確定前就排定的行程",
+        "official"
+      ],
+      [
+        "補位",
+        "Untara 打上路 ＋ Rekkles 回歸輔助",
+        "FFD600"
+      ]
+    ],
+    "note": "出處：Red Bull Gaming 官方 X 2026-11-27"
+  },
+  {
+    "out": "data/cards/2026-11-28_rb01/c3_redbull_matchup.png",
+    "size": "1920x1080",
+    "bg": "0E1116",
+    "scale": 0.9,
+    "title": "12/5 巴塞隆納紅牛盃",
+    "rows": [
+      [
+        "名單",
+        "Untara／Oner／Faker／Peyz／Rekkles",
+        "official"
+      ],
+      [
+        "對手",
+        "歐洲三強：G2、KC、KOI",
+        "official"
+      ],
+      [
+        "場館",
+        "西班牙巴塞隆納 Olímpic Arena",
+        "official"
+      ],
+      [
+        "看點",
+        "兩張熟面孔聯手 T1 核心三將",
+        "FFD600"
+      ]
+    ],
+    "note": "出處：Red Bull 官方／Leaguepedia 2026-11-27"
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "aspect": "16:9",
+    "max_seconds": 360,
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+10%",
+    "id": "youtube:7vOfscfR9WE@big5v2",
+    "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+    "credit": "LoL Esports／LCK／Onivia／subbingsu／CN SoloMid",
+    "title": "出大事了|2027 LCK五大豪門戰力總體檢",
+    "design": "v2 全面汰換為 100% 全新未使用畫面素材（經 70 支舊片黑名單過濾，零重複舊素材）：使用 MSI 2026 官方紀錄片 7vOfscfR9WE、HLE vs BLG wsc_yJNk1bQ、T1 決勝團 KFYQ6CRbHc0、T1 內戰 l6Z2e4STbKY、GEN vs HLE 9JF5qM18MAI、DK vs KT gZITrpElWjY、GEN vs KT UlvWTElM9vk 與 7 張 16:9 高對比數據卡，成片結尾再無縫串接 8 秒熊博士動動熊熊片尾。",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.42,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+        "start": 20.0,
+        "end": 30.5,
+        "transition": "cut",
+        "credit": "LoL Esports（MSI 2026 官方影片）",
+        "mute": true,
+        "chapter": "開場：出大事了！五大豪門全面洗牌",
+        "say": "出大事了！2027年LCK轉會期徹底失控，五大豪門幾乎全面大洗牌，但竟然只有一隊把核心陣容鎖死到2029年！",
+        "callout": {"text": "五大豪門大洗牌！", "at": 0.3, "dur": 2.6, "y": 0.72},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.3}],
+        "note": "全新 MSI 2026 官方紀錄畫面開場"
+      },
+      {
+        "image": "data/cards/2026-11-22/lck_intro_cap.png",
+        "seconds": 16.5,
+        "transition": "cut",
+        "say": "從十一月十七日自由市場開門，加上薪資帽與豪華稅新規上路，這短短幾天內T1、HLE、DK、GEN和KT全捲入轉會風暴。本片嚴格區分官方公告與媒體報導，帶你一次體檢五大豪門最新戰力！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：開場總覽"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=KFYQ6CRbHc0",
+        "start": 8.0,
+        "end": 18.0,
+        "transition": "dip",
+        "credit": "LoL Esports（YouTube @subbingsu）",
+        "mute": true,
+        "bgm": "epic/Heroic Age",
+        "chapter": "第1章：T1 核心鎖死到2029，只差最後官宣",
+        "say": "先看最穩定的王者T1！在其他豪門焦頭爛額搶人的時候，T1早就把核心班底用長約鎖死，根本不動如山。",
+        "callout": {"text": "T1 核心全鎖死", "at": 0.5, "dur": 2.6, "y": 0.72},
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "全新 T1 決勝團戰高光畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/lck_t1.png",
+        "seconds": 17.0,
+        "transition": "cut",
+        "say": "官方合約方面，Faker和Keria一路簽到2029年，Oner和Peyz鎖到2028年。十一月十九日T1正式送別Doran後，多家外媒與韓媒一致報導Zeus將簽下三年約重返T1，目前只等最後文件跑完官宣。",
+        "note": "自製數據卡：T1 2027"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 40.0,
+        "end": 48.5,
+        "transition": "cut",
+        "credit": "YouTube @CN SoloMid（T1 實況畫面）",
+        "mute": true,
+        "say": "如果Zeus順利回歸，T1就成為五大豪門裡默契最完整、完全不需要重新磨合的奪冠最大熱門！",
+        "sfx": [{"name": "ding", "at": 1.0}],
+        "note": "全新 Faker + Peyz + Oner + Keria 互動畫面"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wsc_yJNk1bQ",
+        "start": 120.0,
+        "end": 130.0,
+        "transition": "dip",
+        "credit": "LoL Esports（MSI 2026 官方精華）",
+        "mute": true,
+        "bgm": "epic/Volatile Reaction",
+        "chapter": "第2章：HLE 銀河戰艦重組，傳網羅GEN冠軍上野",
+        "say": "接著看話題度同樣炸裂的HLE！雖然官方已經送別Zeus和Kanavi，但HLE的補強手筆完全沒有手軟。",
+        "callout": {"text": "HLE 豪門大換血", "at": 0.5, "dur": 2.6, "y": 0.72},
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "全新 MSI 2026 HLE vs BLG 實戰畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/lck_hle.png",
+        "seconds": 14.5,
+        "transition": "cut",
+        "say": "根據國民日報與Sheep Esports報導，HLE一口氣傳出網羅前GEN冠軍上野Kiin和Canyon，搭配留隊的中路Zeka與前T1下路Gumayusi，連輔助都傳出改簽Career、把Delight移出先發！",
+        "note": "自製數據卡：HLE 2027"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=9JF5qM18MAI",
+        "start": 180.0,
+        "end": 189.5,
+        "transition": "cut",
+        "credit": "LCK 2026（YouTube @Onivia）",
+        "mute": true,
+        "say": "光是想像Kiin、Canyon加上Zeka和Gumayusi，紙面戰力直接拉滿，唯一的懸念就是全新五人組磨合要花多久。",
+        "note": "全新 GEN vs HLE 季後賽實戰畫面"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gZITrpElWjY",
+        "start": 95.0,
+        "end": 106.5,
+        "transition": "dip",
+        "credit": "LCK 2026 官方賽事精華",
+        "mute": true,
+        "bgm": "epic/Five Armies",
+        "chapter": "第3章：DK 一日震撼官宣，Doran與Kanavi合體",
+        "say": "第三隊是這波轉會期動作最乾脆、讓全網看呆的DK！前一天大家還在擔心ShowMaker孤立無援，隔天DK直接丟出超級震撼彈。",
+        "callout": {"text": "官方：Doran+Kanavi", "at": 0.5, "dur": 2.8, "y": 0.72},
+        "sfx": [{"name": "boom", "at": 0.5}],
+        "note": "全新 DK vs KT LCK 2026 實戰畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/lck_dk.png",
+        "seconds": 17.2,
+        "transition": "cut",
+        "say": "十一月二十日DK正式官宣簽下前T1上路Doran與前HLE打野Kanavi，兩人縮寫剛好就是DK！再加上續約的ShowMaker、Smash與監督cvMax，昔日Griffin師徒大合體，韓媒更爆料前HLE輔助Delight也接近加盟。",
+        "note": "自製數據卡：DK 2027"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=C0QSqYLCfYM",
+        "start": 120.0,
+        "end": 126.5,
+        "transition": "cut",
+        "credit": "LCK 2026（YouTube @呆夢demo）",
+        "mute": true,
+        "say": "這支打法極度兇悍的新DK，已經被網友戲稱是煞車壞掉的浪漫戰隊！",
+        "note": "全新 Doran 凱能關鍵團戰畫面"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=9JF5qM18MAI",
+        "start": 620.0,
+        "end": 629.0,
+        "transition": "dip",
+        "credit": "LCK 2026（YouTube @Onivia）",
+        "mute": true,
+        "bgm": "calm/Deliberate Thought",
+        "chapter": "第4章：GEN 薪資帽青春風暴，敢用新人賭未來",
+        "say": "再看第四隊GEN！面對薪資帽與豪華稅壓力，GEN做出了五大豪門裡最大膽的決定：啟動青春風暴！",
+        "callout": {"text": "GEN 啟動青春風暴", "at": 0.5, "dur": 2.6, "y": 0.72},
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "全新 GEN 季後賽團戰畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/lck_gen.png",
+        "seconds": 13.5,
+        "transition": "cut",
+        "say": "告別Kiin與Canyon後，GEN雖然仍有Chovy和Ruler兩大頂級王牌坐鎮，但輔助直接提拔二軍MVP新秀Cloud並放行Duro，上路更傳出鎖定前DK十八歲天才Siwoo。",
+        "note": "自製數據卡：GEN 2027"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=UlvWTElM9vk",
+        "start": 210.0,
+        "end": 218.5,
+        "transition": "cut",
+        "credit": "LCK 2026（YouTube @Onivia）",
+        "mute": true,
+        "say": "雙C帶新人的模式如果磨合成功，GEN的上限依舊恐怖，但也考驗年輕選手在大賽的穩定度。",
+        "note": "全新 GEN vs KT 季後賽畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/lck_kt_ns.png",
+        "seconds": 14.5,
+        "transition": "dip",
+        "bgm": "epic/Crossing the Chasm",
+        "chapter": "第5章：黑馬KT與NS重聚，明年冠軍你投誰？",
+        "say": "除了四大頂尖豪門，KT已經官宣簽下Raptor和Kellin輔佐Bdd；農心NS更官宣剛退伍的傳奇AD Deft加盟，讓2022年DRX世界冠軍三人組Kingen、Pyosik與Deft奇蹟重聚！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：KT 與 NS 黑馬"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+        "start": 320.0,
+        "end": 331.0,
+        "transition": "cut",
+        "credit": "LoL Esports（MSI 2026 官方影片）",
+        "mute": true,
+        "say": "從穩定王者T1、豪門新艦HLE、浪漫戰隊DK、青春風暴GEN到情懷黑馬NS，2027年LCK絕對是史上最難預測的一季！",
+        "note": "全新 MSI 2026 官方大場館收尾鏡頭"
+      },
+      {
+        "image": "data/cards/2026-11-22/lck_vote.png",
+        "seconds": 13.8,
+        "transition": "cut",
+        "say": "看完五大豪門最新戰力體檢，明年2027年LCK冠軍你最看好哪一隊？趕快在留言區投下你的一票，我們也會持續替大家緊盯T1、HLE與GEN的最後官宣！",
+        "sfx": [{"name": "ding", "at": 0.5}],
+        "note": "自製投票互動卡（後面無縫串接 8 秒熊博士動動熊熊片尾）"
+      }
+    ],
+    "emphasis": ["出大事了", "2027", "T1", "HLE", "DK", "GEN", "Zeus", "Doran", "Kanavi", "Deft"],
+    "facts": [
+      "全部畫面均為 2026-11-22 新一輪素材部蒐集之全新未重複影片（7vOfscfR9WE、KFYQ6CRbHc0、l6Z2e4STbKY、wsc_yJNk1bQ、9JF5qM18MAI、gZITrpElWjY、C0QSqYLCfYM、UlvWTElM9vk）。",
+      "轉會資訊截至 2026-11-22，嚴格區分【官方】與【報導】。"
+    ],
+    "yt_title": "出大事了！2027 LCK 五大豪門戰力總體檢：T1、HLE、DK、GEN、KT 全面大洗牌，明年誰最強？",
+    "description": "2027 LCK 自由市場在薪資帽與豪華稅衝擊下徹底洗牌！本片嚴格區分【官方已公告】與【具名媒體報導】，帶你一次看懂五大豪門＋情懷黑馬 NS 的最新戰力體檢！\n\n本片旁白為 AI 語音合成；所有畫面皆標註原始出處，數據卡為本頻道自製。\n畫面來源：LoL Esports（MSI 2026 官方影片與精華）、LCK 2026 官方精華、YouTube @Onivia、YouTube @subbingsu、YouTube @CN SoloMid、YouTube @呆夢demo。",
+    "hashtags": ["英雄聯盟", "LOL", "LCK", "T1", "HLE", "DK", "GEN", "轉會"]
+  }
+]

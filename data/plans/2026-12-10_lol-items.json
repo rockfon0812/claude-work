@@ -1,0 +1,201 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "id": "youtube:Iyq2s556zCw@164",
+    "url": "https://www.youtube.com/watch?v=Iyq2s556zCw",
+    "credit": "英雄聯盟官方 YouTube《2027年第1賽季｜開發新訊》",
+    "title": "2027三件新裝備|雙生暗影回來了？",
+    "design": "news look（紅色橫幅標題，頻道最近 pop／classic／elegant，news 近期沒用）；原片 16:9 用 zoom 1.3 放大，cover_subs 霧化 Riot 內嵌字幕；Riot 官方遊戲畫面＋6 張自製數據卡交錯，每 3–7 秒換畫面；墓厄霧魅畫面先正常播當鉤子、後 0.6 倍慢動作重播；配樂 epic/Volatile Reaction；循環：結尾問句接回開頭墓厄畫面。",
+    "layout": "zoom",
+    "zoom": 1.6,
+    "cover_subs": 0.16,
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.9,
+    "loop": true,
+    "emphasis": [
+      "墓厄",
+      "命運奪取者",
+      "生命花之冠",
+      "竊盜高手",
+      "泰坦之生",
+      "鐵牌四",
+      "雙生暗影",
+      "2500",
+      "3200",
+      "3000"
+    ],
+    "facts": [
+      "[official] Riot 2027 第一賽季開發新訊（2026-11-16）：新物理致命道具『墓厄』召喚霧魅追擊鄰近敵軍；新命中效果道具『命運奪取者』給攻速、物防、三連擊被動，承襲殞落王者之劍緩速且無冷卻；殞落王者之劍移除緩速；新魔攻道具『生命花之冠』給全能吸血與溢出治療；竊盜高手回歸並有商店小額折扣戰利品；新關鍵符文『泰坦之生』英雄戰鬥中推升雙防，滿層變大並釋放衝擊波；積分對戰衝刺：1 月可見牌階全員鐵牌IV、MMR 不變、LP 加分大幅提高：https://www.leagueoflegends.com/zh-tw/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001/ ；影片 https://www.youtube.com/watch?v=Iyq2s556zCw",
+      "[report] PBE 數值（GameRiv 2026-12-09，Hotspawn 同日數值一致，皆註明可能變動）：墓厄 2500 金、50 攻擊、15 穿甲、5% 跑速，主動 90 秒召 2 隻霧魅追 6 秒、緩速 35% 並顯形，擊殺過每位敵方英雄多 1 隻；命運奪取者 3200 金、40% 攻速、50 物防，每 3 次命中造成 50–200 魔法傷害、緩速 30% 1 秒、回復傷害的 20–45%；生命花之冠 3000 金、80 魔攻、20 技能急速、10% 全能吸血，溢出治療生成春之妖精護盾每隻最多 100：https://gameriv.com/lol-season-2027-new-items-runes/ ；https://www.hotspawn.com/league-of-legends/news/league-of-legends-patch-27-1",
+      "[report] 上線日期：GameRiv 寫『預計』Patch 27.1、2027-01-07（Riot 尚未公布正式時程；u.gg 亦標 Not confirmed）：https://gameriv.com/lol-season-2027-new-items-runes/ ；https://u.gg/lol/news/lol-season-2027-start-date",
+      "[report] 墓厄與舊『雙生暗影』相似：Hotspawn 原文 similar active to the old Twin Shadows；Riot 影片設計師原話『歡迎回來呀 恐怖的幽靈』：https://www.hotspawn.com/league-of-legends/news/league-of-legends-patch-27-1"
+    ],
+    "original_value": [
+      "自寫解說旁白（全片）",
+      "6 張自製數據卡（PBE 數值整理、排位改動、上線日期）",
+      "把官方只講概念的內容補上 PBE 實際數值並標明可能變動",
+      "墓厄＝雙生暗影的比較與慢動作重播"
+    ],
+    "segments": [
+      {
+        "start": 201.6,
+        "end": 204.9,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "雙生暗影的幽靈，2027回來了！",
+        "callout": {
+          "text": "新裝備：墓厄",
+          "at": 0.6,
+          "dur": 2.2
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "note": "Riot 遊戲畫面：英雄身邊召出青色霧魅、衝向上方敵人（201–205）",
+        "source_text": "這能召喚霧魅／追擊鄰近敵軍（Riot 字幕）"
+      },
+      {
+        "image": "data/cards/2026-12-10_items/c1_grave.png",
+        "seconds": 3.6,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "say": "新的穿甲裝墓厄，PBE 價格兩千五。",
+        "note": "數據卡：墓厄 2500 金、50 攻擊 15 穿甲、+5% 跑速",
+        "source_text": "無對白"
+      },
+      {
+        "start": 200.8,
+        "end": 204.9,
+        "speed": 0.7,
+        "transition": "flash",
+        "fx": "zoomin",
+        "say": "主動召喚兩隻霧魅，追敵人六秒，碰到就緩速還會顯形。",
+        "callout": {
+          "text": "慢動作",
+          "at": 0.2,
+          "dur": 1.2
+        },
+        "note": "同段 0.6 倍慢動作重播，看清楚霧魅追擊",
+        "source_text": "無對白（Riot 字幕：召喚霧魅、追擊鄰近敵軍）"
+      },
+      {
+        "image": "data/cards/2026-12-10_items/c2_wraith.png",
+        "seconds": 3.4,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "say": "對面每個人都殺過，還會多一隻。",
+        "note": "數據卡：2 隻追 6 秒、緩速 35%＋顯形、殺過每位敵人 +1 隻",
+        "source_text": "無對白"
+      },
+      {
+        "start": 164.4,
+        "end": 168.8,
+        "transition": "flash",
+        "fx": "zoomout",
+        "say": "第二件，命運奪取者，三千兩百金。",
+        "note": "Riot 遊戲畫面：紫色河道，兩名英雄交戰",
+        "source_text": "讓你能偷走對手的戰魂（Riot 字幕）"
+      },
+      {
+        "start": 169.0,
+        "end": 175.2,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "每打三下，就爆傷害、緩速又回血，殞落王者之劍的緩速被它拿走了。",
+        "callout": {
+          "text": "每 3 下觸發",
+          "at": 0.4,
+          "dur": 2.0
+        },
+        "note": "Riot 遊戲畫面：三連擊觸發的橘色爆炸特效（169、176）",
+        "source_text": "透過三連擊的被動效果／承襲殞落王者之劍的緩速效果（Riot 字幕）"
+      },
+      {
+        "image": "data/cards/2026-12-10_items/c3_fate.png",
+        "seconds": 2.2,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "note": "數據卡：3200 金、40% 攻速 50 物防、每 3 下傷害＋緩速＋回血",
+        "source_text": "無對白"
+      },
+      {
+        "start": 183.6,
+        "end": 188.6,
+        "transition": "flash",
+        "fx": "zoomout",
+        "say": "第三件，法師的生命花之冠，三千金，全能吸血，",
+        "note": "Riot 遊戲畫面：紅圈內團戰，綠色治療光環（185–188）",
+        "source_text": "生命花之冠 可賦予 全能吸血和溢出治療效果（Riot 字幕）"
+      },
+      {
+        "image": "data/cards/2026-12-10_items/c4_life.png",
+        "seconds": 3.8,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "say": "補血補到滿出來，會變成妖精護盾。",
+        "note": "數據卡：3000 金、80 魔攻 10% 全能吸血、溢補變妖精護盾",
+        "source_text": "無對白"
+      },
+      {
+        "start": 69.6,
+        "end": 74.0,
+        "transition": "flash",
+        "fx": "zoomin",
+        "say": "符文也有，竊盜高手回來了，還能偷到商店折扣。",
+        "callout": {
+          "text": "竊盜高手回歸",
+          "at": 0.3,
+          "dur": 2.0
+        },
+        "note": "Riot 遊戲畫面：泉水英雄頭上出現金色卡片（73）",
+        "source_text": "竊盜高手將再次回歸／讓你能在後續對戰中（Riot 字幕）"
+      },
+      {
+        "start": 97.2,
+        "end": 101.8,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "新基石泰坦之生，越打越硬，疊滿變大放衝擊波。",
+        "note": "Riot 遊戲畫面：兵線團戰中的衝擊波爆炸（97–101）",
+        "source_text": "下一次普攻釋放／的衝擊波（Riot 字幕）"
+      },
+      {
+        "image": "data/cards/2026-12-10_items/c5_rank.png",
+        "seconds": 5.4,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "say": "最狠的是排位：一月全部人從鐵牌四重新爬，隱藏分不變。",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "note": "數據卡：牌階全員鐵牌 IV、MMR 不變、LP 大幅提高（official 綠）",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_items/c6_date.png",
+        "seconds": 4.0,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "cut",
+        "say": "預計一月七號上線，你最想先試哪一件？",
+        "note": "數據卡：預計 1/7、Patch 27.1、PBE 以正式服為準；問句接回開頭墓厄畫面",
+        "source_text": "無對白"
+      }
+    ]
+  }
+]

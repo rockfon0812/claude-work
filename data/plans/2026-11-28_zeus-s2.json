@@ -1,0 +1,346 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+5%",
+    "loop": true,
+    "progress_bar": false,
+    "title": "T1團長：簽他到2029|因為他太強了！",
+    "title_anim": false,
+    "sub_font": "wenkai",
+    "sub_size": 64,
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "id": "youtube:8Cvj3EjwJbA@487.3_s2",
+    "credit": "Kukinews（T1 回歸記者會 2026-11-25）",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "focus": 0.5,
+    "orig_volume": 1.0,
+    "bgm": "calm/Inspired",
+    "bgm_volume": 0.72,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "auto_sfx": false,
+    "emphasis": [
+      "2029",
+      "T1",
+      "Zeus",
+      "3 年",
+      "三年",
+      "太強",
+      "多年約",
+      "世界冠軍",
+      "MSI",
+      "MVP",
+      "尷尬"
+    ],
+    "yt_title": "T1團長親口揭密：簽Zeus到2029「因為他太強了！」本人笑回最怕見面會尷尬 #Shorts",
+    "hashtags": [
+      "Shorts",
+      "Zeus",
+      "T1",
+      "英雄聯盟",
+      "LCK",
+      "LOL",
+      "Faker"
+    ],
+    "design": "導流 Shorts S2（45–52 秒、9:16、classic、白字黑框無黑底字幕、無進度條、無片尾、無縫循環）。因 make_short.py 僅在 narrated 模式會合成 say 旁白，本片採 mode=narrated 搭配 orig_volume=1.0、原聲段 volume=1.6 達成『原聲為主（約 60%）＋短旁白（zh-CN-YunxiNeural）』；T1 官宣片全段靜音；記者會畫面以光學 zoom 裁掉下緣韓文題目框與右上台標；白閃 2 次。",
+    "description": "2026 年 11 月 25 日 Zeus 回歸 T1，合約簽下 3 年一路到 2029 年！記者會上 T1 團長直球表示：「因為 Zeus 選手太強了，想跟他一起走很久很久。」Zeus 也坦言自己想簽多年約，但被問到跟老隊友的默契時，竟然笑說最擔心「見面會尷尬」？\n\n原出處：\nT1 官方 YouTube《Welcome Back Home, Zeus》：https://www.youtube.com/watch?v=gfVF1LRvluY\nKukinews（쿠키뉴스）T1 回歸記者會 2026-11-25：https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "facts": [
+      {
+        "id": "F34",
+        "level": "official",
+        "text": "2026 年 11 月 25 日 T1 官方 YouTube 發布《Welcome Back Home, Zeus》，Zeus 回歸 T1",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      },
+      {
+        "id": "F35",
+        "level": "official",
+        "text": "回 T1 合約 3 年、到 2029 年（T1 官方 X 2026-11-25 貼文寫「2029년까지 T1과 함께」／「'Zeus' is back with T1 through 2029」；官方影片 66–73.5 秒霓虹 2027→2029；團長記者會 487.3–500.1 秒親口說）",
+        "url": "https://x.com/T1LoL/status/2125533615476150694"
+      },
+      {
+        "id": "F37",
+        "level": "report",
+        "text": "2026-11-25 回歸記者會（Kukinews 錄影，中間座位持麥為 Zeus、右座持麥為 T1 團長）：Zeus 表示不管去哪都想簽多年約、T1 接受了就簽下（522.2–532.7 秒）；被問到和隊友默契時說打法不擔心，比較擔心見面時會尷尬（662.0–676.3 秒）",
+        "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA"
+      },
+      {
+        "id": "F09",
+        "level": "official",
+        "text": "2023 世界賽決賽 T1 3–0 WBG 奪冠（LoL Esports 官方精華）",
+        "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4"
+      },
+      {
+        "id": "F13",
+        "level": "official",
+        "text": "2024 世界賽決賽 T1 3–2 BLG 衛冕（LoL Esports 官方精華）",
+        "url": "https://www.youtube.com/watch?v=rZHrffKAc6k"
+      },
+      {
+        "id": "F24",
+        "level": "official",
+        "text": "2026 MSI 決賽 HLE 擊敗 BLG 奪冠，Zeus 獲選決賽 MVP（LoL Esports 官方轉播）",
+        "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug"
+      },
+      {
+        "id": "F15",
+        "level": "official",
+        "text": "2024 年 11 月 19 日 T1 官方 X 宣布與 Zeus 合約結束（距 2026-11-25 回歸正好兩年）",
+        "url": "https://x.com/T1LoL/status/1858878534296760535"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 71.2,
+        "end": 73.4,
+        "mute": true,
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          }
+        ],
+        "callout": {
+          "text": "簽到 2029",
+          "at": 0.15,
+          "dur": 1.85,
+          "color": "official",
+          "y": 0.63
+        },
+        "say": "簽到二零二九！",
+        "note": "T1 官方宣傳片 gfVF1LRvluY 71.2–73.4 秒：黑底霓虹紅字 2029（靜音）",
+        "source_text": "無對白（官方宣傳片靜音）"
+      },
+      {
+        "url": "data/cache/zeus_s2/press_gm_wide.mp4",
+        "start": 2.3,
+        "end": 8.0,
+        "volume": 1.6,
+        "zoom": 1.15,
+        "focus": 0.62,
+        "transition": "cut",
+        "credit": "Kukinews（T1 記者會 2026-11-25）",
+        "callout": {
+          "text": "T1 團長｜11/25",
+          "at": 0.25,
+          "dur": 2.8,
+          "color": "official",
+          "y": 0.64
+        },
+        "note": "記者會 8Cvj3EjwJbA 原片 487.3–493.0 秒（zoom 裁除下緣韓文框與右上台標）：右座 T1 團長持麥，左為 Zeus",
+        "source_text": "계약 기간은 3년으로 해서 2029년 까지고요. 예.（合約期間是 3 年，簽到 2029 年。）"
+      },
+      {
+        "url": "data/cache/zeus_s2/press_gm_tight.mp4",
+        "start": 8.0,
+        "end": 15.1,
+        "volume": 1.6,
+        "zoom": 1.15,
+        "focus": 0.58,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Kukinews（T1 記者會 2026-11-25）",
+        "callout": {
+          "text": "因為他太強了",
+          "at": 2.4,
+          "dur": 2.6,
+          "color": "official",
+          "y": 0.64
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 2.4
+          }
+        ],
+        "note": "記者會 8Cvj3EjwJbA 原片 493.0–500.1 秒（近景）：右座團長說因為 Zeus 太強，旁邊 Zeus 微笑低頭",
+        "source_text": "어, 3년을 하게 된 이유는 제우스 선수가 너무 잘해서 오래오래 하고 싶었습니다.（簽 3 年的原因是，Zeus 選手太強了，想跟他一起走很久很久。）"
+      },
+      {
+        "url": "data/cache/zeus_s2/press_zeus_all.mp4",
+        "start": 37.2,
+        "end": 43.9,
+        "volume": 1.6,
+        "zoom": 1.15,
+        "focus": 0.5,
+        "transition": "cut",
+        "credit": "Kukinews（T1 記者會 2026-11-25）",
+        "callout": {
+          "text": "Zeus：想簽多年約",
+          "at": 3.2,
+          "dur": 2.8,
+          "color": "report",
+          "y": 0.64
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 3.2
+          }
+        ],
+        "note": "記者會 8Cvj3EjwJbA 原片 522.2–528.9 秒（zoom 裁除韓文框與台標）：中間座位 Zeus 持麥回應",
+        "source_text": "어디로 갈지 정해지지 않았지만 어디를 가도 좀 다년 계약을 하고 싶었던 그런 니즈가 좀 있었었는데（當時還沒決定去哪，但不管去哪都想簽多年約）"
+      },
+      {
+        "url": "data/cache/zeus_s2/press_zeus_all.mp4",
+        "start": 43.9,
+        "end": 47.7,
+        "volume": 1.6,
+        "zoom": 1.24,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Kukinews（T1 記者會 2026-11-25）",
+        "note": "記者會 8Cvj3EjwJbA 原片 528.9–532.7 秒（微推近）：中間座位 Zeus 說完「T1 接受了就簽下來」",
+        "source_text": "그거를 좀 네, 잘 받아주셔서 그렇게 된 거 같습니다.（T1 很爽快地接受了，就這樣簽下來了。）"
+      },
+      {
+        "image": "data/cards/2026-11-28_zeus-s2/s2_honors.png",
+        "seconds": 5.6,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
+        "say": "兩座世界冠軍，二零二六又拿MSI決賽MVP！",
+        "note": "自製數據卡 s2_honors.png（card.py）：2023/2024 世界冠軍、2026 MSI 冠軍＋決賽 MVP、簽約 T1 至 2029（F09/F13/F24/F35）",
+        "source_text": "無對白（數據卡＋旁白）"
+      },
+      {
+        "url": "data/cache/zeus_s2/press_zeus_all.mp4",
+        "start": 52.05,
+        "end": 56.65,
+        "volume": 0.12,
+        "zoom": 1.15,
+        "focus": 0.5,
+        "transition": "cut",
+        "credit": "Kukinews（T1 記者會 2026-11-25）",
+        "say": "問到和老隊友的默契，打法不擔心，反而擔心的是——",
+        "note": "記者會 8Cvj3EjwJbA 原片 662.0–666.6 秒（zoom 裁除韓文框與台標）：Zeus 持麥談與隊友默契（原音壓低蓋旁白）",
+        "source_text": "旁白蓋過（原片 662.0–666.6 秒講遊戲磨合不擔心）"
+      },
+      {
+        "url": "data/cache/zeus_s2/press_zeus_all.mp4",
+        "start": 60.75,
+        "end": 66.35,
+        "volume": 1.6,
+        "zoom": 1.24,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Kukinews（T1 記者會 2026-11-25）",
+        "callout": {
+          "text": "最擔心見面會尷尬",
+          "at": 1.6,
+          "dur": 2.8,
+          "color": "report",
+          "y": 0.64
+        },
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 1.6
+          }
+        ],
+        "note": "記者會 8Cvj3EjwJbA 原片 670.7–676.3 秒（近景推近）：Zeus 笑著說最擔心見面尷尬並放下麥克風",
+        "source_text": "그냥 좀 만났을 때 좀 어색할 것 같아서 그게 걱정입니다. 네.（就是……見面的時候，好像會有點尷尬，這是我比較擔心的。）"
+      },
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 63.0,
+        "end": 65.2,
+        "mute": true,
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "T1 官方 YouTube",
+        "say": "離開兩年終於回到T1，這份三年合約，一路——",
+        "note": "T1 官方宣傳片 gfVF1LRvluY 63.0–65.2 秒：Zeus 穿白色 T1 隊服比出 T1 手勢（靜音）",
+        "source_text": "無對白（官方宣傳片靜音）"
+      },
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 67.8,
+        "end": 71.0,
+        "mute": true,
+        "zoom": 1.15,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 1.8
+          }
+        ],
+        "note": "T1 官方宣傳片 gfVF1LRvluY 67.8–71.0 秒：霓虹紅字 2027 → 2028，結束於 2029 出現前一瞬，無縫循環回第 0 秒 2029（靜音）",
+        "source_text": "無對白（官方宣傳片靜音）"
+      }
+    ],
+    "subs": [
+      [
+        2.4,
+        5.5,
+        "（T1 團長）合約期間是 3 年，"
+      ],
+      [
+        5.5,
+        7.9,
+        "一路簽到 2029 年。"
+      ],
+      [
+        8.2,
+        10.5,
+        "簽 3 年的理由是，"
+      ],
+      [
+        10.5,
+        12.9,
+        "Zeus 選手真的太強了，"
+      ],
+      [
+        12.9,
+        15.0,
+        "想跟他一起走很久很久。"
+      ],
+      [
+        37.3,
+        40.6,
+        "（Zeus）當時還沒決定去哪，但不管去哪，"
+      ],
+      [
+        40.6,
+        43.8,
+        "我都一直有想簽多年約的想法，"
+      ],
+      [
+        44.0,
+        47.5,
+        "T1 很爽快地接受了，就這樣簽下來了。"
+      ],
+      [
+        60.8,
+        62.8,
+        "就是……見面的時候，"
+      ],
+      [
+        62.8,
+        66.2,
+        "好像會有點尷尬，這是我比較擔心的。"
+      ]
+    ],
+    "revision": "；Claude Code 審片 11-28：數據卡改直式 1080x1920、layout fill（原本橫式縮在中間字太小）；loudness -15.5→-14"
+  }
+]

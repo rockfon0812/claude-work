@@ -1,0 +1,193 @@
+[
+  {
+    "name": "02_Bo5剛好7比7_誰是LCK第一上路",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-04\\gaming\\02_Bo5剛好7比7_誰是LCK第一上路\\short.mp4",
+    "seconds": 51,
+    "segments": 18,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2023–2024 世界賽）",
+        "data/cache/kr_20261127/t1_zeus_home.mp4"
+      ],
+      [
+        "Gen.G 官方 YouTube（2024–2026 GEN）",
+        "data/cache/kr_20261127/geng_kiin.mp4"
+      ],
+      [
+        "LoL Esports 官方（2025 世界賽宣傳片）",
+        "data/work/2026-12-04_kr02/src/yZKi0i1aA7U.mp4"
+      ],
+      [
+        "T1 官方 YouTube（Welcome Back Home, Zeus）",
+        "data/cache/kr_20261127/t1_zeus_home.mp4"
+      ],
+      [
+        "HLE 官方 YouTube（HLE OFFICIAL #2）",
+        "data/cache/kr_20261127/hle_kiin.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 42,
+    "auto_window": false,
+    "title": "Bo5剛好7比7！|誰是LCK第一上路",
+    "credit": "T1 官方 YouTube（2023–2024 世界賽）",
+    "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+    "id": "youtube:gfVF1LRvluY@42.8",
+    "yt_title": "生涯 Bo5 剛好 7 比 7 平手！Zeus 回 T1、Kiin 接管 HLE，2027 誰才是 LCK 第一上路？ #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "impact",
+    "avg_seg": 2.9,
+    "callouts": 6,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 254,
+    "first_say": "Zeus和Kiin誰是LCK第一上路？答案超意外！"
+  },
+  {
+    "name": "01_買兩台車_學弟超淡定",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-04\\gaming\\01_買兩台車_學弟超淡定\\short.mp4",
+    "seconds": 53,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Sneaky Snitch",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s01_intro.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s02_star.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s03_carpoor.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s04_twocars.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s05_homedorm.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s06_bridge.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s07_slowfast.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s08_ugood1.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s09_urfine.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s10_peyzbanter.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s11_imhere.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s12_bush.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s13_howuknow.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s14_dive.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-03）",
+        "data/work/2026-12-04_kr01/stack/s15_outro.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "買兩台車？學弟超淡定",
+    "credit": "T1 官方 YouTube（2026-12-03）",
+    "url": "data/work/2026-12-04_kr01/stack/s01_intro.mp4",
+    "id": "youtube:YHHzLYWUFTA@44.0",
+    "yt_title": "為什麼買兩台車？T1 Oner 聽完 Peyz 回答直接當機，排位撞車還狂嘴他笑翻！ #Shorts",
+    "layout": "fit",
+    "zoom": 1.45,
+    "look": "meme",
+    "avg_seg": 3.6,
+    "callouts": 4,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 46,
+    "first_say": "Peyz買了兩台車，Oner直接聽傻！"
+  },
+  {
+    "name": "01_Viper官宣回LCK_KRX七人到位",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-04\\gaming\\01_Viper官宣回LCK_KRX七人到位\\short.mp4",
+    "seconds": 50,
+    "segments": 17,
+    "mode": "narrated",
+    "bgm": "Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "KIWOOM DRX 官方 YouTube",
+        "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4"
+      ],
+      [
+        "LCK 官方 YouTube（2026 世界賽決賽）",
+        "data/cache/kr_20261204_krx/viper_worlds2026_g4win_760_786.mp4"
+      ],
+      [
+        "LCK 官方 YouTube（2026 First Stand）",
+        "data/cache/kr_20261204_krx/diable_fs2026_penta_1070_1096.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 113,
+    "auto_window": false,
+    "title": "Viper官宣回LCK！|KRX七人到位",
+    "credit": "KIWOOM DRX 官方 YouTube（2026-12-04）",
+    "url": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+    "id": "krx_1204_official_final",
+    "yt_title": "Viper壓軸官宣回LCK！KRX一口氣公布Scout與完整七人陣容，2027誰扛得住？ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "news",
+    "avg_seg": 3.0,
+    "callouts": 12,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 251,
+    "first_say": "壓軸官宣！世界冠軍Viper回LCK加盟KRX！"
+  }
+]

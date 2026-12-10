@@ -1,0 +1,18 @@
+[
+ {"out": "data/cards/2026-11-20/d1.png", "size": "1080x1920", "title": "T1 官方 11/19", "scale": 0.6,
+  "rows": [["官方", "Thank you, Doran", "official"], ["官方", "合約結束", "official"], ["內文", "提到世界賽三連冠", "official"]], "note": ""},
+ {"out": "data/cards/2026-11-20/d2.png", "size": "1080x1920", "title": "T1 2027 上路", "scale": 0.6,
+  "rows": [["報導", "Zeus（Sheep）", "report"], ["官方", "Doran：已送別", "official"], ["未公告", "Doran 去向", "none"]], "note": ""},
+ {"out": "data/cards/2026-11-20/m1.png", "size": "1080x1920", "title": "DK 官方", "scale": 0.6,
+  "rows": [["官方", "ShowMaker 續約", "official"], ["年限", "到 2027", "official"]], "note": ""},
+ {"out": "data/cards/2026-11-20/m2.png", "size": "1080x1920", "title": "三種結局", "scale": 0.5,
+  "rows": [["官方", "Zeus：HLE 送走", "official"], ["官方", "Doran：T1 送別", "official"], ["官方", "ShowMaker：留 DK", "official"]], "note": ""},
+ {"out": "data/cards/2026-11-20/n1.png", "size": "1080x1920", "title": "NS 2027 陣容", "scale": 0.6,
+  "rows": [["上路", "Kingen", "official"], ["打野", "Pyosik", "official"], ["中路", "Calix", "official"], ["下路", "Deft", "official"], ["輔助", "Andil", "official"]], "note": "Sheep Esports [OFFICIAL] 11/19"},
+ {"out": "data/cards/2026-11-20/n2.png", "size": "1080x1920", "title": "退伍隔天", "scale": 0.6,
+  "rows": [["11/18", "退伍", "report"], ["11/19", "NS 公布陣容", "official"]], "note": ""},
+ {"out": "data/cards/2026-11-20/t1.png", "size": "1080x1920", "title": "T1 2027（報導）", "scale": 0.6,
+  "rows": [["上路", "Zeus", "report"], ["打野", "Oner", "report"], ["中路", "Faker", "report"], ["下路", "Peyz", "report"], ["輔助", "Keria", "report"]], "note": "Sheep Esports [SOURCES] 11/19"},
+ {"out": "data/cards/2026-11-20/t2.png", "size": "1080x1920", "title": "還差一塊", "scale": 0.6,
+  "rows": [["官方", "HLE 送走 Zeus", "official"], ["官方", "T1 送別 Doran", "official"], ["未公告", "T1：Zeus 加入", "none"]], "note": ""}
+]

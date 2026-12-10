@@ -1,0 +1,616 @@
+[
+  {
+    "name": "01_出大事了_四大上路_竟只有一隊官宣",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\gaming\\01_出大事了_四大上路_竟只有一隊官宣\\short.mp4",
+    "seconds": 48,
+    "segments": 16,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube Sheep Esports",
+        "https://www.youtube.com/watch?v=hs1rAgeB-kw"
+      ],
+      [
+        "YouTube THIRD",
+        "https://www.youtube.com/watch?v=vfkLAOq-bxA"
+      ],
+      [
+        "YouTube @T1（官方）",
+        "https://www.youtube.com/watch?v=pVou5L2Fw4Y"
+      ]
+    ],
+    "chapters": [],
+    "start": 108,
+    "auto_window": false,
+    "title": "出大事了！四大上路|竟只有一隊官宣？",
+    "credit": "Sheep Esports／THIRD／T1／Lolmin Ilbo",
+    "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+    "id": "youtube:hs1rAgeB-kw@108_1121",
+    "yt_title": "出大事了！LCK 四大上路大風吹：Doran 官宣去 DK，T1 粉絲都在等 Zeus 官宣！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "classic",
+    "avg_seg": 3.0,
+    "callouts": 6,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 252,
+    "first_say": "出大事了！LCK四大上路大風吹，竟只有一隊官宣？"
+  },
+  {
+    "name": "02_GTA6快報_首日37_9億_破終局之戰",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\gaming\\02_GTA6快報_首日37_9億_破終局之戰\\short.mp4",
+    "seconds": 45,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Volatile Reaction",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Rockstar Games 官方預告",
+        "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      ],
+      [
+        "YouTube @DigitalFoundry",
+        "https://www.youtube.com/watch?v=qsBU0bcpONA"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "GTA6快報|首日37.9億 破終局之戰",
+    "credit": "Rockstar Games 官方預告／Digital Foundry",
+    "url": "https://www.youtube.com/watch?v=qsBU0bcpONA",
+    "id": "youtube:qsBU0bcpONA@2851_1121",
+    "yt_title": "GTA6 首日狂賣 37.9 億美元！24 小時超越《復仇者聯盟：終局之戰》終身票房 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "classic",
+    "avg_seg": 3.2,
+    "callouts": 5,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 189,
+    "first_say": "GTA6上市首日，狂賣37.9億美元！"
+  },
+  {
+    "name": "03_T1粉絲快報_Doran去DK_等Zeus官宣",
+    "style": "gaming",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\gaming\\03_T1粉絲快報_Doran去DK_等Zeus官宣\\short.mp4",
+    "seconds": 47,
+    "segments": 16,
+    "mode": "narrated",
+    "bgm": "Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube Sheep Esports",
+        "https://www.youtube.com/watch?v=hs1rAgeB-kw"
+      ],
+      [
+        "YouTube THIRD",
+        "https://www.youtube.com/watch?v=vfkLAOq-bxA"
+      ],
+      [
+        "YouTube @T1（官方）",
+        "https://www.youtube.com/watch?v=pVou5L2Fw4Y"
+      ]
+    ],
+    "chapters": [],
+    "start": 108,
+    "auto_window": false,
+    "title": "T1粉絲快報|Doran去DK 等Zeus官宣",
+    "credit": "Sheep Esports／THIRD／T1",
+    "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+    "id": "youtube:hs1rAgeB-kw@109_1121",
+    "yt_title": "T1 粉絲快報：Doran 與 Kanavi 官宣加入 DK！T1 2027 全員只差 Zeus 一紙官宣！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "meme",
+    "avg_seg": 2.9,
+    "callouts": 5,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 215,
+    "first_say": "T1粉絲們注意！上路轉會出大事了！"
+  },
+  {
+    "name": "01_1_2億人看瘋_Speed連肝GTA6精華",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\gaming\\01_1_2億人看瘋_Speed連肝GTA6精華\\long.mp4",
+    "seconds": 243,
+    "segments": 19,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm、Life of Riley、Monkeys Spinning Monkeys、Carefree、Local Forecast - Elevator",
+    "aspect": "16:9",
+    "sources": [
+      [
+        "YouTube @IShowSpeed",
+        "https://www.youtube.com/watch?v=OIeLbmyraRQ"
+      ],
+      [
+        "YouTube @Rockstar Games（官方預告）",
+        "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      ],
+      [
+        "YouTube @IShowSpeed",
+        "https://www.youtube.com/watch?v=2BRL4ALMCyA"
+      ],
+      [
+        "YouTube @IShowSpeed",
+        "https://www.youtube.com/watch?v=qSyo5d-dVzA"
+      ],
+      [
+        "YouTube @IShowSpeed",
+        "https://www.youtube.com/watch?v=hwSg39yIBGU"
+      ]
+    ],
+    "chapters": [
+      [
+        0.0,
+        "開場"
+      ],
+      [
+        24.7,
+        "第1章：等了13年，開局就失控"
+      ],
+      [
+        87.7,
+        "第2章：24小時後空翻，還想拚48小時"
+      ],
+      [
+        153.7,
+        "第3章：連肝48小時，破防到差點落淚"
+      ],
+      [
+        194.89999999999998,
+        "第4章：50小時最大反轉，竟然是壞結局"
+      ]
+    ],
+    "start": 1308,
+    "auto_window": false,
+    "title": "1.2億人看瘋|Speed連肝GTA6精華",
+    "credit": "YouTube @IShowSpeed／Rockstar Games",
+    "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA",
+    "id": "youtube:qSyo5d-dVzA@long",
+    "yt_title": "1.2 億人看瘋！IShowSpeed 連肝 53 小時《GTA 6》從後空翻到崩潰打出壞結局【輕微劇透】",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "look": "classic",
+    "avg_seg": 12.8,
+    "callouts": 10,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 470,
+    "first_say": "玩家苦等十三年的GTA 6終於上市，但全世界玩得最失控的實況主，絕對非IShowSpeed莫屬。"
+  },
+  {
+    "name": "01_Toyz_回來了_220萬人等他開台",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\gaming\\01_Toyz_回來了_220萬人等他開台\\long.mp4",
+    "seconds": 269,
+    "segments": 26,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm、Life of Riley、Deliberate Thought、Local Forecast - Elevator、Inspired",
+    "aspect": "16:9",
+    "sources": [
+      [
+        "YouTube @Toyz",
+        "https://www.youtube.com/watch?v=_afWgnAPAQ0"
+      ],
+      [
+        "Riot 2012 世界賽轉播（YouTube @Linkai）",
+        "https://www.youtube.com/watch?v=QoUMgQLAa7c"
+      ],
+      [
+        "YouTube @W.A. Studio（紀錄片）",
+        "https://www.youtube.com/watch?v=pI47zdMhX3I"
+      ],
+      [
+        "YouTube @Toyz",
+        "https://www.youtube.com/watch?v=_kBr16QJjvk"
+      ],
+      [
+        "YouTube @Toyz",
+        "https://www.youtube.com/watch?v=s77n-Wk0oA4"
+      ],
+      [
+        "YouTube @Toyz",
+        "https://www.youtube.com/watch?v=W4EQ_Izl1w0"
+      ],
+      [
+        "YouTube @Toyz",
+        "https://www.youtube.com/watch?v=nyeVsoDKQas"
+      ],
+      [
+        "YouTube @Toyz",
+        "https://www.youtube.com/watch?v=YWEQ5-yqN2s"
+      ],
+      [
+        "YouTube @Toyz",
+        "https://www.youtube.com/watch?v=WfsrgocE8ow"
+      ]
+    ],
+    "chapters": [
+      [
+        0.0,
+        "開場"
+      ],
+      [
+        17.8,
+        "第1章：世界冠軍與公道伯"
+      ],
+      [
+        76.8,
+        "第2章：急轉直下"
+      ],
+      [
+        131.8,
+        "第3章：3469 的兩年半"
+      ],
+      [
+        249.3,
+        "第4章：隔著一道海"
+      ]
+    ],
+    "start": 1541,
+    "auto_window": false,
+    "title": "Toyz 回來了|220萬人等他開台",
+    "credit": "YouTube @Toyz／W.A. Studio／Linkai（Riot 2012 轉播）",
+    "url": "https://www.youtube.com/watch?v=_afWgnAPAQ0",
+    "id": "youtube:_afWgnAPAQ0@long",
+    "yt_title": "Toyz 回來了！從世界冠軍到 3469，再到 220 萬人等他開台｜復出首播完整精華",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "look": "classic",
+    "avg_seg": 10.3,
+    "callouts": 12,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 749,
+    "first_say": "說出這句話的人，曾經是英雄聯盟世界冠軍。"
+  },
+  {
+    "name": "01_2026_MAMA_兩日風暴_40_評審分論戰與催淚瞬間",
+    "style": "entertainment",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\entertainment\\01_2026_MAMA_兩日風暴_40_評審分論戰與催淚瞬間\\long.mp4",
+    "seconds": 220,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Inspired、Deliberate Thought、Life of Riley、Bossa Antigua",
+    "aspect": "16:9",
+    "sources": [
+      [
+        "YouTube @Luz Liz（2026 MAMA 飯拍）",
+        "https://www.youtube.com/watch?v=tstehANJQs8"
+      ],
+      [
+        "YouTube @星島娛樂",
+        "https://www.youtube.com/watch?v=PBJCt03B6Ig"
+      ],
+      [
+        "YouTube @aespa（官方幕後紀錄）",
+        "https://www.youtube.com/watch?v=4oAA6esif9E"
+      ],
+      [
+        "YouTube @VOGUE Taiwan",
+        "https://www.youtube.com/watch?v=rOg5XHKgxMk"
+      ]
+    ],
+    "chapters": [
+      [
+        0.0,
+        "開場"
+      ],
+      [
+        27.0,
+        "第1章：最佳女團 40% 評審分論戰"
+      ],
+      [
+        77.0,
+        "第2章：IVE 與張員瑛的魔鬼六天"
+      ],
+      [
+        124.0,
+        "第3章：BIGBANG 太陽台上淚崩"
+      ],
+      [
+        158.0,
+        "第4章：LE SSERAFIM 從台北到大阪"
+      ]
+    ],
+    "start": 10,
+    "auto_window": false,
+    "title": "2026 MAMA 兩日風暴|40%評審分論戰與催淚瞬間",
+    "credit": "YouTube @Luz Liz／星島娛樂／VOGUE Taiwan／aespa",
+    "url": "https://www.youtube.com/watch?v=tstehANJQs8",
+    "id": "youtube:tstehANJQs8@long",
+    "yt_title": "2026 MAMA 大阪兩日總整理：IVE 奪最佳女團為何引發 40% 論戰？BIGBANG 太陽淚崩 × LE SSERAFIM 台北到大阪",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "look": "elegant",
+    "avg_seg": 15.8,
+    "callouts": 5,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 858,
+    "first_say": "2026 MAMA 頒獎典禮剛剛在大阪京瓷巨蛋落幕，短短兩天內，卻留下了滿滿的淚水與熱議。"
+  },
+  {
+    "name": "01_小時候去超市的你",
+    "style": "pets",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\pets\\01_小時候去超市的你\\short.mp4",
+    "seconds": 13,
+    "segments": 4,
+    "mode": "highlight",
+    "bgm": "white",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @KyleMiller-v2y",
+        "https://www.youtube.com/shorts/WKgvmwHI1Nk"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "小時候去超市的你",
+    "credit": "YouTube @KyleMiller-v2y",
+    "url": "https://www.youtube.com/shorts/WKgvmwHI1Nk",
+    "id": "youtube:WKgvmwHI1Nk@0",
+    "yt_title": "小時候去超市的你 🛒🐟 #貓咪 #Shorts",
+    "layout": "fill",
+    "zoom": 1.6,
+    "look": "classic",
+    "avg_seg": 3.3,
+    "callouts": 1,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [
+      0.5
+    ],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "02_這算不算_貓生巔峰",
+    "style": "pets",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\pets\\02_這算不算_貓生巔峰\\short.mp4",
+    "seconds": 12,
+    "segments": 3,
+    "mode": "highlight",
+    "bgm": "white",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @JZbro.78 小石奶凶",
+        "https://www.youtube.com/shorts/CpP-EYxy31w"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "這算不算|貓生巔峰？",
+    "credit": "YouTube @JZbro.78 小石奶凶",
+    "url": "https://www.youtube.com/shorts/CpP-EYxy31w",
+    "id": "youtube:CpP-EYxy31w@0",
+    "yt_title": "這算不算貓生巔峰？🛏️💻 #Shorts",
+    "layout": "fill",
+    "zoom": 1.6,
+    "look": "elegant",
+    "avg_seg": 4.1,
+    "callouts": 0,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "01_4K_治癒貓狗慢生活_五分鐘瞬間融化紓壓",
+    "style": "pets",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\pets\\01_4K_治癒貓狗慢生活_五分鐘瞬間融化紓壓\\long.mp4",
+    "seconds": 209,
+    "segments": 13,
+    "mode": "highlight",
+    "bgm": "Deliberate Thought、Inspired、Bossa Antigua",
+    "aspect": "16:9",
+    "sources": [
+      [
+        "YouTube @Melodic Wildlife 4K",
+        "https://www.youtube.com/watch?v=h3u-4RAwZSA"
+      ],
+      [
+        "YouTube @REST EASY FILMS",
+        "https://www.youtube.com/watch?v=PzGI-FBzcNE"
+      ],
+      [
+        "YouTube @REST EASY FILMS",
+        "https://www.youtube.com/watch?v=uYJQIKAVBw8"
+      ],
+      [
+        "YouTube @4K Animals Relaxation",
+        "https://www.youtube.com/watch?v=nnjXKnsPOGs"
+      ]
+    ],
+    "chapters": [
+      [
+        0.0,
+        "開場：放下今天的疲憊"
+      ],
+      [
+        23.0,
+        "第1章：陽光下的軟萌小貓"
+      ],
+      [
+        89.5,
+        "第2章：治癒系幼犬的溫柔"
+      ],
+      [
+        160.0,
+        "第3章：晚安，願今晚有個好夢"
+      ]
+    ],
+    "start": 0,
+    "auto_window": false,
+    "title": "4K 治癒貓狗慢生活|五分鐘瞬間融化紓壓",
+    "credit": "YouTube @Melodic Wildlife 4K／REST EASY FILMS／4K Animals Relaxation",
+    "url": "https://www.youtube.com/watch?v=h3u-4RAwZSA",
+    "id": "youtube:h3u-4RAwZSA@long",
+    "yt_title": "4K 治癒貓狗慢生活｜療癒白噪音 × 軟萌瞬間，下班睡前純放鬆紓壓（無人聲）",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "look": "elegant",
+    "avg_seg": 16.1,
+    "callouts": 0,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "01_HLE輔助大地震_Gumayusi新搭檔是誰",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\gaming\\01_HLE輔助大地震_Gumayusi新搭檔是誰\\short.mp4",
+    "seconds": 56,
+    "segments": 6,
+    "mode": "narrated",
+    "bgm": "Heroic Age",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "LCK 官方轉播",
+        "https://www.youtube.com/watch?v=UEGOFxU0-zk"
+      ],
+      [
+        "YouTube @Gen.G Esports",
+        "https://www.youtube.com/watch?v=6LFBpAXyego"
+      ],
+      [
+        "YouTube @Sheep Esports",
+        "https://www.youtube.com/watch?v=hs1rAgeB-kw"
+      ],
+      [
+        "YouTube @THIRD",
+        "https://www.youtube.com/watch?v=vfkLAOq-bxA"
+      ]
+    ],
+    "chapters": [],
+    "start": 2040,
+    "auto_window": false,
+    "title": "HLE輔助大地震|Gumayusi新搭檔是誰",
+    "credit": "LCK／Gen.G Esports／Sheep Esports",
+    "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+    "id": "youtube:UEGOFxU0-zk@hle2027",
+    "yt_title": "T1粉絲快報！HLE輔助大地震：Career傳取代Delight，Gumayusi明年隊友全換血？ #LOL #LCK #T1",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "impact",
+    "avg_seg": 9.2,
+    "callouts": 3,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 339,
+    "first_say": "T1粉絲們注意！留在HLE的Gumayusi，明年身邊的隊友可能要全部大換血了！"
+  },
+  {
+    "name": "02_2022_DRX重聚_Deft退伍秒官宣NS",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\gaming\\02_2022_DRX重聚_Deft退伍秒官宣NS\\short.mp4",
+    "seconds": 50,
+    "segments": 5,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @eFocus（媒體記者會）",
+        "https://www.youtube.com/watch?v=FbveTaX6RgE"
+      ]
+    ],
+    "chapters": [],
+    "start": 14,
+    "auto_window": false,
+    "title": "2022 DRX重聚|Deft退伍秒官宣NS",
+    "credit": "YouTube @eFocus／LCK",
+    "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+    "id": "youtube:FbveTaX6RgE@nsdrx",
+    "yt_title": "老粉起雞皮疙瘩！Deft退伍火速官宣加盟NS，2022 DRX世界冠軍三人組奇蹟重聚！ #LOL #LCK #Deft",
+    "layout": "zoom",
+    "zoom": 1.4,
+    "look": "elegant",
+    "avg_seg": 10.0,
+    "callouts": 2,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 265,
+    "first_say": "老玩家直接起雞皮疙瘩！剛退伍的傳奇AD Deft，竟然直接官宣重聚2022年世界冠軍老戰友！"
+  },
+  {
+    "name": "03_GEN大洗牌_對比T1鎖死到2029",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\gaming\\03_GEN大洗牌_對比T1鎖死到2029\\short.mp4",
+    "seconds": 52,
+    "segments": 5,
+    "mode": "narrated",
+    "bgm": "Volatile Reaction",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @Gen.G Esports",
+        "https://www.youtube.com/watch?v=6LFBpAXyego"
+      ],
+      [
+        "YouTube @THIRD",
+        "https://www.youtube.com/watch?v=vfkLAOq-bxA"
+      ],
+      [
+        "YouTube @T1（官方）",
+        "https://www.youtube.com/watch?v=pVou5L2Fw4Y"
+      ]
+    ],
+    "chapters": [],
+    "start": 945,
+    "auto_window": false,
+    "title": "GEN大洗牌|對比T1鎖死到2029",
+    "credit": "Gen.G Esports／T1／THIRD",
+    "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+    "id": "youtube:6LFBpAXyego@genvst1",
+    "yt_title": "GEN全面大洗牌！提拔二軍MVP輔助Cloud、放行Duro，對比T1鎖死到2029誰更穩？ #LOL #LCK #T1 #GEN",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "pop",
+    "avg_seg": 10.3,
+    "callouts": 2,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 271,
+    "first_say": "LCK休賽季真的瘋了！豪門GEN不只送走上野，現在連輔助都要大換血了！"
+  }
+]

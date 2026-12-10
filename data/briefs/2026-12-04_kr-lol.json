@@ -1,0 +1,718 @@
+{
+ "date": "2026-12-04",
+ "for_upload": "2026-12-05 起（12-04 製作；若 12-04 18:00 TW / 19:00 KST KRX 官宣 Viper，20:00 後插隊上架）",
+ "domain": "gaming",
+ "topic_code": "kr-lol",
+ "leader_gate_applied": "完整依 Claude Code 2026-12-03 20:50 leader_gate 4 項修正交件：kr01 t1_live（length_class B，2026-12-03 T1 官方新片 YHHzLYWUFTA，非 udLyFMK6jpQ，原聲皆經 listen.py＋peek.py 雙核）；kr02 esports_lore（定題 Zeus vs Kiin 上路宿命對決，數據全採 Leaguepedia API＋官方／Inven，導流 Vsz2fNrdR58，不做紅牛三年戰績）；kr03 lck_news standby 兩版皆備妥（kr03a KRX 官宣版骨架含【待官宣】占位＋已預先下載 Viper／Diable 合法片段至 data/cache/kr_20261204_krx/；kr03b 紅牛盃 T1 賽前焦點完整構想含官方網址與 KST／台灣雙時區賽程），由領導者於 12-04 18:30 決定剪哪一版。",
+ "ab_assignment_from_leader_gate": {
+  "regular_1205": "12-05 上架第 1 支 E1=B、第 2 支 E1=A；E3=A（12-05 奇數日）；kr01 t1_live E2=B（46–56 秒）",
+  "standby_krx_1204_night": "若 12-04 晚（20:00 後）KRX 官宣插隊上架：E1=A（當天 kr02 奢侈稅為 E1=B）、E3=B（12-04 偶數日）"
+ },
+ "items": [
+  {
+   "id": "kr01",
+   "priority": 1,
+   "urgent": false,
+   "series": "t1_live",
+   "length_class": "B",
+   "ab_notes": "E2 B 組（46–56 秒：多段串聯＋旁白鋪陳，與 12-03 首支 A 組 29s b_Rwhk3lmws 對照）；E1／E3 依 12-05 上架順序與奇數日規則由 Growth Ops 指派",
+   "topic": "T1 Oner 實況拷問 Peyz「幹嘛買兩台車」結果被學弟淡定回嗆！下一秒排位撞車狂問「수환아 괜찮아？（秀煥還好嗎）」全場笑瘋",
+   "why_now": "T1 官方 YouTube 於 2026-12-03 剛上傳全新實況精華《수환아 괜찮아? 형은 괜찮아?》（YHHzLYWUFTA，當日已破 4.1 萬播），主角為 2027 T1 核心班底 Oner＋Peyz，非已做過的 Zeus 發表會幕後（udLyFMK6jpQ）；完全貼合 Analyst 權重 3 與 leader_gate 指定 E2 B 組 46–56 秒多段串聯。",
+   "first_frame": "Oner 與 Peyz 雙鏡頭同框（c1 的 54s Oner 震驚追問「幹嘛買兩台車」→ 60s Peyz 雙手抱頭淡定回「家裡一台宿舍一台」），疊大字「買兩台車？|T1學弟超淡定！」",
+   "no_context_ok": true,
+   "no_context_reason": "「前輩問學弟幹嘛買兩台車，學弟淡定回『家裡一台宿舍一台』，接著兩人打遊戲互嘴『你還好嗎』」完全不需電競背景也能秒笑；T1 粉更能看出 Oner 與 Peyz 超好隊內感情。",
+   "angle": "Oner 叫 Peyz 進台刷星氣球，結果 Peyz 喊沒錢「買車花光了」——Oner 一問竟買了兩台，Peyz 還超淡定說「一台放家裡、一台放宿舍」！更鬧的是兩人下一場單排直接撞對面，Oner 全場狂問「秀煥你還好嗎？」把學弟煩到喊不要啦，自己衝高地卻反被秒殺大笑！",
+   "title_ideas": [
+    "為什麼買兩台車？T1 Oner 聽完 Peyz 回答直接當機，下一場排位狂嘴他笑翻！ #Shorts",
+    "Peyz 淡定自爆「家裡宿舍各放一台車」！T1 Oner 傻眼完還追進排位狂問還好嗎？ #Shorts"
+   ],
+   "next_hook": "12/5 巴塞隆納紅牛盃 Oner＋Peyz 聯手 Faker、Untara、Rekkles 迎戰歐洲三強／回家了！Zeus 離開 T1 兩年完整始末（自家長片 Vsz2fNrdR58）",
+   "poll_question": "Oner 和 Peyz 這段實況哪一幕最戳中你笑點？A. Peyz 淡定說「家裡一台宿舍一台」 / B. Oner 排位連環問「秀煥你還好嗎」把學弟逼瘋 / C. Oner 躲草被識破滿臉問號「你怎麼知道的」",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "T1 官方 YouTube 於 2026-12-03 上傳《수환아 괜찮아? 형은 괜찮아?》（英文標題：Peyz, You Good? ...Are YOU Good, Hyung?😅，長 8:54，12-03 晚查公開觀看 41,694），為 T1 STREAM HIGHLIGHTS 2026 官方剪輯（桌面日期顯示原實況為 2026-10-11），主角為打野 Oner（文炫竣）與下路 Peyz（金秀煥，本名秀煥）。",
+     "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+     "time_tw": "2026-12-03 20:50",
+     "checked_by": "hotspots.py + transcript.py (ko/en) + peek.py (0-65s, 46-64s, 370-455s, 399-414s, 485-518s)"
+    },
+    {
+     "id": "F2",
+     "level": "official",
+     "text": "片中 44.0–64.0s 原聲互動（已用 listen.py --lang ko 與 peek 46–64s 官方韓英雙語字幕交叉驗證）：Peyz 進 Oner 實況想刷星氣球，笑稱自己「買車花光變 car-poor（수환이 카푸어여서）」；Oner 震驚追問「你幹嘛買兩台車啊秀煥？（너는 왜 차를 두 대나 샀어 근데 수환아?）」，Peyz 雙手抱頭淡定回「一台放家裡、一台放宿舍啊（집에 하나, 숙소에 하나 둬야지）」，Oner 傻眼回「喔原來是這樣？（아 그런가?）」。",
+     "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+     "time_tw": "2026-12-03 21:02",
+     "checked_by": "listen.py --lang ko 44-66s + peek.py 46-64s (every 2s)"
+    },
+    {
+     "id": "F3",
+     "level": "official",
+     "text": "片中 386.2–446.5s 與 490.3–497.5s 原聲互動（已用 listen.py --lang ko 與 peek 370–455s、399–414s、485–518s 驗證）：兩人同場單排分屬敵對陣營（Oner 玩姬亞娜、Peyz 玩克黎思妲）並開語音互虧；Oner 多次追問「你還好嗎？（괜찮아?）」「你為什麼沒事？（너는 왜 괜찮냐?）」，Peyz 喊「吼不要啦（아 하지 마）」；429s Oner 躲草被抓包驚問「你怎麼知道的？（어떻게 알았냐?）」；492–496s Oner 衝敵方高地被擊殺終結賞金，自己爆笑喊「哇哈哈等等（와하하ㅋㅋㅋ 잠깐만）」，最終 510s 記分板 34:14 由 Oner 隊取勝。",
+     "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+     "time_tw": "2026-12-03 21:15",
+     "checked_by": "listen.py --lang ko (374-450s, 403-448s, 422-448s, 490-515s) + peek.py"
+    },
+    {
+     "id": "F4",
+     "level": "official",
+     "text": "據 T1 2026-11-25 官方陣容公告與 Leaguepedia 選手合約表（12-03 查）：Oner 與 Peyz 合約均至 2028-11-20，兩人皆為 2027 T1（Zeus／Oner／Faker／Peyz／Keria）與 12/05 紅牛盃核心先發。",
+     "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+     "url2": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID,Team,Role,Contract&where=Team%3D%27T1%27",
+     "time_tw": "2026-12-03 20:50",
+     "checked_by": "Leaguepedia Cargo API + T1 官方 YouTube"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+     "start": 47.5,
+     "end": 64.0,
+     "sees": "48s 遊戲與語音室畫面（Peyz 喊刷星氣球）→ 50–52s Peyz 滿版鏡頭笑著抓頭自嘲 car-poor → 54–58s Oner 滿版鏡頭皺眉震驚問「幹嘛買兩台車」→ 60s Peyz 雙手抱頭淡定回「家裡一台、宿舍一台」→ 62s Oner 滿臉困惑點頭「喔原來是這樣？」（peek 46–64s 每 2 秒格確認）。畫面左上角有 T1 STREAM HIGHLIGHTS 標誌、右上角白色 T1 浮水印、下緣內建官方韓英雙語字幕。",
+     "says_ko": "[Peyz] 별풍선 쏴 줘 나도. 돈이 없어, 차에 다 써가지고. [Oner] 너는 왜 차를 두 대나 샀어 근데 수환아? 두 대 산 거? [Peyz] 집에 하나, 숙소에 하나 둬야지. [Oner] 아 그런가?",
+     "says_zh": "（Peyz）也刷星氣球給我啦，我沒錢了都花在買車上了。（Oner）秀煥啊你幹嘛買兩台車？買兩台？（Peyz）一台放家裡，一台放宿舍啊。（Oner）喔…原來是這樣喔？",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（44–66s：48.0 쏴줘 / 50.0 돈이 없어 / 54.0 너는 왜 차를 두 대나 샀어 / 60.0 집에 하나 / 62.0 숙소에 하나 / 62–64 아 그런가?）確認切點與語音完全對齊",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌（保留不遮蓋）",
+     "credit": "T1 官方 YouTube（2026-12-03）",
+     "use": "第 1 爆點（約 16.5s，開頭 3s 短旁白後切入原聲，也可先把 54–62s 對話放開頭鉤子再鋪排位撞車）"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+     "start": 386.0,
+     "end": 392.5,
+     "sees": "Oner 玩姬亞娜實況畫面（左下視訊框）→ 389s 切滿版 Oner 認真大特寫說「不能讓你們快啊（너네 빠르면 안 되지）」接著反問「你還好嗎？」（peek 381s、389s、397s 格確認）。有官方韓英內嵌字幕與右下 Samsung Odyssey 贊助標。",
+     "says_ko": "[Oner] 나 진짜 궁금해서, 왜 이렇게 느리냐 근데? 너네 빠르면 안 되지. 괜찮아 너?",
+     "says_zh": "（Oner）我真的很好奇，你們怎麼這麼慢啊？喔不能讓你們快對吧，你還好嗎？",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（386.2–391.7s）確認語音切點",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-12-03）",
+     "use": "第 2 段轉場（旁白交代兩人單排撞車敵對陣營後，切入 Oner 開啟連環『還好嗎』攻勢，約 6.5s）"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+     "start": 401.5,
+     "end": 411.8,
+     "sees": "401s Oner 姬亞娜河道收頭後看 Peyz 活下來（左下 Oner 鏡頭）→ 403–409s 切 Peyz 克黎思妲視角（右下 Peyz 鏡頭＋左側跳出 Oner 語音頭像「괜찮아? You good?」），Peyz 一臉無奈回「아 하지 마 Ugh, stop it」（peek 399–413s 每 2 秒格確認）。",
+     "says_ko": "[Oner] 넌 괜찮네? [Peyz] 괜찮지. [Oner] 너는 왜 괜찮냐? 괜찮아? [Peyz] 아 하지 마. [Oner] 아 진짜 너 왜 괜찮아?",
+     "says_zh": "（Oner）你倒沒事耶？（Peyz）沒事啊。（Oner）你憑什麼沒事？你還好嗎？（Peyz）吼不要啦！（Oner）不是，你真的為什麼沒事？",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（401.7–411.0s）確認語音切點",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-12-03）",
+     "use": "第 3 段高潮連環互虧（約 10.3s；實況遊戲畫面可用 tools/stream_stack.py 做上遊戲、下視訊框放大！）"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+     "start": 421.5,
+     "end": 431.0,
+     "sees": "421s Oner 姬亞娜蹲草叢得意自言自語「我就在這喔」→ 被 Peyz 察覺位置 → 429s 切滿版 Oner 睜大眼震驚特寫「你怎麼知道的？（어떻게 알았냐?）」（peek 421s、429s 格確認）。",
+     "says_ko": "[Oner] 아 나 여기 있는데? 너 괜찮은데 거기 있는 거? 아무것도 없잖아. 어떻게 알았냐?",
+     "says_zh": "（Oner）欸我就在這耶？你待那邊沒事嗎？什麼都沒有啊……你怎麼知道我在那的？",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（422.0–430.4s）確認語音切點",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-12-03）",
+     "use": "第 4 段反轉笑點（約 9.5s，滿版震驚表情視覺張力極高）"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+     "start": 490.3,
+     "end": 497.5,
+     "sees": "492s Oner 姬亞娜硬衝敵方高地慘遭集火瞬間蒸發（左下 Oner 錯愕喊「어! Ugh!」）→ 495s 灰色死亡畫面跳出「연속 킬 차단!（終結連殺 700 塊賞金）」，左下 Oner 笑到合不攏嘴喊「哇哈哈等等（와하하ㅋㅋㅋ 잠깐만）」（peek 486–498s 每 3 秒格確認）。",
+     "says_ko": "[Oner] 대박… 어! 진짜로? 와하하ㅋㅋㅋ 잠깐만!",
+     "says_zh": "（Oner）扯耶……呃！真的假的？哇哈哈哈哈等等！",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（490.3–494.3s）＋transcript ko（495.2–496.7s 웃음 잠깐만）確認",
+     "watermark": "左上 T1 STREAM HIGHLIGHTS＋右上 T1 標誌",
+     "credit": "T1 官方 YouTube（2026-12-03）",
+     "use": "結尾爆笑反差收尾（約 7.2s，接一句短旁白帶出投票與循環回 c1；嚴禁誤稱 Oner 輸掉該局，510s 記分板為 Oner 隊 34:14 勝）"
+    }
+   ],
+   "cover": "建議挑 YHHzLYWUFTA 的 54s（Oner 皺眉震驚）或 60s（Peyz 雙手抱頭淡定）或 429s（Oner 滿版問號臉），tag 填「T1實況」（綠 #22C55E，照 series.json），大字「為何買兩台車？|T1學弟超淡定」（每行 ≤7 字、不壓臉；因下緣有原片雙語字幕，開 cover_subs 霧化）。",
+   "copyright_risk": "中：T1 隊伍官方 YouTube 實況精華（標註出處、保留右上 T1 與左上標誌、總長嚴控 46–56 秒）。",
+   "suggest": {
+    "mode": "highlight（開頭＋中段轉折短旁白串聯，主體 c1–c5 全保留韓文原聲＋繁中字幕，總長 48–55 秒）",
+    "length": "46–56 秒（E2 B 組）",
+    "look": "pop 或 meme（與 kr02、kr03 錯開）",
+    "sub_font": "huninn"
+   },
+   "editor_notes": [
+    "本支為 E2 B 組實驗對照（46–56 秒多段串聯＋旁白鋪陳），切勿壓成 30 秒：建議 3s 開頭旁白＋c1(16s)＋2.5s 過場旁白＋c2(6.5s)＋c3(10s)＋c4(9.5s)＋c5(6.5s) ≈ 54 秒。",
+    "原片下緣有 T1 官方內嵌韓英雙語字幕，請開 cover_subs 霧化後再放我們的大字繁中字幕，避免兩層字幕重疊！",
+    "c2、c3、c5 的遊戲實況畫面（16:9 視訊框在左下或右下）建議使用 tools/stream_stack.py 切成上遊戲、下人臉放大的 9:16 構圖，與 c1、c4 滿版人臉鏡頭無縫銜接。",
+    "英雄台灣官方中文名：Qiyana＝姬亞娜、Kalista＝克黎思妲。切勿誤說 Oner 輸了這場——510s 記分板確認是 Oner 方 34:14 贏，495s 只是 Oner 衝高地送掉 700 塊終結賞金自嘲大笑。",
+    "所有原聲切點已由 listen.py 驗證，剪完仍須跑 listen.py --file short.mp4 確認繁中字幕對齊韓文語音。"
+   ]
+  },
+  {
+   "id": "kr02",
+   "priority": 2,
+   "urgent": false,
+   "series": "esports_lore",
+   "length_class": "std",
+   "ab_notes": "esports_lore 標準片長 48–55 秒；直導自家成長最快長片 Vsz2fNrdR58（T1 Zeus回家了，明年誓言為LCK討回顏面!）；E1／E3 依 12-05 上架順序與奇數日規則指派",
+   "topic": "Zeus vs Kiin 誰才是 LCK 第一上路？生涯 Bo5 剛好 7 比 7 平手！2027 兩人「完美互換」：Zeus 回 T1、Kiin 接管 HLE",
+   "why_now": "依 leader_gate 定題：外部同日新片《Zeus vs Kiin 誰是 TOP GOD》（xbJoK6zeO70）日均 9,307（爆款比 5.2x）；自家 Zeus 長片 Vsz2fNrdR58 剛修正標題破百觀看，正缺一支高含金量數據科普短片直接灌流，並避開已做過的 LCK 奢侈稅與紅牛三年戰績。",
+   "first_frame": "Zeus 穿 T1 白隊服高舉世界賽獎盃（c1 的 43s）快切 Kiin 穿 GEN 隊服眼神殺特寫（c2 的 15s），疊紅藍對決大字「Bo5 剛好 7：7！|誰才是LCK第一上路？」",
+   "no_context_ok": true,
+   "no_context_reason": "「兩大頂尖上路 Bo5 剛好 7 比 7 打平、一人連拿兩座世界賽、一人剛拉出六連勝卻獨缺世界冠、2027 還正好互換戰隊」像灌籃高手宿命對決，非重度粉絲也能秒看懂。",
+   "angle": "一個是 22 歲手握兩座世界賽的爆發天才，一個是 27 歲統治 LCK 的全能老將——翻開官方交手紀錄，Zeus 跟 Kiin 生涯 14 次 Bo5 竟然剛好 7 比 7 完全平手！更扯的是 2027 兩人直接互換舞台：Zeus 回家 T1，Kiin 空降接下他在 HLE 的位子！",
+   "title_ideas": [
+    "生涯 Bo5 剛好 7 比 7 平手！Zeus 回 T1、Kiin 接管 HLE，2027 誰才是 LCK 第一上路？ #Shorts",
+    "Zeus 兩冠世界賽 vs Kiin Bo5 六連勝反殺！2027 宿命互換，誰能打破 7 比 7 僵局？ #Shorts"
+   ],
+   "next_hook": "T1 Zeus回家了，明年誓言為LCK討回顏面!（自家 9 分鐘深度長片 Vsz2fNrdR58，點左下角看完整故事）",
+   "poll_question": "2027 T1 Zeus 對決 HLE Kiin，你看好誰打破生涯 Bo5「7 比 7」平手僵局？A. 回老東家 T1 的大賽之王 Zeus / B. 聯手 Canyon 接管 HLE 的全能王 Kiin",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "report",
+     "text": "Leaguepedia ScoreboardPlayers 官方賽事資料庫（2026-12-03 實查全生涯交手紀錄）：Zeus 與 Kiin 生涯共交手 120 局（Zeus 51 勝 vs Kiin 69 勝）、39 個系列賽（Zeus 15 勝 vs Kiin 24 勝）；其中 14 次 Bo5 剛好「7 勝 7 敗」完全平手！前半段 2022–2025 年初 Zeus 先搶 7 勝 1 敗（含 2022–2023 四連勝、2024 世界賽四強 T1 3:1 GEN、2025 LCK Cup 兩度 3:2 GEN），但從 2025 Road to MSI 起 Kiin 拉出一波恐怖 Bo5 六連勝反殺扳平（2025 Road to MSI 3:2、2025 LCK 決賽 3:1、2025 世界賽八強 GEN 3:1 HLE、2026 LCK Cup 3:0、2026 LCK 季後賽兩度 3:1 HLE），另 2026 世界賽瑞士輪 GEN 亦 1:0 擊敗 HLE。",
+     "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=ScoreboardPlayers%3DSP1%2CScoreboardPlayers%3DSP2%2CScoreboardGames%3DSG&fields=SG.DateTime_UTC%3DDT%2CSG.Tournament%3DTourney%2CSG.MatchId%3DMatchId%2CSP1.Team%3DZeusTeam%2CSP1.PlayerWin%3DZeusWin%2CSP2.Team%3DKiinTeam%2CSP2.PlayerWin%3DKiinWin&where=SP1.Link%3D%27Zeus%27+AND+SP2.Link%3D%27Kiin%27+AND+SP1.Team%21%3DSP2.Team&limit=500&join_on=SP1.GameId%3DSP2.GameId%2CSP1.GameId%3DSG.GameId&order_by=SG.DateTime_UTC+ASC",
+     "time_tw": "2026-12-03 20:49",
+     "checked_by": "Python 直接拉取 Leaguepedia Cargo API 120 局逐場統計核對"
+    },
+    {
+     "id": "F2",
+     "level": "report",
+     "text": "Leaguepedia Zeus 條目與賽事紀錄（2026-12-03 實查）：Zeus（崔祐齊，2004-01-31 生，22 歲）生涯主要冠軍包含 2 座世界賽冠軍（2023、2024 T1）、1 座 MSI 冠軍（2026 HLE 3:2 BLG）、1 座 First Stand 冠軍（2025 HLE）、1 座電競世界盃 EWC 冠軍（2024 T1）、2 面亞運金牌（2022 杭州、2026 愛知-名古屋），以及 2022 LCK 春季賽、2025 LCK Cup 冠軍。",
+     "url": "https://lol.fandom.com/wiki/Zeus/Tournament_Results",
+     "url2": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID,Name,Team,Role,Birthdate,Contract,Age&where=ID%3D%27Zeus%27",
+     "time_tw": "2026-12-03 21:03",
+     "checked_by": "Leaguepedia parse API + Players Cargo API 實查"
+    },
+    {
+     "id": "F3",
+     "level": "report",
+     "text": "Leaguepedia Kiin 條目與賽事紀錄（2026-12-03 實查）：Kiin（金基仁，1999-05-28 生，27 歲）生涯主要冠軍包含 4 座 LCK 國內冠軍（2024 LCK 春季賽 3:2 T1、2025 LCK 季後賽 3:1 HLE、2026 LCK Cup 3:0 BFX、2026 LCK 季後賽 3:1 HLE）、2 座 MSI 連霸冠軍（2024、2025 GEN）、1 座電競世界盃 EWC 冠軍（2025 GEN）；世界賽最佳成績為 2026 亞軍（GEN 1:3 BLG；2024、2025 皆四強），獨缺世界賽獎盃。",
+     "url": "https://lol.fandom.com/wiki/Kiin/Tournament_Results",
+     "url2": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID,Name,Team,Role,Birthdate,Contract,Age&where=ID%3D%27Kiin%27",
+     "time_tw": "2026-12-03 21:03",
+     "checked_by": "Leaguepedia parse API + Players Cargo API 實查"
+    },
+    {
+     "id": "F4",
+     "level": "official",
+     "text": "T1 官方 YouTube 2026-11-25 影片《Welcome Back Home, Zeus》與韓媒 Inven `[오피셜]` 報導官宣 Zeus 離開效力兩年的 HLE，簽約至 2029-11-19 重返 T1，與 Oner、Faker、Peyz、Keria 組成 2027 陣容。",
+     "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+     "url2": "https://www.inven.co.kr/webzine/news/?news=323842&site=lol",
+     "time_tw": "2026-12-03 21:09",
+     "checked_by": "T1 官方 YouTube + Inven 323842 核對"
+    },
+    {
+     "id": "F5",
+     "level": "official",
+     "text": "Hanwha Life Esports 官方 YouTube 2026-11-26 影片《HLE OFFICIAL #2》（高空跳傘展開橘色布條 KIIN WELCOME 2027）與韓媒 Inven `[오피셜]` 報導（記者 김홍제）官宣前 Gen.G 上路 Kiin 加盟 HLE，正好接替 Zeus 的上路位置，並與前 GEN 搭檔 Canyon 重組上野、搭檔 Zeka 與 Gumayusi。",
+     "url": "https://www.youtube.com/watch?v=HC1UHGlhjt0",
+     "url2": "https://www.inven.co.kr/webzine/news/?news=323897&site=lol",
+     "time_tw": "2026-12-03 21:11",
+     "checked_by": "HLE 官方 YouTube + Inven 323897 全文讀取"
+    },
+    {
+     "id": "F6",
+     "level": "official",
+     "text": "Gen.G Esports 官方 YouTube 2026-11-20 發布《Thank You, Kiin》正式告別效力三年（2024–2026）的上路 Kiin。",
+     "url": "https://www.youtube.com/watch?v=PbUKlL4CmVc",
+     "time_tw": "2026-12-03 21:14",
+     "checked_by": "本地快取 geng_kiin.mp4 peek 確認"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+     "local_cache": "data/cache/kr_20261127/t1_zeus_home.mp4",
+     "start": 35.0,
+     "end": 45.0,
+     "sees": "35s Zeus 黑衣背影望向巨幕上的 2023/2024 T1 奪冠回憶 → 39s 舞台煙火 WORLD CHAMPIONS → 43s Zeus 與 T1 隊友合力高舉世界賽獎盃（peek 35s、39s、43s 格確認，全新未使用時段，無內嵌字幕）。",
+     "says_ko": "無對白（官方配樂，靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "T1 官方 YouTube（Welcome Back Home, Zeus）",
+     "use": "開場鉤子＋介紹 Zeus 兩座世界賽＋2026 MSI 大賽榮譽（標註 2023–2024 Worlds）"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=PbUKlL4CmVc",
+     "local_cache": "data/cache/kr_20261127/geng_kiin.mp4",
+     "start": 14.0,
+     "end": 18.5,
+     "sees": "15s Kiin 穿 Gen.G 隊服戴耳機專注凝視螢幕的帥氣近景特寫，無內嵌韓文字幕，右上角有 GEN 標誌（peek 15s 確認；另 50–53s 為 Kiin 舉 LCK 冠軍盃畫面，無韓文字幕）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "watermark": "右上角 GEN 標誌（保留不遮蓋）",
+     "credit": "Gen.G 官方 YouTube（Thank You, Kiin）",
+     "use": "對切介紹 Kiin 4 座 LCK＋2 連霸 MSI 統治力（可接 50–53s 舉盃畫面，標註 2024–2026 GEN）"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=yZKi0i1aA7U",
+     "start": 217.0,
+     "end": 221.5,
+     "sees": "2025 世界賽八強 HLE vs GEN 官方宣傳片：Zeus 穿黑色 HLE 隊服站在上海東方明珠塔夜景前仰望特寫（peek 218s 格確認；另 259–263s 為 Zeus 正面凝視鏡頭，皆無字幕）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "LoL Esports 官方 YouTube（2025 世界賽宣傳片）",
+     "use": "講兩人 2025–2026 轉折期（Zeus 在 HLE 先贏 2025 LCK Cup 搶到 Bo5 7:1，隨後遭 Kiin 反殺；標註 2025 Worlds）"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=yZKi0i1aA7U",
+     "start": 247.5,
+     "end": 255.5,
+     "sees": "2025 世界賽八強官方宣傳片：Kiin 與 Chovy 等 Gen.G 五人穿白外套站上上海高樓天台對峙感鏡頭（peek 248s、254s 格確認，無字幕）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "LoL Esports 官方 YouTube（2025 世界賽宣傳片）",
+     "use": "講 Kiin 自 2025 年中拉出 Bo5 六連勝把戰績追成 7 比 7 平手（標註 2025 Worlds）"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=HC1UHGlhjt0",
+     "local_cache": "data/cache/kr_20261127/hle_kiin.mp4",
+     "start": 80.0,
+     "end": 88.0,
+     "sees": "80–85s HLE 官宣片夕陽高空跳傘一躍而下（peek 80s、85s 確認）＋可銜接 110–113.5s 地面巨幅橘色布條「KIIN WELCOME 2027」（peek 110s 確認，無字幕）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "Hanwha Life Esports 官方 YouTube（HLE OFFICIAL #2）",
+     "use": "講 2027 宿命互換：Zeus 回家 T1、Kiin 空降接管 HLE 上路並重聚 Canyon，結尾拋出 7:7 誰能打破僵局＋導流長片 Vsz2fNrdR58"
+    }
+   ],
+   "cards": [
+    "直式卡 1（card.py 1080x1920, inline: true, title 留空）：Zeus vs Kiin 生涯對決｜總局數：Zeus 51－69 Kiin｜Bo5 總戰績：7：7 平手｜2022–25初：Zeus 7：1｜2025中–26：Kiin 6連勝追平（來源：Leaguepedia）",
+    "直式卡 2（card.py 1080x1920, inline: true, title 留空）：2027 宿命互換舞台｜Zeus 22歲：2冠世界賽＋26 MSI → 回T1｜Kiin 27歲：4座LCK＋2連霸MSI → 接HLE｜唯一懸念：誰先拿第8勝？（來源：Leaguepedia）"
+   ],
+   "cover": "建議用 c1 的 43s（Zeus 舉世界賽盃）或 c2 的 15s（Kiin 眼神特寫）或雙拼構圖，tag 填「電競科普」（藍 #3B82F6，照 series.json），大字「Bo5剛好7比7|誰是第一上路？」（每行 ≤7 字）。",
+   "copyright_risk": "中～高：T1／Gen.G／HLE 官方影片（中）＋LoL Esports 2025 世界賽宣傳片（高；全片靜音配我們自己的旁白與配樂，總長嚴控 48–55 秒，舊賽季畫面標年份）。",
+   "suggest": {
+    "mode": "narrated（熱血數據科普＋2 張直式對決卡交錯官方畫面）",
+    "length": "48–55 秒（std）",
+    "look": "impact 或 news（與 kr01、kr03 錯開）",
+    "sub_font": "kai"
+   },
+   "editor_notes": [
+    "念法硬規則：Kiin 鎖定念「King（ㄎㄧㄥˋ）」、Canyon 念英文 canyon、Zeka 念「賊卡」、Gumayusi 念「姑媽U喜」（assets/tts_pronunciation.json 已鎖定，絕不可動）。",
+    "所有數字一律照 F1–F3 Leaguepedia 實查：120 局（51-69）、39 系列賽（15-24）、14 次 Bo5（7-7 平手）、Kiin 近期 Bo5 六連勝、Zeus 22 歲（2冠世界賽＋2026 MSI）、Kiin 27 歲（4座 LCK＋2024/2025 MSI＋2026 世界賽亞軍）。",
+    "直式數據卡照規範：1080x1920、inline: true、title 留空；若用 impact 記得 scale: 0.9。",
+    "結尾直接導流自家長片《T1 Zeus回家了，明年誓言為LCK討回顏面!》（Vsz2fNrdR58），不要提紅牛盃（避免與 W49／kr03b 撞題）。"
+   ]
+  },
+  {
+   "id": "kr03a",
+   "standby_slot": "kr03",
+   "standby_variant": "a_krx_official_skeleton",
+   "do_not_edit_until_leader_decision": true,
+   "decision_time_tw": "2026-12-04 18:30（待 12-04 18:00 TW / 19:00 KST KRX 官方公布結果，由領導者決定剪 kr03a 或 kr03b）",
+   "priority": 3,
+   "urgent": true,
+   "series": "lck_news",
+   "length_class": "std",
+   "ab_notes": "若 12-04 晚（20:00 後）插隊上架：依 leader_gate E1=A（當天 kr02 為 E1=B）、E3=B（12-04 偶數日）；若跨日 12-05 上架則依奇數日 E3=A",
+   "topic": "【Standby A｜KRX 官宣版骨架】12/4 台灣 18:00（KST 19:00）KIWOOM DRX 官宣速報：【待官宣確認是否為世界冠軍 Viper 回歸 LCK】",
+   "why_now": "KIWOOM DRX 預告 12.04 19:00 KST（台灣 18:00）發布 NEWS；若官宣 2026 世界冠軍下路 Viper 回歸 LCK，屬休賽期最後一張最大骨牌，2 小時內插隊直剪可承接 12-03 破 1,421 觀看的 Diable 前集（HoEkEdQZkDA）並導流長片 x3cyx2HiMeg。截至 12-03 21:00 尚未官宣，未經領導者確認官方來源前嚴禁開剪。",
+   "official_sources_only_for_confirmation": [
+    "KIWOOM DRX 官方 X：@DRX_LCK（由領導者 Chrome 於 12-04 18:00 TW 核對）",
+    "KIWOOM DRX 官方 YouTube：https://www.youtube.com/channel/UC5WN-znPsJK0BbA8aHxZHWQ（12-03 20:52 實查最新影片與 Shorts 尚未官宣）",
+    "KIWOOM DRX 官網：https://www.drx.gg/news/",
+    "LCK 官方頻道／網站：https://www.youtube.com/@LCK 、https://lolesports.com/ko-KR/lolesports/news"
+   ],
+   "first_frame": "【待官宣】優先放 12-04 KRX 官方官宣影片／圖卡最吸睛一格；若無新影片，用已預載的 Viper 藍光 WORLDS 看板側臉特寫（c1 的 352–354s），疊大字「【待官宣】Viper回LCK！|官宣加盟KRX」",
+   "no_context_ok": true,
+   "no_context_reason": "「剛在中國拿世界冠軍的頂級韓援，轉頭官宣回韓國加盟新戰隊，原位子還傳出交給 19 歲五殺過他的新人」戲劇張力滿點。",
+   "angle": "【骨架含待官宣占位】剛拿下 2026 世界賽冠軍的 Viper 終於揭曉去向！KIWOOM DRX 在 12 月 4 日晚間正式官宣【待官宣：選手名單／合約年限／官方原話】——前幾天韓媒 Inven 才報導 19 歲新人 Diable 傳接替他在 BLG 的位置，如今【待官宣：Viper 正式回歸 LCK／KRX 2027 新陣容】，2027 LCK 最後一塊拼圖正式到位！",
+   "script_skeleton_placeholders": [
+    "【0–6s 開頭重擊】出大事了！2026 世界冠軍下路 Viper 動向正式定案——KIWOOM DRX 剛剛官宣【待官宣：正式加入／合約細節】！",
+    "【6–18s 回扣前集 Diable】就在幾天前，韓媒 Inven 才報導在 First Stand 當著 Viper 面拿五殺的 19 歲新人 Diable，傳出簽約一年接替他的 BLG 位置（接 c4 已預載 Diable 五殺片段）。",
+    "【18–34s 拆解 KRX 官宣重點】而今天台灣晚上六點，由韓國 Kiwoom 證券冠名的 KIWOOM DRX 正式揭牌：【待官宣：完整已官宣選手與教練名單，嚴禁把未官宣的 Scout／Lucid 傳聞寫成官宣】。",
+    "【34–48s 2027 格局與導流】Viper 上個月才隨 BLG 3 比 1 擊敗 Gen.G 奪下 2026 世界冠軍（接 c2 奪冠片段），如今【待官宣：重返 LCK 正面硬剛 T1 Zeus 與 HLE Kiin＋Gumayusi】！完整離隊始末點左下角看長片！"
+   ],
+   "title_ideas": [
+    "【待官宣確認】官宣了！世界冠軍 Viper 重返 LCK 加盟 KRX，2027 豪門最後一塊拼圖到位！ #Shorts",
+    "【待官宣確認】Viper 真的回韓國了！KRX 12/4 壓軸官宣，明年直接硬剛 T1、HLE！ #Shorts"
+   ],
+   "next_hook": "BLG 奪冠慶功宴翻車與 Viper 離隊始末（自家長片 x3cyx2HiMeg）＋前集《五殺過 Viper 傳接他 BLG 位子》（HoEkEdQZkDA）",
+   "poll_question": "【待官宣確認】世界冠軍 Viper 正式回歸 LCK 加盟 KRX，你看好他們 2027 打到哪？A. 直接殺進世界賽爭冠 / B. 季後賽黑馬但難撼動 T1、HLE / C. 看隊友磨合再說",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "【待官宣占位】12-04 台灣 18:00（19:00 KST）KRX 官方發布後，由領導者填入官方 X（@DRX_LCK）／KIWOOM DRX 官方 YouTube（UC5WN-znPsJK0BbA8aHxZHWQ）／LCK 官方公告網址與正式官宣原文（未官宣前嚴禁開剪）。",
+     "url": "https://www.youtube.com/channel/UC5WN-znPsJK0BbA8aHxZHWQ",
+     "time_tw": "2026-12-03 20:52",
+     "checked_by": "yt-dlp 12-03 20:52 實查 KIWOOM DRX 官方頻道最新影片與 Shorts 尚未官宣"
+    },
+    {
+     "id": "F2",
+     "level": "official",
+     "text": "2026-03-19 DRX 官方公告與韓國券商 Kiwoom 證券簽署冠名贊助 MOU，戰隊品牌升級為「KIWOOM DRX（簡稱 KRX）」。",
+     "url": "https://www.drx.gg/news/?bmode=view&idx=170456386",
+     "time_tw": "2026-12-03 21:00",
+     "checked_by": "DRX 官方網站公告（延用 12-03 查證）"
+    },
+    {
+     "id": "F3",
+     "level": "report",
+     "text": "Leaguepedia Players Cargo API（2026-12-03 20:49 實查）：Kiwoom DRX 目前一軍選手欄位完全清空（僅列經理 cCarter、Dopani 與教練 Saroo）；BLG 頁面上 Viper（Park Do-hyeon）合約到期日為 2026-11-17；Diable（Nam Dae-geun）目前團隊欄為空（自由人狀態）。",
+     "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=Players&fields=ID,Name,Team,Role,Contract&where=ID%3D%27Viper%20(Park%20Do-hyeon)%27%20OR%20ID%3D%27Diable%27%20OR%20Team%3D%27Kiwoom%20DRX%27%20OR%20Team%3D%27Bilibili%20Gaming%27",
+     "time_tw": "2026-12-03 20:49",
+     "checked_by": "Python 直接拉取 Leaguepedia Cargo API 實查"
+    },
+    {
+     "id": "F4",
+     "level": "official",
+     "text": "Viper 隨 BLG 於 2026-11-14 奪下 2026 世界賽冠軍（決賽 3-1 擊敗 Gen.G，LCK 官方 G4 精華 huFH_r9JjPA 760–784s 推爆主堡與奪冠畫面）。",
+     "url": "https://www.youtube.com/watch?v=huFH_r9JjPA",
+     "url2": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+     "time_tw": "2026-12-03 21:16",
+     "checked_by": "已下載至 data/cache/kr_20261204_krx/ 並本地 peek 確認"
+    },
+    {
+     "id": "F5",
+     "level": "report",
+     "text": "韓媒 Inven 2026-11-30 報導（news=323996）：19 歲下路 Diable（南大根）傳出與 BLG 簽下 1 年約接替 Viper（尚未官宣，旁白須標「據韓媒 Inven 報導」）；Diable 曾於 2026-03-16 First Stand 小組賽對 BLG 第 2 局以吉茵珂絲在 Viper 面前拿下五殺（LCK 官方精華 CD7_8Iwc2YA 1085s）。",
+     "url": "https://www.inven.co.kr/webzine/news/?news=323996&site=lol",
+     "url2": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+     "time_tw": "2026-12-03 21:16",
+     "checked_by": "Inven 323996 核對＋已下載 diable_fs2026_penta_1070_1096.mp4 並 peek 1085s 確認"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+     "local_cache": "data/cache/kr_20261204_krx/viper_worlds2026_teaser_340_356.mp4",
+     "start": 340.0,
+     "end": 355.0,
+     "sees": "已下載並 peek：340–342s Knight 與 Viper 背面球衣「VIPER 朴到贤」望向 WORLDS 26 巨幕 → 348s Viper 背面特寫 → 350s 暖光正臉 → 352–354s 藍光 WORLDS 招牌前電影級側臉特寫（無字幕）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+     "use": "Viper 霸氣登場視覺鉤子（若 12-04 KRX 釋出官方歡迎片，開場優先切官方新片）"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=huFH_r9JjPA",
+     "local_cache": "data/cache/kr_20261204_krx/viper_worlds2026_g4win_760_786.mp4",
+     "start": 760.0,
+     "end": 784.0,
+     "sees": "已下載並 peek：760–764s 2026 世界賽決賽 G4 BLG 推爆 GEN 主堡 → 768–772s BLG 全員相擁 → 776–780s 巨幕 VICTORY BLG 與左下「Bilibili Gaming WORLDS 2026 CHAMPION」Viper 笑容（標註 2026 Worlds）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "LCK 官方 YouTube（2026 世界賽決賽 G4）",
+     "use": "交代 Viper 剛奪 2026 世界冠軍的身價與份量"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=YH8EfCcgxHs",
+     "local_cache": "data/cache/kr_20261204_krx/viper_worlds2026_interview_243_249.mp4",
+     "start": 243.0,
+     "end": 246.5,
+     "sees": "已下載並 peek：243–246s Viper 穿白色 BLG 隊服正對鏡頭受訪近景（247s 切為 Chovy 背影，務必在 246.5s 前切走，無字幕）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "LCK 官方 YouTube（2026 世界賽決賽預告）",
+     "use": "配轉會官宣旁白近景"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA",
+     "local_cache": "data/cache/kr_20261204_krx/diable_fs2026_penta_1070_1096.mp4",
+     "start": 1072.0,
+     "end": 1087.0,
+     "sees": "已下載並 peek：2026 First Stand BFX vs BLG 第 2 局，1073s 擊殺 BLG ON → 1082s QUADRA KILL! → 1085s 螢幕上方跳出巨幅「PENTAKILL!」，左下為 BLG Viper 選手鏡頭、右下為 BFX Diable 選手鏡頭（標註 2026 First Stand）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "LCK 官方 YouTube（2026 First Stand 精華）",
+     "use": "回扣前集 Diable 傳接 BLG 位置（須標「據韓媒 Inven 報導」；英雄名吉茵珂絲）"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=99qTpnrM5GU",
+     "local_cache": "data/cache/kr_20261204_krx/krx_1204_teaser_53_60.mp4",
+     "start": 54.2,
+     "end": 59.0,
+     "sees": "已下載並 peek：54–58s 左側為 KIWOOM DRX 藍色官方預告圖「12.04 19:00 NEWS」與舉牌吉祥物（53s 另有 KTX 照片，嚴格從 54.2s 起切；官宣後若 KRX 官方發新圖卡／影片，優先替換）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": true,
+     "credit": "KIWOOM DRX 官方預告（經 YouTube 붐바야 轉載）",
+     "use": "銜接 12/4 18:00 官宣揭牌畫面（開官宣新圖後可替換）"
+    }
+   ],
+   "cover": "【待官宣】優先放 12-04 KRX 官方發布圖／影片格，或用 c1 的 353s Viper 側臉特寫，tag 填「LCK快報」（紅 #E11D48，照 series.json），大字「Viper官宣回LCK|加盟KRX震撼彈」（≤7 字／行）。",
+   "copyright_risk": "高：含 LCK 官方賽事轉播與宣傳片（全片靜音配我們自己的旁白與配樂，總長嚴控 46–56 秒，舊賽事畫面標註 2026 Worlds／2026 First Stand）。",
+   "suggest": {
+    "mode": "narrated（快節奏官宣速報＋1 張 KRX 官方陣容直式卡）",
+    "length": "46–56 秒（std）",
+    "look": "news（與 kr01、kr02 錯開）",
+    "sub_font": "wenkai"
+   },
+   "editor_notes": [
+    "⚠️ 未經領導者於 12-04 18:30 確認 KRX 官方 X／YouTube／LCK 官宣前，嚴禁開剪本版！",
+    "5 段合法素材已全數預先下載至 data/cache/kr_20261204_krx/，官宣一出可直接 2 小時內上線。",
+    "只寫 KRX 官方有正式公布的選手；若 Scout、Lucid 尚未同時官宣，絕不可寫進官宣名單（頂多標「據韓媒國民日報先前報導傳出」或乾脆不提）。",
+    "Diable 念「迪亞布」、英雄名 Jinx 念「吉茵珂絲」；回扣前集 HoEkEdQZkDA 並導流長片 x3cyx2HiMeg。"
+   ]
+  },
+  {
+   "id": "kr03b",
+   "standby_slot": "kr03",
+   "standby_variant": "b_redbull_t1_preview",
+   "do_not_edit_until_leader_decision": true,
+   "decision_time_tw": "2026-12-04 18:30（若 KRX 18:00 未官宣 Viper，立即啟動本版於 12-05 開賽前優先上架）",
+   "priority": 3,
+   "urgent": false,
+   "series": "lck_news",
+   "length_class": "std",
+   "ab_notes": "若 12-04 18:30 確認 KRX 未官宣而啟動本版：排 12-05 開賽前（白天）優先上架，依 12-05 奇數日規則 E3=A，E1 依當日上架順位；先綁長片 1DsmJmlKfG8，待 12-06 W49 紅牛盃長片上線後統一改綁 W49",
+   "topic": "【Standby B｜紅牛盃 T1 賽前焦點】明晚巴塞隆納開打！少了 Zeus、Keria 的 T1 連戰歐洲三強，三大必看對決與雙時區賽程一次看",
+   "why_now": "2026-12-05 巴塞隆納紅牛盃（Red Bull League of Its Own 2026）開戰在即，韓媒 Inven 12-03 剛發 SOOP 官方直播新聞稿（news=324168），Leaguepedia 也補齊 G2（含 Rooster、Lyncas、Mikyx）、KC（前 T1 上路 Canna）、Movistar KOI 完整名單與賽程時間；與 12-01 舊片（紅牛三年滑坡）完全切不同角度，聚焦「明晚三場 Bo1 對手名單＋恩怨焦點＋雙時區時間表」，順勢幫 12-06 W49 紅牛盃長片暖身。",
+   "first_frame": "官方紅牛盃「T1 VS G2 ESPORTS」對陣主視覺（c1 的 34s）快切 Rekkles 穿 T1 隊服與 Untara 戴提摩帽同框 Faker（c3、c4），疊紅白大字「明晚開打！|T1紅牛盃三大焦點」",
+   "no_context_ok": true,
+   "no_context_reason": "「世界冠軍 T1 遠征巴塞隆納，少了兩大主力改派前成員救火，明晚連打三場老對手，直接給你時間表和看點」——賽前攻略型快報，新舊觀眾都能直接收藏等看直播。",
+   "angle": "巴塞隆納紅牛盃 12 月 5 日開打！少了因行程缺席的 Zeus 和 Keria，T1 派出 Faker、Oner、Peyz 聯手 Untara 和 Rekkles 連戰歐洲三強——明晚最炸的三個看點全部到齊：前 T1 上路 Canna 領軍 KC、Rekkles 重逢 2021 G2 老隊友 Caps 和 Mikyx、最後壓軸踢館地主 KOI！",
+   "title_ideas": [
+    "明晚巴塞隆納開打！少了 Zeus、Keria 的 T1 連戰歐洲三強，紅牛盃三大必看焦點！ #Shorts",
+    "Rekkles 重逢老隊友 Caps、Untara 單挑前 T1 上路 Canna！12/5 紅牛盃 T1 賽程懶人包 #Shorts"
+   ],
+   "next_hook": "12/6 晚間 19:00 上架《巴塞隆納紅牛盃 T1 完整復盤》長片（W49），賽後第一時間全拆解！（目前先綁長片 1DsmJmlKfG8，W49 上線後改綁）",
+   "poll_question": "明晚紅牛盃少了 Zeus 和 Keria，你最期待 T1 哪一場 Bo1 對決？A. T1 vs KC（Untara 對決前 T1 上路 Canna） / B. T1 vs G2（Rekkles 穿 T1 戰袍碰老隊友 Caps） / C. T1 vs MKOI（壓軸踢館西班牙地主）",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "Red Bull Gaming 官方 X 於 2026-11-27 公布 2026 巴塞隆納紅牛盃（05.12.2026）T1 出賽名單：上路 Untara（官方稱「our favorite Teemo player enters the top lane」）、打野 Oner、中路 Faker、下路 Peyz、輔助 Rekkles；Zeus（加入 T1 前排定行程）與 Keria（比賽日期確定前排定行程）因個人行程缺席。",
+     "url": "https://x.com/redbullgaming/status/2126257247974039763",
+     "time_tw": "2026-12-03 20:55",
+     "checked_by": "Twitter oEmbed API HTTP 200 實查原文一致"
+    },
+    {
+     "id": "F2",
+     "level": "official",
+     "text": "Red Bull Gaming 官方 X 2026-09-20 公告（status/2101717751211368519）與官網活動頁確認：2026 Red Bull League of Its Own 首度移師西班牙巴塞隆納 Olímpic Arena（Badalona），2026-12-05 由 T1 對戰歐洲頂尖戰隊。",
+     "url": "https://x.com/redbullgaming/status/2101717751211368519",
+     "url2": "https://www.redbull.com/int-en/events/red-bull-league-of-its-own/",
+     "time_tw": "2026-12-03 20:55",
+     "checked_by": "Twitter oEmbed API 核對原文（註：redbull.com 對爬蟲回 403，瀏覽器可開）"
+    },
+    {
+     "id": "F3",
+     "level": "report",
+     "text": "韓媒 Inven 2026-12-03 16:17 KST 報導（記者 윤서호）：SOOP 負責 12 月 5 日巴塞隆納 Olímpic Arena Badalona 紅牛盃韓國官方直播（金秀彬主播、Kuro、Nuclear 解說），確認四支戰隊為 T1、Karmine Corp（KC）、Movistar KOI（MKOI）、G2 Esports，Rekkles 將再度與 T1 選手並肩作戰。",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324168&site=lol",
+     "time_tw": "2026-12-03 21:11",
+     "checked_by": "直接抓取 Inven 324168 全文確認"
+    },
+    {
+     "id": "F4",
+     "level": "report",
+     "text": "Leaguepedia 2026 紅牛盃 MatchSchedule 與 TournamentPlayers API（2026-12-03 20:49 實查；皆為單局 Bo1 表演賽，UTC 換算雙時區）：① 開幕戰 MKOI vs KC：12/05 13:30 UTC（台灣 12/05 21:30／KST 22:30）；② MKOI vs G2：14:30 UTC（台灣 22:30／KST 23:30）；③ 法國隊 vs 西班牙隊：15:30 UTC（台灣 23:30／KST 12/06 00:30）；④ T1 vs Karmine Corp（Canna、SkewMond、kyeahoo、Caliste、Busio）：12/05 16:30 UTC（台灣 12/06 00:30／KST 01:30）；⑤ T1 vs G2 Esports（Rooster、Lyncas、Caps、Hans Sama、Mikyx）：12/05 17:30 UTC（台灣 12/06 01:30／KST 02:30）；⑥ T1 vs Movistar KOI（BrokenBlade、Elyoya、Jojopyun、Carzzy、Alvaro）：12/05 18:30 UTC（台灣 12/06 02:30／KST 03:30）。【註：社群另有台灣 22:00 開打／T1 01:00 登場版本，相差 30 分鐘，開剪前請領導者以 Chrome 核對 Red Bull 官網最終時刻表。】",
+     "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own",
+     "url2": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=MatchSchedule&fields=DateTime_UTC,Team1,Team2,BestOf,OverviewPage&where=OverviewPage%3D%272026%20Red%20Bull%20League%20of%20Its%20Own%27&order_by=DateTime_UTC%20ASC",
+     "url3": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=TournamentPlayers&fields=Team,Player,Role,Flag&where=OverviewPage%3D%272026%20Red%20Bull%20League%20of%20Its%20Own%27",
+     "time_tw": "2026-12-03 20:49",
+     "checked_by": "Leaguepedia Cargo API MatchSchedule + TournamentPlayers 實查"
+    },
+    {
+     "id": "F5",
+     "level": "report",
+     "text": "Leaguepedia 賽事歷史紀錄：Rekkles 於 2021 年效力 G2 Esports 與 Caps（中路）、Mikyx（輔助）為隊友，2023-12 起曾加入 T1 二隊；KC 上路 Canna 亦曾於 2020–2021 效力 T1 一軍。另 T1 2024 巴黎紅牛盃亦有 Untara 與 Rekkles 同場出賽。",
+     "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=TournamentPlayers&fields=Link,Team,OverviewPage,Role&where=Link%3D%27Rekkles%27%20AND%20Team%3D%27G2%20Esports%27",
+     "url2": "https://lol.fandom.com/wiki/Canna",
+     "time_tw": "2026-12-03 20:55",
+     "checked_by": "Leaguepedia Cargo API + 維基頁核對"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=DZDsrh-inWY",
+     "local_cache": "data/cache/kr_20261127/redbull_loio.mp4",
+     "start": 33.5,
+     "end": 37.5,
+     "sees": "紅牛盃官方藍紫閃電背景「T1 VS G2 ESPORTS」對陣視覺卡（本地快取 peek 34s 確認，無字幕）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "Red Bull Esports 官方 YouTube",
+     "use": "開場 3 秒鉤子主視覺（標註歷屆紅牛盃畫面）"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=DZDsrh-inWY",
+     "local_cache": "data/cache/kr_20261127/redbull_loio.mp4",
+     "start": 37.5,
+     "end": 41.5,
+     "sees": "紅牛盃 T1 實戰語音畫面（下方排開 T1 五人鏡頭含 Oner、Faker、Peyz，中央顯示 Oner: Woooah!，本地快取 peek 38s 確認，標註 2025 慕尼黑）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "Red Bull Esports 官方 YouTube（2025 慕尼黑）",
+     "use": "帶出今年 T1 核心三人組 Faker、Oner、Peyz 領軍遠征西班牙"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=9RuODM44Kpc",
+     "local_cache": "data/cache/redbull_long/untara_780_830.mp4",
+     "start": 818.0,
+     "end": 826.5,
+     "sees": "本地快取 untara_780_830.mp4 的 38–46.5s：Untara 戴招牌綠色提摩帽與 Faker 並排視訊框開心大笑（peek 38s、42s、46s 確認，無大字壓臉，右下小聊天室可 zoom 避開）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "YouTube @Untara",
+     "use": "介紹救火上路 Untara（官方認證『最愛提摩玩家』，首戰將對決前 T1 上路 Canna）"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=aHQkoccinj0",
+     "local_cache": "data/cache/redbull_long/welcome_rekkles.mp4",
+     "start": 113.5,
+     "end": 119.5,
+     "sees": "Rekkles 穿深藍 T1 帽 T 正面凝視鏡頭特寫（本地快取 peek 114s 確認，下緣極細英文小字可 cover_subs 霧化）；另可接 rb24_rekkles_desk.mkv（81lnMlAp_NM 25991–25994s）2024 巴黎紅牛盃坐 T1 選手席畫面（已 peek 0–2s 確認，標註 2024 巴黎）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": true,
+     "credit": "T1 官方 YouTube（Welcome, Rekkles）＋Red Bull Esports（2024 巴黎）",
+     "use": "介紹救火輔助 Rekkles 重披 T1 戰袍，對決 2021 G2 老隊友 Caps 與 Mikyx"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=DZDsrh-inWY",
+     "local_cache": "data/cache/kr_20261127/redbull_loio.mp4",
+     "start": 29.5,
+     "end": 33.0,
+     "sees": "Caps 穿紅色 G2 隊服在紅牛盃舞台微笑特寫（本地快取 peek 30s 確認；另 18–20.5s 為 BrokenBlade 舞台大笑，2026 已轉戰地主 Movistar KOI，已 peek 18s 確認，皆標註 2025 慕尼黑）。",
+     "says_ko": "無對白（靜音配旁白）",
+     "says_zh": "無對白",
+     "burned_subs": false,
+     "credit": "Red Bull Esports 官方 YouTube（2025 慕尼黑）",
+     "use": "切出歐洲三強對手臉孔（G2 Caps、MKOI BrokenBlade）搭配雙時區賽程卡收尾"
+    }
+   ],
+   "cards": [
+    "直式卡 1（card.py 1080x1920, inline: true, title 留空）：12/5 巴塞隆納紅牛盃 T1 名單｜上路：Untara（代打）｜打野：Oner｜中路：Faker｜下路：Peyz｜輔助：Rekkles（代打）｜註：Zeus、Keria 因行程缺席",
+    "直式卡 2（card.py 1080x1920, inline: true, title 留空）：T1 三戰 Bo1 賽程（台灣／KST）｜活動開打：12/5 21:30（KST 22:30）｜T1 vs KC：12/6 00:30（KST 01:30）｜T1 vs G2：12/6 01:30（KST 02:30）｜T1 vs MKOI：12/6 02:30（KST 03:30）｜來源：Leaguepedia（依實際節奏推進）"
+   ],
+   "cover": "建議挑 c1 的 34s（T1 VS G2 主視覺）或 c4 的 114s（Rekkles 穿 T1 帽 T 特寫）或 c3 的 42s（Untara 提摩帽＋Faker），tag 填「LCK快報」（紅 #E11D48，照 series.json），大字「明晚紅牛盃開打|T1連戰歐洲三強」（≤7 字／行）。",
+   "copyright_risk": "高：含 Red Bull Esports 官方轉播片段（全片靜音配我們自己的旁白與配樂，總長嚴控 46–56 秒，歷屆紅牛畫面一律標『2024 巴黎／2025 慕尼黑』）。",
+   "suggest": {
+    "mode": "narrated（明快賽前攻略＋2 張直式名單／雙時區賽程卡）",
+    "length": "46–56 秒（std）",
+    "look": "news 或 classic（與 kr01、kr02 錯開）",
+    "sub_font": "wenkai"
+   },
+   "editor_notes": [
+    "⚠️ 僅在 12-04 18:30 領導者確認 KRX 未官宣 Viper 時啟用本版！",
+    "不要重複講「T1 紅牛盃三年滑坡 4-1→2-3→1-2」（12-01 舊片與 W49 長片都在講），本支專攻「明晚最新名單＋對手恩怨（Canna、Caps＋Mikyx、地主 MKOI）＋雙時區賽程懶人包」。",
+    "嚴禁猜測 Zeus、Keria 缺席的行程內容，只照 Red Bull Gaming 官方原文講「因個人行程缺席」。",
+    "英雄名 Teemo 念台灣官方中文「提摩」；詞典已加 Hans Sama→Hans 薩瑪、Rekkles→Reckless、Leaguepedia→電競資料庫。",
+    "結尾預告 12/6 晚間上架的《巴塞隆納紅牛盃 T1 完整復盤》長片（W49），並提醒台灣觀眾設鬧鐘！"
+   ]
+  }
+ ],
+ "leader_fact_gate": {
+  "by": "Claude Code（領導者）",
+  "at": "2026-12-03 21:40",
+  "kr01": "PASS。YHHzLYWUFTA 由 yt-dlp 核對：T1 官方頻道、2026-12-03 上傳、534 秒、41,694 觀看。條件：(1) 原實況是 10 月的，旁白不准說『昨天／剛剛直播』，只能說『T1 官方最新實況精華』；(2) 合約到期年（F4）不要進旁白；(3) 片段照 brief 已經聲音對齊的秒數剪，字幕跟原聲，不跟燒錄字幕。",
+  "kr02": "PASS。領導者用 Leaguepedia Cargo API 重算：120 局 Zeus 51：Kiin 69；39 個系列賽 15：24；14 場 Bo5 剛好 7：7（Zeus 先 7-1、Kiin 再 6 連勝）。也核對了 MSI 2026 冠軍是 HLE、Worlds 2026 亞軍是 GEN、2025 LCK 季後賽『決賽』GEN 3:1 HLE、Worlds 2025『八強』GEN 3:1 HLE。條件：(1) 旁白必須同時講整體系列賽 Kiin 24：15 領先，不能只講 7：7 讓人以為整體平手；(2) 講『五戰三勝的 Bo5』，第一次出現要說清楚；(3) 獎盃清單最多講 2–3 項（Zeus 兩座世界冠軍、Kiin 還沒拿過世界冠軍），其餘不要堆。",
+  "kr03": "等 12-04 18:30 領導者決定 a 或 b；kr03b 賽程時刻由領導者用 Chrome 核對紅牛官網後再放行。",
+  "kr03b_time": "領導者 12-03 21:50 用 Chrome 讀紅牛官網 https://www.redbull.com/int-en/events/red-bull-league-of-its-own：只寫『5 December 2026 14:00 UTC』＝台灣 12/5 22:00／KST 23:00 活動開始，地點 Olímpic Arena Badalona，對手 Movistar KOI、G2、Karmine Corp。官網沒有逐場時刻；Leaguepedia 13:30 UTC 和官網差 30 分。規則：旁白和字卡只寫『台灣 12/5 晚上 10 點開始，T1 三場在 12/6 凌晨』，不准寫單場幾點幾分。",
+  "kr03a_krx_1204": {
+   "time": "2026-12-04 18:35",
+   "by": "Claude Code（Chrome 親自讀 KRX 官方 X @DRX_LCK）",
+   "status": "官宣完成（領導者 12-04 19:05 Chrome 確認）：教練團、上路、輔助、打野、中路、下路共 7 則",
+   "official_facts": [
+    {
+     "id": "K1",
+     "level": "official",
+     "text": "KRX 12-04 開直播公布 2027 陣容（官方 X 貼文「60 Minutes Until Our New Era Begins」，SOOP 與 YouTube 同步）",
+     "url": "https://x.com/DRX_LCK/status/2128776347338080610",
+     "video": "https://www.youtube.com/watch?v=ffC-QLhN7Ak"
+    },
+    {
+     "id": "K2",
+     "level": "official",
+     "text": "總教練 Helper、教練 Fury（官方圖卡標 HEAD COACH／COACH）",
+     "url": "https://x.com/DRX_LCK/status/2128792679664238696",
+     "card": "https://pbs.twimg.com/media/HYnS9tSb0AA83-k?format=jpg&name=large"
+    },
+    {
+     "id": "K3",
+     "level": "official",
+     "text": "上路 HaeTae（圖卡英文名 Suhyeon Sim，韓文 심수현）",
+     "url": "https://x.com/DRX_LCK/status/2128793936684839283",
+     "card": "https://pbs.twimg.com/media/HYnUU8eb0AEfgBL?format=jpg&name=large"
+    },
+    {
+     "id": "K4",
+     "level": "official",
+     "text": "輔助 Duro（圖卡英文名 Mingyu Ju，韓文 주민규）",
+     "url": "https://x.com/DRX_LCK/status/2128795194921189687",
+     "card": "https://pbs.twimg.com/media/HYnVIzDagAAkvlQ?format=jpg&name=large"
+    },
+    {
+     "id": "K5",
+     "level": "official",
+     "text": "打野 Lucid（貼文：No need to stay awake. Your ethereal dream continues here.）",
+     "url": "https://x.com/DRX_LCK/status/2128796453246255470",
+     "card": "https://pbs.twimg.com/media/HYnVs3xb0AAaoie?format=jpg&name=large"
+    },
+    {
+     "id": "K6",
+     "level": "official",
+     "text": "中路 Scout（貼文：Rumors kept coming... Today, we put an end to all the speculation. 等了太久的傳聞，今天正式結束）",
+     "url": "https://x.com/DRX_LCK/status/2128797711541428390",
+     "card": "https://pbs.twimg.com/media/HYnWR9WbYAA0gt5?format=jpg&name=large"
+    },
+    {
+     "id": "K7",
+     "level": "official",
+     "text": "下路 Viper（壓軸官宣；貼文用中文詩：「不问来时风与雨，青龙相伴护君途。苍蓝月色映通碧，与君携手绘宏图。」）",
+     "url": "https://x.com/DRX_LCK/status/2128798971388936567",
+     "card": "https://pbs.twimg.com/media/HYnW1ukbgAA7QwF?format=jpg&name=large"
+    },
+    {
+     "id": "K8",
+     "level": "official",
+     "text": "KIWOOM DRX 官方 YouTube〈키움 DRX Roster 2027〉（2026-12-04 上傳，154 秒），可當主要畫面素材",
+     "url": "https://www.youtube.com/watch?v=TDMaMj5o2HY"
+    }
+   ],
+   "mid_bot": "已官宣，可以寫：中路 Scout、下路 Viper",
+   "rules": [
+    "上路、輔助、打野寫「位置」要以官方圖卡或貼文為準：圖卡沒標位置的，用 Leaguepedia 對照並標明出處，不可以自己猜",
+    "官方圖卡可以當畫面主體（每張 ≤3 秒，加我們的跳字和旁白），出處寫 KIWOOM DRX 官方 X",
+    "不寫合約年限、轉會費（官方沒寫）",
+    "國民日報先前的報導只能說「先前韓媒報導」，不能寫成官宣"
+   ],
+   "schedule": "12-04 晚上 20:00 以後上（偶數日 E3=B；E1=A）；跟 12-05 中午 kr01 Zeus Part 2 隔開",
+   "final_rules": [
+    "壓軸是 Viper：開頭 3 秒就放 Viper 官方圖卡或 2026 世界賽畫面，加旁白鉤子",
+    "完整 2027 KRX：總教練 Helper、教練 Fury、上 HaeTae、野 Lucid、中 Scout、下 Viper、輔 Duro",
+    "Viper 是 2026 世界冠軍（BLG），可以寫；從 BLG 回 LCK 是事實",
+    "Diable 傳接 BLG 下路仍是 Inven 報導，只能說「韓媒報導」",
+    "引用中文詩可以放跳字（官方原文，簡體照錄或轉繁體並註明是官方貼文）",
+    "不寫合約年限和金額"
+   ],
+   "voice": "使用者 12-04 裁示：這一支用 zh-CN-YunxiNeural（Shorts 語速 +16%）。原因是 YunJhe 被語音服務限制，只限這一支，之後照舊用 YunJhe",
+   "dictionary": "HaeTae／Haetae 已加進詞典念「海泰」（非鎖定詞）"
+  }
+ }
+}

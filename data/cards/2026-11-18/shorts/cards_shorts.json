@@ -1,0 +1,207 @@
+[
+ {
+  "out": "data/cards/2026-11-18/shorts/s1_z2.png",
+  "size": "1080x1920",
+  "title": "查得到的事",
+  "scale": 0.6,
+  "rows": [
+   [
+    "報導",
+    "世界賽前拒絕續約",
+    "report"
+   ],
+   [
+    "報導",
+    "合約 11/16 到期",
+    "report"
+   ],
+   [
+    "未公告",
+    "HLE 還沒公告",
+    "none"
+   ]
+  ],
+  "note": "出處：Inven 11/02、etoday 11/13"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s1_hle.png",
+  "size": "1080x1920",
+  "title": "HLE 發了什麼",
+  "scale": 0.6,
+  "rows": [
+   [
+    "官方",
+    "監督教練合約結束",
+    "official"
+   ],
+   [
+    "報導",
+    "新監督 Mowgli",
+    "report"
+   ],
+   [
+    "未公告",
+    "選手：0 則",
+    "none"
+   ]
+  ],
+  "note": "出處：HLE 官方公告圖、Inven 11/17"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s1_chain1.png",
+  "size": "1080x1920",
+  "title": "消息從哪來？",
+  "scale": 0.6,
+  "rows": [
+   [
+    "外媒",
+    "談好「2＋1」",
+    "rumor"
+   ],
+   [
+    "來源",
+    "只寫內部人士",
+    "rumor"
+   ]
+  ],
+  "note": "出處：esport.vision 11/16"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s1_chain2.png",
+  "size": "1080x1920",
+  "title": "再往前追",
+  "scale": 0.6,
+  "rows": [
+   [
+    "外媒",
+    "談好「2＋1」",
+    "rumor"
+   ],
+   [
+    "源頭",
+    "11/15 匿名微博",
+    "rumor"
+   ],
+   [
+    "更早",
+    "韓國論壇傳言",
+    "rumor"
+   ]
+  ],
+  "note": "出處：esport.vision、Strafe 追查"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s1_t1reply.png",
+  "size": "1080x1920",
+  "title": "T1 的回應",
+  "scale": 0.6,
+  "rows": [
+   [
+    "T1",
+    "確定了會另外公告",
+    "none"
+   ]
+  ],
+  "note": "出處：韓媒 Global Economic 11/17"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s1_reveal.png",
+  "size": "1080x1920",
+  "title": "到今天為止",
+  "scale": 0.85,
+  "rows": [
+   [
+    "傳聞",
+    "Zeus 回 T1",
+    "rumor"
+   ]
+  ],
+  "note": "T1、HLE 都還沒公告（截至 11/18 晚間）"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s2_gen1.png",
+  "size": "1080x1920",
+  "title": "GEN：合約結束",
+  "scale": 0.6,
+  "rows": [
+   [
+    "08:00",
+    "Kiin",
+    "official"
+   ],
+   [
+    "08:01",
+    "Canyon",
+    "official"
+   ]
+  ],
+  "note": "出處：GEN 官方 X（台灣時間 11/17）"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s2_gen3.png",
+  "size": "1080x1920",
+  "title": "教練也到期",
+  "scale": 0.6,
+  "rows": [
+   [
+    "官方",
+    "Lyn、Nova",
+    "official"
+   ],
+   [
+    "官方",
+    "總教練 Jerry",
+    "official"
+   ]
+  ],
+  "note": "出處：GEN 官方 X（11/17）"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s2_gen2.png",
+  "size": "1080x1920",
+  "title": "合約到 2027",
+  "scale": 0.6,
+  "rows": [
+   [
+    "報導",
+    "Chovy",
+    "report"
+   ],
+   [
+    "報導",
+    "Ruler",
+    "report"
+   ],
+   [
+    "報導",
+    "Duro",
+    "report"
+   ],
+   [
+    "上野",
+    "兩格空著",
+    "none"
+   ]
+  ],
+  "note": "出處：媒體報導"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/s2_flip.png",
+  "size": "1080x1920",
+  "title": "到期 ≠ 離隊",
+  "scale": 0.6,
+  "rows": [
+   [
+    "前例",
+    "2025 Canyon 到期",
+    "report"
+   ],
+   [
+    "續約",
+    "隔天早上就續約",
+    "report"
+   ]
+  ],
+  "note": "出處：Inven Global 2025-11-18"
+ }
+]

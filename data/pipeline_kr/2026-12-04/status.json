@@ -1,0 +1,8 @@
+{
+    "analyst":  "done",
+    "scout":  "done 3 構想（kr01 t1_live B組＋kr02 esports_lore Zeus vs Kiin＋kr03 lck_news standby 兩版 a/b）",
+    "editor":  "done 3/3（kr01 fix2＋kr02 fix1＋kr03a KRX 官宣片 fix1 完成交審：output/2026-12-04/gaming/01_Viper官宣回LCK_KRX七人到位/short.mp4，50.33s，I=-14.5/LRA=5.3/TP=-1.4，gap=0，片尾-19.1dB，7項修改＋say_check＋listen zh＋51格sheet＋關鍵秒數大圖抽格完成）",
+    "reviewer":  "done 2 PASS（kr01 14 經 fix2＋shorts-director 複審、kr02 15）；上架包 output/2026-12-04/kr-lol_上架包.md；kr03 standby 待 12-04 18:30",
+    "growth":  "done 2 支轉換區塊（kr01/kr02）＋kr03a/b 預寫置頂＋12-06 投票＋回填 b_Rwhk3lmws/CwVar-Kl_iQ",
+    "longform":  "done W49 第十六節重排（未做語音合成）：改寫 2026-W49_腳本.md（6:08 新結構＋留存地圖＋4 新迴圈＋零少了兩人標題/≤4字縮圖草圖）、精簡 W49_拆散背景清單.md（僅留 G2 2021 老隊友梗）、重排 rearranged.json（僅 0:15–0:30）與 recap-long.json（6:08 完整骨架全留【賽後】占位）、改寫 redbull_long_intro.json（零缺席三問、未 render）、補寫方案書第十七節；待 12-05 YunJhe 恢復重算"
+}

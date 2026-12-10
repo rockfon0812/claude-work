@@ -1,0 +1,31 @@
+[
+  {
+    "out": "data/cards/2026-11-30_lpl-transfers/lp1_departures.png",
+    "size": "1080x1920",
+    "title": "",
+    "bg": "0E1116",
+    "inline": true,
+    "scale": 0.92,
+    "rows": [
+      ["WBG", "11/26 送別五名選手", "official"],
+      ["WBG", "11/27 送別 Clearlove", "official"],
+      ["JDG", "11/27 送走四名選手", "official"],
+      ["iG", "11/28 送別下路 Assum", "official"]
+    ]
+  },
+  {
+    "out": "data/cards/2026-11-30_lpl-transfers/lp2_domino.png",
+    "size": "1080x1920",
+    "title": "",
+    "bg": "0E1116",
+    "inline": true,
+    "scale": 0.92,
+    "rows": [
+      ["Viper", "改今年到期・未宣布", "report"],
+      ["TES", "僅 ZUIAN 簽到 2027", "report"],
+      ["Creme", "據報 JDG 與 AL 搶", "report"],
+      ["iG", "僅 Rookie 簽到 2027", "report"],
+      ["Tarzan", "約到2027・傳JDG要", "report"]
+    ]
+  }
+]

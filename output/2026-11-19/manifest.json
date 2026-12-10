@@ -1,0 +1,384 @@
+[
+  {
+    "name": "01_頻道片尾示範",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\gaming\\01_頻道片尾示範\\long.mp4",
+    "seconds": 12,
+    "segments": 1,
+    "mode": "narrated",
+    "bgm": "Heroic Age",
+    "aspect": "16:9",
+    "sources": [],
+    "chapters": [
+      [
+        0.0,
+        "片尾"
+      ]
+    ],
+    "start": 0,
+    "auto_window": false,
+    "title": "頻道片尾示範",
+    "credit": "rockfon-kai 自製片尾",
+    "url": "https://www.youtube.com/@rockfon-kai",
+    "id": null,
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.45,
+    "look": "classic",
+    "avg_seg": 12.0,
+    "callouts": 0,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 36,
+    "first_say": "喜歡今天的內容，記得訂閱、開小鈴鐺。下一支影片就在畫面上，點下去馬上看。"
+  },
+  {
+    "name": "01_GTA6快報_開場雷_等了13年_看到哭",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\gaming\\01_GTA6快報_開場雷_等了13年_看到哭\\short.mp4",
+    "seconds": 41,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Inspired",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube Kim 阿金",
+        "https://www.youtube.com/watch?v=fIMLqv6LYqw"
+      ],
+      [
+        "Rockstar Games 官方預告",
+        "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      ]
+    ],
+    "chapters": [],
+    "start": 39,
+    "auto_window": false,
+    "title": "GTA6快報（開場雷）|等了13年 看到哭",
+    "credit": "YouTube Kim 阿金／Rockstar Games 官方預告",
+    "url": "https://www.youtube.com/watch?v=fIMLqv6LYqw",
+    "id": "youtube:fIMLqv6LYqw@0",
+    "yt_title": "等了 13 年，GTA6 開場動畫一出來就哭了（開場雷）#Shorts",
+    "layout": "zoom",
+    "zoom": 1.3,
+    "look": "elegant",
+    "avg_seg": 2.7,
+    "callouts": 3,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 63,
+    "first_say": "GTA5在2013年上市，等到GTA6，整整13年，還延期了兩次。"
+  },
+  {
+    "name": "02_GTA6快報_第一票就被警察抓",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\gaming\\02_GTA6快報_第一票就被警察抓\\short.mp4",
+    "seconds": 52,
+    "segments": 15,
+    "mode": "highlight",
+    "bgm": "Sneaky Snitch",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube Kim 阿金",
+        "https://www.youtube.com/watch?v=fIMLqv6LYqw"
+      ]
+    ],
+    "chapters": [],
+    "start": 127,
+    "auto_window": false,
+    "title": "GTA6快報|第一票就被警察抓",
+    "credit": "YouTube Kim 阿金",
+    "url": "https://www.youtube.com/watch?v=fIMLqv6LYqw",
+    "id": "youtube:fIMLqv6LYqw@59",
+    "yt_title": "GTA6 第一次搶劫就被警察教做人 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "meme",
+    "avg_seg": 3.5,
+    "callouts": 10,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [
+      0.5,
+      1.5
+    ],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "02_新月_首爾之月_aespa_拍攝_NG",
+    "style": "entertainment",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\entertainment\\02_新月_首爾之月_aespa_拍攝_NG\\short.mp4",
+    "seconds": 48,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Pixel Peeker Polka - faster",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @aespa（SM 官方）",
+        "https://www.youtube.com/watch?v=rr39g9rl4ZU"
+      ]
+    ],
+    "chapters": [],
+    "start": 110,
+    "auto_window": false,
+    "title": "新月？首爾之月！|aespa 拍攝 NG",
+    "credit": "YouTube @aespa（SM 官方）",
+    "url": "https://www.youtube.com/watch?v=rr39g9rl4ZU",
+    "id": "youtube:rr39g9rl4ZU@110",
+    "yt_title": "Winter 講不出「首爾之月」，Karina 一次背完台詞卻被要求再來一遍 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "meme",
+    "avg_seg": 3.2,
+    "callouts": 6,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 33,
+    "first_say": "aespa拍首爾觀光影片，NG全被錄下"
+  },
+  {
+    "name": "01_第一次進鬼屋_說了不哭_沒說不怕",
+    "style": "entertainment",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\entertainment\\01_第一次進鬼屋_說了不哭_沒說不怕\\short.mp4",
+    "seconds": 55,
+    "segments": 16,
+    "mode": "narrated",
+    "bgm": "Sneaky Snitch",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @aespa（SM 官方）",
+        "https://www.youtube.com/watch?v=4oAA6esif9E"
+      ]
+    ],
+    "chapters": [],
+    "start": 245,
+    "auto_window": false,
+    "title": "第一次進鬼屋|說了不哭 沒說不怕",
+    "credit": "YouTube @aespa（SM 官方）",
+    "url": "https://www.youtube.com/watch?v=4oAA6esif9E",
+    "id": "youtube:4oAA6esif9E@244",
+    "yt_title": "aespa Karina 人生第一次進鬼屋：說了不哭，又沒說不怕 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "classic",
+    "avg_seg": 3.4,
+    "callouts": 7,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [
+      0.6
+    ],
+    "transition": "flash",
+    "narr_chars": 20,
+    "first_say": "aespa隊長Karina，第一次進鬼屋"
+  },
+  {
+    "name": "03_GTA6快報_99分神作_卻只有30幀",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\gaming\\03_GTA6快報_99分神作_卻只有30幀\\short.mp4",
+    "seconds": 56,
+    "segments": 16,
+    "mode": "narrated",
+    "bgm": "Deliberate Thought",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Rockstar Games 官方預告",
+        "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      ],
+      [
+        "YouTube @DigitalFoundry",
+        "https://www.youtube.com/watch?v=qsBU0bcpONA"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "GTA6快報：99分神作|卻只有30幀？",
+    "credit": "Digital Foundry／Rockstar Games 官方預告",
+    "url": "https://www.youtube.com/watch?v=qsBU0bcpONA",
+    "id": "youtube:qsBU0bcpONA@321",
+    "yt_title": "GTA6 拿 99 分，卻只有 30 幀？Digital Foundry 這樣說 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "classic",
+    "avg_seg": 3.5,
+    "callouts": 4,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 224,
+    "first_say": "GTA6拿下99分，卻只跑30幀。"
+  },
+  {
+    "name": "04_GTA6快報_比台灣_早3小時開玩",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\gaming\\04_GTA6快報_比台灣_早3小時開玩\\short.mp4",
+    "seconds": 33,
+    "segments": 10,
+    "mode": "narrated",
+    "bgm": "Wallpaper",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube 有感筆電",
+        "https://www.youtube.com/watch?v=ap24jNDjUQE"
+      ],
+      [
+        "Rockstar Games 官方預告",
+        "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      ]
+    ],
+    "chapters": [],
+    "start": 1,
+    "auto_window": false,
+    "title": "GTA6快報：比台灣|早3小時開玩？",
+    "credit": "YouTube 有感筆電 Daptoper／Rockstar Games 官方預告",
+    "url": "https://www.youtube.com/watch?v=ap24jNDjUQE",
+    "id": "youtube:ap24jNDjUQE@1",
+    "yt_title": "比台灣早 3 小時玩 GTA6？台灣實況主跑去澳洲搶先 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "classic",
+    "avg_seg": 3.3,
+    "callouts": 3,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 156,
+    "first_say": "台灣實況主有感筆電，人在澳洲，比台灣早3小時開玩GTA6。"
+  },
+  {
+    "name": "03_一進門就哭了_她和_Karina_的友情",
+    "style": "entertainment",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\entertainment\\03_一進門就哭了_她和_Karina_的友情\\short.mp4",
+    "seconds": 48,
+    "segments": 12,
+    "mode": "narrated",
+    "bgm": "Carefree",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube SUBUSU NEWS（SBS）",
+        "https://www.youtube.com/watch?v=R6snzVYjYF8"
+      ]
+    ],
+    "chapters": [],
+    "start": 1120,
+    "auto_window": false,
+    "title": "一進門就哭了|她和 Karina 的友情",
+    "credit": "YouTube SUBUSU NEWS（SBS）",
+    "url": "https://www.youtube.com/watch?v=R6snzVYjYF8",
+    "id": "youtube:R6snzVYjYF8@1120",
+    "yt_title": "她說 Karina 一進門，眼淚就掉下來｜韓秀雅節目原話 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.4,
+    "look": "elegant",
+    "avg_seg": 4.0,
+    "callouts": 2,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 71,
+    "first_say": "演員韓秀雅，在節目裡聊她和Karina"
+  },
+  {
+    "name": "05_GTA6快報_連防窺膜都做了",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\gaming\\05_GTA6快報_連防窺膜都做了\\short.mp4",
+    "seconds": 54,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @DigitalFoundry",
+        "https://www.youtube.com/watch?v=qsBU0bcpONA"
+      ]
+    ],
+    "chapters": [],
+    "start": 990,
+    "auto_window": false,
+    "title": "GTA6快報|連防窺膜都做了",
+    "credit": "YouTube @DigitalFoundry",
+    "url": "https://www.youtube.com/watch?v=qsBU0bcpONA",
+    "id": "youtube:qsBU0bcpONA@983",
+    "yt_title": "GTA6 連提款機防窺膜都做了？10 個誇張細節 #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "impact",
+    "avg_seg": 3.6,
+    "callouts": 4,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 235,
+    "first_say": "GTA6的提款機，連防窺膜都做出來了。"
+  },
+  {
+    "name": "04_GTA6快報_輕雷_比台灣早3小時開玩",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-19\\gaming\\04_GTA6快報_輕雷_比台灣早3小時開玩\\short.mp4",
+    "seconds": 33,
+    "segments": 10,
+    "mode": "narrated",
+    "bgm": "Wallpaper",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube 有感筆電",
+        "https://www.youtube.com/watch?v=ap24jNDjUQE"
+      ],
+      [
+        "Rockstar Games 官方預告",
+        "https://www.youtube.com/watch?v=rz1B4B2yBZY"
+      ]
+    ],
+    "chapters": [],
+    "start": 1,
+    "auto_window": false,
+    "title": "GTA6快報（輕雷）|比台灣早3小時開玩？",
+    "credit": "YouTube 有感筆電 Daptoper／Rockstar Games 官方預告",
+    "url": "https://www.youtube.com/watch?v=ap24jNDjUQE",
+    "id": "youtube:ap24jNDjUQE@1",
+    "yt_title": "比台灣早 3 小時玩 GTA6？台灣實況主跑去澳洲搶先 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "classic",
+    "avg_seg": 3.3,
+    "callouts": 3,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 156,
+    "first_say": "台灣實況主有感筆電，人在澳洲，比台灣早3小時開玩GTA6。"
+  }
+]

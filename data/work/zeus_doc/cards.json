@@ -1,0 +1,646 @@
+[
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c01_trophy.png",
+  "title": "Zeus 生涯大獎",
+  "rows": [
+   [
+    "世界賽",
+    "2023、2024 冠軍（當時在 T1）",
+    "official"
+   ],
+   [
+    "MSI",
+    "2026 冠軍（當時在 HLE）",
+    "official"
+   ],
+   [
+    "MVP",
+    "2023 世界賽決賽、2026 MSI 決賽",
+    "report"
+   ]
+  ],
+  "note": "出處：LoL Esports 官方轉播；Inven Global；Leaguepedia",
+  "scale": 0.9
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/ch1.png",
+  "title": "第 1 章　17 歲的完美賽季",
+  "rows": [
+   [
+    "年份",
+    "2021–2022",
+    "none"
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c02_debut.png",
+  "title": "17 歲出道",
+  "rows": [
+   [
+    "本名",
+    "崔祐齊（舊 ID：Wooje）",
+    "report"
+   ],
+   [
+    "一軍",
+    "2020-11-26 升上 T1 一軍",
+    "report"
+   ],
+   [
+    "首戰",
+    "2021-02-03 LCK 勝 NS",
+    "report"
+   ],
+   [
+    "世界賽",
+    "2021 先發上路是 Canna",
+    "report"
+   ]
+  ],
+  "note": "出處：Leaguepedia、Wikipedia",
+  "scale": 0.9
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c03_18-0.png",
+  "title": "2022 LCK 春季",
+  "rows": [
+   [
+    "例行賽",
+    "18 勝 0 敗",
+    "report"
+   ],
+   [
+    "決賽",
+    "4 月 2 日 3–1 勝 GEN",
+    "report"
+   ],
+   [
+    "意義",
+    "Zeus 生涯第一座冠軍",
+    "report"
+   ]
+  ],
+  "note": "出處：Wikipedia、Leaguepedia"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c04a_runnerup.png",
+  "title": "2022 年，三個決賽",
+  "rows": [
+   [
+    "MSI",
+    "決賽輸 RNG，亞軍",
+    "report"
+   ]
+  ],
+  "note": "出處：Wikipedia、Leaguepedia"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c04b_runnerup.png",
+  "title": "2022 年，三個決賽",
+  "rows": [
+   [
+    "MSI",
+    "決賽輸 RNG，亞軍",
+    "report"
+   ],
+   [
+    "夏季",
+    "決賽輸 GEN，亞軍",
+    "report"
+   ]
+  ],
+  "note": "出處：Wikipedia、Leaguepedia"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c04c_runnerup.png",
+  "title": "2022 年，三個決賽",
+  "rows": [
+   [
+    "MSI",
+    "決賽輸 RNG，亞軍",
+    "report"
+   ],
+   [
+    "夏季",
+    "決賽輸 GEN，亞軍",
+    "report"
+   ],
+   [
+    "世界賽",
+    "決賽 2–3 輸 DRX，亞軍",
+    "report"
+   ]
+  ],
+  "note": "出處：Wikipedia、Leaguepedia"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/ch2.png",
+  "title": "第 2 章　最痛的一夜到二連霸",
+  "rows": [
+   [
+    "年份",
+    "2022–2024",
+    "none"
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c05_g5.png",
+  "title": "2022 世界賽決賽　第 5 局",
+  "rows": [
+   [
+    "英雄",
+    "關",
+    "report"
+   ],
+   [
+    "KDA",
+    "4 / 4 / 3",
+    "report"
+   ],
+   [
+    "系列賽",
+    "T1 2–3 DRX",
+    "report"
+   ]
+  ],
+  "note": "出處：Leaguepedia 賽果資料庫"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c06_2023.png",
+  "title": "2023 世界賽決賽　T1 3–0 WBG",
+  "rows": [
+   [
+    "G1",
+    "犽凝",
+    "report"
+   ],
+   [
+    "G2",
+    "關",
+    "report"
+   ],
+   [
+    "G3",
+    "厄薩斯",
+    "report"
+   ],
+   [
+    "MVP",
+    "決賽 MVP：Zeus",
+    "report"
+   ]
+  ],
+  "note": "出處：Inven Global；LoL Esports 官方精華"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c07a_2024.png",
+  "title": "2024 世界賽決賽　T1 vs BLG",
+  "rows": [
+   [
+    "前三局",
+    "1 勝 2 敗，T1 落後",
+    "official"
+   ]
+  ],
+  "note": "出處：LoL Esports 官方精華"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c07b_2024.png",
+  "title": "2024 世界賽決賽　T1 vs BLG",
+  "rows": [
+   [
+    "前三局",
+    "1 勝 2 敗，T1 落後",
+    "official"
+   ],
+   [
+    "G4",
+    "T1 扳平 2–2",
+    "official"
+   ],
+   [
+    "G5",
+    "T1 3–2，衛冕",
+    "official"
+   ]
+  ],
+  "note": "出處：LoL Esports 官方精華"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c08_records.png",
+  "title": "上路的紀錄",
+  "rows": [
+   [
+    "決賽",
+    "連 3 屆打進世界賽決賽（2022–2024）",
+    "report"
+   ],
+   [
+    "二連霸",
+    "第一位世界賽二連霸的上路",
+    "report"
+   ],
+   [
+    "年度",
+    "LCK 年度最佳上路 3 次",
+    "report"
+   ]
+  ],
+  "note": "出處：Leaguepedia",
+  "scale": 0.85
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c09_timeline.png",
+  "title": "2024 年 11 月",
+  "rows": [
+   [
+    "19 日",
+    "T1 官方：與 Zeus 合約結束",
+    "official"
+   ],
+   [
+    "20 日",
+    "HLE 官方：Zeus 以上路身分加入",
+    "official"
+   ]
+  ],
+  "note": "出處：T1 官方 X 2024-11-19；HLE 官方 X 2024-11-20"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c10_apology.png",
+  "title": "T1 道歉影片（2025-07-23）",
+  "rows": [
+   [
+    "提案",
+    "第一份提案會讓選手覺得不受尊重",
+    "official"
+   ],
+   [
+    "資訊",
+    "為說了錯誤資訊道歉",
+    "official"
+   ],
+   [
+    "原隊",
+    "Zeus 協商時優先考慮 T1",
+    "official"
+   ],
+   [
+    "接觸",
+    "T1 從未懷疑過不當接觸",
+    "official"
+   ]
+  ],
+  "note": "出處：T1 官方 YouTube（營運長安雄基）",
+  "scale": 0.9
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c11_quote.png",
+  "title": "Zeus 受訪（2025 年 12 月）",
+  "rows": [
+   [
+    "原話",
+    "轉會後，確實經歷了一段難熬的時期",
+    "report"
+   ]
+  ],
+  "note": "出處：Inven Global 專訪（英文版，中譯）",
+  "scale": 0.9
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/ch4.png",
+  "title": "第 4 章　在 HLE 拿下 MSI",
+  "rows": [
+   [
+    "年份",
+    "2025–2026",
+    "none"
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c12_hle.png",
+  "title": "加入 HLE 第一年",
+  "rows": [
+   [
+    "2 月",
+    "LCK Cup 冠軍，Zeus 決賽 MVP",
+    "report"
+   ],
+   [
+    "3 月",
+    "First Stand 冠軍（3–1 KC）",
+    "report"
+   ],
+   [
+    "4 月",
+    "LCK 生涯第 1,000 殺（賈克斯）",
+    "report"
+   ]
+  ],
+  "note": "出處：Leaguepedia"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c13_2025.png",
+  "title": "2025 年底",
+  "rows": [
+   [
+    "HLE",
+    "LCK 季後賽亞軍、世界賽 5–8 名",
+    "report"
+   ],
+   [
+    "T1",
+    "世界賽冠軍",
+    "report"
+   ]
+  ],
+  "note": "出處：Leaguepedia"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c14_oneyear.png",
+  "title": "留在 HLE 第 2 年",
+  "rows": [
+   [
+    "原話",
+    "One year felt too short.",
+    "report"
+   ],
+   [
+    "中譯",
+    "一年太短了",
+    "report"
+   ],
+   [
+    "目標",
+    "想贏 MSI 或世界賽這種大賽",
+    "report"
+   ]
+  ],
+  "note": "出處：Esports Insider（2025-11）；Inven Global（2025-12）"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c15a_msi.png",
+  "title": "2026 MSI 決賽　HLE vs BLG",
+  "rows": [
+   [
+    "前三局",
+    "1 勝 2 敗，HLE 落後",
+    "report"
+   ]
+  ],
+  "note": "出處：Korea Herald；LoL Esports 官方轉播"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c15b_msi.png",
+  "title": "2026 MSI 決賽　HLE vs BLG",
+  "rows": [
+   [
+    "前三局",
+    "1 勝 2 敗，HLE 落後",
+    "report"
+   ],
+   [
+    "G4",
+    "Zeus 用 斯溫，扳平 2–2",
+    "report"
+   ],
+   [
+    "G5",
+    "Zeus 用 蒙多醫生，3–2",
+    "report"
+   ]
+  ],
+  "note": "出處：Korea Herald；LoL Esports 官方轉播"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c16_pick.png",
+  "title": "決勝局的最後一手",
+  "rows": [
+   [
+    "選角",
+    "在 犽凝、關、蒙多醫生 之間猶豫",
+    "report"
+   ],
+   [
+    "理由",
+    "對線辛苦一點，後期影響力更大",
+    "report"
+   ],
+   [
+    "團戰",
+    "那一刻真的猶豫了大概 300 次",
+    "report"
+   ]
+  ],
+  "note": "出處：Zeus 賽後受訪（Caedrel Clips 2026-07-12，韓文自動字幕中譯）",
+  "scale": 0.85
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c17_intl.png",
+  "title": "國際賽版圖",
+  "rows": [
+   [
+    "國際賽",
+    "世界賽、MSI、First Stand 都拿過",
+    "official"
+   ],
+   [
+    "亞運",
+    "2022 杭州（2023 年舉辦）金牌",
+    "report"
+   ],
+   [
+    "亞運",
+    "2026 愛知・名古屋金牌（3–0 中華台北）",
+    "report"
+   ]
+  ],
+  "note": "出處：LoL Esports 官方轉播；Wikipedia；Korea JoongAng Daily",
+  "scale": 0.8
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/ch5.png",
+  "title": "第 5 章　兩年後的答案",
+  "rows": [
+   [
+    "年份",
+    "2026",
+    "none"
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c18_worlds26.png",
+  "title": "2026 世界賽",
+  "rows": [
+   [
+    "瑞士輪",
+    "0–2 輸 BLG，出局",
+    "report"
+   ],
+   [
+    "名次",
+    "9–11 名",
+    "report"
+   ]
+  ],
+  "note": "出處：Inven Global"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c19_thanks.png",
+  "title": "2026 年 11 月 19 日",
+  "rows": [
+   [
+    "HLE",
+    "官方發文 THANK YOU, ZEUS",
+    "official"
+   ],
+   [
+    "內容",
+    "合約結束，沒有寫原因",
+    "official"
+   ]
+  ],
+  "note": "出處：HLE 官方 X（台灣時間 08:21）"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c20_2029.png",
+  "title": "回到 T1：到 2029",
+  "rows": [
+   [
+    "官方",
+    "T1 官方 X：Zeus is back with T1 through 2029",
+    "official"
+   ],
+   [
+    "團長",
+    "記者會：合約 3 年，到 2029 年",
+    "official"
+   ]
+  ],
+  "note": "出處：T1 官方 X 2026-11-25；T1 回歸記者會（韓國媒體 Kukinews 錄影）",
+  "scale": 0.8
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c21_redbull.png",
+  "title": "12/5 紅牛盃　T1 名單",
+  "rows": [
+   [
+    "出賽",
+    "Untara、Oner、Faker、Peyz、Rekkles",
+    "official"
+   ],
+   [
+    "缺席",
+    "Zeus：加入前就排定的個人行程",
+    "official"
+   ]
+  ],
+  "note": "出處：Red Bull Gaming 官方 X 2026-11-27",
+  "scale": 0.85
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c09q_why.png",
+  "title": "第 1 個問題",
+  "rows": [
+   [
+    "問題",
+    "他為什麼走？",
+    "none"
+   ],
+   [
+    "只看",
+    "T1 和 Zeus 自己公開說的話",
+    "none"
+   ]
+  ],
+  "note": "外界傳聞、年薪、誰先出價：本片不採用"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c09s_sorry.png",
+  "title": "2025 年 7 月 23 日　T1 官方影片",
+  "rows": [
+   [
+    "誰",
+    "T1 營運長 安雄基",
+    "official"
+   ],
+   [
+    "對象",
+    "Zeus、他的家人、經紀公司",
+    "official"
+   ],
+   [
+    "內容",
+    "為 2024 年的續約協商道歉",
+    "official"
+   ]
+  ],
+  "note": "出處：T1 官方 YouTube"
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c10b_last.png",
+  "title": "道歉影片的最後一段",
+  "rows": [
+   [
+    "營運長",
+    "「不足、又太晚的道歉」",
+    "official"
+   ],
+   [
+    "請求",
+    "停止對 Zeus 無端的指責",
+    "official"
+   ]
+  ],
+  "note": "出處：T1 官方 YouTube（2025-07-23，韓文字幕中譯）",
+  "scale": 0.9
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c19r_reason.png",
+  "title": "回歸記者會：Zeus 說的理由",
+  "rows": [
+   [
+    "想過",
+    "成為自由球員後，想了很多",
+    "report"
+   ],
+   [
+    "T1",
+    "給了更好的價值和願景",
+    "report"
+   ],
+   [
+    "改變",
+    "成績不如預期，該做出改變",
+    "report"
+   ]
+  ],
+  "note": "出處：回歸記者會 2026-11-25（Kukinews 影片，韓文自動字幕中譯）",
+  "scale": 0.9
+ },
+ {
+  "out": "data/cards/2026-11-27_zeus-doc/c02b_2021.png",
+  "title": "2021 世界賽　T1 的上路",
+  "rows": [
+   [
+    "先發",
+    "Canna",
+    "report"
+   ],
+   [
+    "Zeus",
+    "沒有上場",
+    "report"
+   ]
+  ],
+  "note": "出處：Leaguepedia"
+ }
+]

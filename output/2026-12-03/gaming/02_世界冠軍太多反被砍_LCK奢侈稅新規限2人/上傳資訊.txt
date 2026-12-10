@@ -1,0 +1,44 @@
+【YouTube Shorts】
+標題：世界冠軍太多反被砍？LCK 奢侈稅新規「成績減免每隊限 2 人」有多狠！ #Shorts
+說明：
+為什麼 2027 賽季 LCK 豪門很難再同時囤滿一隊世界冠軍？答案藏在 LCK 官方於 2026 年 9 月 8 日公告、9 月 18 日施行的平衡支出制度（奢侈稅／SFR）新規裡！
+
+不是砍選手薪水，而是「成績優秀選手 50% 薪資帽減免」從無上限改為每隊最多限 2 人：
+・官方規章：減免資格改依「近 3 年」成績計算，適用人數上限為每隊 2 名。
+・據韓媒 Newstoon 與 GameVu 報導：近 3 年累計滿 6 分即達標，世界賽冠軍積分從 2 分調高為 3 分；同隊連續簽約滿 3 季另享 30% 長期效力減免（乘法疊加，最低計入 35%）。
+・據韓媒 GameVu 報導：隊內前 5 高選手合計 40 億韓元為基準線，超額採累進奢侈稅（40–60 億 25%、60–80 億 35%、80–100 億 50%、100 億以上 60%）；另設 2026 年 7 月 19 日 17:00 舊約過渡紅線，原約期間不受 2 人上限限制。
+・據韓媒 GameVu 分析：舊制下 Gen.G 原可對 Canyon、Chovy、Ruler 三人套用減免，新約原則上只能三選二，但選手實際薪資不公開，無法認定新規針對任何特定戰隊。
+
+新規如何影響 2027 各隊陣容，仍需以各隊實際官宣名單為準。
+
+旁白為 AI 語音，內容整理自 LCK 官方規章公告（lolesports.com）、韓媒 Newstoon 與 GameVu。資訊截至 2026-12-03。
+
+延伸看：LCK 奢侈稅與 Faker 條款完整規則解析（https://www.youtube.com/watch?v=f6IOyW-OdvM）
+訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！
+原出處：LCK 官方 YouTube（2026 世界賽決賽預告）
+https://www.youtube.com/watch?v=YH8EfCcgxHs
+原出處：LoL Esports 官方 YouTube（2026 世界賽回顧）
+https://www.youtube.com/watch?v=MiUAC8ukAFQ
+原出處：T1 官方 YouTube（Welcome Back Home, Zeus）
+https://www.youtube.com/watch?v=gfVF1LRvluY
+音樂：Five Armies — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#Shorts #英雄聯盟 #LOL #LCK #T1 #GEN #奢侈稅 #電競科普
+
+【TikTok】
+文案：
+世界冠軍太多反被砍？LCK 奢侈稅新規「成績減免每隊限 2 人」有多狠！ #Shorts #英雄聯盟 #LOL #LCK #T1 #GEN #奢侈稅 #電競科普
+（來源：LCK 官方 YouTube（2026 世界賽決賽預告）｜音樂：Five Armies — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：52 秒｜片段數：16｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】（Editor 2026-12-03，v3 依退回修改單修訂）
+- 退回修改單落實：已將第 13 段（0-indexed，say_check 第 14 項）旁白刪除 T1 合約句，改為中性收尾「新規怎麼影響2027各隊陣容，還要看各隊官宣的實際名單。」，第 11 段之後不再接任何特定隊合約資訊；畫面保留 T1 回歸片霓虹 2027–2029 過場並照標出處；同步自說明欄與 facts 移除 T1 合約年限列（未動 kr01、未動🔒鎖定念法）。
+- 技術指標：52.2s（esports_lore 48–55s，≤56s）、16 段、news、title_anim:false、kai 68px 白字黑框無黑底、epic/Five Armies（bgm_volume 0.95）、全片官方畫面靜音（mute:true）、白閃 3 次、無進度條、無片尾；say_check 16/16 OK（第 13 段旁白 4.6s／片段 5.0s）、gap_check=0、audio_check 0 死寂段／片尾 2s -18.6 dB、ebur128 I=-14.4 LUFS / LRA=3.6 LU / TP=-1.3 dBFS。
+- 轉換元素與限制：cover.tag=「電競科普」（#3B82F6，t=359.2s 召喚師獎盃特寫）；E1=B（片內零頻道名與訂閱提示）；說明欄已含延伸看（f6IOyW-OdvM）＋訂閱兩行；嚴守領導者事實關（不寫選手薪資金額、不說針對特定隊、Gen.G 標註據韓媒分析、標題保留問號且內文開頭說明是成績減免每隊限 2 人而非砍薪）；所有 2026 世界賽畫面皆於出處與跳字標註 2026。
+- 語音確認（listen.py --file short.mp4，zh）：0.1–52.1s 全 8 句旁白完整念完無漏字；第 13 段 42.1–47.1s 辨識為「新規怎麼影響2027個隊陣容 / 還要看各隊官宣的實際名單」，第 14–15 段 47.1–52.1s 接結尾二選一問句，無任何 T1 合約語句。
+- 畫面確認：已由新版 short.mp4 重新抽 53 格 sheet.jpg 與 check.jpg，並確認 cover.jpg 無重疊、無壓臉、無折行撞字、無切鏡殘影，第 43–46 秒新字幕單行清晰、關鍵字「2027」「官宣」高亮正常。

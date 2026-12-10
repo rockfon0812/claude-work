@@ -1,0 +1,173 @@
+[
+  {
+    "name": "01_看自己回歸片_Zeus一秒破功",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-05\\gaming\\01_看自己回歸片_Zeus一秒破功\\short.mp4",
+    "seconds": 34,
+    "segments": 10,
+    "mode": "narrated",
+    "bgm": "Wallpaper",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-11-30）",
+        "data/work/2026-12-05_kr01/stack/s01_intro.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-11-30）",
+        "data/work/2026-12-05_kr01/src/8aZLkgHa61M.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-11-30）",
+        "data/work/2026-12-05_kr01/stack/s05_foot.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-11-30）",
+        "data/work/2026-12-05_kr01/stack/s06_rings.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-11-30）",
+        "data/work/2026-12-05_kr01/stack/s07_shy.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-11-30）",
+        "data/work/2026-12-05_kr01/stack/s08_home.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "看自己回歸片|Zeus一秒破功",
+    "credit": "T1 官方 YouTube（2026-11-30）",
+    "url": "data/work/2026-12-05_kr01/stack/s01_intro.mp4",
+    "id": "youtube:8aZLkgHa61M@381.8",
+    "yt_title": "看自己 T1 回歸大片一秒破功！Zeus 嫌長髮像廢人，戴兩枚冠軍戒竟害羞自招！ #Shorts",
+    "layout": "fit",
+    "zoom": 1.45,
+    "look": "pop",
+    "avg_seg": 3.4,
+    "callouts": 4,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 32,
+    "first_say": "重看回歸片，他一秒破功！"
+  },
+  {
+    "name": "02_Faker1_5小時寫遊戲_踩反拍看傻隊友",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-05\\gaming\\02_Faker1_5小時寫遊戲_踩反拍看傻隊友\\short.mp4",
+    "seconds": 57,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Monkeys Spinning Monkeys",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 Faker 官方 YouTube（2026-11-29）",
+        "data/work/2026-12-05_kr02/src/HgwGZ9JClRg.mp4"
+      ],
+      [
+        "T1 Faker 官方 YouTube（2026-11-29）",
+        "data/work/2026-12-05_kr02/stack/s07_wolf_yoi.mp4"
+      ],
+      [
+        "T1 Faker 官方 YouTube（2026-11-29）",
+        "data/work/2026-12-05_kr02/stack/s11_antibeat.mp4"
+      ],
+      [
+        "T1 Faker 官方 YouTube（2026-11-29）",
+        "data/work/2026-12-05_kr02/stack/s12_cheater.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 29,
+    "auto_window": false,
+    "title": "Faker1.5小時寫遊戲|踩反拍看傻隊友",
+    "credit": "T1 Faker 官方 YouTube（2026-11-29）",
+    "url": "data/work/2026-12-05_kr02/src/HgwGZ9JClRg.mp4",
+    "id": "youtube:HgwGZ9JClRg@33.6",
+    "yt_title": "Faker 花 1.5 小時寫出 T1 蓋樓遊戲！先點名 Untara 墊底，被逼試玩竟靠這招看傻 Wolf 和 Bang！ #Shorts",
+    "layout": "fit",
+    "zoom": 1.45,
+    "look": "classic",
+    "avg_seg": 4.1,
+    "callouts": 5,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 54,
+    "first_say": "Faker寫小遊戲，老隊友測瘋了！"
+  },
+  {
+    "name": "01_黃仁勳請吃炸雞_竟輸給漢江",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-05\\gaming\\01_黃仁勳請吃炸雞_竟輸給漢江\\long.mp4",
+    "seconds": 431,
+    "segments": 46,
+    "mode": "narrated",
+    "bgm": "Carefree、Sneaky Snitch、Fluffing a Duck、Life of Riley",
+    "aspect": "16:9",
+    "sources": [
+      [
+        "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+        "https://www.youtube.com/watch?v=P6XNKpeJQvs"
+      ],
+      [
+        "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+        "https://www.youtube.com/watch?v=ECnI3TT9jYA"
+      ],
+      [
+        "LCK 官方 YouTube（LoLLy night 節目）",
+        "assets/outro/bear_outro_16x9.mp4"
+      ]
+    ],
+    "chapters": [
+      [
+        0.0,
+        "三句原聲：T1 選手到底說了什麼？"
+      ],
+      [
+        23.27,
+        "黃仁勳炸雞 vs 漢江外送，T1 怎麼選？"
+      ],
+      [
+        160.46999999999997,
+        "為什麼隊友不想跟 Faker 打競技場？"
+      ],
+      [
+        257.44,
+        "Faker 遲到的理由，到底有多扯？"
+      ],
+      [
+        413.30999999999995,
+        "你最愛哪一段？留言投票"
+      ]
+    ],
+    "start": 2841,
+    "auto_window": false,
+    "title": "黃仁勳請吃炸雞|竟輸給漢江？",
+    "credit": "LCK 官方 YouTube（LoLLy night 節目）",
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "id": "youtube:P6XNKpeJQvs@2806.0",
+    "yt_title": "黃仁勳請吃炸雞都輸給漢江？T1 上LCK 節目互相吐槽：Doran 光速叛變、Faker 遲到理由多到像開聽證會",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "look": "classic",
+    "avg_seg": 9.4,
+    "callouts": 38,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 138,
+    "first_say": "黃仁勳請吃炸雞，居然輸給漢江？T1兩集節目的爆笑名場面，一次看完。"
+  }
+]

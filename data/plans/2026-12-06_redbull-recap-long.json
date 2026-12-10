@@ -1,0 +1,348 @@
+[
+ {
+  "_role": "FULL_EPISODE_SKELETON_V4_SEC16（2026-12-04 晚依方案書第十六節重排之 6:08 完整長片骨架：砍掉舊 v3 試算項與所有缺席原因／Zeus合約／WELCOME BACK HOME／Untara與Rekkles介紹段／出賽名單卡，僅留 0:15–0:30 一句交代與三年走勢卡、G2 場 2021 老隊友梗、固定 8 秒熊熊片尾；其餘賽事與訪談皆留【賽後】占位，切勿於賽前整支渲染）",
+  "_optional_bear_intro": {
+   "file": "data/anim/redbull_long_intro_16x9.mp4",
+   "source_json": "data/anim/redbull_long_intro.json",
+   "status": "待 12-05 YunJhe 恢復後重算，並待領導者決定是否於 0:30–0:39 插入正片（第 1 場 0:39 開打仍 ≤45s），或不插以維持 0:30 直接開打"
+  },
+  "_title_options_postmatch": {
+   "note": "依方案書第十六節：禁止使用「少了 Zeus／Keria」「少了兩人」，標題改講賽果與反差，縮圖大字嚴格 ≤4 個中文字，12-06 賽後依真實戰績選定並交 3 張縮圖變體",
+   "scenario_A_rebound": {
+    "titles": [
+     "連兩年紅牛盃滑坡後反而贏了？T1 巴塞隆納完整復盤：歐洲三強為何擋不住這波反彈",
+     "從一勝兩敗到巴塞隆納翻身，T1 到底改對了什麼？紅牛盃三場關鍵團戰完整拆解",
+     "差點連三年被罵爆卻逆風翻盤！沒看這三波團戰，你會低估 2027 新 T1 的真正底氣"
+    ],
+    "thumb_variants_le4chars": [
+     "反而贏了",
+     "止跌反彈",
+     "歐洲傻眼"
+    ]
+   },
+   "scenario_B_struggle": {
+    "titles": [
+     "紅牛盃連三年往下掉！T1 巴塞隆納苦戰復盤：從四勝一敗一路翻車問題到底出在哪",
+     "為什麼 T1 打歐洲紅牛盃越打越掙扎？巴塞隆納三場硬仗拆解三個最致命破綻",
+     "輸給歐洲三強根本不是重點！復盤巴塞隆納這三波團戰，T1 真正該擔心的是這件事"
+    ],
+    "thumb_variants_le4chars": [
+     "又翻車了",
+     "連三年跌",
+     "另有隱憂"
+    ]
+   }
+  },
+  "aspect": "16:9",
+  "max_seconds": 480,
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "classic",
+  "zoom": 1.0,
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "+0%",
+  "orig_volume": 1.0,
+  "bgm": "epic/Killers",
+  "bgm_volume": 0.9,
+  "auto_sfx": false,
+  "progress_bar": false,
+  "loudness": -14,
+  "loudnorm": "linear",
+  "sub_font": "wenkai",
+  "id": "youtube:olS4OEviBLA@1635",
+  "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+  "source_url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+  "credit": "Red Bull Esports／T1 官方（賽後補齊 2026 巴塞隆納出處）",
+  "emphasis": [
+   "T1",
+   "巴塞隆納",
+   "紅牛盃",
+   "Untara",
+   "Rekkles",
+   "Caps",
+   "Hans Sama",
+   "Faker",
+   "Oner",
+   "Peyz",
+   "G2",
+   "KC",
+   "KOI",
+   "Los Ratones",
+   "四勝一敗",
+   "兩勝三敗",
+   "一勝兩敗",
+   "2027"
+  ],
+  "hashtags": [
+   "T1",
+   "Faker",
+   "紅牛盃",
+   "Rekkles",
+   "Untara",
+   "Peyz",
+   "LCK",
+   "英雄聯盟"
+  ],
+  "facts": [
+   {
+    "id": "F1",
+    "level": "official",
+    "text": "Red Bull Gaming 2026-11-27 官方 X 公布 2026 巴塞隆納紅牛盃（05.12.2026）T1 出賽陣容為 Untara、Oner、Faker、Peyz、Rekkles（12/02 實測 HTTP 200＋oEmbed 原文核對）",
+    "url": "https://x.com/redbullgaming/status/2126257247974039763"
+   },
+   {
+    "id": "F2",
+    "level": "report",
+    "text": "2026 Red Bull League of Its Own 將於 2026-12-05 在西班牙巴塞隆納舉行（不寫場館名，因 Red Bull 活動頁回 403 且 Leaguepedia 無場館名），參賽隊伍含 T1、G2 Esports、Karmine Corp（KC）、Movistar KOI（12/02 Leaguepedia cargo API＋F1 官方 X 雙核）",
+    "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own"
+   },
+   {
+    "id": "F3",
+    "level": "report",
+    "text": "Leaguepedia 2026 紅牛盃條目（TournamentPlayers 已核）列 T1 名單：Untara（上）、Oner（野）、Faker（中）、Peyz（下）、Rekkles（輔）",
+    "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own"
+   },
+   {
+    "id": "F4",
+    "level": "report",
+    "text": "Leaguepedia MatchSchedule 歷屆 T1 紅牛盃戰績：2023 柏林 4 勝 1 敗（勝 BIG、NNO、KC、Heretics，負 G2）；2024 巴黎 2 勝 3 敗（勝 G2、KC，負 NNO、Gentle Mates、Los Ratones）；2025 慕尼黑 1 勝 2 敗（勝 NNO，負 G2、Los Ratones），連兩年敗給老鼠隊 Los Ratones",
+    "url": "https://lol.fandom.com/wiki/2025_Red_Bull_League_of_Its_Own"
+   },
+   {
+    "id": "F5",
+    "level": "official",
+    "text": "Red Bull Esports 官方 YouTube 2025-11-29《The Rats vs The World Champions｜Los Ratones vs T1》（2025 慕尼黑官方轉播精華）",
+    "url": "https://www.youtube.com/watch?v=olS4OEviBLA"
+   },
+   {
+    "id": "F12",
+    "level": "official",
+    "text": "G2 約 2026-11-28 公布紅牛盃名單時僅寫 Caps 與 Hans Sama，其餘三格只寫位置未寫名字（Red Bull Gaming 官方 X 轉推；12/02 實測 HTTP 200＋oEmbed，且 Leaguepedia 2026 TournamentPlayers 亦只列 G2 Caps、Hans Sama 兩人）",
+    "url": "https://x.com/redbullgaming/status/2126677851218837669"
+   },
+   {
+    "id": "F13",
+    "level": "report",
+    "text": "Leaguepedia 賽事紀錄（cargo TournamentPlayers）：Rekkles 2021 年 LEC 春夏季效力 G2 打下路，同年 Caps 亦在 G2，兩人曾為隊友",
+    "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=TournamentPlayers&fields=Link,Team,OverviewPage,Role&where=Link%3D%27Rekkles%27%20AND%20Team%3D%27G2%20Esports%27"
+   }
+  ],
+  "title": "巴塞隆納紅牛盃完整復盤|T1三場硬仗",
+  "yt_title": "【賽後依情境 A/B 擇一，禁用少了兩人】T1 巴塞隆納紅牛盃完整復盤",
+  "design": "W49 長片第十六節重排完整骨架 v4（目標 6:08＝368s：正片 6:00＋固定 8 秒熊熊片尾）：0:00–0:15 冷開場【賽後】；0:15–0:30 一句交代≤6s＋三年走勢卡（賽前已就緒）；0:30–4:45 三場比賽（KC 85s／G2 90s 保留唯一拆散背景 2021 老隊友梗／KOI 80s，含雙遍團戰法、Untara/Rekkles 首次入鏡跳字標名、選手原聲與熊博士觀點 #1）【賽後】；4:45–5:40 意義（四年曲線＋壓軸賽後原聲＋熊博士觀點 #2）【賽後】；5:40–6:00 收尾【賽後】；6:00–6:08 固定熊熊片尾。已全數移除缺席原因卡、Zeus 合約／WELCOME BACK HOME、Untara/Rekkles 獨立介紹段與出賽名單卡。",
+  "description": "【12-06 賽後補齊實際比分、P1–P5 官方網址與三戰亮點】\n2026 年 12 月 5 日西班牙巴塞隆納紅牛盃（Red Bull League of Its Own），T1 單日連戰歐洲三強 KC、G2 與地主 Movistar KOI。連兩年滑坡後，巴塞隆納三場硬仗拆解與 2027 LCK 訊號觀察。\n\n00:00 巴塞隆納三戰先看高潮\n00:15 連兩年下滑後今年怎麼打？\n00:30 第一戰 KC 扛得住嗎？\n01:55 Rekkles 重逢 Caps 誰贏？\n03:25 壓軸對地主 KOI 怎麼收尾？\n04:45 這趟對 2027 T1 代表什麼？\n\n主要來源：\n- Red Bull Gaming 官方 X（2026 巴塞隆納名單）：https://x.com/redbullgaming/status/2126257247974039763\n- Red Bull Gaming 官方 X（G2 賽前名單）：https://x.com/redbullgaming/status/2126677851218837669\n- Leaguepedia（歷屆與 2026 紅牛盃紀錄）：https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own\n- Red Bull Esports 官方轉播（2025 慕尼黑／2024 巴黎）：https://www.youtube.com/watch?v=olS4OEviBLA\n- 【賽後補】2026 巴塞隆納官方轉播、場邊訪談與賽後花絮網址。\n\n訂閱熊博士，每週一支 LCK／T1 深度長片，追 2027 LCK 不迷路！",
+  "segments": [
+   {
+    "image": "data/cards/2026-12-06_redbull-recap/p00_hook_tbd.png",
+    "seconds": 15.0,
+    "fx": "zoomin",
+    "transition": "cut",
+    "chapter": "巴塞隆納三戰先看高潮",
+    "bgm": "epic/Killers",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.05
+     }
+    ],
+    "note": "【賽後占位｜0:00–0:15 冷開場 15s】12-06 替換為巴塞隆納最具張力的一幕（真實畫面非卡片：轉播靜音 ≤7s＋現場選手反應原聲 5–7s）＋情境 A/B 懸念問句（嚴禁寫「少了兩人／少了 Zeus 和 Keria」）",
+    "source_text": "【賽後待補】",
+    "_status": "TBD_AFTER_2026-12-05_HOOK_15S"
+   },
+   {
+    "url": "data/cache/kr_20261127/redbull_loio.mp4",
+    "start": 4.2,
+    "end": 6.4,
+    "credit": "Red Bull Esports（歷屆紅牛盃）",
+    "mute": true,
+    "fx": "zoomout",
+    "transition": "cut",
+    "chapter": "連兩年下滑後今年怎麼打？",
+    "callout": {
+     "text": "歷屆紅牛盃舞台",
+     "at": 0.2,
+     "dur": 1.8,
+     "color": "report",
+     "y": 0.14
+    },
+    "note": "【0:15–0:20 一句交代≤6s，不解釋原因】歷屆紅牛盃大舞台全景（DZDsrh-inWY 4.2–6.4s，靜音）",
+    "source_text": "現場音（靜音）",
+    "say": "這次巴塞隆納紅牛盃，T1改派Untara和Rekkles補上。"
+   },
+   {
+    "url": "data/cache/kr_20261127/redbull_loio.mp4",
+    "start": 21.5,
+    "end": 24.5,
+    "credit": "Red Bull Esports（歷屆紅牛盃）",
+    "mute": true,
+    "fx": "zoomin",
+    "transition": "cut",
+    "note": "歷屆紅牛盃：Faker 藍光主舞台與滿場歐洲觀眾（DZDsrh-inWY 21.5–24.5s，靜音；一句交代合計 5.2s ≤6s）",
+    "source_text": "現場歡呼（靜音）"
+   },
+   {
+    "image": "data/cards/2026-12-06_redbull-recap/c00_slide.png",
+    "seconds": 5.5,
+    "fx": "zoomin",
+    "transition": "flash",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.15
+     },
+     {
+      "name": "ding",
+      "at": 0.2
+     }
+    ],
+    "note": "【0:20–0:30 三年走勢單張合卡＋賭注】2023 4-1 → 2024 2-3 → 2025 1-2（bg_frame 壓暗 0.22）；12-06 賽後將最後一句依戰果二選一填入",
+    "source_text": "無對白",
+    "say": "三年紅牛盃，T1從四勝一敗滑到兩勝三敗，去年慕尼黑更掉到一勝兩敗，連兩年輸給老鼠隊Los Ratones。今年連戰KC、G2和地主KOI，三場打完到底出現什麼結果？",
+    "_postmatch_say_options": {
+     "scenario_A_contrast": "三年紅牛盃，T1從四勝一敗滑到兩勝三敗，去年慕尼黑更掉到一勝兩敗，連兩年輸給老鼠隊Los Ratones。今年連戰KC、G2和地主KOI，但三場打完，答案跟你想的不一樣。",
+     "scenario_B_no_contrast": "三年紅牛盃，T1從四勝一敗滑到兩勝三敗，去年慕尼黑更掉到一勝兩敗，連兩年輸給老鼠隊Los Ratones。今年連戰KC、G2和地主KOI，但三場打完，問題全出在同一個地方。"
+    }
+   },
+   {
+    "url": "data/cache/redbull_long/rb25_nexus.mkv",
+    "start": 0.0,
+    "end": 3.2,
+    "credit": "Red Bull Esports（2025 慕尼黑）",
+    "mute": true,
+    "transition": "cut",
+    "callout": {
+     "text": "2025 慕尼黑",
+     "at": 0.2,
+     "dur": 2.2,
+     "color": "report",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.1
+     }
+    ],
+    "note": "2025 慕尼黑：Los Ratones 攻破 T1 主堡爆破（olS4OEviBLA 1635s，靜音）",
+    "source_text": "英文賽評（靜音）"
+   },
+   {
+    "url": "data/cache/redbull_long/rb25_lr_win.mkv",
+    "start": 0.0,
+    "end": 2.3,
+    "credit": "Red Bull Esports（2025 慕尼黑）",
+    "mute": true,
+    "transition": "cut",
+    "callout": {
+     "text": "連兩年負老鼠隊",
+     "at": 0.15,
+     "dur": 2.0,
+     "color": "rumor",
+     "y": 0.14
+    },
+    "note": "2025 慕尼黑：Los Ratones 勝利走過煙柱（olS4OEviBLA 1644s，靜音）",
+    "source_text": "現場歡呼（靜音）"
+   },
+   {
+    "image": "data/cards/2026-12-06_redbull-recap/p01_ch3_tbd.png",
+    "seconds": 6.0,
+    "fx": "zoomin",
+    "transition": "dip",
+    "bgm": "epic/Heroic Age",
+    "chapter": "第一戰 KC 扛得住嗎？",
+    "note": "【賽後占位｜0:30–1:55 第 1 場 T1 vs KC（預計 85s）】丟問題＋BP（台灣官方中文英雄名）＋Untara／Rekkles 首次入鏡用跳字標名字（上路補位：Untara／輔助補位：Rekkles，不另做介紹段）＋雙遍團戰法（3–4s 原速→倒回 2–3s 定格放大紅圈→結果，本場轉播靜音 ≤20s）＋賽後原聲 12–15s＋中段二次鉤子 #1 翻牌 G2",
+    "source_text": "【賽後待補】",
+    "_status": "TBD_AFTER_2026-12-05_MATCH1_KC_85S"
+   },
+   {
+    "url": "data/cache/redbull_long/rb24_g2_closeup.mkv",
+    "start": 0.0,
+    "end": 3.1,
+    "credit": "Red Bull Esports（2024 巴黎）",
+    "mute": true,
+    "transition": "cut",
+    "bgm": "epic/Five Armies",
+    "chapter": "Rekkles 重逢 Caps 誰贏？",
+    "callout": {
+     "text": "2024 巴黎 G2 畫面",
+     "at": 0.2,
+     "dur": 2.0,
+     "color": "report",
+     "y": 0.14
+    },
+    "note": "【賽前保留唯一拆散背景前半｜第 2 場 G2 過場 3.1s】12-06 賽後若有 2026 巴塞隆納 G2 現場特寫可優先替換",
+    "source_text": "現場音（靜音）"
+   },
+   {
+    "image": "data/cards/2026-12-06_redbull-recap/c07_g2_caps.png",
+    "seconds": 4.0,
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.2
+     }
+    ],
+    "note": "【賽前保留唯一拆散背景｜第 2 場 T1 vs G2：Rekkles × Caps 2021 G2 老隊友梗（4.0s，bg_frame）】依第十六節拆散背景只留這一個梗；12-06 賽後可更新第 1 行補齊 G2 實際五人先發",
+    "source_text": "無對白",
+    "_status": "KEEP_SEC16_G2_TEAMMATE_BEAT"
+   },
+   {
+    "image": "data/cards/2026-12-06_redbull-recap/p01_ch3_tbd.png",
+    "seconds": 6.0,
+    "fx": "zoomout",
+    "transition": "cut",
+    "note": "【賽後占位｜1:55–3:25 第 2 場 T1 vs G2（扣除上方 7.1s，待補約 83s）】揭曉 G2 完整五人名單＋本場 BP＋雙遍團戰法（轉播靜音 ≤18s）＋Rekkles／Caps 英文原聲訪談 15–18s（listen.py --lang en 定位）＋熊博士觀點 #1（明標推論，約 22s）＋中段二次鉤子 #2 翻牌地主 Movistar KOI",
+    "source_text": "【賽後待補】",
+    "_status": "TBD_AFTER_2026-12-05_MATCH2_G2_BODY"
+   },
+   {
+    "image": "data/cards/2026-12-06_redbull-recap/p01_ch3_tbd.png",
+    "seconds": 6.0,
+    "fx": "zoomin",
+    "transition": "dip",
+    "bgm": "epic/Volatile Reaction",
+    "chapter": "壓軸對地主 KOI 怎麼收尾？",
+    "note": "【賽後占位｜3:25–4:45 第 3 場 T1 vs 地主 Movistar KOI＋高潮揭曉（預計 80s）】西班牙巴塞隆納主場氣氛（不寫場館名，不插舊 Untara 介紹段）＋BP＋雙遍團戰法（轉播靜音 ≤18s，白閃 #3）＋選手原聲 15–18s＋高潮揭曉最終戰績與最大反轉（可搭 rb25_nexus.mkv 3.0s 標「2025 慕尼黑」作對比）",
+    "source_text": "【賽後待補】",
+    "_status": "TBD_AFTER_2026-12-05_MATCH3_KOI_80S"
+   },
+   {
+    "image": "data/cards/2026-12-06_redbull-recap/p02_ch4_tbd.png",
+    "seconds": 6.0,
+    "fx": "zoomin",
+    "transition": "dip",
+    "bgm": "calm/Deliberate Thought",
+    "chapter": "這趟對 2027 T1 代表什麼？",
+    "note": "【賽後占位｜4:45–5:40 意義（預計 55s）】四年紅牛盃完整曲線卡 c_4yr_curve.png（≤5.5s）＋壓軸賽後訪談原聲 18–20s（不足依第十四節第 3 點降級不硬湊）＋熊博士觀點 #2（明標推論，2027 LCK 訊號，畫面用巴塞隆納賽後實拍，不用 Zeus 合約／WELCOME BACK HOME）",
+    "source_text": "【賽後待補】",
+    "_status": "TBD_AFTER_2026-12-05_MEANING_55S"
+   },
+   {
+    "image": "data/cards/2026-12-06_redbull-recap/p03_end_cta.png",
+    "seconds": 6.0,
+    "fx": "zoomout",
+    "transition": "dip",
+    "bgm": "calm/Inspired",
+    "chapter": "結論與下週預告",
+    "note": "【賽後占位｜5:40–6:00 收尾（預計 20s）】三場最佳瞬間快閃蒙太奇（≤10s）＋一句結論（不提少了兩人）＋三選一留言投票＋W50 Viper 回 LCK 與 2027 四強預告＋固定口播「點旁邊看下一支，訂閱熊博士追2027 LCK。」（零「感謝收看」）",
+    "source_text": "【賽後待補】",
+    "_status": "TBD_AFTER_2026-12-05_OUTRO_CTA_20S"
+   },
+   {
+    "url": "assets/outro/bear_outro_16x9.mp4",
+    "start": 0.0,
+    "end": 8.0,
+    "mute": false,
+    "volume": 0.6,
+    "bgm": "none",
+    "transition": "cut",
+    "chapter": "片尾",
+    "credit": "熊博士",
+    "note": "固定 8 秒動動熊熊片尾 assets/outro/bear_outro_16x9.mp4（mute false、volume 0.6 保 True Peak ≤ -1.0 dBFS、bgm none）",
+    "source_text": "熊熊片尾原音（8.0 秒）"
+   }
+  ]
+ }
+]

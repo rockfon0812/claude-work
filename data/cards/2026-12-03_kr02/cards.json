@@ -1,0 +1,31 @@
+[
+  {
+    "out": "data/cards/2026-12-03_kr02/c1_sfr_reform.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "scale": 0.92,
+    "bg": "0D1321",
+    "rows": [
+      ["官方", "成績減免每隊限 2 人", "official"],
+      ["官方", "改算近 3 年滿 6 分", "official"],
+      ["報導", "世界賽 2 分升 3 分", "report"],
+      ["報導", "長約再減 30% 可疊加", "report"]
+    ]
+  },
+  {
+    "out": "data/cards/2026-12-03_kr02/c2_tax_brackets.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "scale": 0.88,
+    "bg": "0D1321",
+    "rows": [
+      ["基準", "前 5 人合計 40 億", "report"],
+      ["稅率", "40-60 億課 25%", "report"],
+      ["稅率", "60-80 億課 35%", "report"],
+      ["最高", "破百億課 60% 重稅", "report"],
+      ["紅線", "7/19 前舊約免受限", "report"]
+    ]
+  }
+]

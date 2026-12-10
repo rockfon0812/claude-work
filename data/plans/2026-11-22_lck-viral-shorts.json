@@ -1,0 +1,156 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+12%",
+    "id": "youtube:UlvWTElM9vk@cap2027v2",
+    "url": "https://www.youtube.com/watch?v=UlvWTElM9vk",
+    "credit": "LCK／LoL Esports／Onivia／subbingsu",
+    "title": "出大事了|薪資帽逼瘋LCK豪門",
+    "design": "v2 全面汰換為 100% 全新未使用畫面素材（UlvWTElM9vk、KFYQ6CRbHc0、7vOfscfR9WE，零重複舊素材）＋昨日 1.5 萬觀看爆款公式。",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.45,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=UlvWTElM9vk",
+        "start": 100.0,
+        "end": 109.2,
+        "transition": "cut",
+        "credit": "LCK 2026（YouTube @Onivia）",
+        "mute": true,
+        "say": "出大事了！你知道為什麼今年LCK豪門集體大洗牌嗎？真正的幕後推手，竟然是薪資帽跟豪華稅！",
+        "callout": {"text": "薪資帽引爆地震！", "at": 0.3, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.3}],
+        "note": "全新 GEN vs KT 季後賽畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/sh1_cap.png",
+        "seconds": 13.8,
+        "transition": "cut",
+        "say": "2027年薪資帽新規讓頂薪全明星陣容成本暴增！豪門GEN在送走Kiin和Canyon後，直接提拔二軍MVP輔助Cloud，上路更傳出鎖定十八歲天才Siwoo來壓低薪資！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：薪資帽逼瘋豪門"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=KFYQ6CRbHc0",
+        "start": 25.0,
+        "end": 33.0,
+        "transition": "cut",
+        "credit": "LoL Esports（YouTube @subbingsu）",
+        "mute": true,
+        "say": "但反觀T1，早就靠長約規劃完美避開動盪，把核心班底全部鎖死！",
+        "callout": {"text": "T1 長約神布局", "at": 0.4, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "ding", "at": 0.4}],
+        "note": "全新 T1 團戰高光"
+      },
+      {
+        "image": "data/cards/2026-11-22/sh1_t1.png",
+        "seconds": 11.0,
+        "transition": "cut",
+        "say": "Faker和Keria一路鎖到2029年，Oner和Peyz鎖到2028年，現在只差媒體盛傳簽下三年約的Zeus最後一紙官宣！",
+        "sfx": [{"name": "boom", "at": 0.5}],
+        "note": "自製數據卡：只有 T1 鎖死核心"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+        "start": 160.0,
+        "end": 169.5,
+        "transition": "cut",
+        "credit": "LoL Esports（MSI 2026 官方影片）",
+        "mute": true,
+        "say": "你覺得薪資帽讓LCK更精采了，還是拆散了太多神仙陣容？留言說說你的看法！",
+        "note": "全新 MSI 2026 官方鏡頭結尾"
+      }
+    ],
+    "emphasis": ["出大事了", "薪資帽", "GEN", "T1", "2029", "Zeus"],
+    "facts": [
+      "全部畫面均為 2026-11-22 新蒐集未重複素材（UlvWTElM9vk、KFYQ6CRbHc0、7vOfscfR9WE）。"
+    ],
+    "yt_title": "出大事了！薪資帽逼瘋LCK豪門：GEN被迫啟用新人，為什麼只有T1鎖死核心到2029？ #shorts #lol #t1 #lck",
+    "description": "2027 LCK 轉會大地震的背後推手竟然是薪資帽與豪華稅！豪門 GEN 告別 Kiin、Canyon 啟用二軍 MVP Cloud 與傳聞鎖定 18 歲 Siwoo，反觀 T1 早就將核心鎖到 2028–2029，只差傳聞回歸的 Zeus 官宣！\n（旁白為 AI 語音；畫面來源 LoL Esports／LCK／Onivia／subbingsu。）",
+    "hashtags": ["英雄聯盟", "LOL", "LCK", "T1", "GEN", "轉會", "Shorts"]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "pop",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+12%",
+    "id": "youtube:wsc_yJNk1bQ@topjg2027v2",
+    "url": "https://www.youtube.com/watch?v=wsc_yJNk1bQ",
+    "credit": "LoL Esports／LCK／Onivia／呆夢demo",
+    "title": "誰是2027最強上野|四大豪門大對決",
+    "design": "v2 全面汰換為 100% 全新未使用畫面素材（wsc_yJNk1bQ、9JF5qM18MAI、C0QSqYLCfYM，零重複舊素材）＋昨日 1.5 萬觀看爆款公式。",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Heroic Age",
+    "bgm_volume": 0.45,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=wsc_yJNk1bQ",
+        "start": 240.0,
+        "end": 248.5,
+        "transition": "cut",
+        "credit": "LoL Esports（MSI 2026 官方精華）",
+        "mute": true,
+        "say": "2027年LCK最強上野組合大對決！四支頂尖豪門全面洗牌，看完這四組你絕對選不出來！",
+        "callout": {"text": "四大上野大對決！", "at": 0.3, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.3}],
+        "note": "全新 MSI 2026 HLE vs BLG 實戰畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/sh2_topjg1.png",
+        "seconds": 14.8,
+        "transition": "cut",
+        "say": "第一組T1，外媒盛傳Zeus回歸重組Oner的冠軍上野！第二組HLE，報導直指簽下前GEN冠軍上野Kiin配Canyon！第三組DK最乾脆，直接官宣Doran加Kanavi合體！",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：四大上野對決"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=9JF5qM18MAI",
+        "start": 400.0,
+        "end": 408.8,
+        "transition": "cut",
+        "credit": "LCK 2026（YouTube @Onivia）",
+        "mute": true,
+        "say": "原本分散在各隊的頂級上野全部重新排列組合，連農心NS都官宣2022冠軍上野Kingen和Pyosik重聚！",
+        "callout": {"text": "神仙打架開演！", "at": 0.4, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "ding", "at": 0.4}],
+        "note": "全新 GEN vs HLE 季後賽畫面"
+      },
+      {
+        "image": "data/cards/2026-11-22/sh2_topjg2.png",
+        "seconds": 10.5,
+        "transition": "cut",
+        "say": "加上GEN傳出啟用十八歲天才上路Siwoo掀起青春風暴，明年LCK上半區簡直是神仙打架！",
+        "sfx": [{"name": "boom", "at": 0.5}],
+        "note": "自製數據卡：最強上野你投誰"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=C0QSqYLCfYM",
+        "start": 210.0,
+        "end": 219.0,
+        "transition": "cut",
+        "credit": "LCK 2026（YouTube @呆夢demo）",
+        "mute": true,
+        "say": "T1、HLE、DK、GEN四組全新上野，2027年你覺得哪一組最強？留言投下你的一票！",
+        "note": "全新 T1 vs BFX Doran 凱能進場畫面"
+      }
+    ],
+    "emphasis": ["2027", "最強上野", "T1", "HLE", "DK", "GEN", "Zeus", "Kanavi"],
+    "facts": [
+      "全部畫面均為 2026-11-22 新蒐集未重複素材（wsc_yJNk1bQ、9JF5qM18MAI、C0QSqYLCfYM）。"
+    ],
+    "yt_title": "誰是2027 LCK最強上野？T1、HLE、DK、GEN四大神仙組合大對決，你投哪一隊？ #shorts #lol #t1 #lck",
+    "description": "2027 LCK 四大豪門上野全面重組！T1（傳 Zeus＋Oner）、HLE（傳 Kiin＋Canyon）、DK（官宣 Doran＋Kanavi）、GEN（傳 18 歲 Siwoo 青春風暴），加上 NS 官宣 2022 冠軍上野 Kingen＋Pyosik 重聚！你覺得明年哪組上野最強？\n（旁白為 AI 語音；未官宣資訊均標註【報導】；畫面來源 LoL Esports／LCK／Onivia／呆夢demo。）",
+    "hashtags": ["英雄聯盟", "LOL", "LCK", "T1", "HLE", "DK", "GEN", "Shorts"]
+  }
+]

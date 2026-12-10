@@ -1,0 +1,530 @@
+{
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "aspect": "9:16",
+ "total": 34.07702083333333,
+ "frames": 1022,
+ "bgm": "Volatile Reaction",
+ "title": "英國一天升息兩次，結果還是輸了",
+ "character": "plush",
+ "glasses": true,
+ "scenes": [
+  {
+   "id": "x1",
+   "background": "trading",
+   "say": "1992 年 9 月 16 日，英國一天之內升息兩次，結果還是輸了。",
+   "transition": "cut",
+   "tail": 0.5,
+   "elements": [
+    {
+     "type": "tag",
+     "text": "1992.09.16",
+     "box": [
+      0.06,
+      0.06,
+      0.6,
+      0.05
+     ],
+     "start": 0.2,
+     "anchor": "topleft",
+     "bg": [
+      20,
+      30,
+      60
+     ],
+     "opacity": 0.9
+    },
+    {
+     "type": "counter",
+     "value": 12,
+     "from": 10,
+     "decimals": 0,
+     "suffix": "%",
+     "prefix": "",
+     "label": "英國利率",
+     "start": 0.1,
+     "count_seconds": 1.4,
+     "box": [
+      0.06,
+      0.14,
+      0.88,
+      0.26
+     ],
+     "style": "dark",
+     "size": 0.24,
+     "sfx": "ding",
+     "sfx_offset": 1.4,
+     "sfx_volume": 0.4
+    }
+   ],
+   "bear": {
+    "x": 0.5,
+    "y": 0.86,
+    "height": 0.42,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "think"
+     }
+    ],
+    "plush": {
+     "x": 0.5,
+     "y": 0.88,
+     "height": 0.48
+    }
+   },
+   "say_delay": 0.05,
+   "facts": [
+    "T5",
+    "T6"
+   ],
+   "_start": 0.0,
+   "_dur": 5.445854166666667,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 0,
+   "_cues": [
+    [
+     0.14716600000000002,
+     2.128291,
+     "1992 年 9 月 16 日"
+    ],
+    [
+     2.128291,
+     4.074041,
+     "英國一天之內升息兩次"
+    ],
+    [
+     4.074041,
+     5.308457999999999,
+     "結果還是輸了"
+    ]
+   ],
+   "_char": "plush",
+   "_glasses": true
+  },
+  {
+   "id": "x2",
+   "background": "trading",
+   "say": "早上八點，英格蘭銀行開始買英鎊，到九點，已經花掉超過十億英鎊。",
+   "transition": "cut",
+   "tail": 0.5,
+   "elements": [
+    {
+     "type": "tag",
+     "text": "08:00 → 09:00",
+     "box": [
+      0.06,
+      0.06,
+      0.6,
+      0.05
+     ],
+     "start": 0.2,
+     "anchor": "topleft",
+     "bg": [
+      20,
+      30,
+      60
+     ],
+     "opacity": 0.9
+    },
+    {
+     "type": "counter",
+     "value": 10,
+     "from": 3,
+     "decimals": 0,
+     "suffix": " 億英鎊＋",
+     "prefix": "",
+     "label": "央行買進英鎊",
+     "start": 0.4,
+     "count_seconds": 1.4,
+     "box": [
+      0.06,
+      0.14,
+      0.88,
+      0.26
+     ],
+     "style": "dark",
+     "size": 0.24,
+     "sfx": "ding",
+     "sfx_offset": 1.4,
+     "sfx_volume": 0.4
+    }
+   ],
+   "bear": {
+    "x": 0.5,
+    "y": 0.86,
+    "height": 0.42,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "explain"
+     }
+    ],
+    "plush": {
+     "x": 0.5,
+     "y": 0.88,
+     "height": 0.48
+    }
+   },
+   "facts": [
+    "T4"
+   ],
+   "_start": 5.445854166666667,
+   "_dur": 6.653020833333333,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 1,
+   "_cues": [
+    [
+     0.44716599999999995,
+     1.555666,
+     "早上八點"
+    ],
+    [
+     1.555666,
+     3.348125,
+     "英格蘭銀行開始買英鎊"
+    ],
+    [
+     3.348125,
+     4.2915,
+     "到九點"
+    ],
+    [
+     4.2915,
+     6.5047489999999994,
+     "已經花掉超過十億英鎊"
+    ]
+   ],
+   "_char": "plush",
+   "_glasses": true
+  },
+  {
+   "id": "x3",
+   "background": "trading",
+   "say": "上午十一點，利率從百分之十升到十二。",
+   "transition": "cut",
+   "tail": 0.5,
+   "elements": [
+    {
+     "type": "tag",
+     "text": "11:00",
+     "box": [
+      0.06,
+      0.06,
+      0.6,
+      0.05
+     ],
+     "start": 0.2,
+     "anchor": "topleft",
+     "bg": [
+      20,
+      30,
+      60
+     ],
+     "opacity": 0.9
+    },
+    {
+     "type": "counter",
+     "value": 12,
+     "from": 10,
+     "decimals": 0,
+     "suffix": "%",
+     "prefix": "",
+     "label": "英國利率",
+     "start": 0.4,
+     "count_seconds": 1.4,
+     "box": [
+      0.06,
+      0.14,
+      0.88,
+      0.26
+     ],
+     "style": "dark",
+     "size": 0.24,
+     "sfx": "ding",
+     "sfx_offset": 1.4,
+     "sfx_volume": 0.4
+    }
+   ],
+   "bear": {
+    "x": 0.5,
+    "y": 0.86,
+    "height": 0.42,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "rest"
+     }
+    ],
+    "plush": {
+     "x": 0.5,
+     "y": 0.88,
+     "height": 0.48
+    }
+   },
+   "facts": [
+    "T5"
+   ],
+   "_start": 12.098875,
+   "_dur": 4.40025,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 2,
+   "_cues": [
+    [
+     0.44716599999999995,
+     1.6971660000000002,
+     "上午十一點"
+    ],
+    [
+     1.6971660000000002,
+     4.240583,
+     "利率從百分之十升到十二"
+    ]
+   ],
+   "_char": "plush",
+   "_glasses": true
+  },
+  {
+   "id": "x4",
+   "background": "trading",
+   "say": "下午兩點十五分，再升到十五。英鎊，還是貼在下限動不了。",
+   "transition": "cut",
+   "tail": 0.5,
+   "elements": [
+    {
+     "type": "tag",
+     "text": "14:15",
+     "box": [
+      0.06,
+      0.06,
+      0.6,
+      0.05
+     ],
+     "start": 0.2,
+     "anchor": "topleft",
+     "bg": [
+      20,
+      30,
+      60
+     ],
+     "opacity": 0.9
+    },
+    {
+     "type": "counter",
+     "value": 15,
+     "from": 12,
+     "decimals": 0,
+     "suffix": "%",
+     "prefix": "",
+     "label": "英國利率",
+     "start": 0.4,
+     "count_seconds": 1.4,
+     "box": [
+      0.06,
+      0.14,
+      0.88,
+      0.26
+     ],
+     "style": "dark",
+     "size": 0.24,
+     "sfx": "ding",
+     "sfx_offset": 1.4,
+     "sfx_volume": 0.4
+    }
+   ],
+   "bear": {
+    "x": 0.5,
+    "y": 0.86,
+    "height": 0.42,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "think"
+     }
+    ],
+    "plush": {
+     "x": 0.5,
+     "y": 0.88,
+     "height": 0.48
+    }
+   },
+   "sfx": [
+    {
+     "t": 1.2,
+     "file": "boom",
+     "volume": 0.5
+    }
+   ],
+   "facts": [
+    "T5"
+   ],
+   "_start": 16.499125,
+   "_dur": 5.9837291666666665,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 3,
+   "_cues": [
+    [
+     0.44716599999999995,
+     1.921208,
+     "下午兩點十五分"
+    ],
+    [
+     1.921208,
+     3.3099160000000003,
+     "再升到十五"
+    ],
+    [
+     3.3099160000000003,
+     4.206125,
+     "英鎊"
+    ],
+    [
+     4.206125,
+     5.853290999999999,
+     "還是貼在下限動不了"
+    ]
+   ],
+   "_char": "plush",
+   "_glasses": true
+  },
+  {
+   "id": "x5",
+   "background": "board",
+   "say": "當天晚上，英國宣布退出歐洲匯率機制；隔天，利率降回百分之十。",
+   "transition": "cut",
+   "tail": 0.5,
+   "elements": [
+    {
+     "type": "text",
+     "text": "英鎊退出 ERM",
+     "box": "board",
+     "size": 0.09,
+     "start": 0.3,
+     "align": "center",
+     "style": "chalk",
+     "in": "up"
+    },
+    {
+     "type": "counter",
+     "value": 10,
+     "from": 15,
+     "decimals": 0,
+     "suffix": "%",
+     "prefix": "",
+     "label": "隔天利率",
+     "start": 3.0,
+     "count_seconds": 1.4,
+     "box": [
+      0.06,
+      0.14,
+      0.88,
+      0.26
+     ],
+     "style": "dark",
+     "size": 0.24,
+     "sfx": "ding",
+     "sfx_offset": 1.4,
+     "sfx_volume": 0.4
+    }
+   ],
+   "facts": [
+    "T6",
+    "T7"
+   ],
+   "_start": 22.482854166666666,
+   "_dur": 6.874208333333333,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 4,
+   "_cues": [
+    [
+     0.44716599999999995,
+     1.57925,
+     "當天晚上"
+    ],
+    [
+     1.57925,
+     4.244333,
+     "英國宣布退出歐洲匯率機制"
+    ],
+    [
+     4.244333,
+     4.963666,
+     "隔天"
+    ],
+    [
+     4.963666,
+     6.705165999999999,
+     "利率降回百分之十"
+    ]
+   ],
+   "_char": "plush",
+   "_glasses": true
+  },
+  {
+   "id": "x6",
+   "background": "study",
+   "say": "是誰押在另一邊？完整故事，在熊博士的長片。",
+   "transition": "cut",
+   "tail": 0.3,
+   "elements": [
+    {
+     "type": "text",
+     "text": "是誰押在另一邊？",
+     "box": "board",
+     "size": 0.08,
+     "start": 0.2,
+     "align": "center",
+     "style": "chalk",
+     "in": "up"
+    }
+   ],
+   "bear": {
+    "x": 0.5,
+    "y": 0.86,
+    "height": 0.42,
+    "poses": [
+     {
+      "t": 0,
+      "pose": "explain"
+     }
+    ],
+    "plush": {
+     "x": 0.5,
+     "y": 0.88,
+     "height": 0.48
+    }
+   },
+   "facts": [],
+   "_start": 29.357062499999998,
+   "_dur": 4.719958333333333,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 5,
+   "_cues": [
+    [
+     0.44716599999999995,
+     2.142458,
+     "是誰押在另一邊？"
+    ],
+    [
+     2.142458,
+     3.26275,
+     "完整故事"
+    ],
+    [
+     3.26275,
+     4.768415999999999,
+     "在熊博士的長片"
+    ]
+   ],
+   "_char": "plush",
+   "_glasses": true
+  }
+ ]
+}

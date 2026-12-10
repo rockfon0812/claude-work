@@ -1,0 +1,556 @@
+{
+  "project": {
+    "name": "GTA6 上市週（新市場測試）",
+    "checked_at": "2026-11-19 中午（台灣時間）",
+    "status_verified": "已上市：2026-11-19 全球各地『當地時間午夜』陸續解鎖，PS5／Xbox Series X|S；PC 版未公布（CBS News 2026-11-18；TNW 2026-11-18）。沒有再延期。Rockstar 官方 Newswire 頁面抓不到內文，改以 Rockstar 官方 YouTube 頻道（Launch Trailer、Pre-Load Now）與兩家主流媒體交叉確認。",
+    "style_decision": "建議 style 用 `gaming`（共用遊戲類模板、配樂、look），選題單與上架包加系列名「GTA6 快報」；不另開 config 類別，因為 config 的 gaming 關鍵字是英雄聯盟，GTA 追話題一律用 --query 指定即可。若兩週後 GTA 每週穩定 ≥3 支，再請總監開 `gta` 類別。",
+    "market_judgement": {
+      "worth_long_term": "值得，但不是每天做。GTA 是好幾年的內容引擎（GTA5 上市 13 年後仍有大量觀看），上市週是一次性的流量高峰；之後靠更新、GTA Online、迷因延續。最大問題是競爭：搜尋結果裡已有大量『GTA6 剪輯賺錢』教學（Nafay 3D 9.4 萬、Ashton Voss 2 萬觀看），英文 xQc 類剪輯會擠爆。我們的差異化只能是：繁中解說、台灣實況主、數據／爭議整理。",
+      "weekly": "上市週（11-19～11-25）2–3 支；之後每週 1 支，有大新聞（GTA Online 上線、PC 版公布、大型更新）再加。",
+      "conflict_with_lol": "低到中。兩者都是遊戲、觀眾都偏 16–34 歲男性，種子觀眾重疊度比 K-pop 高；但 LoL 觀眾不一定玩 GTA。建議分開追蹤這一類的選擇觀看比例，兩週後由統籌判斷。"
+    },
+    "heat_method": "find_videos.py gaming --range day --topic gta6（7 組 query：英文、繁中、韓文）＋ yt-dlp 本日依觀看排序＋ Rockstar 官方頻道＋ hook-lab 拆 xQc Clips 兩支 Shorts。所有觀看數是公開數字（含重播），上傳不到 1 天，日均≈總觀看。",
+    "trend": [
+      {
+        "point": "爽點：等了 13 年終於上市",
+        "evidence": "Rockstar Launch Trailer rz1B4B2yBZY 8,416 萬觀看（10-15 上傳）；IGN 評測 agBEh5aZ_Go 日均約 666 萬；GameStar 評測 2f7qEDc-DEA 219 萬、爆款比 1.38；台灣 RHung阿航 首玩直播 61 萬、有感筆電 21.8 萬、巴哈姆特電玩瘋 14.9 萬（都在上傳後不到一天）。"
+      },
+      {
+        "point": "爭議點：滿分 99，卻只有 30 幀",
+        "evidence": "Metacritic 99 追平《時之笛》（TNW、CNN 11-18）；全主機鎖 30fps、沒有效能模式（TNW）。Digital Foundry 技術評測 qsBU0bcpONA 169 萬觀看、爆款比 1.10；俄語 Shorts 直播『МЫЛО, БАГИ И 30 ФПС』6.5 萬、Hypnocast『GTA 6 Is A Broken MESS』都在吵這點。"
+      },
+      {
+        "point": "笑點：實況主初體驗出糗、Bug",
+        "evidence": "xQc Clips 的 Shorts wMsR4TJe1T8（61 秒）不到一天 9.8 萬觀看、1,285 讚、158 則留言；Zynxize『WTF and Funny Moments』日均 33 萬、爆款比 0.83；MajesticDrama『上市 3 小時 Bug 合集』8.4 萬。"
+      },
+      {
+        "point": "在地：台灣實況主首玩",
+        "evidence": "阿航 61.2 萬、有感筆電『在澳洲搶先玩、比台灣早 3 小時』21.8 萬、Kim 阿金精華 2.7 萬（10 分鐘精華、有章節）；中文搜尋『GTA6 實況 首玩』本週結果幾乎都是台港實況主。"
+      },
+      {
+        "point": "飽和警告",
+        "evidence": "同一天大量『Clip GTA 6 live streams into 10 Shorts a day』類教學（YoelL2bbiiI、Z7pofEfEOAQ、TG0RWzk4nK0）→ 英文直剪的 Shorts 會非常多；我們不做純剪實況，每支都要有中文解說或吐槽。"
+      }
+    ],
+    "timeline_facts_for_long_video": [
+      "延期兩次：原定 2025 秋 → 2026-05-26 → 2026-11-19（CBS 11-18；GamesRadar）",
+      "11-10 開放預載；最大 212GB；PS5 需先更新 14.23（CBS、TNW）",
+      "定價 79.99／99.99 美元；Sensor Tower 估近 1,600 萬套預購、15 億美元，稱史上預購最多（CBS 引述）",
+      "11-18 評測解禁：Metacritic 99（PS5 版、146–147 則評論全正面），IGN、GameSpot 10 分，最低 80（ScreenHub）（TNW、CNN）",
+      "11-19 各國當地午夜解鎖；有英國玩家把 PSN 帳號改紐西蘭提早玩（CBS 11-18）",
+      "全主機 30fps、無效能模式；PS5／XSX 1440p 升 4K、Series S 720p 升 1080p（TNW）；Digital Foundry：『它是 30 幀遊戲，但也可能是上市時最順的一代 GTA』（DF 影片 318–331 秒）"
+    ],
+    "materials": [
+      {
+        "type": "官方預告（Rockstar）",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+        "ranges": [
+          [
+            0,
+            14,
+            "Lucia 獨白開場（有官方繁中字幕）"
+          ],
+          [
+            14,
+            62,
+            "Vice City 城市、車、海灘蒙太奇（挑無槍枝的鏡頭）"
+          ],
+          [
+            62,
+            68,
+            "『我們一路都是一起撐過來的』"
+          ],
+          [
+            68,
+            90,
+            "結尾標題卡"
+          ]
+        ],
+        "use": "長片第 1 章開場＋Shorts G1／G3 的乾淨空鏡"
+      },
+      {
+        "type": "官方預告（Rockstar）",
+        "url": "https://www.youtube.com/watch?v=_yl5ELcmugI",
+        "ranges": [
+          [
+            0,
+            30,
+            "Pre-Load Now 30 秒"
+          ]
+        ],
+        "use": "長片第 1 章（預載 212GB）"
+      },
+      {
+        "type": "媒體技術評測",
+        "url": "https://www.youtube.com/watch?v=qsBU0bcpONA",
+        "ranges": [
+          [
+            312,
+            365,
+            "30fps 爭議與『最順的一代 GTA』"
+          ],
+          [
+            1002,
+            1110,
+            "NPC 自主行為"
+          ],
+          [
+            1596,
+            1716,
+            "酒吧、街機、撞球物理"
+          ],
+          [
+            2838,
+            2964,
+            "PS5 Pro 幀率分析圖"
+          ],
+          [
+            2964,
+            3072,
+            "原版 PS5 幀率分析圖"
+          ]
+        ],
+        "use": "長片第 3 章＋Shorts G3、G5"
+      },
+      {
+        "type": "媒體評測",
+        "url": "https://www.youtube.com/watch?v=agBEh5aZ_Go",
+        "search_terms": [
+          "IGN GTA 6 review 10"
+        ],
+        "ranges": [
+          [
+            1560,
+            1658,
+            "結論與分數（秒數待剪輯部 transcript 對）"
+          ]
+        ],
+        "use": "長片第 2 章"
+      },
+      {
+        "type": "媒體評測（德語）",
+        "url": "https://www.youtube.com/watch?v=2f7qEDc-DEA",
+        "ranges": [
+          [
+            0,
+            192,
+            "Beste Wertung（最高分）開場"
+          ],
+          [
+            1800,
+            1940,
+            "Technik: PS5 vs PS5 Pro"
+          ]
+        ],
+        "use": "長片第 2 章（多家媒體一致高分的佐證畫面）"
+      },
+      {
+        "type": "台灣實況主精華（個人創作者）",
+        "url": "https://www.youtube.com/watch?v=fIMLqv6LYqw",
+        "ranges": [
+          [
+            0,
+            15,
+            "最後十秒倒數開玩"
+          ],
+          [
+            15,
+            31,
+            "R星開場動畫"
+          ],
+          [
+            31,
+            55,
+            "看開場看到感動擦眼角"
+          ],
+          [
+            55,
+            134,
+            "初次搶劫就被抓"
+          ],
+          [
+            134,
+            219,
+            "搶到水上飛機差點墜機"
+          ],
+          [
+            300,
+            460,
+            "觀眾叫我搶警車"
+          ]
+        ],
+        "use": "長片第 4 章＋Shorts G1、G2"
+      },
+      {
+        "type": "台灣實況主直播（個人創作者）",
+        "url": "https://www.youtube.com/watch?v=ap24jNDjUQE",
+        "search_terms": [
+          "有感筆電 GTA6 澳洲"
+        ],
+        "ranges": [
+          [
+            0,
+            300,
+            "開播、澳洲帳號搶先（秒數未驗，3 小時直播沒有熱度曲線，要抓 live_chat 找高峰）"
+          ]
+        ],
+        "use": "長片第 1 章＋Shorts G4"
+      },
+      {
+        "type": "台灣實況主直播（個人創作者）",
+        "url": "https://www.youtube.com/watch?v=heVefnj9WPw",
+        "search_terms": [
+          "阿航 GTA6 直播"
+        ],
+        "ranges": [],
+        "use": "長片第 4 章備用（8 小時直播，未驗；需 live_chat 熱度）"
+      },
+      {
+        "type": "台灣遊戲媒體直播",
+        "url": "https://www.youtube.com/watch?v=5-zpiZuc09g",
+        "ranges": [],
+        "use": "備用（yt-dlp 要求登入，抓不到資訊；可能有年齡限制）"
+      },
+      {
+        "type": "實況反應（英文）",
+        "url": "https://www.youtube.com/watch?v=EfjuhiFNJYw",
+        "search_terms": [
+          "xQc GTA 6 first mission reaction"
+        ],
+        "ranges": [],
+        "use": "長片第 4 章國外對照（未驗）"
+      },
+      {
+        "type": "數據圖表（我們自製）",
+        "search_terms": [
+          "Metacritic GTA VI 99",
+          "Sensor Tower GTA 6 preorders"
+        ],
+        "ranges": [],
+        "use": "card.py：99 分 vs 30 幀、13 年、212GB、1,600 萬套預購（標『Sensor Tower 估計』）、延期時間軸"
+      }
+    ],
+    "long_video": {
+      "title_idea": "GTA6 上市 24 小時：99 分神作，為什麼有人在吵 30 幀？",
+      "length": "8–10 分鐘",
+      "chapters": [
+        "1. 等了 13 年：兩次延期、212GB 預載、各國午夜解鎖（官方預告＋時間軸卡）",
+        "2. 99 分：追平《時之笛》，誰給 10 分、誰給 80（評測畫面＋分數卡）",
+        "3. 30 幀爭議：Digital Foundry 怎麼說、PS5 Pro 差多少（DF 幀率圖＋我們的對照卡）",
+        "4. 台灣實況主初體驗：感動、出糗、被警察教做人（Kim 阿金、有感筆電、阿航）",
+        "CTA：你會現在買還是等 PC 版？"
+      ]
+    },
+    "transform": [
+      "旁白解說：G3、G5 與長片用繁中旁白，把英文／德文評測轉成我們整理的論點（99 分 vs 30 幀），不是翻譯一整段。",
+      "畫面重組：同一個論點拼 2–3 個來源（官方預告空鏡＋DF 幀率圖＋實況主反應），每段都標出處。",
+      "局部放大：DF 幀率圖、Metacritic 分數、實況主臉部反應用 zoom 推近。",
+      "畫中畫：實況主反應（小框）＋遊戲畫面（大框），只在原片本來就是全遊戲畫面時使用。",
+      "加快節奏：開車、搶劫過程 1.5–2 倍快轉，落在出糗瞬間再慢動作重播。",
+      "數據卡：card.py 做『99／30／212GB／13 年』四張原創卡，長片每章至少一張。",
+      "不做：鏡像、變調、縮小加框躲偵測；不剪外流畫面。"
+    ],
+    "tone": "待總監確認（建議：Shorts G1／G2 幽默吐槽、G3 理性專業）",
+    "excluded": [
+      "Ek1xjfuS-U8（上市 3 小時 Bug 合集）：別人剪好的合集，不當素材，只當趨勢證據",
+      "xQc Clips 系列 Shorts：別人剪好的直式 Shorts",
+      "Euphoria Ragdoll 合集（JmXbcXnzwnw、RuZUqpDuzfo 等）：NPC 被撞飛、摔死為主，暴力黃標風險高",
+      "Vanoss『first reaction to GORE』Rp7dlcUkLRM：血腥",
+      "Hypnocast『Broken MESS』f-MN_jxDKNY：標題誇大、沒有查證，不引用",
+      "Jack的商業備忘錄『Take-Two 股價漲 8%』：未查證，長片要用先查股價"
+    ]
+  },
+  "items": [
+    {
+      "id": "G1",
+      "topic": "等了 13 年，開場動畫一出來就哭了",
+      "angle": "情緒瞬間：倒數 10 秒 → R 星開場 → 實況主擦眼角。鉤子是『一款遊戲讓大人哭』，結尾接回倒數形成循環。",
+      "why_now": "上市當天（11-19）。官方 Launch Trailer 8,416 萬；台灣首玩直播阿航 61 萬、有感筆電 21.8 萬都在一天內；Kim 阿金精華把『看開場看到感動擦眼角』做成章節（2.7 萬、上傳 11-18 晚）。",
+      "latest_upload": "2026-11-20 22:00（上市 48 小時內）",
+      "domain": "gaming",
+      "first_frame": "Kim 阿金擦眼角的臉（31–55 秒內最明顯的一格），大字『等了13年』。（章節標題確認有這段；畫面待剪輯部 peek 選格）",
+      "no_context": "是：不用懂 GTA，『大人看遊戲開場看到哭』本身就成立；『13 年』一個數字交代背景。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=fIMLqv6LYqw",
+          "channel": "Kim 阿金",
+          "what": "首玩直播精華（台灣、中文原音）",
+          "ranges": [
+            [
+              0,
+              15,
+              "最後十秒倒數開玩"
+            ],
+            [
+              15,
+              31,
+              "R星開場動畫"
+            ],
+            [
+              31,
+              55,
+              "看開場看到感動擦眼角"
+            ]
+          ],
+          "subs": "無字幕軌（剪輯部用 listen.py --lang zh 對原話）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+          "channel": "Rockstar Games",
+          "what": "官方 Launch Trailer（官方繁中字幕）",
+          "ranges": [
+            [
+              14,
+              40,
+              "Vice City 空鏡（挑無槍枝）"
+            ],
+            [
+              62,
+              68,
+              "『我們一路都是一起撐過來的』"
+            ]
+          ],
+          "subs": "有（zh-Hant 人工）"
+        }
+      ],
+      "facts": [
+        "GTA6 2026-11-19 上市，PS5／Xbox Series X|S，各國當地午夜解鎖（CBS News 11-18）",
+        "延期兩次：2025 秋 → 2026-05-26 → 2026-11-19（CBS）",
+        "『13 年』指 GTA5（2013）到 GTA6；CNN 標題『13-year wait』（CNN 11-18）",
+        "Kim 阿金精華章節寫『看開場看到感動擦眼角』（影片章節）"
+      ],
+      "suggest": {
+        "mode": "highlight",
+        "look": "elegant",
+        "length": "45–50 秒",
+        "note": "原音為主＋3 張字卡（13 年／延期兩次／各國午夜解鎖）；結尾倒數畫面接回開頭"
+      },
+      "transform": "我們加的：把『13 年、延期兩次』做成時間軸字卡；實況主反應與官方預告交叉剪成『等待→解鎖→落淚』三段敘事；吐槽字卡（例『先擦眼淚再搶劫』）。不是純轉載。",
+      "risk": "版權：實況主（中）＋ Rockstar 官方預告（高，但官方宣傳素材被認領機率較低，仍要標出處）。內容：開場動畫算輕微劇透 → 標題加「輕微雷」。開場若有槍枝畫面要避開。 【素材狀態】11-19 下午 peek fIMLqv6LYqw 下載失敗 3 次（超過 420 秒），畫面未親眼確認；只確認了章節與 metadata。剪輯前先手動 360p 下載，或改用 heVefnj9WPw／ap24jNDjUQE 的同類段落。",
+      "priority": 1
+    },
+    {
+      "id": "G2",
+      "topic": "第一次搶劫就被警察教做人",
+      "angle": "出糗瞬間：興沖沖搶第一票 → 秒被抓；再搶水上飛機差點墜機。幽默吐槽口吻，第一格就是被警車圍住。",
+      "why_now": "上市當天；英文同類（xQc Clips 61 秒 Shorts）不到一天 9.8 萬、158 則留言，證明『實況主初體驗出糗』是當下最被點的 Shorts 形式；繁中同類還很少。",
+      "latest_upload": "2026-11-21 22:00",
+      "domain": "gaming",
+      "first_frame": "被警察抓的瞬間（55–134 秒內），大字『第一票就被抓』。（章節確認；畫面待 peek）",
+      "no_context": "是：『搶劫→被抓』不需要懂遊戲。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=fIMLqv6LYqw",
+          "channel": "Kim 阿金",
+          "what": "首玩直播精華（台灣、中文原音）",
+          "ranges": [
+            [
+              55,
+              134,
+              "初次搶劫就被抓"
+            ],
+            [
+              134,
+              219,
+              "搶到水上飛機差點墜機"
+            ],
+            [
+              580,
+              632,
+              "免費改車與解除通緝（收尾）"
+            ]
+          ],
+          "subs": "無字幕軌（listen.py）"
+        }
+      ],
+      "facts": [
+        "章節原文：『初次搶劫就被抓』『搶到水上飛機差點墜機』『免費改車與解除通緝』（影片章節，Kim 阿金 11-18 上傳）"
+      ],
+      "suggest": {
+        "mode": "highlight",
+        "look": "meme",
+        "length": "45–55 秒",
+        "note": "原音＋吐槽跳字；開車段 1.5 倍、墜機前慢動作；結尾『解除通緝』接回開頭『被抓』"
+      },
+      "transform": "我們加的：吐槽字卡與音效、快轉／慢動作重播、把三段重新排成『被抓→不服→又差點死』的節奏；不是整段轉貼。",
+      "risk": "版權：個人實況主（中）。內容：GTA 搶劫、警察追逐 → 避開開槍、流血、NPC 被撞死的鏡頭，否則黃標；標題不寫『殺』。單一來源 → 至少 3 段＋我們的字卡。 【素材狀態】11-19 下午 peek fIMLqv6LYqw 下載失敗 3 次（超過 420 秒），畫面未親眼確認；只確認了章節與 metadata。剪輯前先手動 360p 下載，或改用 heVefnj9WPw／ap24jNDjUQE 的同類段落。",
+      "priority": 1
+    },
+    {
+      "id": "G3",
+      "topic": "99 分神作，卻只有 30 幀？",
+      "angle": "爭議點反轉：先丟兩個數字『99』vs『30』，再用 Digital Foundry 的結論反轉——『它是 30 幀遊戲，但可能是上市時最順的一代 GTA』。",
+      "why_now": "評測 11-18 解禁；Metacritic 99 追平影史紀錄（TNW、CNN）；DF 技術評測 169 萬觀看、爆款比 1.10；30 幀是留言區吵最兇的點（多支外語影片標題直接寫 30 FPS）。",
+      "latest_upload": "2026-11-21 22:00",
+      "domain": "gaming",
+      "first_frame": "我們的數據卡：左『99』右『30』，背景官方預告空鏡。",
+      "no_context": "是：兩個大數字的矛盾本身就是鉤子，不需要懂技術。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=qsBU0bcpONA",
+          "channel": "Digital Foundry",
+          "what": "技術評測（英文，自動字幕）",
+          "ranges": [
+            [
+              312,
+              331,
+              "『GTA VI is a 30 FPS game… smoothest GTA in history at launch』"
+            ],
+            [
+              331,
+              359,
+              "以前每代上市都更不順；不認為這規模能 60 幀"
+            ],
+            [
+              2838,
+              2900,
+              "PS5 Pro 幀率分析圖"
+            ]
+          ],
+          "subs": "自動字幕（en）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=agBEh5aZ_Go",
+          "channel": "IGN",
+          "what": "官方評測（10 分）",
+          "ranges": [
+            [
+              1560,
+              1658,
+              "結論段（秒數待 transcript 對）"
+            ]
+          ],
+          "subs": "未查"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+          "channel": "Rockstar Games",
+          "what": "官方預告空鏡",
+          "ranges": [
+            [
+              14,
+              40,
+              "城市空鏡"
+            ]
+          ],
+          "subs": "有"
+        }
+      ],
+      "facts": [
+        "Metacritic 99（PS5 版，146–147 則評論全正面），追平《薩爾達傳說：時之笛》；IGN、GameSpot 10 分；最低 80（ScreenHub）（TNW 11-18、CNN 11-18）",
+        "全主機目標 30fps，沒有效能模式；PS5／XSX 1440p 升 4K，Series S 720p 升 1080p（TNW 11-18）",
+        "DF：『GTA VI is a 30 frames per second game. But that also kind of makes it the smoothest GTA game in history, at least at launch.』（DF 影片 318–331 秒，自動字幕）",
+        "DF：『I'm not convinced that they could have achieved 60 frames per second in a game of this scope on this class of hardware.』（351–359 秒）"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "classic",
+        "length": "50–58 秒",
+        "note": "理性專業；數據卡 3 張；結尾問句『你在意 30 幀嗎？』接回開頭兩個數字"
+      },
+      "transform": "我們加的：把評分、規格、DF 觀點整理成一個『矛盾→反轉』論點，繁中旁白＋自製數據卡；DF 畫面只當佐證，每段 ≤8 秒。",
+      "risk": "版權：媒體評測（中高，DF／IGN 都是商業媒體）；官方預告（高）。事實：分數會隨更多評論變動 → 旁白寫『截至 11-18』。不寫『最爛』『翻車』這類誇大詞。",
+      "priority": 1
+    },
+    {
+      "id": "G4",
+      "topic": "比台灣早 3 小時：台灣實況主跑去澳洲、紐西蘭搶先玩",
+      "angle": "在地好奇心：GTA6 按各國午夜解鎖，台灣玩家怎麼『提早』？用時區地圖卡＋兩位台灣實況主的開播畫面。",
+      "why_now": "有感筆電『在澳洲搶先開玩、比台灣早 3 小時』21.8 萬（上傳不到 1 天）；阿月『紐西蘭首發直播』9.2 萬；CBS 也報導英國玩家改紐西蘭帳號提早玩。",
+      "latest_upload": "2026-11-20 22:00（過了上市週就沒意義）",
+      "domain": "gaming",
+      "first_frame": "我們的世界時區地圖卡：紐西蘭先亮、台灣還暗，大字『比台灣早3小時』。",
+      "no_context": "是：時差搶先是一般人都懂的概念。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=ap24jNDjUQE",
+          "channel": "有感筆電 Daptoper",
+          "what": "澳洲搶先首玩直播（3 小時）",
+          "ranges": [
+            [
+              0,
+              300,
+              "開播段（未驗：要先 peek／listen 找『比台灣早』那句）"
+            ]
+          ],
+          "subs": "無"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=75Mzh-ppggQ",
+          "channel": "阿月 - Assassin月",
+          "what": "紐西蘭首發直播（8.7 小時）",
+          "ranges": [],
+          "subs": "無（未驗）"
+        }
+      ],
+      "facts": [
+        "各國當地時間午夜解鎖，所以有人先玩（CBS 11-18）",
+        "CBS 採訪一位英國 25 歲玩家：把 PlayStation 帳號設成紐西蘭提早玩（CBS 11-18）",
+        "影片標題：有感筆電『我在澳洲搶先開玩！比台灣早3小時』；阿月『紐西蘭首發直播』（影片標題，非我們查證的時差數字）"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "pop",
+        "length": "45–50 秒",
+        "note": "pop 本週額度若已滿改 classic"
+      },
+      "transform": "我們加的：時區解說與地圖卡、把兩位實況主開播畫面並排比較；不是整段轉貼。",
+      "risk": "版權：實況主（中）。內容：不教人改地區帳號的步驟（可能違反平台條款），只報導有人這樣做。素材秒數未驗，剪輯部先 peek。",
+      "priority": 2
+    },
+    {
+      "id": "G5",
+      "topic": "GTA6 的 NPC 細節到底多誇張？",
+      "angle": "『開發者連這個都想到』型：酒吧打撞球的物理、加油站細節、路人自己的生活。驚嘆型 Shorts，每 4 秒一個細節。",
+      "why_now": "DF 評測 169 萬觀看，其中 NPC、室內、撞球都是獨立章節；同類『GTA6 Devs Actually Thought Of This』（2qKHgYjyBF4）4.4 萬、『NPC Reactions』（0l43uLfExqo）爆款比 1.1，代表觀眾正在找細節。",
+      "latest_upload": "2026-11-23（不是事件型，上市週內上即可）",
+      "domain": "gaming",
+      "first_frame": "預定：DF 章節『Bars, Arcade Games & Pool Physics』中最意外的一格（未親眼確認，剪輯部 peek 1596–1716 後選）。",
+      "no_context": "是：『遊戲細節真到不像遊戲』不需要前情。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=qsBU0bcpONA",
+          "channel": "Digital Foundry",
+          "what": "技術評測（大量乾淨遊戲畫面）",
+          "ranges": [
+            [
+              890,
+              1002,
+              "加油站細節與材質"
+            ],
+            [
+              1002,
+              1110,
+              "NPC 自主行為"
+            ],
+            [
+              1596,
+              1716,
+              "酒吧、街機、撞球物理"
+            ]
+          ],
+          "subs": "自動字幕（en）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0l43uLfExqo",
+          "channel": "GAMErHyNas",
+          "what": "NPC 反應合集（18 分）",
+          "ranges": [],
+          "subs": "未驗"
+        }
+      ],
+      "facts": [
+        "DF 評測章節：NPC Autonomy & Context Interactions（16:42）、Bars, Arcade Games & Pool Physics（26:36）、Gas Station Details（14:50）（影片章節）"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "impact",
+        "length": "45–55 秒",
+        "note": "旁白只描述畫面上看得到的細節"
+      },
+      "transform": "我們加的：把 57 分鐘技術評測挑出 5–6 個細節，繁中旁白＋局部放大＋『你注意到了嗎』字卡；原片評論不翻譯照搬。",
+      "risk": "版權：DF 媒體（中高）。內容：只挑無暴力的生活細節。秒數未 peek 驗過 → 剪輯部先看畫面。",
+      "priority": 2
+    }
+  ]
+}

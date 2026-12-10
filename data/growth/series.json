@@ -1,0 +1,31 @@
+{
+  "_note": "固定系列欄目（訂閱加速計畫 2026-12 行動 3）。Scout 每個構想必填 series（填 key）；Editor 照這裡的 cover_tag／tag_color 寫 plan 的 cover.tag；Growth 依此維護播放清單建議。改這份檔要 Claude Code（領導者）核准。",
+  "series": {
+    "t1_live": {
+      "name": "T1 實況笑點", "cover_tag": "T1實況", "tag_color": "22C55E",
+      "length": "25–38 秒（單一爆笑瞬間；精華真的撐得起才放到 45–56 秒）",
+      "playlist": "T1 選手實況爆笑日常",
+      "mix_target": 0.45,
+      "cta_examples": ["追 T1 新陣容實況，訂閱熊博士", "下一集：<next_hook>，訂閱不迷路"]
+    },
+    "lck_news": {
+      "name": "LCK 轉會／賽事快報", "cover_tag": "LCK快報", "tag_color": "E11D48",
+      "length": "46–56 秒（多隊骨牌、對比；每 3–4 秒換畫面）",
+      "playlist": "2027 LCK 轉會與豪門戰報",
+      "mix_target": 0.35,
+      "cta_examples": ["官宣一出第一時間更新，訂閱熊博士", "完整戰力分析點左下角看長片"]
+    },
+    "esports_lore": {
+      "name": "熊博士電競冷知識", "cover_tag": "電競科普", "tag_color": "3B82F6",
+      "length": "48–55 秒（Shorts）＋每週 1 支 6–10 分鐘長片",
+      "playlist": "LCK 深度人物誌與電競科普（長片精選）",
+      "mix_target": 0.20,
+      "cta_examples": ["完整故事點左下角看長片", "每週一支深度長片，訂閱熊博士"]
+    }
+  },
+  "extra_playlist": "Faker 與世界賽經典名場面",
+  "rules": [
+    "同一批 3 支要輪替 look、配樂、開頭句型與敘事結構（避免重複內容政策）。",
+    "標題不塞【系列名】方括號；系列感靠封面色標＋播放清單＋片內一句鉤子。"
+  ]
+}

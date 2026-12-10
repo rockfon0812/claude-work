@@ -1,0 +1,285 @@
+{
+ "_meta": {
+  "date": "2026-11-27",
+  "scout": "Claude Code（主對話）；本次 Claude in Chrome 未連線，改用網路搜尋＋yt-dlp 公開影片",
+  "request": "使用者 11-27 試跑：英雄聯盟世界賽決賽開場表演精華剪輯",
+  "editor": "Antigravity（照 prompts/kr_lol/03_EDITOR.md）",
+  "local_copy": "data/work/worlds_ceremony/LQtV-iOwijY.f398.mp4（720p 畫面，已下載；音訊 LQtV-iOwijY.f251.webm 不需要，見 audio_rule）",
+  "frame_check": "data/work/worlds_ceremony/fine.jpg（每秒一格，時間戳是原片 pts，可信）；sheet_*.jpg 只是粗看，標的秒數可能差約 5 秒，不要用",
+  "revision": "v2 2026-11-27 17:40：使用者要求「表演影片必須有音樂，不能靠配音」→ 改為保留原片音樂、剪接點對到鼓點，不用旁白",
+  "revision_v3": "v3 2026-11-27 21:50（使用者意見）：第一段改成兩位韓團成員的表演——Miyeon（阿璃）POP/STARS solo 為主、FIRESTARTER 中 Miyeon 與 Soyeon；轉場更貼合（同首歌用整小節跳接、換歌切在小節線並加 20 毫秒淡出）；第二段 Know My Name 維持，前面加 Soyeon 的韓文饒舌。人物辨識依轉播字卡（72 秒 AKALI、219 秒 AHRI）與韓文饒舌（listen.py），不靠認臉。事實 F8、F9、V1 與段落秒數直接寫在 plan。Claude in Chrome 本輪仍未出現在工具清單，改用網路搜尋。"
+ },
+ "ideas": [
+  {
+   "id": "wc01",
+   "priority": 1,
+   "urgent": false,
+   "topic": "2026 世界賽決賽開場秀：K/DA 與 True Damage 同一晚回歸，兩團的阿卡莉是同一人",
+   "why_now": "官方完整版 LQtV-iOwijY 13 天 212 萬觀看（11-27 yt-dlp 讀到 2,122,312）；K/DA FIRESTARTER 單曲版 jMwTbhCguVc 143 萬。決賽已過 13 天，屬『影片還在紅』，不是新事件。",
+   "first_frame": "c1：阿璃巨型雙眼投影佔滿整面螢幕、K/DA 四人站在下方舞台（315.0 秒）",
+   "no_context_ok": true,
+   "angle": "比賽還沒開打，場館先被點燃",
+   "title_lines": [
+    "世界賽決賽開場秀",
+    "兩團阿卡莉同一人"
+   ],
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "League of Legends 官方 YouTube 2026-11-14 上傳完整開場影片，標題 Worlds 2026 Final Opening Ceremony ft. K/DA and True Damage，長 13:17",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY"
+    },
+    {
+     "id": "F2",
+     "level": "report",
+     "text": "開場在 2026-11-14 於紐約布魯克林 Barclays Center 舉行（RiftDaily；Wikipedia 資訊欄同）",
+     "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+    },
+    {
+     "id": "F3",
+     "level": "report",
+     "text": "K/DA 先唱 MORE、THE BADDEST、VILLAIN、POP/STARS 的組曲（都是片段，不是完整版），接 FIRESTARTER，最後是 True Damage 的 Know My Name（RiftDaily）",
+     "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+    },
+    {
+     "id": "F4",
+     "level": "report",
+     "text": "POP/STARS 距 K/DA 2018 年世界賽首演 8 年；True Damage 距 2019 年以 GIANTS 首演 7 年（RiftDaily）",
+     "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+    },
+    {
+     "id": "F5",
+     "level": "report",
+     "text": "SOYEON（i-dle）同時擔任 K/DA 與 True Damage 的阿卡莉；K/DA 阿璃 MIYEON、伊芙琳 Sophie Powers、凱莎 Mimi Webb；True Damage 姍娜 Coco Jones、艾克 Vic Mensa、奇亞娜 Sofía Reyes（RiftDaily）",
+     "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+    },
+    {
+     "id": "F6",
+     "level": "report",
+     "text": "FIRESTARTER 段落時有一面大型舞台螢幕降下（RiftDaily：a large stage screen descended）",
+     "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+    },
+    {
+     "id": "F7",
+     "level": "report",
+     "text": "決賽 BLG 3–1 擊敗 Gen.G，第一局輸後連贏三局；是 BLG 第一座召喚師獎盃（Wikipedia 原文；RiftDaily 同）",
+     "url": "https://en.wikipedia.org/wiki/2026_League_of_Legends_World_Championship_final"
+    }
+   ],
+   "do_not_say": [
+    "鼓隊人數（Wikipedia 摘要寫 24 人，未逐字確認）",
+    "『史上最強／最弱開場』等評價（Yuwan 反應片標題說 weakest，只是個人看法）",
+    "收視人數（兩個來源都沒寫）",
+    "Sheep Esports『Soyeon 開場、LPL 就奪冠』的說法（頁面 403，未查證）",
+    "0:28–0:32 巨型螢幕上的數字（17／10／2）是什麼意思（無來源）"
+   ],
+   "audio_rule": "使用者 11-27 指定本片保留現場音樂（本片例外，不是常設規則）：mode highlight、所有片段不靜音、orig_volume 1.0、bgm \"none\"、不加旁白。不可變調、改速、鏡像或加框；照原樣用。版權：K/DA 與 True Damage 歌曲很可能被 Content ID 認領，使用者已知情。",
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 315.0,
+     "end": 319.0,
+     "sees": "阿璃巨型雙眼投影，K/DA 四人小小站在舞台，觀眾剪影（fine.jpg 5:15–5:19 每秒確認，無切鏡）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 219.8,
+     "end": 222.8,
+     "sees": "金色大字 AHRI 浮在場館前（3:40–3:42 確認；3:43 切成舞台全景）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 292.0,
+     "end": 294.8,
+     "sees": "發光 K/DA 字樣、半圓舞台燈、四人全景（4:52–4:54 確認；4:55 換角度）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 244.2,
+     "end": 247.2,
+     "sees": "黑暗場館、空中粉紅全息圖案、遠處四人（4:04–4:07 確認）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 329.0,
+     "end": 331.5,
+     "sees": "巨型角色投影（戴紅色墨鏡）＋四人中景＋觀眾舉手（5:29–5:31 確認）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c6",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 458.5,
+     "end": 462.4,
+     "sees": "巨型角色臉部投影＋舞台噴火、四人全身（7:38–7:42 確認；FIRESTARTER 段）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c7",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 600.6,
+     "end": 602.6,
+     "sees": "環形巨螢幕上的角色雙眼、前排觀眾舉手（10:00–10:02 確認；True Damage 段）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c8",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 589.6,
+     "end": 592.5,
+     "sees": "True Damage 兩位女歌手（黃衣、綠衣）中景張開雙手（9:49–9:52 確認）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c9",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 528.5,
+     "end": 532.5,
+     "sees": "召喚師獎盃在台座上、藍色雷射與煙霧（8:48–8:52 確認）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c10",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 681.0,
+     "end": 683.0,
+     "sees": "選手穿白色外套背對鏡頭走上台，背後印 ON、DURO（11:21–11:22 確認）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c11",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 718.7,
+     "end": 721.7,
+     "sees": "場館全景、上方隊伍大螢幕、兩隊選手站成一排（11:58–12:01 確認）",
+     "credit": "League of Legends 官方 YouTube"
+    },
+    {
+     "id": "c12",
+     "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+     "start": 63.0,
+     "end": 67.0,
+     "sees": "綠色光環舞台、場館滿座（1:03–1:07 確認；開場最前段，可當循環接點）",
+     "credit": "League of Legends 官方 YouTube"
+    }
+   ],
+   "avoid_shots": "身材、腰部、腿部特寫一律不用（例如 1:41、1:53、7:20–7:30、9:30 附近的近景）；只用全景、巨螢幕、獎盃、選手進場。",
+   "copyright_risk": "高：Riot 官方典禮影片。片段每段 ≤5 秒、全程靜音原片、加旁白與字幕改作；說明欄寫出處。",
+   "suggest": {
+    "mode": "highlight",
+    "length": "約 50 秒",
+    "look": "impact 或 pop（避開今天上午用過的 classic、news、meme）",
+    "loop": true,
+    "orig_volume": 1.0,
+    "bgm": "none",
+    "loudness": "-14 LUFS"
+   },
+   "music_edit": {
+    "method": "只用 3 段連續音樂，段內不剪，保留官方轉播自己的鏡頭；段與段的接點都切在鼓點（瞬態）前約 20 毫秒，下一段從鼓點開始。拍點是 Claude Code 用 numpy 頻譜通量算的（FIRESTARTER 約 132.5 BPM、Know My Name 約 92.3 BPM），畫面逐秒看過（data/work/worlds_ceremony/music.jpg、c_pre.jpg）。",
+    "order": [
+     "B",
+     "A",
+     "C"
+    ],
+    "segments": [
+     {
+      "id": "B",
+      "start": 315.07,
+      "end": 324.67,
+      "song": "FIRESTARTER（前段）",
+      "sees": "阿璃巨型雙眼（315–320）→ 環形螢幕與全息舞台（321–324.6）",
+      "transition": "cut",
+      "why": "第一格：巨眼全景；315.07 是強鼓點；324.69 有強鼓點，切在它前面"
+     },
+     {
+      "id": "A",
+      "start": 458.64,
+      "end": 467.57,
+      "song": "FIRESTARTER（副歌：Call me crazy… I'm a fire starter）",
+      "sees": "巨型角色臉＋噴火（458.6–463.5）→ 降下的巨型螢幕全景（464–466.5）→ 巨臉＋噴火（467）",
+      "transition": "flash",
+      "why": "458.66 鼓點；467.59 強鼓點前收，歌詞剛唱完 fire starter"
+     },
+     {
+      "id": "C",
+      "start": 666.58,
+      "end": 697.87,
+      "song": "Know My Name（Buckle up, we about to rise → 副歌 You know my name）",
+      "sees": "環形螢幕全景 → 兩位歌手與獎盃 → 四人全景 → 選手白外套進場（681.7–686.7）→ 鼓隊與選手 → 獎盃（693.7）→ 歌手與選手全景",
+      "transition": "flash",
+      "why": "666.60 鼓點；697.89 全段最強鼓點（158）前收；片尾接回 B 的 315.07 也是鼓點，可循環"
+     }
+    ],
+    "total_seconds": 49.8,
+    "white_flash": "2 次：A 開頭、C 開頭（就是兩個換歌接點）"
+   },
+   "subs_draft": [
+    [
+     315.3,
+     319.4,
+     "2026 世界賽決賽開場",
+     "F1"
+    ],
+    [
+     319.5,
+     324.5,
+     "K/DA × True Damage 同一晚",
+     "F3"
+    ],
+    [
+     458.8,
+     463.9,
+     "兩團的阿卡莉 都是 Soyeon",
+     "F5"
+    ],
+    [
+     464.0,
+     467.5,
+     "巨型螢幕整個降下來",
+     "F6"
+    ],
+    [
+     666.7,
+     675.9,
+     "True Damage 7 年後回歸",
+     "F4"
+    ],
+    [
+     676.0,
+     681.5,
+     "今年主題曲 Know My Name",
+     "F3"
+    ],
+    [
+     681.7,
+     687.3,
+     "兩隊選手登場",
+     "F7"
+    ],
+    [
+     687.5,
+     693.5,
+     "這一晚 BLG 3:1 拿下隊史首冠",
+     "F7"
+    ],
+    [
+     693.6,
+     697.8,
+     "你最喜歡哪一段？",
+     ""
+    ]
+   ],
+   "subs_note": "字幕不要壓在人臉或獎盃上；放上下黑邊區。Soyeon 那句不要指著畫面中的任何人（畫面是巨型投影臉）。"
+  }
+ ]
+}

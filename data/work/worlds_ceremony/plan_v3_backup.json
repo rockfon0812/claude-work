@@ -1,0 +1,211 @@
+[
+  {
+    "style": "gaming",
+    "mode": "highlight",
+    "look": "elegant",
+    "layout": "zoom",
+    "zoom": 1.6,
+    "loop": true,
+    "progress_bar": false,
+    "auto_sfx": false,
+    "orig_volume": 1.0,
+    "bgm": "none",
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "世界賽決賽開場秀|兩團阿卡莉同一人",
+    "title_anim": false,
+    "sub_size": 68,
+    "url": "data/work/worlds_ceremony/LQtV-iOwijY.mkv",
+    "id": "youtube:LQtV-iOwijY@219",
+    "credit": "League of Legends 官方 YouTube",
+    "emphasis": [
+      "MIYEON",
+      "SOYEON",
+      "Soyeon",
+      "8 年",
+      "FIRESTARTER",
+      "7 年",
+      "Know My Name",
+      "BLG 3:1"
+    ],
+    "yt_title": "2026 世界賽決賽開場秀：K/DA × True Damage 同一晚回歸，兩團阿卡莉都是 Soyeon！ #Shorts",
+    "hashtags": [
+      "英雄聯盟",
+      "LOL",
+      "Worlds2026",
+      "KDA",
+      "TrueDamage",
+      "Soyeon",
+      "BLG",
+      "Shorts"
+    ],
+    "description": "2026 年 11 月 14 日於紐約布魯克林 Barclays Center 舉行的英雄聯盟世界賽決賽開場表演，K/DA 與 True Damage 同一晚登台演出〈FIRESTARTER〉與〈Know My Name〉，其中兩團的阿卡莉皆由 SOYEON（i-dle）擔任。True Damage 相隔 7 年再度回歸世界賽舞台，當晚決賽最終由 BLG 以 3:1 擊敗 Gen.G 拿下隊史首座召喚師獎盃。\n官方完整版：https://www.youtube.com/watch?v=LQtV-iOwijY",
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "League of Legends 官方 YouTube 2026-11-14 上傳完整開場影片，標題 Worlds 2026 Final Opening Ceremony ft. K/DA and True Damage，長 13:17",
+        "url": "https://www.youtube.com/watch?v=LQtV-iOwijY"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "開場在 2026-11-14 於紐約布魯克林 Barclays Center 舉行（RiftDaily；Wikipedia 資訊欄同）",
+        "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+      },
+      {
+        "id": "F3",
+        "level": "report",
+        "text": "K/DA 先唱 MORE、THE BADDEST、VILLAIN、POP/STARS 的組曲（都是片段，不是完整版），接 FIRESTARTER，最後是 True Damage 的 Know My Name（RiftDaily）",
+        "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+      },
+      {
+        "id": "F4",
+        "level": "report",
+        "text": "POP/STARS 距 K/DA 2018 年世界賽首演 8 年；True Damage 距 2019 年以 GIANTS 首演 7 年（RiftDaily）",
+        "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+      },
+      {
+        "id": "F5",
+        "level": "report",
+        "text": "SOYEON（i-dle）同時擔任 K/DA 與 True Damage 的阿卡莉；K/DA 阿璃 MIYEON、伊芙琳 Sophie Powers、凱莎 Mimi Webb；True Damage 姍娜 Coco Jones、艾克 Vic Mensa、奇亞娜 Sofía Reyes（RiftDaily）",
+        "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+      },
+      {
+        "id": "F6",
+        "level": "report",
+        "text": "FIRESTARTER 段落時有一面大型舞台螢幕降下（RiftDaily：a large stage screen descended）",
+        "url": "https://riftdaily.com/worlds-2026-opening-ceremony/"
+      },
+      {
+        "id": "F7",
+        "level": "report",
+        "text": "決賽 BLG 3–1 擊敗 Gen.G，第一局輸後連贏三局；是 BLG 第一座召喚師獎盃（Wikipedia 原文；RiftDaily 同）",
+        "url": "https://en.wikipedia.org/wiki/2026_League_of_Legends_World_Championship_final"
+      },
+      {
+        "id": "F8",
+        "level": "report",
+        "text": "開場先由 Soyeon 以阿卡莉身分唱 MORE 的饒舌，接著 Miyeon 以阿璃身分演唱 POP/STARS，之後兩人與 Sophie Powers、Mimi Webb 一起唱新歌 FIRESTARTER（Korea JoongAng Daily；Sports Kyunghyang 同）",
+        "url": "https://www.koreajoongangdaily.com/entertainment/idles-miyeon-soyeon-return-as-kda-at-lol-worlds-final/12974401"
+      },
+      {
+        "id": "F9",
+        "level": "report",
+        "text": "Soyeon 也和 Coco Jones、Vic Mensa、Sofía Reyes 一起演出主題曲 Know My Name（Sports Kyunghyang）",
+        "url": "https://sports.khan.co.kr/en/article/202611160749007"
+      },
+      {
+        "id": "V1",
+        "level": "official",
+        "text": "畫面辨識（Claude Code 逐秒看原片）：72 秒轉播打出 AKALI 字卡，接著 76–102 秒銀亮片上衣的歌手獨唱＝Soyeon；219–221 秒打出 AHRI 金色字卡，接著 222–243 秒黑色皮衣歌手獨唱＝Miyeon。613–628 秒是韓文饒舌（listen.py 辨識），畫面 621–627 秒是棕黑皮衣歌手＝True Damage 的 Soyeon",
+        "url": "https://www.youtube.com/watch?v=LQtV-iOwijY"
+      }
+    ],
+    "segments": [
+      {
+        "id": "S1",
+        "start": 219.3,
+        "end": 222.87,
+        "mute": false,
+        "transition": "cut",
+        "note": "金色 AHRI 大字成形（219–221）→ 金色舞台全景，阿璃（Miyeon）在台上（222）",
+        "source_text": "POP/STARS 前奏（84.7 BPM；219.32 拍點起、222.89 小節線前收）",
+        "credit": "League of Legends 官方 YouTube"
+      },
+      {
+        "id": "S2",
+        "start": 231.36,
+        "end": 237.04,
+        "mute": false,
+        "transition": "cut",
+        "note": "Miyeon 獨唱：近景（232–233）→ 觀眾全景（234）→ 中景（235–236）",
+        "source_text": "POP/STARS（同一首歌跳 3 小節，231.38 小節線起，拍子連續）",
+        "credit": "League of Legends 官方 YouTube"
+      },
+      {
+        "id": "S3",
+        "start": 436.39,
+        "end": 445.46,
+        "mute": false,
+        "transition": "flash",
+        "note": "Miyeon 近景（436–439）→ 巨螢幕投影四人（440–441）→ 噴火全景（442）→ Soyeon＋金髮歌手、火焰（443–444）",
+        "source_text": "FIRESTARTER（132.5 BPM；436.41 小節線起、445.48 前收）",
+        "credit": "League of Legends 官方 YouTube"
+      },
+      {
+        "id": "S4",
+        "start": 620.8,
+        "end": 627.72,
+        "mute": false,
+        "transition": "flash",
+        "note": "True Damage：Soyeon 在舞台上韓文饒舌（621–627），624 粉紫全景",
+        "source_text": "Know My Name 的 Soyeon 饒舌段（韓文；620.82 拍點起、627.74 前收）",
+        "credit": "League of Legends 官方 YouTube"
+      },
+      {
+        "id": "C",
+        "start": 666.58,
+        "end": 697.87,
+        "mute": false,
+        "transition": "flash",
+        "note": "同 v2：環形螢幕全景 → 兩位歌手與獎盃 → 四人全景 → 選手白外套進場 → 鼓隊與選手 → 獎盃 → 歌手與選手全景",
+        "source_text": "Know My Name（Buckle up → 副歌）",
+        "credit": "League of Legends 官方 YouTube"
+      }
+    ],
+    "subs": [
+      [
+        219.4,
+        222.8,
+        "K/DA 阿璃：i-dle MIYEON"
+      ],
+      [
+        231.5,
+        236.9,
+        "POP/STARS 首演 8 年後"
+      ],
+      [
+        436.5,
+        442.7,
+        "K/DA 新歌 FIRESTARTER"
+      ],
+      [
+        442.9,
+        445.4,
+        "阿卡莉：i-dle SOYEON"
+      ],
+      [
+        620.9,
+        627.6,
+        "兩團的阿卡莉 都是 Soyeon"
+      ],
+      [
+        666.7,
+        675.9,
+        "True Damage 7 年後回歸"
+      ],
+      [
+        676.0,
+        681.5,
+        "今年主題曲 Know My Name"
+      ],
+      [
+        681.7,
+        687.3,
+        "兩隊選手登場"
+      ],
+      [
+        687.5,
+        693.5,
+        "這一晚 BLG 3:1 拿下隊史首冠"
+      ],
+      [
+        693.6,
+        697.8,
+        "你最喜歡哪一段？"
+      ]
+    ],
+    "revision": "v3 2026-11-27 21:50：使用者要求第一段改成兩位韓團成員（Miyeon 阿璃 solo 為主、Soyeon）、轉場更貼合；第二段維持再加 Soyeon；字幕改白字黑框無底"
+  }
+]

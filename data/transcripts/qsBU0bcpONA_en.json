@@ -1,0 +1,7787 @@
+[
+  {
+    "start": 26.8,
+    "end": 29.3,
+    "text": "That was clear."
+  },
+  {
+    "start": 33.5,
+    "end": 36.6,
+    "text": ">> Welcome back to Vice City as depicted in"
+  },
+  {
+    "start": 36.6,
+    "end": 39.6,
+    "text": "Grand Theft Auto VI. Yes, it's finally"
+  },
+  {
+    "start": 39.6,
+    "end": 41.9,
+    "text": "here. With its massive staff and near"
+  },
+  {
+    "start": 41.9,
+    "end": 44.0,
+    "text": "unlimited budget, Rockstar has been"
+  },
+  {
+    "start": 44.0,
+    "end": 45.9,
+    "text": "quietly working away on this game for"
+  },
+  {
+    "start": 45.9,
+    "end": 48.4,
+    "text": "many years. And at last, we've been able"
+  },
+  {
+    "start": 48.4,
+    "end": 50.5,
+    "text": "to dive in and experience it for"
+  },
+  {
+    "start": 50.5,
+    "end": 51.9,
+    "text": "ourselves."
+  },
+  {
+    "start": 51.9,
+    "end": 53.7,
+    "text": "Pre-release, I expected great things"
+  },
+  {
+    "start": 53.7,
+    "end": 55.8,
+    "text": "from this game, but the end result is"
+  },
+  {
+    "start": 55.8,
+    "end": 57.6,
+    "text": "even more impressive than I had"
+  },
+  {
+    "start": 57.6,
+    "end": 59.5,
+    "text": "imagined. Simply put, the development"
+  },
+  {
+    "start": 59.5,
+    "end": 62.1,
+    "text": "team has delivered the single most"
+  },
+  {
+    "start": 62.1,
+    "end": 64.0,
+    "text": "detailed and realistic depiction of an"
+  },
+  {
+    "start": 64.0,
+    "end": 66.3,
+    "text": "urban environment I've ever witnessed in"
+  },
+  {
+    "start": 66.3,
+    "end": 67.6,
+    "text": "a video game."
+  },
+  {
+    "start": 67.6,
+    "end": 70.0,
+    "text": "The scope and detail on display here are"
+  },
+  {
+    "start": 70.0,
+    "end": 72.2,
+    "text": "truly remarkable, next generation"
+  },
+  {
+    "start": 72.2,
+    "end": 74.6,
+    "text": "almost, but that also comes with some"
+  },
+  {
+    "start": 74.6,
+    "end": 77.2,
+    "text": "compromises. So today, I want to take"
+  },
+  {
+    "start": 77.2,
+    "end": 79.0,
+    "text": "you on a tour through the world of Grand"
+  },
+  {
+    "start": 79.0,
+    "end": 81.0,
+    "text": "Theft Auto VI. We'll discuss its"
+  },
+  {
+    "start": 81.0,
+    "end": 83.0,
+    "text": "technical achievements as we explore the"
+  },
+  {
+    "start": 83.0,
+    "end": 85.2,
+    "text": "city together while also discussing"
+  },
+  {
+    "start": 85.2,
+    "end": 87.4,
+    "text": "image quality and performance metrics on"
+  },
+  {
+    "start": 87.4,
+    "end": 90.6,
+    "text": "PlayStation 5 and Pro. So join me as we"
+  },
+  {
+    "start": 90.6,
+    "end": 93.1,
+    "text": "jump into the world of Grand Theft Auto"
+  },
+  {
+    "start": 93.1,
+    "end": 94.98,
+    "text": "VI."
+  },
+  {
+    "start": 94.98,
+    "end": 97.0,
+    "text": ">> [music]"
+  },
+  {
+    "start": 104.2,
+    "end": 106.1,
+    "text": ">> This video is brought to you by Digital"
+  },
+  {
+    "start": 106.1,
+    "end": 108.1,
+    "text": "Foundry and Elgato. With Grand Theft"
+  },
+  {
+    "start": 108.1,
+    "end": 110.0,
+    "text": "Auto VI now available, many of you may"
+  },
+  {
+    "start": 110.0,
+    "end": 111.7,
+    "text": "be looking to capture this phenomenal"
+  },
+  {
+    "start": 111.7,
+    "end": 114.1,
+    "text": "game with exceptional quality. Here at"
+  },
+  {
+    "start": 114.1,
+    "end": 117.0,
+    "text": "DF, the Elgato 4 K X is a highly capable"
+  },
+  {
+    "start": 117.0,
+    "end": 120.29,
+    "text": "part of our own capture workflow. As"
+  },
+  {
+    "start": 120.29,
+    "end": 122.99,
+    "text": "most powerful USB capture card, it"
+  },
+  {
+    "start": 122.99,
+    "end": 126.79,
+    "text": "utilizes HDMI 2.1 to deliver up to 4K"
+  },
+  {
+    "start": 126.79,
+    "end": 130.19,
+    "text": "144 Hz capture. Its ultra low latency"
+  },
+  {
+    "start": 130.19,
+    "end": 133.29,
+    "text": "pass through handles VRR and ALLM"
+  },
+  {
+    "start": 133.29,
+    "end": 136.09,
+    "text": "signals, keeping gameplay uninterrupted."
+  },
+  {
+    "start": 136.09,
+    "end": 138.59,
+    "text": "A 10 gigabit USB connection provides"
+  },
+  {
+    "start": 138.59,
+    "end": 140.29,
+    "text": "plug and play functionality across"
+  },
+  {
+    "start": 140.29,
+    "end": 142.29,
+    "text": "Windows, Mac, and iPad. You can also"
+  },
+  {
+    "start": 142.29,
+    "end": 144.89,
+    "text": "seamlessly capture HDR 10 footage up to"
+  },
+  {
+    "start": 144.89,
+    "end": 149.09,
+    "text": "4K 30 fps or 1440p at 60 fps or play in"
+  },
+  {
+    "start": 149.09,
+    "end": 152.19,
+    "text": "HDR while capturing in SDR to hit that"
+  },
+  {
+    "start": 152.19,
+    "end": 155.69,
+    "text": "4K 144 Hz top spec capture limit. For a"
+  },
+  {
+    "start": 155.69,
+    "end": 158.39,
+    "text": "high end streaming PC or dual PC setup,"
+  },
+  {
+    "start": 158.39,
+    "end": 160.39,
+    "text": "the Elgato 4K Pro is an excellent"
+  },
+  {
+    "start": 160.39,
+    "end": 162.99,
+    "text": "choice. This internal PCIe card delivers"
+  },
+  {
+    "start": 162.99,
+    "end": 166.29,
+    "text": "pass through up to 8K at 60 fps or 4K at"
+  },
+  {
+    "start": 166.29,
+    "end": 169.89,
+    "text": "240 fps. With the latest Elgato Studio"
+  },
+  {
+    "start": 169.89,
+    "end": 172.69,
+    "text": "firmware, it captures up to 4K at 60 fps"
+  },
+  {
+    "start": 172.69,
+    "end": 176.59,
+    "text": "in HDR 10 or up to 4K at 120 frames per"
+  },
+  {
+    "start": 176.59,
+    "end": 179.47,
+    "text": "second in SDR. So to capture exceptional"
+  },
+  {
+    "start": 179.47,
+    "end": 181.99,
+    "text": "[music] quality GTA 6 gameplay, these"
+  },
+  {
+    "start": 181.99,
+    "end": 183.89,
+    "text": "are both excellent options to consider"
+  },
+  {
+    "start": 183.89,
+    "end": 185.29,
+    "text": "and they're an integral part of our"
+  },
+  {
+    "start": 185.29,
+    "end": 187.49,
+    "text": "capture arsenal. To find out more, check"
+  },
+  {
+    "start": 187.49,
+    "end": 188.69,
+    "text": "out the link in the video description"
+  },
+  {
+    "start": 188.69,
+    "end": 191.19,
+    "text": "below."
+  },
+  {
+    "start": 207.29,
+    "end": 209.19,
+    "text": ">> Grand Theft Auto has long focused on"
+  },
+  {
+    "start": 209.19,
+    "end": 211.29,
+    "text": "fusing engaging narrative driven mission"
+  },
+  {
+    "start": 211.29,
+    "end": 214.59,
+    "text": "design, a large sandbox world to explore"
+  },
+  {
+    "start": 214.59,
+    "end": 217.29,
+    "text": "in increasingly realistic simulation."
+  },
+  {
+    "start": 217.29,
+    "end": 218.79,
+    "text": "It's something they've always delivered"
+  },
+  {
+    "start": 218.79,
+    "end": 220.29,
+    "text": "on with a huge level of freedom"
+  },
+  {
+    "start": 220.29,
+    "end": 221.89,
+    "text": "available to the player, even going back"
+  },
+  {
+    "start": 221.89,
+    "end": 223.89,
+    "text": "to the PlayStation 2 era."
+  },
+  {
+    "start": 223.89,
+    "end": 226.39,
+    "text": "But the prior game, Grand Theft Auto 5,"
+  },
+  {
+    "start": 226.39,
+    "end": 228.49,
+    "text": "as impressive as it is, was ultimately"
+  },
+  {
+    "start": 228.49,
+    "end": 231.09,
+    "text": "limited by its original platforms, that"
+  },
+  {
+    "start": 231.09,
+    "end": 234.09,
+    "text": "is PlayStation 3 and Xbox 360."
+  },
+  {
+    "start": 234.09,
+    "end": 236.29,
+    "text": "With GTA 6, the development team has"
+  },
+  {
+    "start": 236.29,
+    "end": 238.09,
+    "text": "pushed to deliver something that truly"
+  },
+  {
+    "start": 238.09,
+    "end": 239.69,
+    "text": "could not have been achieved on prior"
+  },
+  {
+    "start": 239.69,
+    "end": 242.09,
+    "text": "generation hardware. It's a from the"
+  },
+  {
+    "start": 242.09,
+    "end": 244.19,
+    "text": "ground up experience leveraging every"
+  },
+  {
+    "start": 244.19,
+    "end": 246.29,
+    "text": "bit of technology on offer in these new"
+  },
+  {
+    "start": 246.29,
+    "end": 247.49,
+    "text": "consoles."
+  },
+  {
+    "start": 247.49,
+    "end": 249.09,
+    "text": "It's the single most detailed world"
+  },
+  {
+    "start": 249.09,
+    "end": 250.99,
+    "text": "simulation I've ever seen. There's"
+  },
+  {
+    "start": 250.99,
+    "end": 253.69,
+    "text": "really nothing else quite like this."
+  },
+  {
+    "start": 253.69,
+    "end": 255.49,
+    "text": "But all this tech does not come for"
+  },
+  {
+    "start": 255.49,
+    "end": 257.29,
+    "text": "free, and before we dive into this"
+  },
+  {
+    "start": 257.29,
+    "end": 259.19,
+    "text": "immersive world, we should answer some"
+  },
+  {
+    "start": 259.19,
+    "end": 260.89,
+    "text": "of the most pressing questions you might"
+  },
+  {
+    "start": 260.89,
+    "end": 262.69,
+    "text": "have. Essentially, what are the"
+  },
+  {
+    "start": 262.69,
+    "end": 265.99,
+    "text": "resolution and performance metrics like?"
+  },
+  {
+    "start": 265.99,
+    "end": 267.99,
+    "text": "First and foremost, there's resolution."
+  },
+  {
+    "start": 267.99,
+    "end": 269.79,
+    "text": "And this is interesting because it turns"
+  },
+  {
+    "start": 269.79,
+    "end": 272.79,
+    "text": "out both the PS5 and PS5 Pro versions"
+  },
+  {
+    "start": 272.79,
+    "end": 275.69,
+    "text": "appear to render internally at 1440p, at"
+  },
+  {
+    "start": 275.69,
+    "end": 277.39,
+    "text": "least based on the evidence seen during"
+  },
+  {
+    "start": 277.39,
+    "end": 279.69,
+    "text": "camera cuts. Despite that, the"
+  },
+  {
+    "start": 279.69,
+    "end": 281.49,
+    "text": "difference in image quality is"
+  },
+  {
+    "start": 281.49,
+    "end": 285.59,
+    "text": "substantial. The reason is PSSR."
+  },
+  {
+    "start": 285.59,
+    "end": 287.99,
+    "text": "On the Pro, it does an exceptional job"
+  },
+  {
+    "start": 287.99,
+    "end": 289.69,
+    "text": "of reconstructing [music] an image that"
+  },
+  {
+    "start": 289.69,
+    "end": 292.99,
+    "text": "convincingly passes for native 4K."
+  },
+  {
+    "start": 292.99,
+    "end": 295.89,
+    "text": "In comparison, the base PS5 very clearly"
+  },
+  {
+    "start": 295.89,
+    "end": 298.59,
+    "text": "looks like a 1440p presentation with"
+  },
+  {
+    "start": 298.59,
+    "end": 301.09,
+    "text": "some sort of spatial upscaling."
+  },
+  {
+    "start": 301.09,
+    "end": 305.39,
+    "text": "It's good, but the Pro is a lot better."
+  },
+  {
+    "start": 305.59,
+    "end": 307.19,
+    "text": "There's other advantages to the Pro that"
+  },
+  {
+    "start": 307.19,
+    "end": 308.79,
+    "text": "we'll cover shortly, but in terms of"
+  },
+  {
+    "start": 308.79,
+    "end": 310.39,
+    "text": "image quality alone, it holds a"
+  },
+  {
+    "start": 310.39,
+    "end": 312.09,
+    "text": "significant lead."
+  },
+  {
+    "start": 312.09,
+    "end": 313.59,
+    "text": "But it's performance that is perhaps the"
+  },
+  {
+    "start": 313.59,
+    "end": 315.79,
+    "text": "most controversial because, well, up"
+  },
+  {
+    "start": 315.79,
+    "end": 317.99,
+    "text": "until launch, we've only ever seen the"
+  },
+  {
+    "start": 317.99,
+    "end": 321.79,
+    "text": "game running at 30 FPS. And it's true,"
+  },
+  {
+    "start": 321.79,
+    "end": 326.19,
+    "text": "GTA VI is a 30 frames per second game."
+  },
+  {
+    "start": 326.19,
+    "end": 327.49,
+    "text": "But that also kind of makes it the"
+  },
+  {
+    "start": 327.49,
+    "end": 329.89,
+    "text": "smoothest GTA game in history, at least"
+  },
+  {
+    "start": 329.89,
+    "end": 331.09,
+    "text": "at launch."
+  },
+  {
+    "start": 331.09,
+    "end": 333.09,
+    "text": "Every previous entry ran significantly"
+  },
+  {
+    "start": 333.09,
+    "end": 335.49,
+    "text": "worse on the original target hardware."
+  },
+  {
+    "start": 335.49,
+    "end": 337.39,
+    "text": "Rockstar essentially has answered the"
+  },
+  {
+    "start": 337.39,
+    "end": 339.29,
+    "text": "question of what can be achieved when"
+  },
+  {
+    "start": 339.29,
+    "end": 342.09,
+    "text": "targeting maximum visual fidelity at 30"
+  },
+  {
+    "start": 342.09,
+    "end": 344.29,
+    "text": "frames per second on current generation"
+  },
+  {
+    "start": 344.29,
+    "end": 345.49,
+    "text": "consoles."
+  },
+  {
+    "start": 345.49,
+    "end": 347.69,
+    "text": "Whether that tradeoff is worthwhile,"
+  },
+  {
+    "start": 347.69,
+    "end": 350.09,
+    "text": "however, is entirely up to the"
+  },
+  {
+    "start": 350.09,
+    "end": 351.29,
+    "text": "individual."
+  },
+  {
+    "start": 351.29,
+    "end": 353.59,
+    "text": "But as things stand, I'm not convinced"
+  },
+  {
+    "start": 353.59,
+    "end": 355.19,
+    "text": "that they could have achieved 60 frames"
+  },
+  {
+    "start": 355.19,
+    "end": 357.49,
+    "text": "per second in a game of this scope on"
+  },
+  {
+    "start": 357.49,
+    "end": 359.39,
+    "text": "this class of hardware."
+  },
+  {
+    "start": 359.39,
+    "end": 361.19,
+    "text": "Now, I'll tackle the actual performance"
+  },
+  {
+    "start": 361.19,
+    "end": 363.19,
+    "text": "numbers a bit later, but I wanted to"
+  },
+  {
+    "start": 363.19,
+    "end": 365.19,
+    "text": "head off this question right away."
+  },
+  {
+    "start": 365.19,
+    "end": 367.1,
+    "text": "This is a 30 FPS game,"
+  },
+  {
+    "start": 367.1,
+    "end": 369.1,
+    "text": "which brings us back to that question."
+  },
+  {
+    "start": 369.1,
+    "end": 370.89,
+    "text": "What exactly are they doing here to"
+  },
+  {
+    "start": 370.89,
+    "end": 373.69,
+    "text": "warrant such heavy requirements? So to"
+  },
+  {
+    "start": 373.69,
+    "end": 375.69,
+    "text": "break this down, I want to take you on a"
+  },
+  {
+    "start": 375.69,
+    "end": 379.3,
+    "text": "tour of a random day in GTA VI. We'll go"
+  },
+  {
+    "start": 379.3,
+    "end": 381.0,
+    "text": "out on the street, explore the world,"
+  },
+  {
+    "start": 381.0,
+    "end": 382.69,
+    "text": "and along the way discuss some of the"
+  },
+  {
+    "start": 382.69,
+    "end": 384.39,
+    "text": "technical and gameplay features that I"
+  },
+  {
+    "start": 384.39,
+    "end": 386.6,
+    "text": "found interesting. As we explore the"
+  },
+  {
+    "start": 386.6,
+    "end": 388.19,
+    "text": "map, there's some key things you should"
+  },
+  {
+    "start": 388.19,
+    "end": 391.3,
+    "text": "pay close attention to. So the map"
+  },
+  {
+    "start": 391.3,
+    "end": 393.8,
+    "text": "itself is significantly larger than"
+  },
+  {
+    "start": 393.8,
+    "end": 396.6,
+    "text": "Grand Theft Auto V, but size alone isn't"
+  },
+  {
+    "start": 396.6,
+    "end": 398.69,
+    "text": "really that important here. Rather, it's"
+  },
+  {
+    "start": 398.69,
+    "end": 401.0,
+    "text": "the construction of this world, the way"
+  },
+  {
+    "start": 401.0,
+    "end": 403.1,
+    "text": "objects are placed in the scene, the"
+  },
+  {
+    "start": 403.1,
+    "end": 405.19,
+    "text": "sight lines, the design of roads and"
+  },
+  {
+    "start": 405.19,
+    "end": 408.19,
+    "text": "highways, and the scale of everything."
+  },
+  {
+    "start": 408.19,
+    "end": 411.1,
+    "text": "In prior GTA games and urban open world"
+  },
+  {
+    "start": 411.1,
+    "end": 413.0,
+    "text": "games in general, you can always kind of"
+  },
+  {
+    "start": 413.0,
+    "end": 414.8,
+    "text": "feel the underlying structure, the way"
+  },
+  {
+    "start": 414.8,
+    "end": 417.19,
+    "text": "in which buildings are placed. It feels"
+  },
+  {
+    "start": 417.19,
+    "end": 420.19,
+    "text": "like a video game map, which it is. With"
+  },
+  {
+    "start": 420.19,
+    "end": 422.19,
+    "text": "GTA VI, however, I felt something"
+  },
+  {
+    "start": 422.19,
+    "end": 424.5,
+    "text": "different almost immediately. It's that"
+  },
+  {
+    "start": 424.5,
+    "end": 426.69,
+    "text": "same feeling I get when looking at real"
+  },
+  {
+    "start": 426.69,
+    "end": 428.69,
+    "text": "cities via something like Google Earth"
+  },
+  {
+    "start": 428.69,
+    "end": 430.69,
+    "text": "VR. This feeling that you're actually"
+  },
+  {
+    "start": 430.69,
+    "end": 433.1,
+    "text": "looking at a real place through a"
+  },
+  {
+    "start": 433.1,
+    "end": 435.8,
+    "text": "digital screen. Strip Mall Boulevard, as"
+  },
+  {
+    "start": 435.8,
+    "end": 437.19,
+    "text": "I call it, is a great place to"
+  },
+  {
+    "start": 437.19,
+    "end": 439.0,
+    "text": "understand what I'm talking about. Just"
+  },
+  {
+    "start": 439.0,
+    "end": 440.8,
+    "text": "look at the placement of signs here, the"
+  },
+  {
+    "start": 440.8,
+    "end": 443.44,
+    "text": "way the street and parking lots meet,"
+  },
+  {
+    "start": 443.44,
+    "end": 446.0,
+    "text": "[music] the scraggly bits of grass and"
+  },
+  {
+    "start": 446.0,
+    "end": 448.19,
+    "text": "weeds all throughout, the power lines,"
+  },
+  {
+    "start": 448.19,
+    "end": 450.1,
+    "text": "the traffic, the design of the shops,"
+  },
+  {
+    "start": 450.1,
+    "end": 452.1,
+    "text": "the landscape around it, the sight"
+  },
+  {
+    "start": 452.1,
+    "end": 453.3,
+    "text": "lines."
+  },
+  {
+    "start": 453.3,
+    "end": 455.69,
+    "text": "It genuinely resembles a place like this"
+  },
+  {
+    "start": 455.69,
+    "end": 457.39,
+    "text": "that you might encounter in everyday"
+  },
+  {
+    "start": 457.39,
+    "end": 459.3,
+    "text": "American life."
+  },
+  {
+    "start": 459.3,
+    "end": 461.0,
+    "text": "When you hop in a car and drive across"
+  },
+  {
+    "start": 461.0,
+    "end": 463.1,
+    "text": "the map, the way in which overpasses,"
+  },
+  {
+    "start": 463.1,
+    "end": 464.89,
+    "text": "highway junctions, and roads are all"
+  },
+  {
+    "start": 464.89,
+    "end": 467.69,
+    "text": "constructed suddenly feels so much more"
+  },
+  {
+    "start": 467.69,
+    "end": 470.5,
+    "text": "realistic than a typical video game map."
+  },
+  {
+    "start": 470.5,
+    "end": 472.89,
+    "text": "So as we take a tour through the world,"
+  },
+  {
+    "start": 472.89,
+    "end": 474.89,
+    "text": "pay attention to this because I think"
+  },
+  {
+    "start": 474.89,
+    "end": 477.5,
+    "text": "it's rather interesting. So for our tour"
+  },
+  {
+    "start": 477.5,
+    "end": 479.39,
+    "text": "around the city, I'd like to start right"
+  },
+  {
+    "start": 479.39,
+    "end": 482.1,
+    "text": "here in the center of Vice City."
+  },
+  {
+    "start": 482.1,
+    "end": 484.1,
+    "text": "We're kicking off the day here in our"
+  },
+  {
+    "start": 484.1,
+    "end": 486.3,
+    "text": "rather detailed apartment."
+  },
+  {
+    "start": 486.3,
+    "end": 487.89,
+    "text": "There's a lot of interactive objects"
+  },
+  {
+    "start": 487.89,
+    "end": 489.8,
+    "text": "here to mess with, but let's go ahead"
+  },
+  {
+    "start": 489.8,
+    "end": 492.1,
+    "text": "and grab a drink from the fridge and"
+  },
+  {
+    "start": 492.1,
+    "end": 494.4,
+    "text": "chug it down. You can consume all sorts"
+  },
+  {
+    "start": 494.4,
+    "end": 496.0,
+    "text": "of beverages and food throughout this"
+  },
+  {
+    "start": 496.0,
+    "end": 496.9,
+    "text": "game."
+  },
+  {
+    "start": 496.9,
+    "end": 498.3,
+    "text": "And when you're done, the container it"
+  },
+  {
+    "start": 498.3,
+    "end": 500.9,
+    "text": "came in becomes an actual object, which"
+  },
+  {
+    "start": 500.9,
+    "end": 503.8,
+    "text": "we can toss into the bin like this."
+  },
+  {
+    "start": 503.8,
+    "end": 506.4,
+    "text": "So, how about we watch some TV?"
+  },
+  {
+    "start": 506.4,
+    "end": 508.3,
+    "text": "There's a range of channels available,"
+  },
+  {
+    "start": 508.3,
+    "end": 510.6,
+    "text": "including some fairly entertaining shows"
+  },
+  {
+    "start": 510.6,
+    "end": 512.8,
+    "text": "and commercials tossed in. Even better"
+  },
+  {
+    "start": 512.8,
+    "end": 514.8,
+    "text": "though, there's a game console hooked up"
+  },
+  {
+    "start": 514.8,
+    "end": 517.2,
+    "text": "to the TV and you can boot this up and"
+  },
+  {
+    "start": 517.2,
+    "end": 520.7,
+    "text": "jump into that virtual system's OS menu."
+  },
+  {
+    "start": 520.7,
+    "end": 522.9,
+    "text": "Select your game and it boots into a"
+  },
+  {
+    "start": 522.9,
+    "end": 525.1,
+    "text": "full playable game. There's a"
+  },
+  {
+    "start": 525.1,
+    "end": 527.9,
+    "text": "first-person walking sim in monochrome"
+  },
+  {
+    "start": 527.9,
+    "end": 530.0,
+    "text": "with some rather stunning visuals that"
+  },
+  {
+    "start": 530.0,
+    "end": 531.3,
+    "text": "feels like it's kind of poking fun at"
+  },
+  {
+    "start": 531.3,
+    "end": 533.3,
+    "text": "Jonathan Blow, perhaps."
+  },
+  {
+    "start": 533.3,
+    "end": 535.6,
+    "text": "But it's a lot more robust and well"
+  },
+  {
+    "start": 535.6,
+    "end": 537.5,
+    "text": "thought out than I expected. Like it"
+  },
+  {
+    "start": 537.5,
+    "end": 539.7,
+    "text": "feels like an actual game that the"
+  },
+  {
+    "start": 539.7,
+    "end": 542.1,
+    "text": "developers spend time creating. That's"
+  },
+  {
+    "start": 542.1,
+    "end": 543.8,
+    "text": "also true of these other top-down"
+  },
+  {
+    "start": 543.8,
+    "end": 545.9,
+    "text": "shooters included as well. There's a lot"
+  },
+  {
+    "start": 545.9,
+    "end": 547.7,
+    "text": "to discover here. And I feel like this"
+  },
+  {
+    "start": 547.7,
+    "end": 550.0,
+    "text": "is the first hint of one of the key"
+  },
+  {
+    "start": 550.0,
+    "end": 552.9,
+    "text": "design principles of GTA VI."
+  },
+  {
+    "start": 552.9,
+    "end": 554.5,
+    "text": "As a series, Grand Theft Auto has always"
+  },
+  {
+    "start": 554.5,
+    "end": 556.8,
+    "text": "included mini games like this. You know,"
+  },
+  {
+    "start": 556.8,
+    "end": 559.1,
+    "text": "oh, you can play Crazy Taxi within GTA"
+  },
+  {
+    "start": 559.1,
+    "end": 560.1,
+    "text": "III."
+  },
+  {
+    "start": 560.1,
+    "end": 561.7,
+    "text": "But compared to standalone games, the"
+  },
+  {
+    "start": 561.7,
+    "end": 563.8,
+    "text": "quality wasn't exactly good. It was just"
+  },
+  {
+    "start": 563.8,
+    "end": 566.1,
+    "text": "a novelty. In GTA VI, however, the"
+  },
+  {
+    "start": 566.1,
+    "end": 569.6,
+    "text": "quality of these experiences is so high"
+  },
+  {
+    "start": 569.6,
+    "end": 571.6,
+    "text": "that they actually start to feel like"
+  },
+  {
+    "start": 571.6,
+    "end": 573.0,
+    "text": "individual games with their own"
+  },
+  {
+    "start": 573.0,
+    "end": 575.3,
+    "text": "qualities. And when we get to racing,"
+  },
+  {
+    "start": 575.3,
+    "end": 577.5,
+    "text": "you'll see just how far they can go."
+  },
+  {
+    "start": 577.5,
+    "end": 579.2,
+    "text": "But for now, let's go ahead and head"
+  },
+  {
+    "start": 579.2,
+    "end": 581.6,
+    "text": "downstairs. The beautiful sunlight"
+  },
+  {
+    "start": 581.6,
+    "end": 584.2,
+    "text": "pouring into the space starts to tip its"
+  },
+  {
+    "start": 584.2,
+    "end": 586.1,
+    "text": "hand as to what's going on here lighting"
+  },
+  {
+    "start": 586.1,
+    "end": 588.4,
+    "text": "wise. It's rather beautiful, isn't it?"
+  },
+  {
+    "start": 588.4,
+    "end": 590.4,
+    "text": "But as we head outside, it's a beautiful"
+  },
+  {
+    "start": 590.4,
+    "end": 592.3,
+    "text": "day, so we'll begin by exploring the"
+  },
+  {
+    "start": 592.3,
+    "end": 594.2,
+    "text": "world on foot."
+  },
+  {
+    "start": 594.2,
+    "end": 595.9,
+    "text": "Did you notice the subsurface scattering"
+  },
+  {
+    "start": 595.9,
+    "end": 598.8,
+    "text": "on Jason's ears, by the way?"
+  },
+  {
+    "start": 598.8,
+    "end": 601.0,
+    "text": "And it seems like a good time to discuss"
+  },
+  {
+    "start": 601.0,
+    "end": 602.7,
+    "text": "those key technical features,"
+  },
+  {
+    "start": 602.7,
+    "end": 605.1,
+    "text": "specifically the ray tracing."
+  },
+  {
+    "start": 605.1,
+    "end": 607.7,
+    "text": "GTA VI boasts full ray traced global"
+  },
+  {
+    "start": 607.7,
+    "end": 610.6,
+    "text": "illumination and ray traced reflections"
+  },
+  {
+    "start": 610.6,
+    "end": 613.8,
+    "text": "even across impressively rough surfaces."
+  },
+  {
+    "start": 613.8,
+    "end": 615.5,
+    "text": "If you're playing on PlayStation 5 Pro,"
+  },
+  {
+    "start": 615.5,
+    "end": 618.6,
+    "text": "however, Rockstar has also included RT"
+  },
+  {
+    "start": 618.6,
+    "end": 621.2,
+    "text": "shadows, giving it a total of three"
+  },
+  {
+    "start": 621.2,
+    "end": 623.2,
+    "text": "ray-traced effects."
+  },
+  {
+    "start": 623.2,
+    "end": 625.2,
+    "text": "As an aside, I love the glow of the red"
+  },
+  {
+    "start": 625.2,
+    "end": 627.0,
+    "text": "fence influencing the surroundings here"
+  },
+  {
+    "start": 627.0,
+    "end": 629.9,
+    "text": "thanks to the GI. Nice stuff, but okay,"
+  },
+  {
+    "start": 629.9,
+    "end": 631.5,
+    "text": "I get it. Ray tracing in general is"
+  },
+  {
+    "start": 631.5,
+    "end": 632.7,
+    "text": "something that has had somewhat of a"
+  },
+  {
+    "start": 632.7,
+    "end": 634.9,
+    "text": "push back from players over this"
+  },
+  {
+    "start": 634.9,
+    "end": 636.1,
+    "text": "generation."
+  },
+  {
+    "start": 636.1,
+    "end": 638.6,
+    "text": "And I get it. A lot of this is down to"
+  },
+  {
+    "start": 638.6,
+    "end": 640.2,
+    "text": "the negative impact it has on image"
+  },
+  {
+    "start": 640.2,
+    "end": 642.8,
+    "text": "quality. Boiling, noise, low"
+  },
+  {
+    "start": 642.8,
+    "end": 645.7,
+    "text": "resolutions, and more are super common"
+  },
+  {
+    "start": 645.7,
+    "end": 649.4,
+    "text": "with Unreal Engine 5 games especially."
+  },
+  {
+    "start": 649.4,
+    "end": 652.7,
+    "text": "Rockstar's approach is not flawless, but"
+  },
+  {
+    "start": 652.7,
+    "end": 655.1,
+    "text": "I do think it might be the best use of"
+  },
+  {
+    "start": 655.1,
+    "end": 656.8,
+    "text": "ray trace lighting I've ever seen in a"
+  },
+  {
+    "start": 656.8,
+    "end": 659.7,
+    "text": "shipping game, exceeding even path trace"
+  },
+  {
+    "start": 659.7,
+    "end": 661.0,
+    "text": "solutions,"
+  },
+  {
+    "start": 661.0,
+    "end": 663.2,
+    "text": "partially anyways. You see, I think this"
+  },
+  {
+    "start": 663.2,
+    "end": 665.7,
+    "text": "is a function of art direction meeting"
+  },
+  {
+    "start": 665.7,
+    "end": 668.2,
+    "text": "technology. That is their RTGI solution"
+  },
+  {
+    "start": 668.2,
+    "end": 669.8,
+    "text": "is very good from a technical"
+  },
+  {
+    "start": 669.8,
+    "end": 672.0,
+    "text": "perspective, but it's the way in which"
+  },
+  {
+    "start": 672.0,
+    "end": 673.7,
+    "text": "the artists have deployed the tech that"
+  },
+  {
+    "start": 673.7,
+    "end": 675.7,
+    "text": "really makes it shine. There's this"
+  },
+  {
+    "start": 675.7,
+    "end": 676.9,
+    "text": "scene where you're racing cars through"
+  },
+  {
+    "start": 676.9,
+    "end": 679.0,
+    "text": "the city at dusk and the entire world"
+  },
+  {
+    "start": 679.0,
+    "end": 680.6,
+    "text": "almost becomes somewhat of a music"
+  },
+  {
+    "start": 680.6,
+    "end": 682.9,
+    "text": "visualizer. It's a perfect example of"
+  },
+  {
+    "start": 682.9,
+    "end": 685.5,
+    "text": "combining high technology with gorgeous"
+  },
+  {
+    "start": 685.5,
+    "end": 687.8,
+    "text": "art direction. Simply put, the lighting"
+  },
+  {
+    "start": 687.8,
+    "end": 690.3,
+    "text": "here is jaw-dropping even in challenging"
+  },
+  {
+    "start": 690.3,
+    "end": 692.6,
+    "text": "conditions. It's really genuinely"
+  },
+  {
+    "start": 692.6,
+    "end": 693.7,
+    "text": "stunning."
+  },
+  {
+    "start": 693.7,
+    "end": 695.9,
+    "text": "Like in this instance here, the sun sits"
+  },
+  {
+    "start": 695.9,
+    "end": 698.5,
+    "text": "low in the sky, so this scene is relying"
+  },
+  {
+    "start": 698.5,
+    "end": 701.0,
+    "text": "heavily on indirect lighting. Yet to the"
+  },
+  {
+    "start": 701.0,
+    "end": 702.8,
+    "text": "eye, it looks surprisingly natural and"
+  },
+  {
+    "start": 702.8,
+    "end": 705.3,
+    "text": "realistic with deep, subtle contact"
+  },
+  {
+    "start": 705.3,
+    "end": 708.1,
+    "text": "shadows and ambient shading. And this is"
+  },
+  {
+    "start": 708.1,
+    "end": 710.3,
+    "text": "just a random city block. The way in"
+  },
+  {
+    "start": 710.3,
+    "end": 712.3,
+    "text": "which lighting is used, especially at"
+  },
+  {
+    "start": 712.3,
+    "end": 716.4,
+    "text": "dusk or dawn, is genuinely just so good"
+  },
+  {
+    "start": 716.4,
+    "end": 717.5,
+    "text": "looking."
+  },
+  {
+    "start": 717.5,
+    "end": 719.6,
+    "text": "I found myself constantly stopping and"
+  },
+  {
+    "start": 719.6,
+    "end": 722.6,
+    "text": "just taking it all in. It's beautiful."
+  },
+  {
+    "start": 722.6,
+    "end": 723.8,
+    "text": "While we're out here, let's go ahead and"
+  },
+  {
+    "start": 723.8,
+    "end": 726.6,
+    "text": "pop into the barber shop and immediately"
+  },
+  {
+    "start": 726.6,
+    "end": 728.7,
+    "text": "the level of detail stands out. You've"
+  },
+  {
+    "start": 728.7,
+    "end": 730.5,
+    "text": "got patrons chatting over here on the"
+  },
+  {
+    "start": 730.5,
+    "end": 732.9,
+    "text": "left, using their phones and reading."
+  },
+  {
+    "start": 732.9,
+    "end": 734.5,
+    "text": "You can see reflections in the picture"
+  },
+  {
+    "start": 734.5,
+    "end": 736.7,
+    "text": "frames in the back wall, the vending"
+  },
+  {
+    "start": 736.7,
+    "end": 739.1,
+    "text": "machine, stereo, counter, all super"
+  },
+  {
+    "start": 739.1,
+    "end": 741.8,
+    "text": "detailed. There's a TV here with a game"
+  },
+  {
+    "start": 741.8,
+    "end": 744.5,
+    "text": "of basketball on that you can watch, and"
+  },
+  {
+    "start": 744.5,
+    "end": 746.4,
+    "text": "the staff is chatting with one another"
+  },
+  {
+    "start": 746.4,
+    "end": 748.9,
+    "text": "in a realistic fashion. The mirrors even"
+  },
+  {
+    "start": 748.9,
+    "end": 750.5,
+    "text": "function, and the countertops are"
+  },
+  {
+    "start": 750.5,
+    "end": 752.6,
+    "text": "stacked with hair products, all placed"
+  },
+  {
+    "start": 752.6,
+    "end": 754.8,
+    "text": "in a very realistic manner. If we turn"
+  },
+  {
+    "start": 754.8,
+    "end": 756.4,
+    "text": "around, the way the light pours in from"
+  },
+  {
+    "start": 756.4,
+    "end": 758.6,
+    "text": "outside is just beautiful and realistic."
+  },
+  {
+    "start": 758.6,
+    "end": 762.0,
+    "text": "The subtle RT reflections and GI set the"
+  },
+  {
+    "start": 762.0,
+    "end": 765.6,
+    "text": "mood and still appear reasonably clean."
+  },
+  {
+    "start": 765.6,
+    "end": 767.2,
+    "text": "Now, if we hop in the chair, you can"
+  },
+  {
+    "start": 767.2,
+    "end": 769.3,
+    "text": "select your desired hairstyle like other"
+  },
+  {
+    "start": 769.3,
+    "end": 771.5,
+    "text": "GTA games, but this highlights one of"
+  },
+  {
+    "start": 771.5,
+    "end": 773.3,
+    "text": "the most impressive aspects of this new"
+  },
+  {
+    "start": 773.3,
+    "end": 775.5,
+    "text": "installment, the strand hair system."
+  },
+  {
+    "start": 775.5,
+    "end": 777.9,
+    "text": "Now, this is nothing new in video games,"
+  },
+  {
+    "start": 777.9,
+    "end": 779.7,
+    "text": "but what is new is the fact that they"
+  },
+  {
+    "start": 779.7,
+    "end": 781.9,
+    "text": "use strand hair across basically all"
+  },
+  {
+    "start": 781.9,
+    "end": 785.1,
+    "text": "characters. Yeah, every NPC in this game"
+  },
+  {
+    "start": 785.1,
+    "end": 787.2,
+    "text": "has detailed strand-based,"
+  },
+  {
+    "start": 787.2,
+    "end": 789.8,
+    "text": "physics-driven hair that moves and"
+  },
+  {
+    "start": 789.8,
+    "end": 792.7,
+    "text": "reacts realistically. It's honestly"
+  },
+  {
+    "start": 792.7,
+    "end": 795.0,
+    "text": "staggering to see such a system used at"
+  },
+  {
+    "start": 795.0,
+    "end": 797.9,
+    "text": "scale across an entire game like this."
+  },
+  {
+    "start": 797.9,
+    "end": 800.1,
+    "text": "It certainly cannot have been cheap in"
+  },
+  {
+    "start": 800.1,
+    "end": 802.6,
+    "text": "terms of frame time. This is one of many"
+  },
+  {
+    "start": 802.6,
+    "end": 805.0,
+    "text": "reasons why I think 60 FPS was off the"
+  },
+  {
+    "start": 805.0,
+    "end": 806.3,
+    "text": "table."
+  },
+  {
+    "start": 806.3,
+    "end": 807.8,
+    "text": "And it's likely they didn't really have"
+  },
+  {
+    "start": 807.8,
+    "end": 810.1,
+    "text": "a fallback solution either."
+  },
+  {
+    "start": 810.1,
+    "end": 811.8,
+    "text": "But alright, let's hop out of the chair"
+  },
+  {
+    "start": 811.8,
+    "end": 813.8,
+    "text": "and head back outside to continue our"
+  },
+  {
+    "start": 813.8,
+    "end": 815.5,
+    "text": "journey down the street."
+  },
+  {
+    "start": 815.5,
+    "end": 816.9,
+    "text": "I'm going to pop into this shop real"
+  },
+  {
+    "start": 816.9,
+    "end": 819.1,
+    "text": "quick and grab a soda from the machine,"
+  },
+  {
+    "start": 819.1,
+    "end": 821.0,
+    "text": "and while drinking it, I noticed"
+  },
+  {
+    "start": 821.0,
+    "end": 823.1,
+    "text": "something. There's a nice CRT hanging"
+  },
+  {
+    "start": 823.1,
+    "end": 825.2,
+    "text": "from the ceiling. Pretty good details on"
+  },
+  {
+    "start": 825.2,
+    "end": 826.62,
+    "text": "this one. I like it."
+  },
+  {
+    "start": 826.62,
+    "end": 828.1,
+    "text": "[music] But alright, heading down the"
+  },
+  {
+    "start": 828.1,
+    "end": 830.3,
+    "text": "street, we're passing a Strip Club here"
+  },
+  {
+    "start": 830.3,
+    "end": 832.2,
+    "text": "on the left, and you'll visit this place"
+  },
+  {
+    "start": 832.2,
+    "end": 834.2,
+    "text": "during the story, but I actually want to"
+  },
+  {
+    "start": 834.2,
+    "end": 836.3,
+    "text": "head to a different part of town, so"
+  },
+  {
+    "start": 836.3,
+    "end": 838.5,
+    "text": "let's move towards the train station."
+  },
+  {
+    "start": 838.5,
+    "end": 840.3,
+    "text": "But while walking, I did stop and"
+  },
+  {
+    "start": 840.3,
+    "end": 842.1,
+    "text": "appreciate the way the ray trace shadows"
+  },
+  {
+    "start": 842.1,
+    "end": 844.7,
+    "text": "are used on the PS5 Pro. Rockstar did"
+  },
+  {
+    "start": 844.7,
+    "end": 847.1,
+    "text": "great work already on Red Dead 2 shadows"
+  },
+  {
+    "start": 847.1,
+    "end": 849.9,
+    "text": "without RT, but the RT shadows here are"
+  },
+  {
+    "start": 849.9,
+    "end": 851.9,
+    "text": "even better, allowing for extreme"
+  },
+  {
+    "start": 851.9,
+    "end": 854.7,
+    "text": "precision and variable penumbra across"
+  },
+  {
+    "start": 854.7,
+    "end": 856.6,
+    "text": "the game. Now, popping over to another"
+  },
+  {
+    "start": 856.6,
+    "end": 858.2,
+    "text": "scene, let's do this quick comparison"
+  },
+  {
+    "start": 858.2,
+    "end": 860.1,
+    "text": "here with the base PS five and you can"
+  },
+  {
+    "start": 860.1,
+    "end": 862.1,
+    "text": "see how the shadows exhibit this shadow"
+  },
+  {
+    "start": 862.1,
+    "end": 864.9,
+    "text": "map chunkiness on the original system"
+  },
+  {
+    "start": 864.9,
+    "end": 867.1,
+    "text": "that's eliminated with RT shadows. The"
+  },
+  {
+    "start": 867.1,
+    "end": 868.4,
+    "text": "thing is though is that overall the"
+  },
+  {
+    "start": 868.4,
+    "end": 870.7,
+    "text": "shadows are excellent on a base PS five,"
+  },
+  {
+    "start": 870.7,
+    "end": 872.8,
+    "text": "but the extra accuracy of using ray"
+  },
+  {
+    "start": 872.8,
+    "end": 874.8,
+    "text": "traced shadows does certainly enhance"
+  },
+  {
+    "start": 874.8,
+    "end": 876.9,
+    "text": "the overall experience."
+  },
+  {
+    "start": 876.9,
+    "end": 878.4,
+    "text": "But let's go ahead and continue once"
+  },
+  {
+    "start": 878.4,
+    "end": 880.9,
+    "text": "again. I'm still making my way towards"
+  },
+  {
+    "start": 880.9,
+    "end": 882.5,
+    "text": "the train station, which is just a few"
+  },
+  {
+    "start": 882.5,
+    "end": 884.7,
+    "text": "blocks away and I love the indirect"
+  },
+  {
+    "start": 884.7,
+    "end": 886.1,
+    "text": "lighting here. The shadow of the"
+  },
+  {
+    "start": 886.1,
+    "end": 888.2,
+    "text": "building feels very natural contrasting"
+  },
+  {
+    "start": 888.2,
+    "end": 890.2,
+    "text": "against the sunlit areas. And by the"
+  },
+  {
+    "start": 890.2,
+    "end": 893.1,
+    "text": "way, this video was produced in HDR."
+  },
+  {
+    "start": 893.1,
+    "end": 894.9,
+    "text": "We'll discuss the HDR details a little"
+  },
+  {
+    "start": 894.9,
+    "end": 896.9,
+    "text": "later, but if you have an HDR capable"
+  },
+  {
+    "start": 896.9,
+    "end": 899.2,
+    "text": "device, things should appear even more"
+  },
+  {
+    "start": 899.2,
+    "end": 901.6,
+    "text": "realistic and dramatic here."
+  },
+  {
+    "start": 901.6,
+    "end": 903.1,
+    "text": "Now before we reach the station, I want"
+  },
+  {
+    "start": 903.1,
+    "end": 905.0,
+    "text": "to swing quickly into this gas station"
+  },
+  {
+    "start": 905.0,
+    "end": 907.8,
+    "text": "to grab a hot dog and withdraw some cash"
+  },
+  {
+    "start": 907.8,
+    "end": 910.6,
+    "text": "from an ATM. And walking in, I was once"
+  },
+  {
+    "start": 910.6,
+    "end": 912.3,
+    "text": "again blown away by the level of detail"
+  },
+  {
+    "start": 912.3,
+    "end": 914.1,
+    "text": "on display. This is something that"
+  },
+  {
+    "start": 914.1,
+    "end": 916.2,
+    "text": "applies to basically every shop in the"
+  },
+  {
+    "start": 916.2,
+    "end": 918.5,
+    "text": "game and there's tons of them. The way"
+  },
+  {
+    "start": 918.5,
+    "end": 920.6,
+    "text": "the light pours in and fills the space,"
+  },
+  {
+    "start": 920.6,
+    "end": 922.7,
+    "text": "the variety of objects, it's all"
+  },
+  {
+    "start": 922.7,
+    "end": 925.1,
+    "text": "breathtaking. Looking inside the drink"
+  },
+  {
+    "start": 925.1,
+    "end": 927.6,
+    "text": "refrigerator, the materials work here is"
+  },
+  {
+    "start": 927.6,
+    "end": 929.1,
+    "text": "just incredible. It almost looks"
+  },
+  {
+    "start": 929.1,
+    "end": 931.4,
+    "text": "photorealistic. In the back corner of"
+  },
+  {
+    "start": 931.4,
+    "end": 933.2,
+    "text": "the shop, the texture of the filthy"
+  },
+  {
+    "start": 933.2,
+    "end": 936.4,
+    "text": "floor, the cracked, scuffed door frame,"
+  },
+  {
+    "start": 936.4,
+    "end": 939.7,
+    "text": "the door, the details are incredible."
+  },
+  {
+    "start": 939.7,
+    "end": 941.9,
+    "text": "Again, the quality of the materials work"
+  },
+  {
+    "start": 941.9,
+    "end": 944.5,
+    "text": "is second to none. As we pan the camera"
+  },
+  {
+    "start": 944.5,
+    "end": 945.9,
+    "text": "up though, you might notice some screen"
+  },
+  {
+    "start": 945.9,
+    "end": 947.7,
+    "text": "space artifacts here in the glass"
+  },
+  {
+    "start": 947.7,
+    "end": 950.4,
+    "text": "reflection and that is due to layering"
+  },
+  {
+    "start": 950.4,
+    "end": 952.8,
+    "text": "SSR over the RT reflections, but"
+  },
+  {
+    "start": 952.8,
+    "end": 954.3,
+    "text": "thankfully it's usually a lot more"
+  },
+  {
+    "start": 954.3,
+    "end": 956.7,
+    "text": "subtle than this. Still, this scene"
+  },
+  {
+    "start": 956.7,
+    "end": 958.2,
+    "text": "looks great."
+  },
+  {
+    "start": 958.2,
+    "end": 960.3,
+    "text": "Now what's really cool here is that a"
+  },
+  {
+    "start": 960.3,
+    "end": 961.7,
+    "text": "lot of these products are actually"
+  },
+  {
+    "start": 961.7,
+    "end": 964.5,
+    "text": "shared across different shops, but each"
+  },
+  {
+    "start": 964.5,
+    "end": 967.3,
+    "text": "shop has its own unique layout. So any"
+  },
+  {
+    "start": 967.3,
+    "end": 970.1,
+    "text": "gas station you pop into will feel truly"
+  },
+  {
+    "start": 970.1,
+    "end": 971.9,
+    "text": "bespoke as if they're part of the same"
+  },
+  {
+    "start": 971.9,
+    "end": 974.4,
+    "text": "chain, but all built separately, kind of"
+  },
+  {
+    "start": 974.4,
+    "end": 976.6,
+    "text": "as you'd expect in real life."
+  },
+  {
+    "start": 976.6,
+    "end": 978.3,
+    "text": "But back to the first shop, let's go"
+  },
+  {
+    "start": 978.3,
+    "end": 980.0,
+    "text": "ahead and grab a hot dog here, put some"
+  },
+  {
+    "start": 980.0,
+    "end": 982.3,
+    "text": "condiments on it, and chow down."
+  },
+  {
+    "start": 982.3,
+    "end": 984.4,
+    "text": "Then it's time to use the ATM. And as I"
+  },
+  {
+    "start": 984.4,
+    "end": 986.6,
+    "text": "walked up, I noticed something else, the"
+  },
+  {
+    "start": 986.6,
+    "end": 990.3,
+    "text": "privacy filter on the ATM's LCD screen."
+  },
+  {
+    "start": 990.3,
+    "end": 992.7,
+    "text": "They actually simulate this. Depending"
+  },
+  {
+    "start": 992.7,
+    "end": 994.1,
+    "text": "on the camera angle, the screen becomes"
+  },
+  {
+    "start": 994.1,
+    "end": 996.1,
+    "text": "more or less visible, and it feels"
+  },
+  {
+    "start": 996.1,
+    "end": 998.1,
+    "text": "impressively realistic."
+  },
+  {
+    "start": 998.1,
+    "end": 999.3,
+    "text": "And yeah, of course, you can use the"
+  },
+  {
+    "start": 999.3,
+    "end": 1001.4,
+    "text": "machine as well, which we're doing right"
+  },
+  {
+    "start": 1001.4,
+    "end": 1003.6,
+    "text": "now. What's funny about this gas station"
+  },
+  {
+    "start": 1003.6,
+    "end": 1005.3,
+    "text": "though is that on my first attempt, I"
+  },
+  {
+    "start": 1005.3,
+    "end": 1006.8,
+    "text": "was actually just looking for a place to"
+  },
+  {
+    "start": 1006.8,
+    "end": 1009.0,
+    "text": "get a nice camera angle, right?"
+  },
+  {
+    "start": 1009.0,
+    "end": 1010.6,
+    "text": "But then this lady busts down the door"
+  },
+  {
+    "start": 1010.6,
+    "end": 1013.8,
+    "text": "with a shotgun to rob the joint."
+  },
+  {
+    "start": 1013.8,
+    "end": 1015.7,
+    "text": ">> HEY, THIS IS A [ __ ] ROBBERY. YOU GET"
+  },
+  {
+    "start": 1015.7,
+    "end": 1017.9,
+    "text": "BRAVE, you get shot."
+  },
+  {
+    "start": 1017.9,
+    "end": 1019.9,
+    "text": ">> Which kind of reminded me, there's this"
+  },
+  {
+    "start": 1019.9,
+    "end": 1021.9,
+    "text": "level of autonomy that the game delivers"
+  },
+  {
+    "start": 1021.9,
+    "end": 1025.0,
+    "text": "that is super impressive throughout."
+  },
+  {
+    "start": 1025.0,
+    "end": 1027.7,
+    "text": "Like NPCs will often behave in"
+  },
+  {
+    "start": 1027.7,
+    "end": 1032.5,
+    "text": "interesting, sometimes unexpected ways."
+  },
+  {
+    "start": 1038.0,
+    "end": 1041.3,
+    "text": ">> Hey, you trying to get hit? Move."
+  },
+  {
+    "start": 1041.3,
+    "end": 1043.3,
+    "text": ">> Or how about here? While driving through"
+  },
+  {
+    "start": 1043.3,
+    "end": 1046.1,
+    "text": "the city as Lucia, I ran a red light and"
+  },
+  {
+    "start": 1046.1,
+    "end": 1048.2,
+    "text": "caused an accident. The green car that"
+  },
+  {
+    "start": 1048.2,
+    "end": 1050.3,
+    "text": "slammed into me caused us both to spin"
+  },
+  {
+    "start": 1050.3,
+    "end": 1052.4,
+    "text": "out. I hopped out of the car, and the"
+  },
+  {
+    "start": 1052.4,
+    "end": 1054.5,
+    "text": "lady who ran into my car, as you'd"
+  },
+  {
+    "start": 1054.5,
+    "end": 1057.0,
+    "text": "expect, was pretty angry, resulting in"
+  },
+  {
+    "start": 1057.0,
+    "end": 1058.2,
+    "text": "this altercation."
+  },
+  {
+    "start": 1058.2,
+    "end": 1061.2,
+    "text": ">> Love to drop your ass right now."
+  },
+  {
+    "start": 1061.2,
+    "end": 1064.1,
+    "text": "Okay, now you got a problem."
+  },
+  {
+    "start": 1064.1,
+    "end": 1066.8,
+    "text": "This on you."
+  },
+  {
+    "start": 1068.7,
+    "end": 1071.1,
+    "text": ">> Get off the road."
+  },
+  {
+    "start": 1071.1,
+    "end": 1073.0,
+    "text": ">> In each one of these encounters feels"
+  },
+  {
+    "start": 1073.0,
+    "end": 1075.0,
+    "text": "incredibly bespoke because as far as I"
+  },
+  {
+    "start": 1075.0,
+    "end": 1077.4,
+    "text": "can tell, every single NPC in the world"
+  },
+  {
+    "start": 1077.4,
+    "end": 1079.9,
+    "text": "is unique, at least to some degree."
+  },
+  {
+    "start": 1079.9,
+    "end": 1082.1,
+    "text": "Even crazier, when you walk up to any"
+  },
+  {
+    "start": 1082.1,
+    "end": 1084.9,
+    "text": "NPC, if you hold [music] L2, it brings"
+  },
+  {
+    "start": 1084.9,
+    "end": 1087.7,
+    "text": "up this contextual options menu on the"
+  },
+  {
+    "start": 1087.7,
+    "end": 1089.6,
+    "text": "side. You can greet them, provoke them,"
+  },
+  {
+    "start": 1089.6,
+    "end": 1090.7,
+    "text": "or whatever,"
+  },
+  {
+    "start": 1090.7,
+    "end": 1092.4,
+    "text": "and effectively talk to every character"
+  },
+  {
+    "start": 1092.4,
+    "end": 1095.0,
+    "text": "in the game. It kind of fulfills that"
+  },
+  {
+    "start": 1095.0,
+    "end": 1097.5,
+    "text": "Shenmue dream that I had all those years"
+  },
+  {
+    "start": 1097.5,
+    "end": 1098.6,
+    "text": "ago."
+  },
+  {
+    "start": 1098.6,
+    "end": 1100.6,
+    "text": "That L2 menu is key, by the way, Is"
+  },
+  {
+    "start": 1100.6,
+    "end": 1102.6,
+    "text": "holding it up always brings up that"
+  },
+  {
+    "start": 1102.6,
+    "end": 1104.9,
+    "text": "contextual menu [music] and characters"
+  },
+  {
+    "start": 1104.9,
+    "end": 1106.8,
+    "text": "with additional options are often"
+  },
+  {
+    "start": 1106.8,
+    "end": 1109.4,
+    "text": "present and this is how you access them."
+  },
+  {
+    "start": 1109.4,
+    "end": 1111.4,
+    "text": "Now back to our journey, we head back"
+  },
+  {
+    "start": 1111.4,
+    "end": 1113.0,
+    "text": "outside and start to make our way"
+  },
+  {
+    "start": 1113.0,
+    "end": 1114.8,
+    "text": "towards the train station and while"
+  },
+  {
+    "start": 1114.8,
+    "end": 1116.3,
+    "text": "walking you'll notice things like the"
+  },
+  {
+    "start": 1116.3,
+    "end": 1118.1,
+    "text": "traffic lights and the walk signals are"
+  },
+  {
+    "start": 1118.1,
+    "end": 1120.4,
+    "text": "all fully functioning, which isn't"
+  },
+  {
+    "start": 1120.4,
+    "end": 1123.2,
+    "text": "anything new per se, but the behavior of"
+  },
+  {
+    "start": 1123.2,
+    "end": 1125.1,
+    "text": "the traffic and the workings of these"
+  },
+  {
+    "start": 1125.1,
+    "end": 1127.4,
+    "text": "features plus the detail on them, it's"
+  },
+  {
+    "start": 1127.4,
+    "end": 1129.2,
+    "text": "more nuanced than ever before and really"
+  },
+  {
+    "start": 1129.2,
+    "end": 1131.9,
+    "text": "behaves in a very realistic way."
+  },
+  {
+    "start": 1131.9,
+    "end": 1133.5,
+    "text": "While walking you might also notice that"
+  },
+  {
+    "start": 1133.5,
+    "end": 1135.8,
+    "text": "we receive a lot of random text messages"
+  },
+  {
+    "start": 1135.8,
+    "end": 1137.3,
+    "text": "popping up in the corner and at one"
+  },
+  {
+    "start": 1137.3,
+    "end": 1138.4,
+    "text": "point"
+  },
+  {
+    "start": 1138.4,
+    "end": 1141.2,
+    "text": "we even get a call from Pete here."
+  },
+  {
+    "start": 1141.2,
+    "end": 1144.1,
+    "text": "Phones played a big role in GTA V, but"
+  },
+  {
+    "start": 1144.1,
+    "end": 1146.4,
+    "text": "the way they're used in GTA VI is a lot"
+  },
+  {
+    "start": 1146.4,
+    "end": 1148.1,
+    "text": "more realistic and obviously the phones"
+  },
+  {
+    "start": 1148.1,
+    "end": 1150.8,
+    "text": "themselves appear more modern, basically"
+  },
+  {
+    "start": 1150.8,
+    "end": 1153.4,
+    "text": "a giant slab. I especially love how you"
+  },
+  {
+    "start": 1153.4,
+    "end": 1156.2,
+    "text": "can actually receive texts while driving"
+  },
+  {
+    "start": 1156.2,
+    "end": 1158.3,
+    "text": "and bringing up your phone switches to a"
+  },
+  {
+    "start": 1158.3,
+    "end": 1161.2,
+    "text": "first person view with the road itself"
+  },
+  {
+    "start": 1161.2,
+    "end": 1163.4,
+    "text": "blurred out. So yeah, you can kind of"
+  },
+  {
+    "start": 1163.4,
+    "end": 1166.5,
+    "text": "text and drive and it is unsafe."
+  },
+  {
+    "start": 1166.5,
+    "end": 1167.8,
+    "text": "Now that we're at the train station"
+  },
+  {
+    "start": 1167.8,
+    "end": 1169.8,
+    "text": "though, let's go through this gate and"
+  },
+  {
+    "start": 1169.8,
+    "end": 1172.1,
+    "text": "head on up the stairs onto the train"
+  },
+  {
+    "start": 1172.1,
+    "end": 1174.5,
+    "text": "platform. You can actually look closely"
+  },
+  {
+    "start": 1174.5,
+    "end": 1176.3,
+    "text": "at the details. It shows a map of the"
+  },
+  {
+    "start": 1176.3,
+    "end": 1179.1,
+    "text": "train system, the station name and all"
+  },
+  {
+    "start": 1179.1,
+    "end": 1181.2,
+    "text": "that stuff, but ultimately you just wait"
+  },
+  {
+    "start": 1181.2,
+    "end": 1184.2,
+    "text": "for the train to arrive, then walk on"
+  },
+  {
+    "start": 1184.2,
+    "end": 1187.0,
+    "text": "where cash is automatically deducted."
+  },
+  {
+    "start": 1187.0,
+    "end": 1189.0,
+    "text": "Now we've had working train systems and"
+  },
+  {
+    "start": 1189.0,
+    "end": 1191.4,
+    "text": "other public transportation and other"
+  },
+  {
+    "start": 1191.4,
+    "end": 1193.9,
+    "text": "GTA games, but the fidelity of the"
+  },
+  {
+    "start": 1193.9,
+    "end": 1196.3,
+    "text": "lighting, reflections, the model detail,"
+  },
+  {
+    "start": 1196.3,
+    "end": 1197.5,
+    "text": "the way everything sort of works"
+  },
+  {
+    "start": 1197.5,
+    "end": 1199.3,
+    "text": "together, it just feels a lot more"
+  },
+  {
+    "start": 1199.3,
+    "end": 1201.6,
+    "text": "realistic. They put a lot of effort into"
+  },
+  {
+    "start": 1201.6,
+    "end": 1203.7,
+    "text": "getting [music] these very distinct"
+  },
+  {
+    "start": 1203.7,
+    "end": 1207.7,
+    "text": "behaviors that look and feel incredible."
+  },
+  {
+    "start": 1207.7,
+    "end": 1209.2,
+    "text": "Once we reach the station there's a"
+  },
+  {
+    "start": 1209.2,
+    "end": 1211.6,
+    "text": "nearby courthouse with a helicopter I'd"
+  },
+  {
+    "start": 1211.6,
+    "end": 1213.8,
+    "text": "very much like to borrow. That way we"
+  },
+  {
+    "start": 1213.8,
+    "end": 1215.9,
+    "text": "can show off the draw distance, but"
+  },
+  {
+    "start": 1215.9,
+    "end": 1217.7,
+    "text": "first I wanted to head upstairs and"
+  },
+  {
+    "start": 1217.7,
+    "end": 1219.9,
+    "text": "check out the local opera house."
+  },
+  {
+    "start": 1219.9,
+    "end": 1221.0,
+    "text": "You see there's two things worth"
+  },
+  {
+    "start": 1221.0,
+    "end": 1222.8,
+    "text": "highlighting here. First in this"
+  },
+  {
+    "start": 1222.8,
+    "end": 1225.51,
+    "text": "entryway you'll see that GTA VI allows"
+  },
+  {
+    "start": 1225.51,
+    "end": 1227.7,
+    "text": "the color of glass to influence both"
+  },
+  {
+    "start": 1227.7,
+    "end": 1230.01,
+    "text": "transmitted light and the shadows it"
+  },
+  {
+    "start": 1230.01,
+    "end": 1232.31,
+    "text": "casts. These blue and orange panels"
+  },
+  {
+    "start": 1232.31,
+    "end": 1234.7,
+    "text": "create appropriately tinted transparent"
+  },
+  {
+    "start": 1234.7,
+    "end": 1237.51,
+    "text": "shadows. While later in another scene,"
+  },
+  {
+    "start": 1237.51,
+    "end": 1239.61,
+    "text": "this blue tinted glass completely"
+  },
+  {
+    "start": 1239.61,
+    "end": 1241.51,
+    "text": "transforms the mood of the interior"
+  },
+  {
+    "start": 1241.51,
+    "end": 1243.81,
+    "text": "space. It's a subtle touch, but an"
+  },
+  {
+    "start": 1243.81,
+    "end": 1246.51,
+    "text": "impressively realistic one."
+  },
+  {
+    "start": 1246.51,
+    "end": 1248.31,
+    "text": "Inside the opera house, we're once again"
+  },
+  {
+    "start": 1248.31,
+    "end": 1250.51,
+    "text": "reminded just how many interiors"
+  },
+  {
+    "start": 1250.51,
+    "end": 1252.2,
+    "text": "Rockstar has opened up for exploration"
+  },
+  {
+    "start": 1252.2,
+    "end": 1254.51,
+    "text": "this time. Seriously, while you can't"
+  },
+  {
+    "start": 1254.51,
+    "end": 1257.11,
+    "text": "enter every building, I was surprised at"
+  },
+  {
+    "start": 1257.11,
+    "end": 1260.11,
+    "text": "just how many you can. But in this case,"
+  },
+  {
+    "start": 1260.11,
+    "end": 1261.11,
+    "text": "there's something I actually wanted to"
+  },
+  {
+    "start": 1261.11,
+    "end": 1263.11,
+    "text": "show you. So let's hop in the elevator"
+  },
+  {
+    "start": 1263.11,
+    "end": 1265.01,
+    "text": "and head towards the lobby. These"
+  },
+  {
+    "start": 1265.01,
+    "end": 1267.4,
+    "text": "elevator sequences, however, reveal one"
+  },
+  {
+    "start": 1267.4,
+    "end": 1269.11,
+    "text": "of the limitations with the ray traced"
+  },
+  {
+    "start": 1269.11,
+    "end": 1271.51,
+    "text": "reflections. On rough surfaces such as"
+  },
+  {
+    "start": 1271.51,
+    "end": 1273.51,
+    "text": "this metal, the reflections appear noisy"
+  },
+  {
+    "start": 1273.51,
+    "end": 1275.61,
+    "text": "and somewhat blotchy, particularly when"
+  },
+  {
+    "start": 1275.61,
+    "end": 1277.9,
+    "text": "the elevator is moving up or down. So"
+  },
+  {
+    "start": 1277.9,
+    "end": 1279.31,
+    "text": "something to note."
+  },
+  {
+    "start": 1279.31,
+    "end": 1280.9,
+    "text": "Now as we step into the lobby, it's"
+  },
+  {
+    "start": 1280.9,
+    "end": 1283.11,
+    "text": "immediately forgiven. The quality of the"
+  },
+  {
+    "start": 1283.11,
+    "end": 1285.31,
+    "text": "ray traced global illumination here is"
+  },
+  {
+    "start": 1285.31,
+    "end": 1289.01,
+    "text": "incredible. Massive glass facades flood"
+  },
+  {
+    "start": 1289.01,
+    "end": 1290.9,
+    "text": "the space with sunlight, creating an"
+  },
+  {
+    "start": 1290.9,
+    "end": 1293.61,
+    "text": "interior that feels so natural and"
+  },
+  {
+    "start": 1293.61,
+    "end": 1295.61,
+    "text": "convincing to the eye."
+  },
+  {
+    "start": 1295.61,
+    "end": 1297.51,
+    "text": "Still, that helicopter isn't going to"
+  },
+  {
+    "start": 1297.51,
+    "end": 1299.2,
+    "text": "steal itself, so let's head back"
+  },
+  {
+    "start": 1299.2,
+    "end": 1301.51,
+    "text": "outside. And here we can bathe in the"
+  },
+  {
+    "start": 1301.51,
+    "end": 1303.9,
+    "text": "gorgeous sky at this time of day."
+  },
+  {
+    "start": 1303.9,
+    "end": 1307.2,
+    "text": "GTA VI's sky system really captures the"
+  },
+  {
+    "start": 1307.2,
+    "end": 1310.11,
+    "text": "look of Florida extraordinarily well."
+  },
+  {
+    "start": 1310.11,
+    "end": 1311.81,
+    "text": "Anyone who's spent time there will"
+  },
+  {
+    "start": 1311.81,
+    "end": 1313.9,
+    "text": "instantly recognize it, especially when"
+  },
+  {
+    "start": 1313.9,
+    "end": 1316.9,
+    "text": "using HDR. The richness of the blue at"
+  },
+  {
+    "start": 1316.9,
+    "end": 1319.31,
+    "text": "midday, the intensity of the sunlight,"
+  },
+  {
+    "start": 1319.31,
+    "end": 1321.01,
+    "text": "the way it reflects from the pavement"
+  },
+  {
+    "start": 1321.01,
+    "end": 1324.7,
+    "text": "and concrete, it feels super authentic."
+  },
+  {
+    "start": 1324.7,
+    "end": 1326.7,
+    "text": "Jumping ahead though, we finally reached"
+  },
+  {
+    "start": 1326.7,
+    "end": 1328.7,
+    "text": "the old courthouse itself. It's a"
+  },
+  {
+    "start": 1328.7,
+    "end": 1331.11,
+    "text": "somewhat brutalist structure showcasing"
+  },
+  {
+    "start": 1331.11,
+    "end": 1333.81,
+    "text": "impressively natural concrete materials."
+  },
+  {
+    "start": 1333.81,
+    "end": 1335.2,
+    "text": "And I think by now you've come to"
+  },
+  {
+    "start": 1335.2,
+    "end": 1337.2,
+    "text": "recognize that materials work is one of"
+  },
+  {
+    "start": 1337.2,
+    "end": 1338.81,
+    "text": "the game's strong points. This is the"
+  },
+  {
+    "start": 1338.81,
+    "end": 1341.11,
+    "text": "first GTA game to ship with physically"
+  },
+  {
+    "start": 1341.11,
+    "end": 1343.11,
+    "text": "based materials after all, [music] and"
+  },
+  {
+    "start": 1343.11,
+    "end": 1344.7,
+    "text": "boy does as show."
+  },
+  {
+    "start": 1344.7,
+    "end": 1346.61,
+    "text": "Now despite being a courthouse, entry is"
+  },
+  {
+    "start": 1346.61,
+    "end": 1348.51,
+    "text": "pretty straightforward. We basically"
+  },
+  {
+    "start": 1348.51,
+    "end": 1350.61,
+    "text": "just kick in this door and make our way"
+  },
+  {
+    "start": 1350.61,
+    "end": 1351.91,
+    "text": "inside."
+  },
+  {
+    "start": 1351.91,
+    "end": 1353.81,
+    "text": "Many buildings feature alarms or"
+  },
+  {
+    "start": 1353.81,
+    "end": 1355.81,
+    "text": "alternate access methods, but this"
+  },
+  {
+    "start": 1355.81,
+    "end": 1358.11,
+    "text": "courthouse is apparently not that"
+  },
+  {
+    "start": 1358.11,
+    "end": 1360.41,
+    "text": "concerned with security."
+  },
+  {
+    "start": 1360.41,
+    "end": 1363.31,
+    "text": "once we reach the top via the elevator,"
+  },
+  {
+    "start": 1363.31,
+    "end": 1365.41,
+    "text": "there's a door here out to the roof, and"
+  },
+  {
+    "start": 1365.41,
+    "end": 1367.41,
+    "text": "when I kick this one open, the alarm"
+  },
+  {
+    "start": 1367.41,
+    "end": 1370.21,
+    "text": "actually does go off. If we wait, the"
+  },
+  {
+    "start": 1370.21,
+    "end": 1373.41,
+    "text": "police will actually show up, but we"
+  },
+  {
+    "start": 1373.41,
+    "end": 1375.11,
+    "text": "still have time to explore before that"
+  },
+  {
+    "start": 1375.11,
+    "end": 1377.11,
+    "text": "happens. And I'll come back to the"
+  },
+  {
+    "start": 1377.11,
+    "end": 1378.91,
+    "text": "police response system later because"
+  },
+  {
+    "start": 1378.91,
+    "end": 1381.11,
+    "text": "it's one of the games most interesting"
+  },
+  {
+    "start": 1381.11,
+    "end": 1383.31,
+    "text": "and complex mechanics."
+  },
+  {
+    "start": 1383.31,
+    "end": 1385.11,
+    "text": "From this rooftop, we're greeted with a"
+  },
+  {
+    "start": 1385.11,
+    "end": 1387.81,
+    "text": "stunning view of Vice City and some of"
+  },
+  {
+    "start": 1387.81,
+    "end": 1390.21,
+    "text": "the best distant level of detail"
+  },
+  {
+    "start": 1390.21,
+    "end": 1392.11,
+    "text": "management I've seen in an open world"
+  },
+  {
+    "start": 1392.11,
+    "end": 1394.71,
+    "text": "game. Now, GTA 6 doesn't appear to rely"
+  },
+  {
+    "start": 1394.71,
+    "end": 1397.21,
+    "text": "on any sort of virtualized geometry like"
+  },
+  {
+    "start": 1397.21,
+    "end": 1399.31,
+    "text": "Unreal Engine's Nanite, but the quality"
+  },
+  {
+    "start": 1399.31,
+    "end": 1401.61,
+    "text": "of its LODs and the smoothness of their"
+  },
+  {
+    "start": 1401.61,
+    "end": 1404.91,
+    "text": "transitions are very impressive indeed."
+  },
+  {
+    "start": 1404.91,
+    "end": 1406.91,
+    "text": "From virtually any vantage point, the"
+  },
+  {
+    "start": 1406.91,
+    "end": 1409.51,
+    "text": "city feels alive. Traffic and"
+  },
+  {
+    "start": 1409.51,
+    "end": 1412.11,
+    "text": "pedestrians remain visible and active at"
+  },
+  {
+    "start": 1412.11,
+    "end": 1414.61,
+    "text": "huge distances while traffic lights,"
+  },
+  {
+    "start": 1414.61,
+    "end": 1416.51,
+    "text": "vehicle patterns, and other simulation"
+  },
+  {
+    "start": 1416.51,
+    "end": 1419.41,
+    "text": "systems continue to function far beyond"
+  },
+  {
+    "start": 1419.41,
+    "end": 1421.01,
+    "text": "what you would expect in an open world"
+  },
+  {
+    "start": 1421.01,
+    "end": 1422.61,
+    "text": "game. The impression here is that the"
+  },
+  {
+    "start": 1422.61,
+    "end": 1424.61,
+    "text": "city never stops operating whether"
+  },
+  {
+    "start": 1424.61,
+    "end": 1426.91,
+    "text": "you're nearby or not."
+  },
+  {
+    "start": 1426.91,
+    "end": 1429.11,
+    "text": "At night, the effect becomes even more"
+  },
+  {
+    "start": 1429.11,
+    "end": 1431.01,
+    "text": "convincing. Rockstar has found a way to"
+  },
+  {
+    "start": 1431.01,
+    "end": 1432.71,
+    "text": "render lights all the way out to the"
+  },
+  {
+    "start": 1432.71,
+    "end": 1434.31,
+    "text": "horizon with street lamps and"
+  },
+  {
+    "start": 1434.31,
+    "end": 1436.81,
+    "text": "illuminated fixtures remaining visible"
+  },
+  {
+    "start": 1436.81,
+    "end": 1439.51,
+    "text": "even at extreme distances. Small bloom"
+  },
+  {
+    "start": 1439.51,
+    "end": 1441.41,
+    "text": "elements simulate the glare from car"
+  },
+  {
+    "start": 1441.41,
+    "end": 1442.81,
+    "text": "headlights and the light creating a"
+  },
+  {
+    "start": 1442.81,
+    "end": 1444.91,
+    "text": "cityscape that does feel truly"
+  },
+  {
+    "start": 1444.91,
+    "end": 1447.41,
+    "text": "believable in motion. So, how about we"
+  },
+  {
+    "start": 1447.41,
+    "end": 1448.41,
+    "text": "appreciate it from a different"
+  },
+  {
+    "start": 1448.41,
+    "end": 1451.01,
+    "text": "perspective and take to the skies?"
+  },
+  {
+    "start": 1451.01,
+    "end": 1453.11,
+    "text": "There's plenty of aircraft to pilot as"
+  },
+  {
+    "start": 1453.11,
+    "end": 1455.51,
+    "text": "expected, including this helicopter, but"
+  },
+  {
+    "start": 1455.51,
+    "end": 1457.91,
+    "text": "it's the distant rendering when flying"
+  },
+  {
+    "start": 1457.91,
+    "end": 1460.71,
+    "text": "that really sells the experience. From"
+  },
+  {
+    "start": 1460.71,
+    "end": 1462.41,
+    "text": "high above the city, the level of detail"
+  },
+  {
+    "start": 1462.41,
+    "end": 1465.51,
+    "text": "is so convincing. At a glance, it almost"
+  },
+  {
+    "start": 1465.51,
+    "end": 1468.31,
+    "text": "resembles real world photography."
+  },
+  {
+    "start": 1468.31,
+    "end": 1470.01,
+    "text": "Conditions dramatically alter the"
+  },
+  {
+    "start": 1470.01,
+    "end": 1471.61,
+    "text": "presentation as well. There's different"
+  },
+  {
+    "start": 1471.61,
+    "end": 1473.51,
+    "text": "weather states and times of day, and it"
+  },
+  {
+    "start": 1473.51,
+    "end": 1475.61,
+    "text": "completely changes the atmosphere. I"
+  },
+  {
+    "start": 1475.61,
+    "end": 1477.41,
+    "text": "really never grew tired of flying above"
+  },
+  {
+    "start": 1477.41,
+    "end": 1478.61,
+    "text": "the city."
+  },
+  {
+    "start": 1478.61,
+    "end": 1480.91,
+    "text": "this is enhanced further by the game's"
+  },
+  {
+    "start": 1480.91,
+    "end": 1483.61,
+    "text": "procedural volumetric cloud system,"
+  },
+  {
+    "start": 1483.61,
+    "end": 1485.01,
+    "text": "clearly evolved from the already"
+  },
+  {
+    "start": 1485.01,
+    "end": 1486.81,
+    "text": "impressive technology seen in Red Dead"
+  },
+  {
+    "start": 1486.81,
+    "end": 1488.51,
+    "text": "Redemption II."
+  },
+  {
+    "start": 1488.51,
+    "end": 1490.01,
+    "text": "The difference here is that you can fly"
+  },
+  {
+    "start": 1490.01,
+    "end": 1491.61,
+    "text": "directly into the clouds, and while"
+  },
+  {
+    "start": 1491.61,
+    "end": 1493.71,
+    "text": "they're not quite on the level of Ace"
+  },
+  {
+    "start": 1493.71,
+    "end": 1495.81,
+    "text": "Combat 8 or anything, it's very"
+  },
+  {
+    "start": 1495.81,
+    "end": 1497.21,
+    "text": "impressive for a densely packed"
+  },
+  {
+    "start": 1497.21,
+    "end": 1498.91,
+    "text": "open-world city."
+  },
+  {
+    "start": 1498.91,
+    "end": 1501.31,
+    "text": "And more importantly, the way the clouds"
+  },
+  {
+    "start": 1501.31,
+    "end": 1503.71,
+    "text": "are used to communicate weather patterns"
+  },
+  {
+    "start": 1503.71,
+    "end": 1505.61,
+    "text": "is unbelievable."
+  },
+  {
+    "start": 1505.61,
+    "end": 1507.51,
+    "text": "There's actually localized weather in"
+  },
+  {
+    "start": 1507.51,
+    "end": 1509.91,
+    "text": "this game, so clouds might roll into one"
+  },
+  {
+    "start": 1509.91,
+    "end": 1512.41,
+    "text": "specific part of the city. Things grow"
+  },
+  {
+    "start": 1512.41,
+    "end": 1514.11,
+    "text": "dark, you might see some flashes of"
+  },
+  {
+    "start": 1514.11,
+    "end": 1515.61,
+    "text": "lightning, and then the rain starts to"
+  },
+  {
+    "start": 1515.61,
+    "end": 1516.61,
+    "text": "fall."
+  },
+  {
+    "start": 1516.61,
+    "end": 1518.11,
+    "text": "But it's the way that you can see this"
+  },
+  {
+    "start": 1518.11,
+    "end": 1520.11,
+    "text": "happening from a distance, the way those"
+  },
+  {
+    "start": 1520.11,
+    "end": 1522.81,
+    "text": "clouds hang above the player. It feels"
+  },
+  {
+    "start": 1522.81,
+    "end": 1524.51,
+    "text": "as if they're simulating actual"
+  },
+  {
+    "start": 1524.51,
+    "end": 1526.81,
+    "text": "localized weather patterns, and I think"
+  },
+  {
+    "start": 1526.81,
+    "end": 1529.21,
+    "text": "that's exactly what's happening here."
+  },
+  {
+    "start": 1529.21,
+    "end": 1531.11,
+    "text": "But in our current conditions, things"
+  },
+  {
+    "start": 1531.11,
+    "end": 1533.11,
+    "text": "are slightly overcast and a little bit"
+  },
+  {
+    "start": 1533.11,
+    "end": 1535.91,
+    "text": "smoggy, so let's go ahead and drop back"
+  },
+  {
+    "start": 1535.91,
+    "end": 1537.91,
+    "text": "down and visit one of the keys along the"
+  },
+  {
+    "start": 1537.91,
+    "end": 1539.11,
+    "text": "coastline."
+  },
+  {
+    "start": 1539.11,
+    "end": 1540.91,
+    "text": "Jason could use a drink after all, and I"
+  },
+  {
+    "start": 1540.91,
+    "end": 1542.91,
+    "text": "happen to know a local bar conveniently"
+  },
+  {
+    "start": 1542.91,
+    "end": 1544.91,
+    "text": "located near a completely unrelated"
+  },
+  {
+    "start": 1544.91,
+    "end": 1548.71,
+    "text": "helipad. After a graceful landing, it's"
+  },
+  {
+    "start": 1548.71,
+    "end": 1550.61,
+    "text": "immediately apparent how different this"
+  },
+  {
+    "start": 1550.61,
+    "end": 1552.41,
+    "text": "part of the map feels compared to"
+  },
+  {
+    "start": 1552.41,
+    "end": 1555.21,
+    "text": "Central Vice City. Rockstar nails the"
+  },
+  {
+    "start": 1555.21,
+    "end": 1557.81,
+    "text": "look of a suburban boulevard lined with"
+  },
+  {
+    "start": 1557.81,
+    "end": 1560.21,
+    "text": "gas stations, restaurants, and small"
+  },
+  {
+    "start": 1560.21,
+    "end": 1562.91,
+    "text": "retail stores. The signage, the neatly"
+  },
+  {
+    "start": 1562.91,
+    "end": 1565.31,
+    "text": "maintained landscaping, the spacing of"
+  },
+  {
+    "start": 1565.31,
+    "end": 1567.81,
+    "text": "the buildings, the height of everything,"
+  },
+  {
+    "start": 1567.81,
+    "end": 1569.81,
+    "text": "the basic layout, it all comes together"
+  },
+  {
+    "start": 1569.81,
+    "end": 1571.81,
+    "text": "in a way that feels deeply familiar if"
+  },
+  {
+    "start": 1571.81,
+    "end": 1573.51,
+    "text": "you spent any time in parts of the"
+  },
+  {
+    "start": 1573.51,
+    "end": 1575.51,
+    "text": "United States like this."
+  },
+  {
+    "start": 1575.51,
+    "end": 1577.61,
+    "text": "It actually made me kind of nostalgic"
+  },
+  {
+    "start": 1577.61,
+    "end": 1579.81,
+    "text": "just exploring this area."
+  },
+  {
+    "start": 1579.81,
+    "end": 1581.21,
+    "text": "Down this road then, we have our very"
+  },
+  {
+    "start": 1581.21,
+    "end": 1583.41,
+    "text": "first bar to visit. There's a huge"
+  },
+  {
+    "start": 1583.41,
+    "end": 1584.91,
+    "text": "number of them across the game, and each"
+  },
+  {
+    "start": 1584.91,
+    "end": 1588.21,
+    "text": "one is entirely unique. The Rusty Anchor"
+  },
+  {
+    "start": 1588.21,
+    "end": 1590.01,
+    "text": "is exactly what you might expect from a"
+  },
+  {
+    "start": 1590.01,
+    "end": 1592.51,
+    "text": "bar situated right on the ocean front,"
+  },
+  {
+    "start": 1592.51,
+    "end": 1594.91,
+    "text": "and the things you can do within kind of"
+  },
+  {
+    "start": 1594.91,
+    "end": 1596.01,
+    "text": "impressed me."
+  },
+  {
+    "start": 1596.01,
+    "end": 1597.91,
+    "text": "So, as we walk in for the first time,"
+  },
+  {
+    "start": 1597.91,
+    "end": 1600.31,
+    "text": "let's check out the jukebox over here."
+  },
+  {
+    "start": 1600.31,
+    "end": 1602.41,
+    "text": "Obviously, I can't play licensed music"
+  },
+  {
+    "start": 1602.41,
+    "end": 1604.71,
+    "text": "in this video, but yeah, you can go in"
+  },
+  {
+    "start": 1604.71,
+    "end": 1606.41,
+    "text": "there and choose whatever music you want"
+  },
+  {
+    "start": 1606.41,
+    "end": 1607.81,
+    "text": "to listen to."
+  },
+  {
+    "start": 1607.81,
+    "end": 1609.41,
+    "text": "Right next to it, however, is exactly"
+  },
+  {
+    "start": 1609.41,
+    "end": 1611.41,
+    "text": "the kind of arcade game you might find"
+  },
+  {
+    "start": 1611.41,
+    "end": 1613.51,
+    "text": "in a place like this. Bang for your"
+  },
+  {
+    "start": 1613.51,
+    "end": 1615.31,
+    "text": "buck. I guess there could also be a"
+  },
+  {
+    "start": 1615.31,
+    "end": 1617.81,
+    "text": "Golden Tee machine, but hey,"
+  },
+  {
+    "start": 1617.81,
+    "end": 1619.71,
+    "text": "Bang for your buck is a light gun game"
+  },
+  {
+    "start": 1619.71,
+    "end": 1622.41,
+    "text": "that has you shooting deer for points,"
+  },
+  {
+    "start": 1622.41,
+    "end": 1624.11,
+    "text": "bucks specifically."
+  },
+  {
+    "start": 1624.11,
+    "end": 1626.21,
+    "text": "Combo your shots to keep the timer going"
+  },
+  {
+    "start": 1626.21,
+    "end": 1628.31,
+    "text": "and hit a high score."
+  },
+  {
+    "start": 1628.31,
+    "end": 1631.11,
+    "text": "The over the top nature is just about"
+  },
+  {
+    "start": 1631.11,
+    "end": 1633.21,
+    "text": "perfect, and there's actual progression"
+  },
+  {
+    "start": 1633.21,
+    "end": 1635.51,
+    "text": "even. There's three stages, and you need"
+  },
+  {
+    "start": 1635.51,
+    "end": 1637.31,
+    "text": "to meet the minimum requirements in each"
+  },
+  {
+    "start": 1637.31,
+    "end": 1640.01,
+    "text": "one to unlock the next one. So, it"
+  },
+  {
+    "start": 1640.01,
+    "end": 1642.51,
+    "text": "actually kind of keeps you coming back."
+  },
+  {
+    "start": 1642.51,
+    "end": 1643.91,
+    "text": "After this, let's go ahead and grab a"
+  },
+  {
+    "start": 1643.91,
+    "end": 1647.01,
+    "text": "drink at the bar here, and then how"
+  },
+  {
+    "start": 1647.01,
+    "end": 1648.81,
+    "text": "about we head over and play a little"
+  },
+  {
+    "start": 1648.81,
+    "end": 1651.11,
+    "text": "round of pool? Yeah, it's kind of like"
+  },
+  {
+    "start": 1651.11,
+    "end": 1653.51,
+    "text": "GTA IV again, huh? Only the mechanics"
+  },
+  {
+    "start": 1653.51,
+    "end": 1655.71,
+    "text": "and physics feel a lot tighter. It does,"
+  },
+  {
+    "start": 1655.71,
+    "end": 1657.21,
+    "text": "however, reveal some issues with"
+  },
+  {
+    "start": 1657.21,
+    "end": 1658.91,
+    "text": "ghosting that can occur in specific"
+  },
+  {
+    "start": 1658.91,
+    "end": 1660.61,
+    "text": "scenarios like this. You'll note that"
+  },
+  {
+    "start": 1660.61,
+    "end": 1661.81,
+    "text": "when you hit the ball, it actually"
+  },
+  {
+    "start": 1661.81,
+    "end": 1663.51,
+    "text": "leaves sort of a blurry trail behind it"
+  },
+  {
+    "start": 1663.51,
+    "end": 1665.31,
+    "text": "for a second. You don't see it too"
+  },
+  {
+    "start": 1665.31,
+    "end": 1667.51,
+    "text": "often, but it does pop up from time to"
+  },
+  {
+    "start": 1667.51,
+    "end": 1669.01,
+    "text": "time."
+  },
+  {
+    "start": 1669.01,
+    "end": 1671.01,
+    "text": "Now, if we step away from the table,"
+  },
+  {
+    "start": 1671.01,
+    "end": 1672.81,
+    "text": "you'll note that it's a bit tame in"
+  },
+  {
+    "start": 1672.81,
+    "end": 1674.51,
+    "text": "here, and that's actually due to the"
+  },
+  {
+    "start": 1674.51,
+    "end": 1677.41,
+    "text": "time of day. It's midday after all, but"
+  },
+  {
+    "start": 1677.41,
+    "end": 1679.21,
+    "text": "sometimes you'll get things like this, a"
+  },
+  {
+    "start": 1679.21,
+    "end": 1681.31,
+    "text": "band playing on the stage, and their"
+  },
+  {
+    "start": 1681.31,
+    "end": 1683.31,
+    "text": "performance and animation, it looks"
+  },
+  {
+    "start": 1683.31,
+    "end": 1685.71,
+    "text": "amazing. Plus, you've got sports on the"
+  },
+  {
+    "start": 1685.71,
+    "end": 1688.11,
+    "text": "TV, just adding a little bit more to the"
+  },
+  {
+    "start": 1688.11,
+    "end": 1689.51,
+    "text": "vibes."
+  },
+  {
+    "start": 1689.51,
+    "end": 1691.51,
+    "text": "So, how about we pop over here, take a"
+  },
+  {
+    "start": 1691.51,
+    "end": 1693.31,
+    "text": "seat at the bar, and answer a text"
+  },
+  {
+    "start": 1693.31,
+    "end": 1694.91,
+    "text": "message from Cal?"
+  },
+  {
+    "start": 1694.91,
+    "end": 1696.31,
+    "text": "It's amazing how much these little"
+  },
+  {
+    "start": 1696.31,
+    "end": 1698.41,
+    "text": "messages that come in add to the"
+  },
+  {
+    "start": 1698.41,
+    "end": 1700.71,
+    "text": "experience. And while we're here, take a"
+  },
+  {
+    "start": 1700.71,
+    "end": 1702.51,
+    "text": "look at the detail on these drinks. It's"
+  },
+  {
+    "start": 1702.51,
+    "end": 1704.81,
+    "text": "pretty awesome."
+  },
+  {
+    "start": 1704.81,
+    "end": 1706.41,
+    "text": "All right, that's enough of the bar, I"
+  },
+  {
+    "start": 1706.41,
+    "end": 1707.91,
+    "text": "think. So, let's go ahead and make a"
+  },
+  {
+    "start": 1707.91,
+    "end": 1709.51,
+    "text": "quick stop at the bathroom to freshen"
+  },
+  {
+    "start": 1709.51,
+    "end": 1711.71,
+    "text": "up. Something you can do anytime and"
+  },
+  {
+    "start": 1711.71,
+    "end": 1713.41,
+    "text": "appreciate the planar reflections, which"
+  },
+  {
+    "start": 1713.41,
+    "end": 1715.51,
+    "text": "are often used for mirrors. With that"
+  },
+  {
+    "start": 1715.51,
+    "end": 1717.31,
+    "text": "finished, let's head outside and follow"
+  },
+  {
+    "start": 1717.31,
+    "end": 1719.11,
+    "text": "the suggestion of the game's title and"
+  },
+  {
+    "start": 1719.11,
+    "end": 1721.51,
+    "text": "commit some Grand Theft Auto."
+  },
+  {
+    "start": 1721.51,
+    "end": 1723.91,
+    "text": "This truck will do nicely."
+  },
+  {
+    "start": 1723.91,
+    "end": 1725.41,
+    "text": "One interesting thing about GTA VI"
+  },
+  {
+    "start": 1725.41,
+    "end": 1728.31,
+    "text": "though, the cars have variable stats"
+  },
+  {
+    "start": 1728.31,
+    "end": 1730.31,
+    "text": "that determine how easy it is to steal"
+  },
+  {
+    "start": 1730.31,
+    "end": 1731.11,
+    "text": "them."
+  },
+  {
+    "start": 1731.11,
+    "end": 1732.91,
+    "text": "They have alarms and different sorts of"
+  },
+  {
+    "start": 1732.91,
+    "end": 1735.31,
+    "text": "keys. Keyless ignition, for instance, is"
+  },
+  {
+    "start": 1735.31,
+    "end": 1737.61,
+    "text": "very common in the modern era, and"
+  },
+  {
+    "start": 1737.61,
+    "end": 1740.01,
+    "text": "without a way to bypass this early on,"
+  },
+  {
+    "start": 1740.01,
+    "end": 1741.61,
+    "text": "you won't be able to steal cars that use"
+  },
+  {
+    "start": 1741.61,
+    "end": 1742.51,
+    "text": "it."
+  },
+  {
+    "start": 1742.51,
+    "end": 1743.81,
+    "text": "With this truck, however, it's no"
+  },
+  {
+    "start": 1743.81,
+    "end": 1746.31,
+    "text": "problem. You can easily hot wire it."
+  },
+  {
+    "start": 1746.31,
+    "end": 1747.91,
+    "text": "Now that we have some wheels, let's go"
+  },
+  {
+    "start": 1747.91,
+    "end": 1749.71,
+    "text": "cruising down the road here and see"
+  },
+  {
+    "start": 1749.71,
+    "end": 1752.21,
+    "text": "what's on offer. But before I do that, I"
+  },
+  {
+    "start": 1752.21,
+    "end": 1755.01,
+    "text": "noticed this truck is almost out of gas."
+  },
+  {
+    "start": 1755.01,
+    "end": 1757.01,
+    "text": "Yes, that is indeed a new mechanic in"
+  },
+  {
+    "start": 1757.01,
+    "end": 1759.31,
+    "text": "Grand Theft Auto VI. You need to fill up"
+  },
+  {
+    "start": 1759.31,
+    "end": 1760.71,
+    "text": "your vehicles."
+  },
+  {
+    "start": 1760.71,
+    "end": 1762.81,
+    "text": "It's conceptually interesting as it"
+  },
+  {
+    "start": 1762.81,
+    "end": 1764.61,
+    "text": "mainly applies to vehicles that you"
+  },
+  {
+    "start": 1764.61,
+    "end": 1767.41,
+    "text": "might own as using them over the course"
+  },
+  {
+    "start": 1767.41,
+    "end": 1769.17,
+    "text": "of the missions depletes the gas."
+  },
+  {
+    "start": 1769.17,
+    "end": 1770.01,
+    "text": "[music]"
+  },
+  {
+    "start": 1770.01,
+    "end": 1771.71,
+    "text": "But you can also run into situations"
+  },
+  {
+    "start": 1771.71,
+    "end": 1773.31,
+    "text": "like this where you steal a truck and"
+  },
+  {
+    "start": 1773.31,
+    "end": 1775.91,
+    "text": "it's super low on gas. So let's go ahead"
+  },
+  {
+    "start": 1775.91,
+    "end": 1778.61,
+    "text": "and turn right here and go fill her up."
+  },
+  {
+    "start": 1778.61,
+    "end": 1780.11,
+    "text": "You just pull up to the pump and"
+  },
+  {
+    "start": 1780.11,
+    "end": 1782.21,
+    "text": "interact with it, which allows you to"
+  },
+  {
+    "start": 1782.21,
+    "end": 1783.61,
+    "text": "fill the tank."
+  },
+  {
+    "start": 1783.61,
+    "end": 1785.31,
+    "text": "It's a minor thing, but it definitely"
+  },
+  {
+    "start": 1785.31,
+    "end": 1787.91,
+    "text": "adds a little bit of extra detail to the"
+  },
+  {
+    "start": 1787.91,
+    "end": 1790.31,
+    "text": "feeling of the life simulation."
+  },
+  {
+    "start": 1790.31,
+    "end": 1791.91,
+    "text": "But let's go ahead and head back out on"
+  },
+  {
+    "start": 1791.91,
+    "end": 1793.41,
+    "text": "the road now that we're finished."
+  },
+  {
+    "start": 1793.41,
+    "end": 1795.51,
+    "text": "[music] I love the way this strip is"
+  },
+  {
+    "start": 1795.51,
+    "end": 1797.61,
+    "text": "laid out. As I mentioned before, it so"
+  },
+  {
+    "start": 1797.61,
+    "end": 1800.01,
+    "text": "perfectly captures this exact type of"
+  },
+  {
+    "start": 1800.01,
+    "end": 1801.81,
+    "text": "area that you might encounter in real"
+  },
+  {
+    "start": 1801.81,
+    "end": 1802.91,
+    "text": "life. It"
+  },
+  {
+    "start": 1802.91,
+    "end": 1804.61,
+    "text": "kind of comes down to the impeccable"
+  },
+  {
+    "start": 1804.61,
+    "end": 1807.01,
+    "text": "lighting, the perfect object placement"
+  },
+  {
+    "start": 1807.01,
+    "end": 1809.71,
+    "text": "and scale of those objects, the density"
+  },
+  {
+    "start": 1809.71,
+    "end": 1811.21,
+    "text": "of objects, and the sheer amount of"
+  },
+  {
+    "start": 1811.21,
+    "end": 1813.01,
+    "text": "movement and animation happening in a"
+  },
+  {
+    "start": 1813.01,
+    "end": 1814.31,
+    "text": "scene."
+  },
+  {
+    "start": 1814.31,
+    "end": 1815.81,
+    "text": "It all works in tandem to create"
+  },
+  {
+    "start": 1815.81,
+    "end": 1817.01,
+    "text": "something that just feels super"
+  },
+  {
+    "start": 1817.01,
+    "end": 1819.31,
+    "text": "immersive and alive."
+  },
+  {
+    "start": 1819.31,
+    "end": 1820.91,
+    "text": "And due to the sightlines, it actually"
+  },
+  {
+    "start": 1820.91,
+    "end": 1823.31,
+    "text": "feels pretty natural. Like you don't see"
+  },
+  {
+    "start": 1823.31,
+    "end": 1825.21,
+    "text": "where the terrain system begins or"
+  },
+  {
+    "start": 1825.21,
+    "end": 1826.51,
+    "text": "something like you did in previous"
+  },
+  {
+    "start": 1826.51,
+    "end": 1827.71,
+    "text": "games."
+  },
+  {
+    "start": 1827.71,
+    "end": 1830.01,
+    "text": "It's just extremely cohesive."
+  },
+  {
+    "start": 1830.01,
+    "end": 1831.91,
+    "text": "But all right, it's [music] time to test"
+  },
+  {
+    "start": 1831.91,
+    "end": 1834.61,
+    "text": "the police system. So I decided to pull"
+  },
+  {
+    "start": 1834.61,
+    "end": 1836.71,
+    "text": "over and rob a jewelry store. [music]"
+  },
+  {
+    "start": 1836.71,
+    "end": 1838.21,
+    "text": "Before the robbery, you can disguise"
+  },
+  {
+    "start": 1838.21,
+    "end": 1840.31,
+    "text": "yourself with a mask, sunglasses, and a"
+  },
+  {
+    "start": 1840.31,
+    "end": 1842.51,
+    "text": "hat, all of which factor into the police"
+  },
+  {
+    "start": 1842.51,
+    "end": 1844.11,
+    "text": "recognition system."
+  },
+  {
+    "start": 1844.11,
+    "end": 1846.91,
+    "text": "So we walk in, hold up the clerk, grab"
+  },
+  {
+    "start": 1846.91,
+    "end": 1849.09,
+    "text": "the cash, and watch as the customers"
+  },
+  {
+    "start": 1849.09,
+    "end": 1851.21,
+    "text": "[music] react to the gun being pointed"
+  },
+  {
+    "start": 1851.21,
+    "end": 1852.41,
+    "text": "at them."
+  },
+  {
+    "start": 1852.41,
+    "end": 1854.51,
+    "text": "Unfortunately, I accidentally shot this"
+  },
+  {
+    "start": 1854.51,
+    "end": 1856.61,
+    "text": "display case which triggered an alarm"
+  },
+  {
+    "start": 1856.61,
+    "end": 1859.31,
+    "text": "and dispatching police. You can disable"
+  },
+  {
+    "start": 1859.31,
+    "end": 1861.31,
+    "text": "alarms, of course, and some stores even"
+  },
+  {
+    "start": 1861.31,
+    "end": 1863.01,
+    "text": "have security tapes and other evidence"
+  },
+  {
+    "start": 1863.01,
+    "end": 1865.61,
+    "text": "you can destroy in the back rooms."
+  },
+  {
+    "start": 1865.61,
+    "end": 1866.91,
+    "text": "Heading for the door though, I was"
+  },
+  {
+    "start": 1866.91,
+    "end": 1868.31,
+    "text": "distracted by the impressive hair"
+  },
+  {
+    "start": 1868.31,
+    "end": 1871.21,
+    "text": "simulation on a panicked bystander just"
+  },
+  {
+    "start": 1871.21,
+    "end": 1874.31,
+    "text": "as the cops arrived and spotted me."
+  },
+  {
+    "start": 1874.31,
+    "end": 1875.91,
+    "text": "My plan had been to observe them from"
+  },
+  {
+    "start": 1875.91,
+    "end": 1878.11,
+    "text": "the roof here, but since they'd already"
+  },
+  {
+    "start": 1878.11,
+    "end": 1880.41,
+    "text": "seen me, an officer eventually climbed"
+  },
+  {
+    "start": 1880.41,
+    "end": 1882.91,
+    "text": "up after me. They do chase you, but the"
+  },
+  {
+    "start": 1882.91,
+    "end": 1885.01,
+    "text": "key here is that they don't necessarily"
+  },
+  {
+    "start": 1885.01,
+    "end": 1887.11,
+    "text": "know where you are without visual"
+  },
+  {
+    "start": 1887.11,
+    "end": 1888.91,
+    "text": "confirmation. So I actually managed to"
+  },
+  {
+    "start": 1888.91,
+    "end": 1891.41,
+    "text": "hide and escape at this point."
+  },
+  {
+    "start": 1891.41,
+    "end": 1893.31,
+    "text": "Now if we open the map, you'll see a red"
+  },
+  {
+    "start": 1893.31,
+    "end": 1895.81,
+    "text": "search zone indicating where police were"
+  },
+  {
+    "start": 1895.81,
+    "end": 1897.71,
+    "text": "actively looking. As you get away"
+  },
+  {
+    "start": 1897.71,
+    "end": 1899.11,
+    "text": "though, you'll notice that the star"
+  },
+  {
+    "start": 1899.11,
+    "end": 1901.41,
+    "text": "turns [music] red with two icons beneath"
+  },
+  {
+    "start": 1901.41,
+    "end": 1903.41,
+    "text": "it. This indicates that the police"
+  },
+  {
+    "start": 1903.41,
+    "end": 1905.31,
+    "text": "recognized Jason's clothing and"
+  },
+  {
+    "start": 1905.31,
+    "end": 1907.41,
+    "text": "appearance. Even without an active"
+  },
+  {
+    "start": 1907.41,
+    "end": 1910.41,
+    "text": "chase, officers can become suspicious if"
+  },
+  {
+    "start": 1910.41,
+    "end": 1912.91,
+    "text": "they see you. It's an extra layer to the"
+  },
+  {
+    "start": 1912.91,
+    "end": 1914.71,
+    "text": "system and changing clothes or altering"
+  },
+  {
+    "start": 1914.71,
+    "end": 1916.81,
+    "text": "your appearance can reduce the heat."
+  },
+  {
+    "start": 1916.81,
+    "end": 1918.81,
+    "text": "Instead though, I left at the same and"
+  },
+  {
+    "start": 1918.81,
+    "end": 1920.61,
+    "text": "decided to rob another store down the"
+  },
+  {
+    "start": 1920.61,
+    "end": 1921.71,
+    "text": "road."
+  },
+  {
+    "start": 1921.71,
+    "end": 1923.71,
+    "text": "This time I was careful to avoid setting"
+  },
+  {
+    "start": 1923.71,
+    "end": 1926.41,
+    "text": "off any alarms and after I toyed around"
+  },
+  {
+    "start": 1926.41,
+    "end": 1928.11,
+    "text": "with the clients at the store here, I"
+  },
+  {
+    "start": 1928.11,
+    "end": 1930.01,
+    "text": "decided to go back outside, climb up"
+  },
+  {
+    "start": 1930.01,
+    "end": 1932.61,
+    "text": "onto the roof, and wait for the police."
+  },
+  {
+    "start": 1932.61,
+    "end": 1934.11,
+    "text": "Police chatter actually provides"
+  },
+  {
+    "start": 1934.11,
+    "end": 1935.81,
+    "text": "constant updates and you can hear"
+  },
+  {
+    "start": 1935.81,
+    "end": 1940.31,
+    "text": "distant sirens long before they arrive."
+  },
+  {
+    "start": 1947.01,
+    "end": 1949.31,
+    "text": "Unfortunately, my curiosity got the"
+  },
+  {
+    "start": 1949.31,
+    "end": 1951.31,
+    "text": "better of me and as you can see, I was"
+  },
+  {
+    "start": 1951.31,
+    "end": 1953.01,
+    "text": "spotted right away hanging out on the"
+  },
+  {
+    "start": 1953.01,
+    "end": 1955.71,
+    "text": "roof. I tried sneaking out back, but"
+  },
+  {
+    "start": 1955.71,
+    "end": 1957.21,
+    "text": "ended up getting tackled, [music]"
+  },
+  {
+    "start": 1957.21,
+    "end": 1959.31,
+    "text": "fought back, was stunned, and then"
+  },
+  {
+    "start": 1959.31,
+    "end": 1960.41,
+    "text": "killed."
+  },
+  {
+    "start": 1960.41,
+    "end": 1962.31,
+    "text": "So you get the usual punishment and"
+  },
+  {
+    "start": 1962.31,
+    "end": 1963.71,
+    "text": "you're back on the streets. And this"
+  },
+  {
+    "start": 1963.71,
+    "end": 1965.61,
+    "text": "time I decided, well, let me rob that"
+  },
+  {
+    "start": 1965.61,
+    "end": 1967.51,
+    "text": "jewelry store again and maybe we can do"
+  },
+  {
+    "start": 1967.51,
+    "end": 1969.91,
+    "text": "a better job. Problem is, though, when I"
+  },
+  {
+    "start": 1969.91,
+    "end": 1971.71,
+    "text": "arrived, I noticed that it had been shut"
+  },
+  {
+    "start": 1971.71,
+    "end": 1974.11,
+    "text": "down afterward. It actually takes time"
+  },
+  {
+    "start": 1974.11,
+    "end": 1977.21,
+    "text": "to reopen. So instead, I hit the shop"
+  },
+  {
+    "start": 1977.21,
+    "end": 1978.41,
+    "text": "next door."
+  },
+  {
+    "start": 1978.41,
+    "end": 1980.31,
+    "text": "This time the robbery went smoothly but"
+  },
+  {
+    "start": 1980.31,
+    "end": 1983.31,
+    "text": "resulted in some panic, which resulted"
+  },
+  {
+    "start": 1983.31,
+    "end": 1986.01,
+    "text": "in this NPC here on the road who"
+  },
+  {
+    "start": 1986.01,
+    "end": 1987.81,
+    "text": "seemingly got run over and killed in the"
+  },
+  {
+    "start": 1987.81,
+    "end": 1990.01,
+    "text": "street due to this panic."
+  },
+  {
+    "start": 1990.01,
+    "end": 1991.91,
+    "text": "When the police arrived, though, the"
+  },
+  {
+    "start": 1991.91,
+    "end": 1994.01,
+    "text": "officers' first priority was actually"
+  },
+  {
+    "start": 1994.01,
+    "end": 1996.01,
+    "text": "investigating this body rather than"
+  },
+  {
+    "start": 1996.01,
+    "end": 1996.91,
+    "text": "searching for me."
+  },
+  {
+    "start": 1996.91,
+    "end": 1999.21,
+    "text": ">> robbery in progress in"
+  },
+  {
+    "start": 1999.21,
+    "end": 2001.71,
+    "text": "524 your closest, respond and assist on"
+  },
+  {
+    "start": 2001.71,
+    "end": 2004.21,
+    "text": "scene."
+  },
+  {
+    "start": 2004.61,
+    "end": 2006.51,
+    "text": ">> 585 also on the scene."
+  },
+  {
+    "start": 2006.51,
+    "end": 2008.31,
+    "text": ">> Copy, arrival."
+  },
+  {
+    "start": 2008.31,
+    "end": 2010.51,
+    "text": "[ __ ] we got a body."
+  },
+  {
+    "start": 2010.51,
+    "end": 2013.01,
+    "text": ">> While observing, I fired off a shot and"
+  },
+  {
+    "start": 2013.01,
+    "end": 2014.61,
+    "text": "the officer immediately went into a"
+  },
+  {
+    "start": 2014.61,
+    "end": 2016.91,
+    "text": "defensive stance. So I waited a little"
+  },
+  {
+    "start": 2016.91,
+    "end": 2019.41,
+    "text": "more and an ambulance actually arrived,"
+  },
+  {
+    "start": 2019.41,
+    "end": 2021.21,
+    "text": "suggesting that police and emergency"
+  },
+  {
+    "start": 2021.21,
+    "end": 2023.31,
+    "text": "services operate as part of an"
+  },
+  {
+    "start": 2023.31,
+    "end": 2025.21,
+    "text": "interconnected system."
+  },
+  {
+    "start": 2025.21,
+    "end": 2026.81,
+    "text": "I knew I would be cooked if I stayed"
+  },
+  {
+    "start": 2026.81,
+    "end": 2029.41,
+    "text": "here, so I fled, stole another vehicle,"
+  },
+  {
+    "start": 2029.41,
+    "end": 2032.01,
+    "text": "and drove down the road once more,"
+  },
+  {
+    "start": 2032.01,
+    "end": 2034.71,
+    "text": "where I found a fourth store to rob. But"
+  },
+  {
+    "start": 2034.71,
+    "end": 2036.71,
+    "text": "this time, when I pulled out my gun and"
+  },
+  {
+    "start": 2036.71,
+    "end": 2038.51,
+    "text": "asked for the money, the owner pulled a"
+  },
+  {
+    "start": 2038.51,
+    "end": 2040.61,
+    "text": "gun on me instead, so I actually backed"
+  },
+  {
+    "start": 2040.61,
+    "end": 2041.61,
+    "text": "off."
+  },
+  {
+    "start": 2041.61,
+    "end": 2043.21,
+    "text": "Unfortunately, I didn't pay attention to"
+  },
+  {
+    "start": 2043.21,
+    "end": 2046.01,
+    "text": "the passing officer on the right here,"
+  },
+  {
+    "start": 2046.01,
+    "end": 2048.61,
+    "text": "so I shot this gumball machine just to"
+  },
+  {
+    "start": 2048.61,
+    "end": 2050.61,
+    "text": "see what would happen, which instantly"
+  },
+  {
+    "start": 2050.61,
+    "end": 2052.31,
+    "text": "triggered a chase."
+  },
+  {
+    "start": 2052.31,
+    "end": 2054.51,
+    "text": "I ran down the road again and ended up"
+  },
+  {
+    "start": 2054.51,
+    "end": 2057.21,
+    "text": "exchanging fire with the police, wounded"
+  },
+  {
+    "start": 2057.21,
+    "end": 2059.41,
+    "text": "an officer who limped away clutching his"
+  },
+  {
+    "start": 2059.41,
+    "end": 2062.31,
+    "text": "injuries, then hopped in his cruiser and"
+  },
+  {
+    "start": 2062.31,
+    "end": 2063.71,
+    "text": "drove away."
+  },
+  {
+    "start": 2063.71,
+    "end": 2065.61,
+    "text": "And this brings us to the vehicle damage"
+  },
+  {
+    "start": 2065.61,
+    "end": 2067.91,
+    "text": "system, something that directly affects"
+  },
+  {
+    "start": 2067.91,
+    "end": 2070.81,
+    "text": "handling, making cars harder to control."
+  },
+  {
+    "start": 2070.81,
+    "end": 2072.71,
+    "text": "This cruiser sustained damage, so it's"
+  },
+  {
+    "start": 2072.71,
+    "end": 2075.31,
+    "text": "actually more difficult to drive."
+  },
+  {
+    "start": 2075.31,
+    "end": 2076.71,
+    "text": "Vehicles in general deform"
+  },
+  {
+    "start": 2076.71,
+    "end": 2078.81,
+    "text": "realistically, accumulate dents from"
+  },
+  {
+    "start": 2078.81,
+    "end": 2080.91,
+    "text": "minor impacts, they lose parts, wheels"
+  },
+  {
+    "start": 2080.91,
+    "end": 2083.11,
+    "text": "can come off, and you can even suffer"
+  },
+  {
+    "start": 2083.11,
+    "end": 2085.61,
+    "text": "catastrophic engine failure. The sheer"
+  },
+  {
+    "start": 2085.61,
+    "end": 2087.61,
+    "text": "level of detail here makes every pursuit"
+  },
+  {
+    "start": 2087.61,
+    "end": 2090.71,
+    "text": "feel more dynamic and unpredictable."
+  },
+  {
+    "start": 2090.71,
+    "end": 2092.51,
+    "text": "After speeding for a while, I managed to"
+  },
+  {
+    "start": 2092.51,
+    "end": 2094.51,
+    "text": "get away and ended up abandoning the"
+  },
+  {
+    "start": 2094.51,
+    "end": 2096.51,
+    "text": "damaged cruiser here in this parking"
+  },
+  {
+    "start": 2096.51,
+    "end": 2097.51,
+    "text": "lot."
+  },
+  {
+    "start": 2097.51,
+    "end": 2099.11,
+    "text": "That's when I spotted a gas station,"
+  },
+  {
+    "start": 2099.11,
+    "end": 2102.41,
+    "text": "which makes for one final test. So this"
+  },
+  {
+    "start": 2102.41,
+    "end": 2104.11,
+    "text": "time when confronting the clerk, he"
+  },
+  {
+    "start": 2104.11,
+    "end": 2106.91,
+    "text": "actually responded to me, bringing up"
+  },
+  {
+    "start": 2106.91,
+    "end": 2110.11,
+    "text": "dialogue options on the screen."
+  },
+  {
+    "start": 2110.11,
+    "end": 2111.31,
+    "text": ">> Hey."
+  },
+  {
+    "start": 2111.31,
+    "end": 2112.61,
+    "text": "Listen."
+  },
+  {
+    "start": 2112.61,
+    "end": 2113.71,
+    "text": "Can I"
+  },
+  {
+    "start": 2113.71,
+    "end": 2116.81,
+    "text": "hold your gun?"
+  },
+  {
+    "start": 2116.91,
+    "end": 2118.71,
+    "text": ">> Uh, no."
+  },
+  {
+    "start": 2118.71,
+    "end": 2120.51,
+    "text": ">> Well, then no dealio."
+  },
+  {
+    "start": 2120.51,
+    "end": 2120.71,
+    "text": ">> Oh."
+  },
+  {
+    "start": 2120.71,
+    "end": 2121.71,
+    "text": ">> I want to"
+  },
+  {
+    "start": 2121.71,
+    "end": 2123.81,
+    "text": ">> You don't know how this works, do you?"
+  },
+  {
+    "start": 2123.81,
+    "end": 2126.21,
+    "text": ">> Oh, I know how it works."
+  },
+  {
+    "start": 2126.21,
+    "end": 2128.01,
+    "text": ">> This is another interesting wrinkle that"
+  },
+  {
+    "start": 2128.01,
+    "end": 2130.11,
+    "text": "can occur. Not every clerk reacts the"
+  },
+  {
+    "start": 2130.11,
+    "end": 2131.51,
+    "text": "same way."
+  },
+  {
+    "start": 2131.51,
+    "end": 2132.91,
+    "text": "I wasn't going to hand over my gun"
+  },
+  {
+    "start": 2132.91,
+    "end": 2134.81,
+    "text": "though, so I shot a bottle behind him to"
+  },
+  {
+    "start": 2134.81,
+    "end": 2137.01,
+    "text": "threaten him, which caused him to panic"
+  },
+  {
+    "start": 2137.01,
+    "end": 2138.71,
+    "text": "and he opened the register. It's"
+  },
+  {
+    "start": 2138.71,
+    "end": 2140.31,
+    "text": "possible to destroy a lot of things in"
+  },
+  {
+    "start": 2140.31,
+    "end": 2141.91,
+    "text": "the environment, including just about"
+  },
+  {
+    "start": 2141.91,
+    "end": 2143.91,
+    "text": "everything in a store. I also love that"
+  },
+  {
+    "start": 2143.91,
+    "end": 2145.21,
+    "text": "when you shoot these soft drink"
+  },
+  {
+    "start": 2145.21,
+    "end": 2147.71,
+    "text": "packages, the correct colored liquid"
+  },
+  {
+    "start": 2147.71,
+    "end": 2149.81,
+    "text": "explodes from the side when you shoot"
+  },
+  {
+    "start": 2149.81,
+    "end": 2151.91,
+    "text": "the corresponding beverage. Speaking of"
+  },
+  {
+    "start": 2151.91,
+    "end": 2153.51,
+    "text": "which, I also noticed that if you shoot"
+  },
+  {
+    "start": 2153.51,
+    "end": 2156.21,
+    "text": "this water tank here, it actually drains"
+  },
+  {
+    "start": 2156.21,
+    "end": 2158.41,
+    "text": "from within the tank, and the more you"
+  },
+  {
+    "start": 2158.41,
+    "end": 2161.01,
+    "text": "shoot it, the faster it seems to drain."
+  },
+  {
+    "start": 2161.01,
+    "end": 2162.51,
+    "text": "There's a ton of details like this"
+  },
+  {
+    "start": 2162.51,
+    "end": 2164.91,
+    "text": "spread all across the game world."
+  },
+  {
+    "start": 2164.91,
+    "end": 2166.61,
+    "text": "Now, taking the money, I knew that he'd"
+  },
+  {
+    "start": 2166.61,
+    "end": 2168.41,
+    "text": "call the police, so I busted into the"
+  },
+  {
+    "start": 2168.41,
+    "end": 2170.91,
+    "text": "back room and hid by this door watching"
+  },
+  {
+    "start": 2170.91,
+    "end": 2172.71,
+    "text": "the outside area just to see what they"
+  },
+  {
+    "start": 2172.71,
+    "end": 2175.41,
+    "text": "would do. Officers did eventually arrive"
+  },
+  {
+    "start": 2175.41,
+    "end": 2177.11,
+    "text": "and started shouting commands from"
+  },
+  {
+    "start": 2177.11,
+    "end": 2178.31,
+    "text": "outside"
+  },
+  {
+    "start": 2178.31,
+    "end": 2181.41,
+    "text": "before announcing they were moving in."
+  },
+  {
+    "start": 2181.41,
+    "end": 2183.21,
+    "text": "Unfortunately, I leaned out a little too"
+  },
+  {
+    "start": 2183.21,
+    "end": 2185.71,
+    "text": "far and the officer out front actually"
+  },
+  {
+    "start": 2185.71,
+    "end": 2188.61,
+    "text": "spotted me. This officer kept me pinned"
+  },
+  {
+    "start": 2188.61,
+    "end": 2191.61,
+    "text": "from outside, but what I didn't expect"
+  },
+  {
+    "start": 2191.61,
+    "end": 2193.51,
+    "text": "was that another officer had come around"
+  },
+  {
+    "start": 2193.51,
+    "end": 2195.41,
+    "text": "to the side of the building and kicked"
+  },
+  {
+    "start": 2195.41,
+    "end": 2197.31,
+    "text": "down a locked door from a different"
+  },
+  {
+    "start": 2197.31,
+    "end": 2199.31,
+    "text": "angle and attempted to tackle me while"
+  },
+  {
+    "start": 2199.31,
+    "end": 2202.01,
+    "text": "his partner provided cover fire."
+  },
+  {
+    "start": 2202.01,
+    "end": 2204.12,
+    "text": "I I to escape and ended up getting"
+  },
+  {
+    "start": 2204.12,
+    "end": 2206.12,
+    "text": "another firefight with the police, which"
+  },
+  {
+    "start": 2206.12,
+    "end": 2208.32,
+    "text": "highlights the injury system. Shooting"
+  },
+  {
+    "start": 2208.32,
+    "end": 2210.62,
+    "text": "someone doesn't simply kill them. Leg"
+  },
+  {
+    "start": 2210.62,
+    "end": 2212.32,
+    "text": "shots can send them collapsing to the"
+  },
+  {
+    "start": 2212.32,
+    "end": 2213.92,
+    "text": "ground clutching a wound, and the"
+  },
+  {
+    "start": 2213.92,
+    "end": 2215.42,
+    "text": "reactions vary depending on where"
+  },
+  {
+    "start": 2215.42,
+    "end": 2217.52,
+    "text": "they're hit. It adds a surprising amount"
+  },
+  {
+    "start": 2217.52,
+    "end": 2219.52,
+    "text": "of nuance to combat encounters, and it's"
+  },
+  {
+    "start": 2219.52,
+    "end": 2221.52,
+    "text": "not just with police, of course."
+  },
+  {
+    "start": 2221.52,
+    "end": 2223.52,
+    "text": "But still, by now I think you have an"
+  },
+  {
+    "start": 2223.52,
+    "end": 2225.72,
+    "text": "idea of how the police system has been"
+  },
+  {
+    "start": 2225.72,
+    "end": 2227.82,
+    "text": "improved. Officers are dispatched from"
+  },
+  {
+    "start": 2227.82,
+    "end": 2229.72,
+    "text": "actual locations and can take variable"
+  },
+  {
+    "start": 2229.72,
+    "end": 2231.82,
+    "text": "amounts of time to arrive. The game"
+  },
+  {
+    "start": 2231.82,
+    "end": 2234.32,
+    "text": "distinguishes between active pursuit and"
+  },
+  {
+    "start": 2234.32,
+    "end": 2236.32,
+    "text": "passive observation. Your clothing,"
+  },
+  {
+    "start": 2236.32,
+    "end": 2238.02,
+    "text": "vehicles, and visible weapons all"
+  },
+  {
+    "start": 2238.02,
+    "end": 2240.12,
+    "text": "influence how easily you're identified,"
+  },
+  {
+    "start": 2240.12,
+    "end": 2241.62,
+    "text": "while changing them reduces this"
+  },
+  {
+    "start": 2241.62,
+    "end": 2244.02,
+    "text": "attention. The AI behaves almost like a"
+  },
+  {
+    "start": 2244.02,
+    "end": 2246.12,
+    "text": "coordinated team, and the resulting"
+  },
+  {
+    "start": 2246.12,
+    "end": 2248.12,
+    "text": "encounters feel dynamic, tense, and"
+  },
+  {
+    "start": 2248.12,
+    "end": 2250.12,
+    "text": "often unpredictable. Together, these"
+  },
+  {
+    "start": 2250.12,
+    "end": 2252.52,
+    "text": "systems create memorable, player-driven"
+  },
+  {
+    "start": 2252.52,
+    "end": 2253.72,
+    "text": "stories."
+  },
+  {
+    "start": 2253.72,
+    "end": 2255.62,
+    "text": "But I think that's enough violence for"
+  },
+  {
+    "start": 2255.62,
+    "end": 2258.42,
+    "text": "now, so let's see what Lucie is up to."
+  },
+  {
+    "start": 2258.42,
+    "end": 2260.02,
+    "text": "So she's hanging out at this fast food"
+  },
+  {
+    "start": 2260.02,
+    "end": 2261.82,
+    "text": "restaurant here, and since I felt like"
+  },
+  {
+    "start": 2261.82,
+    "end": 2263.72,
+    "text": "racing, I thought I'd hop into her truck"
+  },
+  {
+    "start": 2263.72,
+    "end": 2265.82,
+    "text": "and head off to the Thrillbilly Mud"
+  },
+  {
+    "start": 2265.82,
+    "end": 2266.92,
+    "text": "Club."
+  },
+  {
+    "start": 2266.92,
+    "end": 2269.52,
+    "text": "The drive itself stood out, though. The"
+  },
+  {
+    "start": 2269.52,
+    "end": 2271.72,
+    "text": "afternoon sun, hazy atmosphere, and"
+  },
+  {
+    "start": 2271.72,
+    "end": 2273.72,
+    "text": "incredible environment to detail really"
+  },
+  {
+    "start": 2273.72,
+    "end": 2276.02,
+    "text": "create a landscape that feels remarkably"
+  },
+  {
+    "start": 2276.02,
+    "end": 2278.22,
+    "text": "authentic and unlike any other place"
+  },
+  {
+    "start": 2278.22,
+    "end": 2280.32,
+    "text": "we've visited thus far in this video."
+  },
+  {
+    "start": 2280.32,
+    "end": 2281.92,
+    "text": "I actually disabled the mini map for"
+  },
+  {
+    "start": 2281.92,
+    "end": 2283.52,
+    "text": "most of my capture just to make things"
+  },
+  {
+    "start": 2283.52,
+    "end": 2285.62,
+    "text": "look a little more cinematic, but I did"
+  },
+  {
+    "start": 2285.62,
+    "end": 2287.82,
+    "text": "leave the GPS directions enabled, and"
+  },
+  {
+    "start": 2287.82,
+    "end": 2289.52,
+    "text": "this surprised me because it turns out"
+  },
+  {
+    "start": 2289.52,
+    "end": 2291.52,
+    "text": "that's all you really need. Following"
+  },
+  {
+    "start": 2291.52,
+    "end": 2293.52,
+    "text": "road signs and directions instead of a"
+  },
+  {
+    "start": 2293.52,
+    "end": 2295.52,
+    "text": "line on the map ended up feeling a lot"
+  },
+  {
+    "start": 2295.52,
+    "end": 2297.02,
+    "text": "more immersive than expected, and I"
+  },
+  {
+    "start": 2297.02,
+    "end": 2298.92,
+    "text": "really didn't have any issues."
+  },
+  {
+    "start": 2298.92,
+    "end": 2300.52,
+    "text": "So that might be a setting you want to"
+  },
+  {
+    "start": 2300.52,
+    "end": 2302.22,
+    "text": "disable, actually."
+  },
+  {
+    "start": 2302.22,
+    "end": 2303.52,
+    "text": "By the way, did you notice how they"
+  },
+  {
+    "start": 2303.52,
+    "end": 2305.02,
+    "text": "actually simulate that sort of"
+  },
+  {
+    "start": 2305.02,
+    "end": 2307.62,
+    "text": "reflective property of street signs? The"
+  },
+  {
+    "start": 2307.62,
+    "end": 2310.32,
+    "text": "sun actually plays off its surface."
+  },
+  {
+    "start": 2310.32,
+    "end": 2312.12,
+    "text": "And when driving at night, reflectors"
+  },
+  {
+    "start": 2312.12,
+    "end": 2314.92,
+    "text": "and signs also react to your headlights."
+  },
+  {
+    "start": 2314.92,
+    "end": 2316.52,
+    "text": "Eventually, though, we arrived at the"
+  },
+  {
+    "start": 2316.52,
+    "end": 2318.92,
+    "text": "Thrillbilly Mud Club only to be stopped"
+  },
+  {
+    "start": 2318.92,
+    "end": 2320.92,
+    "text": "by a train thanks to this railroad"
+  },
+  {
+    "start": 2320.92,
+    "end": 2322.12,
+    "text": "crossing."
+  },
+  {
+    "start": 2322.12,
+    "end": 2323.92,
+    "text": "It's part of a fully functional rail"
+  },
+  {
+    "start": 2323.92,
+    "end": 2325.52,
+    "text": "system, and you can climb aboard"
+  },
+  {
+    "start": 2325.52,
+    "end": 2327.42,
+    "text": "yourself if you"
+  },
+  {
+    "start": 2327.42,
+    "end": 2329.02,
+    "text": "Driving along the dirt roads beyond"
+  },
+  {
+    "start": 2329.02,
+    "end": 2330.92,
+    "text": "then, the influence of Red Dead"
+  },
+  {
+    "start": 2330.92,
+    "end": 2333.02,
+    "text": "Redemption too becomes almost impossible"
+  },
+  {
+    "start": 2333.02,
+    "end": 2335.42,
+    "text": "to ignore. The dense vegetation, the"
+  },
+  {
+    "start": 2335.42,
+    "end": 2337.92,
+    "text": "terrain rendering, natural scenery, it"
+  },
+  {
+    "start": 2337.92,
+    "end": 2340.82,
+    "text": "all shares the same DNA. The environment"
+  },
+  {
+    "start": 2340.82,
+    "end": 2342.82,
+    "text": "may be even denser in places, but what"
+  },
+  {
+    "start": 2342.82,
+    "end": 2344.62,
+    "text": "really stands out is just how refined"
+  },
+  {
+    "start": 2344.62,
+    "end": 2346.62,
+    "text": "and detailed all the wilderness feels"
+  },
+  {
+    "start": 2346.62,
+    "end": 2347.92,
+    "text": "compared to what you might typically"
+  },
+  {
+    "start": 2347.92,
+    "end": 2350.52,
+    "text": "find in an open world urban game."
+  },
+  {
+    "start": 2350.52,
+    "end": 2351.82,
+    "text": "And that's when we finally reach the"
+  },
+  {
+    "start": 2351.82,
+    "end": 2354.32,
+    "text": "race track. I love the atmosphere here."
+  },
+  {
+    "start": 2354.32,
+    "end": 2356.82,
+    "text": "It reminds me of places I'd visited when"
+  },
+  {
+    "start": 2356.82,
+    "end": 2358.92,
+    "text": "living in Kentucky so many years ago."
+  },
+  {
+    "start": 2358.92,
+    "end": 2360.82,
+    "text": "The dust, the pickup trucks, flags,"
+  },
+  {
+    "start": 2360.82,
+    "end": 2362.72,
+    "text": "music, and crowd, it all feels authentic"
+  },
+  {
+    "start": 2362.72,
+    "end": 2365.52,
+    "text": "and lived in. But we're here to race."
+  },
+  {
+    "start": 2365.52,
+    "end": 2367.22,
+    "text": "Yes, for this next section of the video,"
+  },
+  {
+    "start": 2367.22,
+    "end": 2370.42,
+    "text": "I want to focus on racing. GTA VI boasts"
+  },
+  {
+    "start": 2370.42,
+    "end": 2372.42,
+    "text": "a wide range of motorsports including"
+  },
+  {
+    "start": 2372.42,
+    "end": 2375.12,
+    "text": "off-road action, circuit racing, street"
+  },
+  {
+    "start": 2375.12,
+    "end": 2377.92,
+    "text": "racing, and more. Here's the thing. The"
+  },
+  {
+    "start": 2377.92,
+    "end": 2380.42,
+    "text": "quality of each of these is way beyond"
+  },
+  {
+    "start": 2380.42,
+    "end": 2382.02,
+    "text": "what I expected, which is why I want to"
+  },
+  {
+    "start": 2382.02,
+    "end": 2384.22,
+    "text": "talk about them separately."
+  },
+  {
+    "start": 2384.22,
+    "end": 2386.42,
+    "text": "Take the dirt racing. The Thrillbilly"
+  },
+  {
+    "start": 2386.42,
+    "end": 2389.42,
+    "text": "Mud Club consists of multiple venues"
+  },
+  {
+    "start": 2389.42,
+    "end": 2390.92,
+    "text": "with different sorts of tracks and"
+  },
+  {
+    "start": 2390.92,
+    "end": 2392.92,
+    "text": "events. My favorite is the circuit"
+  },
+  {
+    "start": 2392.92,
+    "end": 2394.92,
+    "text": "racing. Here you can ride bikes and"
+  },
+  {
+    "start": 2394.92,
+    "end": 2396.72,
+    "text": "various off-road vehicles together while"
+  },
+  {
+    "start": 2396.72,
+    "end": 2398.62,
+    "text": "doing laps against your opponents, but"
+  },
+  {
+    "start": 2398.62,
+    "end": 2401.12,
+    "text": "the simulation of the physics, the mud"
+  },
+  {
+    "start": 2401.12,
+    "end": 2402.92,
+    "text": "system, the deformation, the vehicle"
+  },
+  {
+    "start": 2402.92,
+    "end": 2405.72,
+    "text": "damage, the ability to kick your rivals,"
+  },
+  {
+    "start": 2405.72,
+    "end": 2407.62,
+    "text": "it honestly feels something like"
+  },
+  {
+    "start": 2407.62,
+    "end": 2410.22,
+    "text": "Motorstorm, more so than I ever really"
+  },
+  {
+    "start": 2410.22,
+    "end": 2413.02,
+    "text": "expected. Honestly, I loaded up MX vs."
+  },
+  {
+    "start": 2413.02,
+    "end": 2415.52,
+    "text": "ATV Legends, a game dedicated to this"
+  },
+  {
+    "start": 2415.52,
+    "end": 2416.62,
+    "text": "sport,"
+  },
+  {
+    "start": 2416.62,
+    "end": 2418.42,
+    "text": "and I actually had more fun controlling"
+  },
+  {
+    "start": 2418.42,
+    "end": 2421.02,
+    "text": "the bikes in GTA VI. The physics are"
+  },
+  {
+    "start": 2421.02,
+    "end": 2423.92,
+    "text": "just more satisfying. It's super smooth"
+  },
+  {
+    "start": 2423.92,
+    "end": 2426.12,
+    "text": "to play and there's a ton of tracks and"
+  },
+  {
+    "start": 2426.12,
+    "end": 2427.72,
+    "text": "events to go through."
+  },
+  {
+    "start": 2427.72,
+    "end": 2429.72,
+    "text": "You can also tackle these races at any"
+  },
+  {
+    "start": 2429.72,
+    "end": 2432.22,
+    "text": "time of the day. Night racing is super"
+  },
+  {
+    "start": 2432.22,
+    "end": 2434.82,
+    "text": "thrilling in HDR. There's actually a"
+  },
+  {
+    "start": 2434.82,
+    "end": 2436.92,
+    "text": "wide range of dirt events in this"
+  },
+  {
+    "start": 2436.92,
+    "end": 2439.12,
+    "text": "specific area that are fun to tackle as"
+  },
+  {
+    "start": 2439.12,
+    "end": 2440.32,
+    "text": "well."
+  },
+  {
+    "start": 2440.32,
+    "end": 2442.22,
+    "text": "And the gameplay really isn't that far"
+  },
+  {
+    "start": 2442.22,
+    "end": 2444.82,
+    "text": "off from an actual off-road racing game."
+  },
+  {
+    "start": 2444.82,
+    "end": 2446.32,
+    "text": "In another area of the world, there's"
+  },
+  {
+    "start": 2446.32,
+    "end": 2448.42,
+    "text": "actually a destruction derby circuit"
+  },
+  {
+    "start": 2448.42,
+    "end": 2451.22,
+    "text": "which focuses on physics and destruction"
+  },
+  {
+    "start": 2451.22,
+    "end": 2453.32,
+    "text": "and boy, it's a lot of fun as well. Just"
+  },
+  {
+    "start": 2453.32,
+    "end": 2454.62,
+    "text": "check this out in motion. It looks"
+  },
+  {
+    "start": 2454.62,
+    "end": 2455.82,
+    "text": "great."
+  },
+  {
+    "start": 2455.82,
+    "end": 2457.72,
+    "text": "Or how about the circuit racing? Again,"
+  },
+  {
+    "start": 2457.72,
+    "end": 2459.52,
+    "text": "there's multiple tracks scattered around"
+  },
+  {
+    "start": 2459.52,
+    "end": 2461.72,
+    "text": "the world, each with a series of races"
+  },
+  {
+    "start": 2461.72,
+    "end": 2464.02,
+    "text": "to compete in. And the driving model in"
+  },
+  {
+    "start": 2464.02,
+    "end": 2465.62,
+    "text": "the game holds up a lot better than you"
+  },
+  {
+    "start": 2465.62,
+    "end": 2468.22,
+    "text": "expect, allowing fun, sometimes out of"
+  },
+  {
+    "start": 2468.22,
+    "end": 2470.92,
+    "text": "control racing action. The damage model"
+  },
+  {
+    "start": 2470.92,
+    "end": 2472.82,
+    "text": "and physics really add to the experience"
+  },
+  {
+    "start": 2472.82,
+    "end": 2474.22,
+    "text": "as well, and it just looks awesome in"
+  },
+  {
+    "start": 2474.22,
+    "end": 2477.32,
+    "text": "motion. Plus the whole racing venue area"
+  },
+  {
+    "start": 2477.32,
+    "end": 2479.32,
+    "text": "that you can explore on foot really"
+  },
+  {
+    "start": 2479.32,
+    "end": 2482.32,
+    "text": "captures the feel of being down there."
+  },
+  {
+    "start": 2482.32,
+    "end": 2483.82,
+    "text": "And that's really one of the keys to"
+  },
+  {
+    "start": 2483.82,
+    "end": 2485.92,
+    "text": "this because you're not just racing,"
+  },
+  {
+    "start": 2485.92,
+    "end": 2487.62,
+    "text": "you're actually experiencing the stuff"
+  },
+  {
+    "start": 2487.62,
+    "end": 2490.42,
+    "text": "around the race and it works. [music]"
+  },
+  {
+    "start": 2490.42,
+    "end": 2492.22,
+    "text": "There's also street racing of course and"
+  },
+  {
+    "start": 2492.22,
+    "end": 2494.02,
+    "text": "it manages to perfectly capture the"
+  },
+  {
+    "start": 2494.02,
+    "end": 2495.92,
+    "text": "expected vibes, giving you that almost"
+  },
+  {
+    "start": 2495.92,
+    "end": 2498.22,
+    "text": "need for speed underground like feeling."
+  },
+  {
+    "start": 2498.22,
+    "end": 2499.82,
+    "text": "And there's even a side story connected"
+  },
+  {
+    "start": 2499.82,
+    "end": 2501.32,
+    "text": "to this with some pretty interesting"
+  },
+  {
+    "start": 2501.32,
+    "end": 2502.62,
+    "text": "characters."
+  },
+  {
+    "start": 2502.62,
+    "end": 2504.92,
+    "text": "It's like they stuck a little mini Fast"
+  },
+  {
+    "start": 2504.92,
+    "end": 2507.62,
+    "text": "and Furious film right here in the game."
+  },
+  {
+    "start": 2507.62,
+    "end": 2509.02,
+    "text": "And honestly, that's not even"
+  },
+  {
+    "start": 2509.02,
+    "end": 2511.12,
+    "text": "everything. Of course, driving also"
+  },
+  {
+    "start": 2511.12,
+    "end": 2512.92,
+    "text": "plays a significant role when just"
+  },
+  {
+    "start": 2512.92,
+    "end": 2514.62,
+    "text": "moving around the world. And this is an"
+  },
+  {
+    "start": 2514.62,
+    "end": 2516.62,
+    "text": "area where I think they've really found"
+  },
+  {
+    "start": 2516.62,
+    "end": 2519.22,
+    "text": "exactly the right balance. So a lot of"
+  },
+  {
+    "start": 2519.22,
+    "end": 2521.12,
+    "text": "people didn't love the driving in Grand"
+  },
+  {
+    "start": 2521.12,
+    "end": 2522.72,
+    "text": "Theft Auto IV, but I always felt it was"
+  },
+  {
+    "start": 2522.72,
+    "end": 2525.72,
+    "text": "a nice realistic take on maneuvering a"
+  },
+  {
+    "start": 2525.72,
+    "end": 2527.22,
+    "text": "real vehicle."
+  },
+  {
+    "start": 2527.22,
+    "end": 2529.72,
+    "text": "GTA V made this a lot less interesting"
+  },
+  {
+    "start": 2529.72,
+    "end": 2531.72,
+    "text": "and much more arcade works, but it"
+  },
+  {
+    "start": 2531.72,
+    "end": 2534.02,
+    "text": "definitely lost something I feel. With"
+  },
+  {
+    "start": 2534.02,
+    "end": 2536.42,
+    "text": "GTA VI, I feel like they've attempted to"
+  },
+  {
+    "start": 2536.42,
+    "end": 2538.32,
+    "text": "find a nice middle ground where the cars"
+  },
+  {
+    "start": 2538.32,
+    "end": 2540.52,
+    "text": "handle a bit more realistically and have"
+  },
+  {
+    "start": 2540.52,
+    "end": 2541.82,
+    "text": "more weight [music] to them similar to"
+  },
+  {
+    "start": 2541.82,
+    "end": 2544.42,
+    "text": "GTA IV, but not too much weight. So"
+  },
+  {
+    "start": 2544.42,
+    "end": 2546.72,
+    "text": "they're still pretty fun to throw around"
+  },
+  {
+    "start": 2546.72,
+    "end": 2549.12,
+    "text": "and it feels a bit arcadey."
+  },
+  {
+    "start": 2549.12,
+    "end": 2550.22,
+    "text": "I'll be curious to see what other"
+  },
+  {
+    "start": 2550.22,
+    "end": 2551.92,
+    "text": "players think of the car handling, but"
+  },
+  {
+    "start": 2551.92,
+    "end": 2553.52,
+    "text": "for my money, I think it's the best that"
+  },
+  {
+    "start": 2553.52,
+    "end": 2555.22,
+    "text": "Rockstar's ever done."
+  },
+  {
+    "start": 2555.22,
+    "end": 2557.22,
+    "text": "Beyond the handling, there's also just a"
+  },
+  {
+    "start": 2557.22,
+    "end": 2559.72,
+    "text": "huge amount of detail on every vehicle."
+  },
+  {
+    "start": 2559.72,
+    "end": 2562.32,
+    "text": "If you stop and zoom in using the photo"
+  },
+  {
+    "start": 2562.32,
+    "end": 2564.52,
+    "text": "mode and looking closely at any car,"
+  },
+  {
+    "start": 2564.52,
+    "end": 2566.62,
+    "text": "you'll see a level of detail that rivals"
+  },
+  {
+    "start": 2566.62,
+    "end": 2568.82,
+    "text": "the likes of Forza and Gran Turismo."
+  },
+  {
+    "start": 2568.82,
+    "end": 2570.32,
+    "text": "Seriously, the quality of the paint"
+  },
+  {
+    "start": 2570.32,
+    "end": 2572.82,
+    "text": "work, the clear coat simulation, the"
+  },
+  {
+    "start": 2572.82,
+    "end": 2575.02,
+    "text": "detail poured into each individual"
+  },
+  {
+    "start": 2575.02,
+    "end": 2577.52,
+    "text": "element, the wheels, everything. It's so"
+  },
+  {
+    "start": 2577.52,
+    "end": 2579.42,
+    "text": "good that the vehicles almost wind up"
+  },
+  {
+    "start": 2579.42,
+    "end": 2581.32,
+    "text": "looking real at times."
+  },
+  {
+    "start": 2581.32,
+    "end": 2583.12,
+    "text": "I honestly think the paint simulation in"
+  },
+  {
+    "start": 2583.12,
+    "end": 2585.42,
+    "text": "this game is better than anything that"
+  },
+  {
+    "start": 2585.42,
+    "end": 2588.02,
+    "text": "we've ever seen in the Forza series."
+  },
+  {
+    "start": 2588.02,
+    "end": 2589.52,
+    "text": "But of course, these vehicles are not"
+  },
+  {
+    "start": 2589.52,
+    "end": 2592.12,
+    "text": "real. GTA has always used fictional"
+  },
+  {
+    "start": 2592.12,
+    "end": 2593.82,
+    "text": "vehicles derived from real-world"
+  },
+  {
+    "start": 2593.82,
+    "end": 2596.52,
+    "text": "designs, but this time,"
+  },
+  {
+    "start": 2596.52,
+    "end": 2598.52,
+    "text": "it's the first time I feel that the cars"
+  },
+  {
+    "start": 2598.52,
+    "end": 2602.22,
+    "text": "genuinely do resemble existing cars."
+  },
+  {
+    "start": 2602.22,
+    "end": 2603.82,
+    "text": "They often combine elements from"
+  },
+  {
+    "start": 2603.82,
+    "end": 2605.32,
+    "text": "different vehicles, like a different"
+  },
+  {
+    "start": 2605.32,
+    "end": 2607.12,
+    "text": "front end with a unique door and then"
+  },
+  {
+    "start": 2607.12,
+    "end": 2609.02,
+    "text": "like the rear end of another car, but"
+  },
+  {
+    "start": 2609.02,
+    "end": 2611.32,
+    "text": "the illusion, it's effective. You'll"
+  },
+  {
+    "start": 2611.32,
+    "end": 2614.82,
+    "text": "spot things like a Skyline GT-R R32."
+  },
+  {
+    "start": 2614.82,
+    "end": 2616.82,
+    "text": "You've got a Lamborghini Diablo at one"
+  },
+  {
+    "start": 2616.82,
+    "end": 2619.42,
+    "text": "point. There's plenty of Porsches. How"
+  },
+  {
+    "start": 2619.42,
+    "end": 2621.32,
+    "text": "about a Ford Mustang? We've got that"
+  },
+  {
+    "start": 2621.32,
+    "end": 2623.72,
+    "text": "too. You've got your Mercedes G-Wagon,"
+  },
+  {
+    "start": 2623.72,
+    "end": 2626.22,
+    "text": "classic Cadillacs, and so many other"
+  },
+  {
+    "start": 2626.22,
+    "end": 2628.92,
+    "text": "recognizable cars. I spent a lot of time"
+  },
+  {
+    "start": 2628.92,
+    "end": 2631.82,
+    "text": "driving what looks like an Audi A7,"
+  },
+  {
+    "start": 2631.82,
+    "end": 2635.52,
+    "text": "or how about this Honda Civic rip-off?"
+  },
+  {
+    "start": 2635.52,
+    "end": 2636.92,
+    "text": "Again, you zoom in and look at the"
+  },
+  {
+    "start": 2636.92,
+    "end": 2638.82,
+    "text": "detail and it's just ridiculous how good"
+  },
+  {
+    "start": 2638.82,
+    "end": 2641.02,
+    "text": "this looks. Even things like vans,"
+  },
+  {
+    "start": 2641.02,
+    "end": 2643.82,
+    "text": "lesser vehicles perhaps, they still have"
+  },
+  {
+    "start": 2643.82,
+    "end": 2645.52,
+    "text": "a ton of detail poured into them."
+  },
+  {
+    "start": 2645.52,
+    "end": 2647.02,
+    "text": "Everything does."
+  },
+  {
+    "start": 2647.02,
+    "end": 2649.12,
+    "text": "And hopefully by now, you're starting to"
+  },
+  {
+    "start": 2649.12,
+    "end": 2651.12,
+    "text": "understand the scope of what we're"
+  },
+  {
+    "start": 2651.12,
+    "end": 2654.02,
+    "text": "dealing here with GTA 6. Honestly, even"
+  },
+  {
+    "start": 2654.02,
+    "end": 2655.72,
+    "text": "this far into the video, I almost feel"
+  },
+  {
+    "start": 2655.72,
+    "end": 2657.32,
+    "text": "like I'm just scratching the surface and"
+  },
+  {
+    "start": 2657.32,
+    "end": 2659.12,
+    "text": "players will be uncovering things about"
+  },
+  {
+    "start": 2659.12,
+    "end": 2661.22,
+    "text": "this game for decades. It's just that"
+  },
+  {
+    "start": 2661.22,
+    "end": 2662.32,
+    "text": "dense."
+  },
+  {
+    "start": 2662.32,
+    "end": 2664.02,
+    "text": "And visually speaking, the game is just"
+  },
+  {
+    "start": 2664.02,
+    "end": 2665.92,
+    "text": "constantly flooding you with"
+  },
+  {
+    "start": 2665.92,
+    "end": 2668.62,
+    "text": "jaw-dropping imagery. The lighting, it's"
+  },
+  {
+    "start": 2668.62,
+    "end": 2670.62,
+    "text": "so good. The quality of the materials"
+  },
+  {
+    "start": 2670.62,
+    "end": 2672.12,
+    "text": "and objects, the way everything moves,"
+  },
+  {
+    "start": 2672.12,
+    "end": 2673.52,
+    "text": "the physics, there's just so many"
+  },
+  {
+    "start": 2673.52,
+    "end": 2675.32,
+    "text": "details everywhere. So,"
+  },
+  {
+    "start": 2675.32,
+    "end": 2677.12,
+    "text": "let's go through some of those details I"
+  },
+  {
+    "start": 2677.12,
+    "end": 2678.12,
+    "text": "missed."
+  },
+  {
+    "start": 2678.12,
+    "end": 2679.92,
+    "text": "For instance, you know how streets can"
+  },
+  {
+    "start": 2679.92,
+    "end": 2682.42,
+    "text": "appear almost wet at a distance on a hot"
+  },
+  {
+    "start": 2682.42,
+    "end": 2684.32,
+    "text": "day due to the bending of light across"
+  },
+  {
+    "start": 2684.32,
+    "end": 2686.62,
+    "text": "this hot surface? Well, they actually"
+  },
+  {
+    "start": 2686.62,
+    "end": 2689.72,
+    "text": "simulate that here in GTA 6."
+  },
+  {
+    "start": 2689.72,
+    "end": 2692.12,
+    "text": "Or how about large light panels that"
+  },
+  {
+    "start": 2692.12,
+    "end": 2695.12,
+    "text": "actually emit real space-filling light"
+  },
+  {
+    "start": 2695.12,
+    "end": 2697.62,
+    "text": "with an appropriate hue. This is the"
+  },
+  {
+    "start": 2697.62,
+    "end": 2699.52,
+    "text": "kind of stuff made possible with really"
+  },
+  {
+    "start": 2699.52,
+    "end": 2702.02,
+    "text": "effective RTGI."
+  },
+  {
+    "start": 2702.02,
+    "end": 2703.82,
+    "text": "I also love how when riding around in"
+  },
+  {
+    "start": 2703.82,
+    "end": 2706.22,
+    "text": "the water, the surface becomes more or"
+  },
+  {
+    "start": 2706.22,
+    "end": 2708.42,
+    "text": "less rough depending on the location."
+  },
+  {
+    "start": 2708.42,
+    "end": 2709.62,
+    "text": "When you're riding near the ocean, for"
+  },
+  {
+    "start": 2709.62,
+    "end": 2711.12,
+    "text": "instance, it's choppier with more"
+  },
+  {
+    "start": 2711.12,
+    "end": 2713.52,
+    "text": "visible waves, but as you pull into"
+  },
+  {
+    "start": 2713.52,
+    "end": 2716.32,
+    "text": "these inner areas, it becomes much more"
+  },
+  {
+    "start": 2716.32,
+    "end": 2717.92,
+    "text": "calm."
+  },
+  {
+    "start": 2717.92,
+    "end": 2719.52,
+    "text": "Plus the rain effect on the water is"
+  },
+  {
+    "start": 2719.52,
+    "end": 2722.52,
+    "text": "pretty great too. Simple but nice."
+  },
+  {
+    "start": 2722.52,
+    "end": 2724.92,
+    "text": "Or when you jump in the water, not only"
+  },
+  {
+    "start": 2724.92,
+    "end": 2727.02,
+    "text": "do your clothes become wet, but so does"
+  },
+  {
+    "start": 2727.02,
+    "end": 2729.42,
+    "text": "your hair. And in the case of long hair,"
+  },
+  {
+    "start": 2729.42,
+    "end": 2731.52,
+    "text": "like with Lucia, you can actually see it"
+  },
+  {
+    "start": 2731.52,
+    "end": 2734.02,
+    "text": "sort of pulling across the surface then"
+  },
+  {
+    "start": 2734.02,
+    "end": 2737.22,
+    "text": "hanging limply as you climb out."
+  },
+  {
+    "start": 2737.22,
+    "end": 2739.12,
+    "text": "Plus, you know, the reflections and such"
+  },
+  {
+    "start": 2739.12,
+    "end": 2740.92,
+    "text": "just look awesome, making some very"
+  },
+  {
+    "start": 2740.92,
+    "end": 2742.72,
+    "text": "beautiful scenes just swimming around in"
+  },
+  {
+    "start": 2742.72,
+    "end": 2743.92,
+    "text": "the water."
+  },
+  {
+    "start": 2743.92,
+    "end": 2746.02,
+    "text": "I also noticed that similar to Crimson"
+  },
+  {
+    "start": 2746.02,
+    "end": 2748.52,
+    "text": "Desert earlier this year, particles can"
+  },
+  {
+    "start": 2748.52,
+    "end": 2750.82,
+    "text": "actually cast shadows. So there's a"
+  },
+  {
+    "start": 2750.82,
+    "end": 2752.62,
+    "text": "smoke stack up here and you can actually"
+  },
+  {
+    "start": 2752.62,
+    "end": 2754.92,
+    "text": "see the smoke pouring out of it, casting"
+  },
+  {
+    "start": 2754.92,
+    "end": 2757.22,
+    "text": "shadows across the environment. Or how"
+  },
+  {
+    "start": 2757.22,
+    "end": 2759.32,
+    "text": "about the fact that civilians kind of"
+  },
+  {
+    "start": 2759.32,
+    "end": 2762.12,
+    "text": "vary based on location? Like out here in"
+  },
+  {
+    "start": 2762.12,
+    "end": 2764.02,
+    "text": "the countryside, I'm at this racetrack,"
+  },
+  {
+    "start": 2764.02,
+    "end": 2766.22,
+    "text": "right? And yeah, you've got a bunch of"
+  },
+  {
+    "start": 2766.22,
+    "end": 2768.42,
+    "text": "country folk out here. So when I tried"
+  },
+  {
+    "start": 2768.42,
+    "end": 2770.22,
+    "text": "to pull out a weapon, a lot of the"
+  },
+  {
+    "start": 2770.22,
+    "end": 2772.72,
+    "text": "surrounding NPCs pulled out theirs to"
+  },
+  {
+    "start": 2772.72,
+    "end": 2774.92,
+    "text": "fight back, which somehow seemed spot"
+  },
+  {
+    "start": 2774.92,
+    "end": 2776.92,
+    "text": "on. Certainly less than when you pull"
+  },
+  {
+    "start": 2776.92,
+    "end": 2779.12,
+    "text": "out a weapon downtown."
+  },
+  {
+    "start": 2779.12,
+    "end": 2780.72,
+    "text": "Now if you run into trees at a low"
+  },
+  {
+    "start": 2780.72,
+    "end": 2782.62,
+    "text": "speed, you'll crash and damage your car,"
+  },
+  {
+    "start": 2782.62,
+    "end": 2784.72,
+    "text": "but hit them hard enough, you can knock"
+  },
+  {
+    "start": 2784.72,
+    "end": 2786.92,
+    "text": "those down as well. Pretty cool."
+  },
+  {
+    "start": 2786.92,
+    "end": 2789.12,
+    "text": "The RTGI also allows for a very reactive"
+  },
+  {
+    "start": 2789.12,
+    "end": 2791.22,
+    "text": "flashlight beam that bounces and"
+  },
+  {
+    "start": 2791.22,
+    "end": 2792.82,
+    "text": "projects light around the room. It can"
+  },
+  {
+    "start": 2792.82,
+    "end": 2794.62,
+    "text": "be a little noisy, but it looks really"
+  },
+  {
+    "start": 2794.62,
+    "end": 2796.22,
+    "text": "cool in motion."
+  },
+  {
+    "start": 2796.22,
+    "end": 2797.82,
+    "text": "Like I said though, I could go on and on"
+  },
+  {
+    "start": 2797.82,
+    "end": 2799.42,
+    "text": "here, but hopefully this gives you a"
+  },
+  {
+    "start": 2799.42,
+    "end": 2801.72,
+    "text": "taste and I think you'll discover a lot"
+  },
+  {
+    "start": 2801.72,
+    "end": 2804.72,
+    "text": "of other cool things as you play it."
+  },
+  {
+    "start": 2804.72,
+    "end": 2806.32,
+    "text": "Now I haven't even touched on the main"
+  },
+  {
+    "start": 2806.32,
+    "end": 2807.92,
+    "text": "missions and I don't want to get too"
+  },
+  {
+    "start": 2807.92,
+    "end": 2809.82,
+    "text": "much into this for spoiler reasons, but"
+  },
+  {
+    "start": 2809.82,
+    "end": 2811.52,
+    "text": "the key here is that the storytelling is"
+  },
+  {
+    "start": 2811.52,
+    "end": 2813.82,
+    "text": "extremely well done with some terrific"
+  },
+  {
+    "start": 2813.82,
+    "end": 2816.12,
+    "text": "pacing, great cutscene direction, and"
+  },
+  {
+    "start": 2816.12,
+    "end": 2818.32,
+    "text": "dialogue with a lot of engaging"
+  },
+  {
+    "start": 2818.32,
+    "end": 2819.92,
+    "text": "scenarios. It is the best thing"
+  },
+  {
+    "start": 2819.92,
+    "end": 2822.22,
+    "text": "Rockstar's ever done in this regard. It"
+  },
+  {
+    "start": 2822.22,
+    "end": 2823.52,
+    "text": "honestly feels like we've reached the"
+  },
+  {
+    "start": 2823.52,
+    "end": 2825.32,
+    "text": "point where we have a game as polished"
+  },
+  {
+    "start": 2825.32,
+    "end": 2827.52,
+    "text": "as say like a Naughty Dog cinematic"
+  },
+  {
+    "start": 2827.52,
+    "end": 2830.32,
+    "text": "experience, but within the context of"
+  },
+  {
+    "start": 2830.32,
+    "end": 2832.52,
+    "text": "this giant open world game."
+  },
+  {
+    "start": 2832.52,
+    "end": 2834.72,
+    "text": "But with all that covered, I think it's"
+  },
+  {
+    "start": 2834.72,
+    "end": 2836.82,
+    "text": "time we put down some real numbers for"
+  },
+  {
+    "start": 2836.82,
+    "end": 2838.92,
+    "text": "the performance. So let's get into"
+  },
+  {
+    "start": 2838.92,
+    "end": 2841.22,
+    "text": "performance testing."
+  },
+  {
+    "start": 2841.22,
+    "end": 2842.92,
+    "text": "For this review, I was able to play the"
+  },
+  {
+    "start": 2842.92,
+    "end": 2845.92,
+    "text": "game on PlayStation 5 and PS 5 Pro."
+  },
+  {
+    "start": 2845.92,
+    "end": 2848.12,
+    "text": "Oliver has access to the two Xbox"
+  },
+  {
+    "start": 2848.12,
+    "end": 2849.72,
+    "text": "versions and has covered those"
+  },
+  {
+    "start": 2849.72,
+    "end": 2850.92,
+    "text": "separately."
+  },
+  {
+    "start": 2850.92,
+    "end": 2853.42,
+    "text": "I spent most of my time on the PS 5 Pro,"
+  },
+  {
+    "start": 2853.42,
+    "end": 2855.32,
+    "text": "which is the best way to play this game"
+  },
+  {
+    "start": 2855.32,
+    "end": 2857.42,
+    "text": "by far. You basically get a near"
+  },
+  {
+    "start": 2857.42,
+    "end": 2860.02,
+    "text": "flawless 30 fps update."
+  },
+  {
+    "start": 2860.02,
+    "end": 2862.22,
+    "text": "The frame pacing is perfect, cutscenes"
+  },
+  {
+    "start": 2862.22,
+    "end": 2864.02,
+    "text": "consistent and fluid unlike older"
+  },
+  {
+    "start": 2864.02,
+    "end": 2865.92,
+    "text": "Rockstar titles, and everything moves"
+  },
+  {
+    "start": 2865.92,
+    "end": 2867.72,
+    "text": "without hiccups or stutters. It's"
+  },
+  {
+    "start": 2867.72,
+    "end": 2870.32,
+    "text": "extremely solid as you would hope given"
+  },
+  {
+    "start": 2870.32,
+    "end": 2872.92,
+    "text": "that it's only 30 fps, right?"
+  },
+  {
+    "start": 2872.92,
+    "end": 2875.32,
+    "text": "Now of course being 30 fps is a"
+  },
+  {
+    "start": 2875.32,
+    "end": 2877.92,
+    "text": "controversial decision and I can't say I"
+  },
+  {
+    "start": 2877.92,
+    "end": 2880.02,
+    "text": "love this, but"
+  },
+  {
+    "start": 2880.02,
+    "end": 2882.22,
+    "text": "I think I understand it. As you've seen"
+  },
+  {
+    "start": 2882.22,
+    "end": 2884.72,
+    "text": "by now, Rockstar simply prioritized"
+  },
+  {
+    "start": 2884.72,
+    "end": 2886.82,
+    "text": "high-end visuals and granular"
+  },
+  {
+    "start": 2886.82,
+    "end": 2889.32,
+    "text": "interactions above everything else and"
+  },
+  {
+    "start": 2889.32,
+    "end": 2890.72,
+    "text": "it shows."
+  },
+  {
+    "start": 2890.72,
+    "end": 2892.42,
+    "text": "I will say though that despite the low"
+  },
+  {
+    "start": 2892.42,
+    "end": 2895.12,
+    "text": "frame rate, the controls feel noticeably"
+  },
+  {
+    "start": 2895.12,
+    "end": 2896.82,
+    "text": "smoother than something like Red Dead"
+  },
+  {
+    "start": 2896.82,
+    "end": 2898.72,
+    "text": "Redemption 2, which was a very heavy"
+  },
+  {
+    "start": 2898.72,
+    "end": 2900.72,
+    "text": "game. Character movement while not"
+  },
+  {
+    "start": 2900.72,
+    "end": 2902.82,
+    "text": "perfect is more responsive and"
+  },
+  {
+    "start": 2902.82,
+    "end": 2905.02,
+    "text": "everything feels a lot faster."
+  },
+  {
+    "start": 2905.02,
+    "end": 2907.32,
+    "text": "It's not the most responsive game, but"
+  },
+  {
+    "start": 2907.32,
+    "end": 2908.92,
+    "text": "it's a lot better than their previous"
+  },
+  {
+    "start": 2908.92,
+    "end": 2910.12,
+    "text": "efforts."
+  },
+  {
+    "start": 2910.12,
+    "end": 2912.32,
+    "text": "I actually quite like the way this game"
+  },
+  {
+    "start": 2912.32,
+    "end": 2914.12,
+    "text": "feels to play."
+  },
+  {
+    "start": 2914.12,
+    "end": 2915.72,
+    "text": "Now I played the game on the Pro for"
+  },
+  {
+    "start": 2915.72,
+    "end": 2918.42,
+    "text": "over 50 hours without seeing even a"
+  },
+  {
+    "start": 2918.42,
+    "end": 2921.12,
+    "text": "single performance dip, which kind of"
+  },
+  {
+    "start": 2921.12,
+    "end": 2923.42,
+    "text": "left me wondering, can you actually drop"
+  },
+  {
+    "start": 2923.42,
+    "end": 2926.12,
+    "text": "the frame rate? Well, it turns out yes,"
+  },
+  {
+    "start": 2926.12,
+    "end": 2927.32,
+    "text": "you can."
+  },
+  {
+    "start": 2927.32,
+    "end": 2929.32,
+    "text": "I stocked up on explosives at the local"
+  },
+  {
+    "start": 2929.32,
+    "end": 2931.22,
+    "text": "ammunition and headed out into the"
+  },
+  {
+    "start": 2931.22,
+    "end": 2933.92,
+    "text": "street fully armed by unleashing hell"
+  },
+  {
+    "start": 2933.92,
+    "end": 2936.82,
+    "text": "upon nearby vehicles and causing chaos."
+  },
+  {
+    "start": 2936.82,
+    "end": 2938.52,
+    "text": "I was able to drop the frame rate just"
+  },
+  {
+    "start": 2938.52,
+    "end": 2939.92,
+    "text": "like this."
+  },
+  {
+    "start": 2939.92,
+    "end": 2941.22,
+    "text": "As you can see,"
+  },
+  {
+    "start": 2941.22,
+    "end": 2944.52,
+    "text": "it's drops as low as 24 FPS in the"
+  },
+  {
+    "start": 2944.52,
+    "end": 2946.52,
+    "text": "absolute worst case."
+  },
+  {
+    "start": 2946.52,
+    "end": 2947.42,
+    "text": "Now,"
+  },
+  {
+    "start": 2947.42,
+    "end": 2949.12,
+    "text": "there's an important caveat to consider"
+  },
+  {
+    "start": 2949.12,
+    "end": 2950.62,
+    "text": "here. You shouldn't look at this"
+  },
+  {
+    "start": 2950.62,
+    "end": 2952.32,
+    "text": "sequence and apply this to the whole"
+  },
+  {
+    "start": 2952.32,
+    "end": 2954.52,
+    "text": "game. This does not represent the"
+  },
+  {
+    "start": 2954.52,
+    "end": 2956.22,
+    "text": "average performance of Grand Theft Auto"
+  },
+  {
+    "start": 2956.22,
+    "end": 2957.32,
+    "text": "V."
+  },
+  {
+    "start": 2957.32,
+    "end": 2959.22,
+    "text": "It's an edge case,"
+  },
+  {
+    "start": 2959.22,
+    "end": 2960.82,
+    "text": "but it's still an edge case I wanted to"
+  },
+  {
+    "start": 2960.82,
+    "end": 2962.82,
+    "text": "point out because a lot of people just"
+  },
+  {
+    "start": 2962.82,
+    "end": 2964.52,
+    "text": "want to get in there and blow stuff up"
+  },
+  {
+    "start": 2964.52,
+    "end": 2966.32,
+    "text": "and yeah, sometimes it can drop like"
+  },
+  {
+    "start": 2966.32,
+    "end": 2967.72,
+    "text": "this."
+  },
+  {
+    "start": 2967.72,
+    "end": 2969.82,
+    "text": "Now, if we jump over to the base PS5,"
+  },
+  {
+    "start": 2969.82,
+    "end": 2972.12,
+    "text": "things are a little less rosy."
+  },
+  {
+    "start": 2972.12,
+    "end": 2975.32,
+    "text": "You see, the PS5 actually does struggle"
+  },
+  {
+    "start": 2975.32,
+    "end": 2978.62,
+    "text": "to hold 30 FPS more often than expected,"
+  },
+  {
+    "start": 2978.62,
+    "end": 2980.32,
+    "text": "unlike the Pro, which is basically"
+  },
+  {
+    "start": 2980.32,
+    "end": 2982.22,
+    "text": "flawless outside of that one clip I"
+  },
+  {
+    "start": 2982.22,
+    "end": 2983.92,
+    "text": "presented before."
+  },
+  {
+    "start": 2983.92,
+    "end": 2985.82,
+    "text": "You get these small dips throughout the"
+  },
+  {
+    "start": 2985.82,
+    "end": 2987.12,
+    "text": "experience."
+  },
+  {
+    "start": 2987.12,
+    "end": 2989.12,
+    "text": "They're really very minor, but I noticed"
+  },
+  {
+    "start": 2989.12,
+    "end": 2990.92,
+    "text": "them and it does slightly detract from"
+  },
+  {
+    "start": 2990.92,
+    "end": 2992.52,
+    "text": "the experience."
+  },
+  {
+    "start": 2992.52,
+    "end": 2994.62,
+    "text": "It's largely fine and as I said earlier,"
+  },
+  {
+    "start": 2994.62,
+    "end": 2996.92,
+    "text": "it's smoother than any GTA game at"
+  },
+  {
+    "start": 2996.92,
+    "end": 2999.12,
+    "text": "launch up till now,"
+  },
+  {
+    "start": 2999.12,
+    "end": 3000.52,
+    "text": "but I'd still like to have seen this"
+  },
+  {
+    "start": 3000.52,
+    "end": 3002.62,
+    "text": "cleaned up for release. [music]"
+  },
+  {
+    "start": 3002.62,
+    "end": 3004.02,
+    "text": "But of course, if we jump back to the"
+  },
+  {
+    "start": 3004.02,
+    "end": 3005.82,
+    "text": "street with the grenade launcher, things"
+  },
+  {
+    "start": 3005.82,
+    "end": 3007.72,
+    "text": "are a little less nice and here's where"
+  },
+  {
+    "start": 3007.72,
+    "end": 3010.12,
+    "text": "the base PS5 really struggles. [music]"
+  },
+  {
+    "start": 3010.12,
+    "end": 3012.72,
+    "text": "Not only does the scene drop frames, but"
+  },
+  {
+    "start": 3012.72,
+    "end": 3015.72,
+    "text": "those drops are sustained, unlike Pro."
+  },
+  {
+    "start": 3015.72,
+    "end": 3017.92,
+    "text": "The whole sequence basically runs below"
+  },
+  {
+    "start": 3017.92,
+    "end": 3020.12,
+    "text": "30 FPS until you leave the area or"
+  },
+  {
+    "start": 3020.12,
+    "end": 3022.42,
+    "text": "you're killed. This sort of chaos just"
+  },
+  {
+    "start": 3022.42,
+    "end": 3024.92,
+    "text": "pushes the machine a little too far and"
+  },
+  {
+    "start": 3024.92,
+    "end": 3026.52,
+    "text": "this is the result. So if you're the"
+  },
+  {
+    "start": 3026.52,
+    "end": 3028.22,
+    "text": "type of GTA player that just wants to"
+  },
+  {
+    "start": 3028.22,
+    "end": 3029.62,
+    "text": "run around with a grenade launcher and"
+  },
+  {
+    "start": 3029.62,
+    "end": 3031.12,
+    "text": "blow stuff up,"
+  },
+  {
+    "start": 3031.12,
+    "end": 3032.92,
+    "text": "you might get performance like this."
+  },
+  {
+    "start": 3032.92,
+    "end": 3036.12,
+    "text": "It's basically the worst case scenario."
+  },
+  {
+    "start": 3036.12,
+    "end": 3037.22,
+    "text": "Ultimately, when it comes to"
+  },
+  {
+    "start": 3037.22,
+    "end": 3039.92,
+    "text": "performance, it's both acceptable yet a"
+  },
+  {
+    "start": 3039.92,
+    "end": 3041.72,
+    "text": "little disappointing."
+  },
+  {
+    "start": 3041.72,
+    "end": 3042.92,
+    "text": "Disappointing in the sense that we've"
+  },
+  {
+    "start": 3042.92,
+    "end": 3045.42,
+    "text": "become used to 60 FPS as a standard on"
+  },
+  {
+    "start": 3045.42,
+    "end": 3047.82,
+    "text": "consoles this generation,"
+  },
+  {
+    "start": 3047.82,
+    "end": 3050.42,
+    "text": "but in this case, I feel more willing to"
+  },
+  {
+    "start": 3050.42,
+    "end": 3052.32,
+    "text": "forgive it due to just how far it's"
+  },
+  {
+    "start": 3052.32,
+    "end": 3054.52,
+    "text": "pushing the visuals. It's the same"
+  },
+  {
+    "start": 3054.52,
+    "end": 3057.22,
+    "text": "reason why I was okay capping Cyberpunk"
+  },
+  {
+    "start": 3057.22,
+    "end": 3060.52,
+    "text": "2077 at 30 FPS on my original 3090"
+  },
+  {
+    "start": 3060.52,
+    "end": 3063.43,
+    "text": "machine back in 2020. It feels tasting"
+  },
+  {
+    "start": 3063.43,
+    "end": 3065.32,
+    "text": "the future, so to speak. This is"
+  },
+  {
+    "start": 3065.32,
+    "end": 3067.62,
+    "text": "seriously impressive rendering, but"
+  },
+  {
+    "start": 3067.62,
+    "end": 3069.72,
+    "text": "obviously there's a cost. What do you"
+  },
+  {
+    "start": 3069.72,
+    "end": 3072.53,
+    "text": "think about the frame rate situation?"
+  },
+  {
+    "start": 3072.53,
+    "end": 3074.82,
+    "text": "I also wanted to mention HDR. The"
+  },
+  {
+    "start": 3074.82,
+    "end": 3076.62,
+    "text": "results are interesting with both"
+  },
+  {
+    "start": 3076.62,
+    "end": 3079.03,
+    "text": "positive and negative aspects."
+  },
+  {
+    "start": 3079.03,
+    "end": 3080.72,
+    "text": "The negative side is that it does seem"
+  },
+  {
+    "start": 3080.72,
+    "end": 3082.82,
+    "text": "like it might be relying on inverse tone"
+  },
+  {
+    "start": 3082.82,
+    "end": 3084.93,
+    "text": "mapping to achieve this effect, similar"
+  },
+  {
+    "start": 3084.93,
+    "end": 3087.22,
+    "text": "to something like Metroid Prime 4, but"
+  },
+  {
+    "start": 3087.22,
+    "end": 3089.32,
+    "text": "like that game, the results are actually"
+  },
+  {
+    "start": 3089.32,
+    "end": 3091.32,
+    "text": "rather appealing by eye."
+  },
+  {
+    "start": 3091.32,
+    "end": 3093.72,
+    "text": "It is, however, using BT 2020 colors and"
+  },
+  {
+    "start": 3093.72,
+    "end": 3096.12,
+    "text": "supports very bright highlights. I was"
+  },
+  {
+    "start": 3096.12,
+    "end": 3098.82,
+    "text": "able to go up to 1,500 nits easily, but"
+  },
+  {
+    "start": 3098.82,
+    "end": 3100.43,
+    "text": "the game seems to go beyond that if your"
+  },
+  {
+    "start": 3100.43,
+    "end": 3102.93,
+    "text": "display supports it. It looks extremely"
+  },
+  {
+    "start": 3102.93,
+    "end": 3104.93,
+    "text": "impressive in HDR despite the way in"
+  },
+  {
+    "start": 3104.93,
+    "end": 3107.03,
+    "text": "which they've achieved it. The contrast"
+  },
+  {
+    "start": 3107.03,
+    "end": 3108.72,
+    "text": "between the bright sky and the ground"
+  },
+  {
+    "start": 3108.72,
+    "end": 3111.12,
+    "text": "below is often just breathtaking, and at"
+  },
+  {
+    "start": 3111.12,
+    "end": 3113.12,
+    "text": "night the bright headlights manage to"
+  },
+  {
+    "start": 3113.12,
+    "end": 3115.12,
+    "text": "capture that same feeling you might get"
+  },
+  {
+    "start": 3115.12,
+    "end": 3116.82,
+    "text": "in real life."
+  },
+  {
+    "start": 3116.82,
+    "end": 3119.03,
+    "text": "This is why I decided to make the video"
+  },
+  {
+    "start": 3119.03,
+    "end": 3120.62,
+    "text": "in HDR."
+  },
+  {
+    "start": 3120.62,
+    "end": 3123.43,
+    "text": "Now, that's a lot of GTA 6 discussion so"
+  },
+  {
+    "start": 3123.43,
+    "end": 3125.32,
+    "text": "far, but I have one more thing I wanted"
+  },
+  {
+    "start": 3125.32,
+    "end": 3128.62,
+    "text": "to mention. That's the audio."
+  },
+  {
+    "start": 3128.62,
+    "end": 3130.82,
+    "text": "Unfortunately, I'm limited in terms of"
+  },
+  {
+    "start": 3130.82,
+    "end": 3132.53,
+    "text": "what I can share right now because a lot"
+  },
+  {
+    "start": 3132.53,
+    "end": 3134.62,
+    "text": "of this game's music is licensed and"
+  },
+  {
+    "start": 3134.62,
+    "end": 3136.32,
+    "text": "therefore not something we can include"
+  },
+  {
+    "start": 3136.32,
+    "end": 3137.62,
+    "text": "in this video."
+  },
+  {
+    "start": 3137.62,
+    "end": 3139.53,
+    "text": "But I did want to highlight how"
+  },
+  {
+    "start": 3139.53,
+    "end": 3141.72,
+    "text": "effective it is. Something you should"
+  },
+  {
+    "start": 3141.72,
+    "end": 3143.22,
+    "text": "pay attention to when playing it for"
+  },
+  {
+    "start": 3143.22,
+    "end": 3145.22,
+    "text": "yourself. You see, the soundtrack is"
+  },
+  {
+    "start": 3145.22,
+    "end": 3147.62,
+    "text": "vast and the selections are just perfect"
+  },
+  {
+    "start": 3147.62,
+    "end": 3149.43,
+    "text": "as you'd expect from Rockstar,"
+  },
+  {
+    "start": 3149.43,
+    "end": 3151.53,
+    "text": "accentuating each scene in a way that"
+  },
+  {
+    "start": 3151.53,
+    "end": 3154.12,
+    "text": "hugely elevates the experience. There's"
+  },
+  {
+    "start": 3154.12,
+    "end": 3156.12,
+    "text": "also original tracks from Justice and"
+  },
+  {
+    "start": 3156.12,
+    "end": 3157.93,
+    "text": "other contributors that are just as"
+  },
+  {
+    "start": 3157.93,
+    "end": 3160.03,
+    "text": "amazing, like the track used in that"
+  },
+  {
+    "start": 3160.03,
+    "end": 3162.03,
+    "text": "sequence from the Netflix special when"
+  },
+  {
+    "start": 3162.03,
+    "end": 3164.32,
+    "text": "you're going for a boobies bricks."
+  },
+  {
+    "start": 3164.32,
+    "end": 3167.42,
+    "text": ">> Dead man."
+  },
+  {
+    "start": 3169.58,
+    "end": 3171.6,
+    "text": ">> [groaning]"
+  },
+  {
+    "start": 3187.83,
+    "end": 3189.73,
+    "text": ">> There's also a sequence where the entire"
+  },
+  {
+    "start": 3189.73,
+    "end": 3192.23,
+    "text": "city becomes a music visualizer timed to"
+  },
+  {
+    "start": 3192.23,
+    "end": 3194.53,
+    "text": "the beat, which absolutely floored me"
+  },
+  {
+    "start": 3194.53,
+    "end": 3196.53,
+    "text": "the first time. But of course, the sound"
+  },
+  {
+    "start": 3196.53,
+    "end": 3198.63,
+    "text": "effects work also deserves a mention"
+  },
+  {
+    "start": 3198.63,
+    "end": 3200.53,
+    "text": "here because there's a ton of detail"
+  },
+  {
+    "start": 3200.53,
+    "end": 3203.53,
+    "text": "poured into creating these [music] busy"
+  },
+  {
+    "start": 3203.53,
+    "end": 3206.13,
+    "text": "living soundscapes. Just walking through"
+  },
+  {
+    "start": 3206.13,
+    "end": 3208.63,
+    "text": "a crowd, you can hear so many distinct"
+  },
+  {
+    "start": 3208.63,
+    "end": 3211.33,
+    "text": "voices and samples and sound effects all"
+  },
+  {
+    "start": 3211.33,
+    "end": 3215.13,
+    "text": "blending together. It's incredible."
+  },
+  {
+    "start": 3246.53,
+    "end": 3248.63,
+    "text": "Or pay attention to every footstep as"
+  },
+  {
+    "start": 3248.63,
+    "end": 3250.83,
+    "text": "you cross different areas of town. You"
+  },
+  {
+    "start": 3250.83,
+    "end": 3252.83,
+    "text": "actually hear them reflected in the"
+  },
+  {
+    "start": 3252.83,
+    "end": 3255.63,
+    "text": "material type."
+  },
+  {
+    "start": 3267.33,
+    "end": 3269.03,
+    "text": "There's just a lot of subtlety here and"
+  },
+  {
+    "start": 3269.03,
+    "end": 3270.93,
+    "text": "it's all presented in proper surround"
+  },
+  {
+    "start": 3270.93,
+    "end": 3273.13,
+    "text": "sound as well, I might add."
+  },
+  {
+    "start": 3273.13,
+    "end": 3274.83,
+    "text": "And all of it's complemented by the"
+  },
+  {
+    "start": 3274.83,
+    "end": 3278.13,
+    "text": "incredible voice cast."
+  },
+  {
+    "start": 3278.23,
+    "end": 3279.03,
+    "text": ">> Hey man."
+  },
+  {
+    "start": 3279.03,
+    "end": 3280.63,
+    "text": ">> The [ __ ] you hey man me? The [ __ ] you"
+  },
+  {
+    "start": 3280.63,
+    "end": 3281.73,
+    "text": "following me here, right?"
+  },
+  {
+    "start": 3281.73,
+    "end": 3283.13,
+    "text": ">> Why would anybody be following us?"
+  },
+  {
+    "start": 3283.13,
+    "end": 3285.23,
+    "text": ">> Oh, so you want to play stupid?"
+  },
+  {
+    "start": 3285.23,
+    "end": 3288.03,
+    "text": ">> Here's your keys, man."
+  },
+  {
+    "start": 3293.53,
+    "end": 3294.33,
+    "text": ">> Oh,"
+  },
+  {
+    "start": 3294.33,
+    "end": 3299.13,
+    "text": "THEY MY BABY. OH, HELL YEAH."
+  },
+  {
+    "start": 3302.43,
+    "end": 3303.73,
+    "text": "Not all of them."
+  },
+  {
+    "start": 3303.73,
+    "end": 3304.63,
+    "text": ">> Yeah."
+  },
+  {
+    "start": 3304.63,
+    "end": 3306.53,
+    "text": "You got a little"
+  },
+  {
+    "start": 3306.53,
+    "end": 3308.63,
+    "text": "Yeah, don't worry. You look great."
+  },
+  {
+    "start": 3308.63,
+    "end": 3308.73,
+    "text": ">> Oh,"
+  },
+  {
+    "start": 3308.73,
+    "end": 3312.33,
+    "text": ">> what the [ __ ] ever? Just get out."
+  },
+  {
+    "start": 3315.63,
+    "end": 3317.23,
+    "text": "Okay, look."
+  },
+  {
+    "start": 3317.23,
+    "end": 3319.93,
+    "text": "Just follow my lead."
+  },
+  {
+    "start": 3319.93,
+    "end": 3323.23,
+    "text": "Okay? Don't say anything."
+  },
+  {
+    "start": 3323.23,
+    "end": 3324.43,
+    "text": ">> Starting now?"
+  },
+  {
+    "start": 3324.43,
+    "end": 3326.93,
+    "text": ">> Just remember who you work for."
+  },
+  {
+    "start": 3326.93,
+    "end": 3327.93,
+    "text": ">> I work for Brian."
+  },
+  {
+    "start": 3327.93,
+    "end": 3329.93,
+    "text": ">> No, you [ __ ] you don't we're coming"
+  },
+  {
+    "start": 3329.93,
+    "end": 3331.23,
+    "text": "back with our dicks in our [ __ ]"
+  },
+  {
+    "start": 3331.23,
+    "end": 3332.53,
+    "text": "hands. You ain't getting paid by nobody,"
+  },
+  {
+    "start": 3332.53,
+    "end": 3334.03,
+    "text": "bud."
+  },
+  {
+    "start": 3334.03,
+    "end": 3336.23,
+    "text": ">> Hey."
+  },
+  {
+    "start": 3336.23,
+    "end": 3338.43,
+    "text": "What uh"
+  },
+  {
+    "start": 3338.43,
+    "end": 3341.63,
+    "text": "the hell happened to my plane, man?"
+  },
+  {
+    "start": 3341.63,
+    "end": 3342.33,
+    "text": ">> What happened to you?"
+  },
+  {
+    "start": 3342.33,
+    "end": 3345.63,
+    "text": ">> King fishes. Man, nothing I can get out."
+  },
+  {
+    "start": 3345.63,
+    "end": 3346.93,
+    "text": ">> Honestly, I wish I could share more"
+  },
+  {
+    "start": 3346.93,
+    "end": 3349.23,
+    "text": "about the audio really, but I think when"
+  },
+  {
+    "start": 3349.23,
+    "end": 3351.03,
+    "text": "you hear it for yourself, you'll get it."
+  },
+  {
+    "start": 3351.03,
+    "end": 3353.83,
+    "text": "It's really, really well done."
+  },
+  {
+    "start": 3353.83,
+    "end": 3355.53,
+    "text": "Ultimately, while there's still a lot"
+  },
+  {
+    "start": 3355.53,
+    "end": 3356.93,
+    "text": "more to say about the game, I feel like"
+  },
+  {
+    "start": 3356.93,
+    "end": 3359.03,
+    "text": "this is a good place to jump off and"
+  },
+  {
+    "start": 3359.03,
+    "end": 3361.13,
+    "text": "hopefully you can see now why we were so"
+  },
+  {
+    "start": 3361.13,
+    "end": 3362.63,
+    "text": "impressed with this game in the first"
+  },
+  {
+    "start": 3362.63,
+    "end": 3364.43,
+    "text": "place. It's one of those rare moments"
+  },
+  {
+    "start": 3364.43,
+    "end": 3366.13,
+    "text": "where a team is given the required time"
+  },
+  {
+    "start": 3366.13,
+    "end": 3368.43,
+    "text": "and money to create something truly"
+  },
+  {
+    "start": 3368.43,
+    "end": 3369.73,
+    "text": "special."
+  },
+  {
+    "start": 3369.73,
+    "end": 3371.83,
+    "text": "Games of this scope are largely not"
+  },
+  {
+    "start": 3371.83,
+    "end": 3374.13,
+    "text": "viable, but Rockstar has managed to make"
+  },
+  {
+    "start": 3374.13,
+    "end": 3375.73,
+    "text": "the business work and as a result we're"
+  },
+  {
+    "start": 3375.73,
+    "end": 3376.83,
+    "text": "treated to something that's pretty"
+  },
+  {
+    "start": 3376.83,
+    "end": 3379.03,
+    "text": "spectacular. It's without a doubt the"
+  },
+  {
+    "start": 3379.03,
+    "end": 3380.63,
+    "text": "single most visually striking game of"
+  },
+  {
+    "start": 3380.63,
+    "end": 3383.13,
+    "text": "the generation, at least amongst those"
+  },
+  {
+    "start": 3383.13,
+    "end": 3385.23,
+    "text": "aiming for realism. Yes, the decision to"
+  },
+  {
+    "start": 3385.23,
+    "end": 3386.73,
+    "text": "go for 30 frames per second is"
+  },
+  {
+    "start": 3386.73,
+    "end": 3388.33,
+    "text": "disappointing and not something I want"
+  },
+  {
+    "start": 3388.33,
+    "end": 3389.93,
+    "text": "to see become standard, but it's"
+  },
+  {
+    "start": 3389.93,
+    "end": 3391.63,
+    "text": "interesting to see it was possible on"
+  },
+  {
+    "start": 3391.63,
+    "end": 3393.33,
+    "text": "this generation of consoles when"
+  },
+  {
+    "start": 3393.33,
+    "end": 3394.73,
+    "text": "settling for it."
+  },
+  {
+    "start": 3394.73,
+    "end": 3395.93,
+    "text": "It's a game that values deep"
+  },
+  {
+    "start": 3395.93,
+    "end": 3398.33,
+    "text": "interactions and ultra high end visuals"
+  },
+  {
+    "start": 3398.33,
+    "end": 3400.13,
+    "text": "above all else when it comes to the"
+  },
+  {
+    "start": 3400.13,
+    "end": 3401.73,
+    "text": "presentation."
+  },
+  {
+    "start": 3401.73,
+    "end": 3403.53,
+    "text": "But beyond that, I was also pretty blown"
+  },
+  {
+    "start": 3403.53,
+    "end": 3405.53,
+    "text": "away by the game as an experience. I"
+  },
+  {
+    "start": 3405.53,
+    "end": 3407.43,
+    "text": "think it's the best entry in the series,"
+  },
+  {
+    "start": 3407.43,
+    "end": 3409.83,
+    "text": "striking a perfect balance between the"
+  },
+  {
+    "start": 3409.83,
+    "end": 3412.53,
+    "text": "realism of something like GTA IV, the"
+  },
+  {
+    "start": 3412.53,
+    "end": 3415.13,
+    "text": "lighthearted fun of the fifth entry, and"
+  },
+  {
+    "start": 3415.13,
+    "end": 3417.13,
+    "text": "the heavy emphasis on life simulation"
+  },
+  {
+    "start": 3417.13,
+    "end": 3419.23,
+    "text": "that San Andreas hinted at. But it's"
+  },
+  {
+    "start": 3419.23,
+    "end": 3421.33,
+    "text": "much more than the sum of its parts and"
+  },
+  {
+    "start": 3421.33,
+    "end": 3422.63,
+    "text": "ultimately you're left with something"
+  },
+  {
+    "start": 3422.63,
+    "end": 3425.23,
+    "text": "that feels wholly unique and special."
+  },
+  {
+    "start": 3425.23,
+    "end": 3426.53,
+    "text": "It's worth checking out whether you're a"
+  },
+  {
+    "start": 3426.53,
+    "end": 3429.33,
+    "text": "fan of the series or not."
+  },
+  {
+    "start": 3429.33,
+    "end": 3430.83,
+    "text": "But that's going to do it for this"
+  },
+  {
+    "start": 3430.83,
+    "end": 3432.73,
+    "text": "video. I hope you enjoyed our tour"
+  },
+  {
+    "start": 3432.73,
+    "end": 3435.53,
+    "text": "through Vice City. Thanks for watching,"
+  },
+  {
+    "start": 3435.53,
+    "end": 3438.83,
+    "text": "and we'll see you on the beach."
+  }
+]

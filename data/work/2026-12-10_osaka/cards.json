@@ -1,0 +1,125 @@
+[
+ {
+  "out": "data/cards/2026-12-10_osaka/k1_when.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "T1 SAGA: OSAKA",
+  "bg_frame": {
+   "video": "data/work/2026-12-10_osaka/crowd.mp4",
+   "t": 6
+  },
+  "rows": [
+   [
+    "日期",
+    "12/12（六）–12/13（日）",
+    "official"
+   ],
+   [
+    "地點",
+    "INTEX 大阪 5 號館",
+    "official"
+   ],
+   [
+    "時間",
+    "13:00 開場（台北 12:00）",
+    "official"
+   ]
+  ],
+  "note": "T1 在日本第一場大型見面會",
+  "rows_area": [
+   0.2,
+   0.54
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-10_osaka/k2_day1.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "第一天 12/12",
+  "bg_frame": {
+   "video": "data/work/2026-12-10_osaka/jersey.mp4",
+   "t": 4
+  },
+  "rows": [
+   [
+    "粉絲對抗賽",
+    "抽中的粉絲跟 T1 打",
+    "official"
+   ],
+   [
+    "場數",
+    "一天 4 場",
+    "report"
+   ],
+   [
+    "另外",
+    "選手訪談",
+    "report"
+   ]
+  ],
+  "note": "參賽資格：購票時報名、抽選中籤",
+  "rows_area": [
+   0.2,
+   0.54
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-10_osaka/k3_day2.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "第二天 12/13",
+  "bg_frame": {
+   "video": "data/work/2026-12-10_osaka/point.mp4",
+   "t": 10
+  },
+  "rows": [
+   [
+    "混編表演賽",
+    "T1 × 5 位日本實況主",
+    "official"
+   ],
+   [
+    "實況主",
+    "k4sen、yutapon 等",
+    "official"
+   ]
+  ],
+  "note": "T1 與日本實況主同隊混編",
+  "rows_area": [
+   0.2,
+   0.54
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-10_osaka/k4_watch.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "台灣怎麼看",
+  "bg_frame": {
+   "video": "data/work/2026-12-10_osaka/crowd.mp4",
+   "t": 16
+  },
+  "rows": [
+   [
+    "直播",
+    "SOOP 獨家",
+    "report"
+   ],
+   [
+    "頻道",
+    "SOOP 的 T1 官方頻道",
+    "report"
+   ],
+   [
+    "兩天",
+    "台北 12:00 起",
+    "official"
+   ]
+  ],
+  "note": "出處：主辦公告、韓媒 12/10 報導",
+  "rows_area": [
+   0.2,
+   0.54
+  ]
+ }
+]

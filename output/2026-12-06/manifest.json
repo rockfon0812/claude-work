@@ -1,0 +1,659 @@
+[
+  {
+    "name": "01_T1靈魂三選一_全員答案超真實",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\01_T1靈魂三選一_全員答案超真實\\short.mp4",
+    "seconds": 58,
+    "segments": 18,
+    "mode": "narrated",
+    "bgm": "Sneaky Snitch",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "LCK 官方 YouTube（2026-05-31）",
+        "data/work/2026-12-06_kr02/src/w1_2805.mp4"
+      ],
+      [
+        "LCK 官方 YouTube（2026-05-31）",
+        "data/work/2026-12-06_kr02/src/w1_heads_4.8.mp4"
+      ],
+      [
+        "LCK 官方 YouTube（2026-05-31）",
+        "data/work/2026-12-06_kr02/src/w2_2920.mp4"
+      ],
+      [
+        "LCK 官方 YouTube（2026-05-31）",
+        "data/work/2026-12-06_kr02/src/w3_2970.mp4"
+      ],
+      [
+        "LCK 官方 YouTube（2026-05-31）",
+        "data/work/2026-12-06_kr02/src/w3_pip17_62.8.mp4"
+      ],
+      [
+        "LCK 官方 YouTube（2026-05-31）",
+        "data/work/2026-12-06_kr02/src/w3_pip18_66.45.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "T1靈魂三選一|全員答案超真實",
+    "credit": "LCK 官方 YouTube（2026-05-31）",
+    "url": "data/work/2026-12-06_kr02/src/w1_2805.mp4",
+    "id": "youtube:P6XNKpeJQvs@2805.0",
+    "yt_title": "跟黃仁勳吃炸雞還是去漢江叫外送？Faker 喊餓秒選炸雞，Doran 當場叛變，Keria 慘被丟包！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.65,
+    "look": "meme",
+    "avg_seg": 3.2,
+    "callouts": 13,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 9,
+    "first_say": "三選一！你選哪個？"
+  },
+  {
+    "name": "01_T1紅牛盃兩勝一敗_Caps借給Faker",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\01_T1紅牛盃兩勝一敗_Caps借給Faker\\short.mp4",
+    "seconds": 53,
+    "segments": 4,
+    "mode": "narrated",
+    "bgm": "Wallpaper",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Caedrel / Red Bull Esports",
+        "data/work/2026-12-06_rb01/c1_stack.mp4"
+      ],
+      [
+        "Caedrel / Red Bull Esports",
+        "data/work/2026-12-06_rb01/c2_stack.mp4"
+      ],
+      [
+        "Caedrel / Red Bull Esports",
+        "data/work/rb01_src/mxt_c3.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb01/c4_stack.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "T1紅牛盃兩勝一敗|Caps借給Faker",
+    "credit": "Caedrel / Red Bull Esports",
+    "url": "data/work/2026-12-06_rb01/c1_stack.mp4",
+    "id": "youtube:MxtI-0Q18zw@3.4",
+    "yt_title": "T1 紅牛盃 2 勝 1 敗！Caps 現場借將幫 Faker 打輔助贏 G2，賽後笑認「完全不會韓文」？ #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "news",
+    "avg_seg": 13.2,
+    "callouts": 5,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 18,
+    "first_say": "T1兩勝一敗，Caps借給Faker"
+  },
+  {
+    "name": "02_打T1到一半_對手發Faker自拍",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\02_打T1到一半_對手發Faker自拍\\short.mp4",
+    "seconds": 34,
+    "segments": 3,
+    "mode": "narrated",
+    "bgm": "Monkeys Spinning Monkeys",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb02/c1_rb02.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb02/c2_rb02.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb02/c3_rb02.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "打T1到一半|對手發Faker自拍",
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "url": "data/work/2026-12-06_rb02/c1_rb02.mp4",
+    "id": "youtube:cPy4Am-I8Zg@34.0",
+    "yt_title": "打 T1 打到一半滑手機？對手竟然發了跟 Faker 的自拍，Caedrel 看到時間當場笑瘋！ #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "meme",
+    "avg_seg": 11.4,
+    "callouts": 3,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 16,
+    "first_say": "打T1一半，對手發Faker自拍"
+  },
+  {
+    "name": "03_Faker雷葛爾12殺_一句嚇傻Caedrel",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\03_Faker雷葛爾12殺_一句嚇傻Caedrel\\short.mp4",
+    "seconds": 51,
+    "segments": 4,
+    "mode": "narrated",
+    "bgm": "Five Armies",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb03/c1_rb03.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/cache/redbull_1206/Glj5DQ5jNOY.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb03/c3_rb03.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb03/c4_rb03.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Faker雷葛爾12殺|一句嚇傻Caedrel",
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "url": "data/work/2026-12-06_rb03/c1_rb03.mp4",
+    "id": "youtube:Glj5DQ5jNOY@0.0",
+    "yt_title": "Faker 打野雷葛爾 12 殺！賽後聊巴塞隆納氣氛一句「比世界賽還棒」嚇傻 Caedrel？ #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "classic",
+    "avg_seg": 12.8,
+    "callouts": 4,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 21,
+    "first_say": "Faker雷葛爾12殺，嚇傻Caedrel"
+  },
+  {
+    "name": "05_G2殺了自家Caps_還大喊好賺",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\05_G2殺了自家Caps_還大喊好賺\\short.mp4",
+    "seconds": 35,
+    "segments": 3,
+    "mode": "narrated",
+    "bgm": "Fluffing a Duck",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb05/c1_rb05.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb05/c2_rb05.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb05/c3_rb05.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "G2殺了自家Caps|還大喊好賺！",
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "url": "data/work/2026-12-06_rb05/c1_rb05.mp4",
+    "id": "youtube:eBbgrrEPkzY@221.0",
+    "yt_title": "G2 殺了自家 Caps 竟然全隊喊賺？Caps 賽後開玩笑自嘲「怕看起來像打假賽」！ #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "classic",
+    "avg_seg": 11.6,
+    "callouts": 4,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 15,
+    "first_say": "G2殺了自家Caps竟然喊賺！"
+  },
+  {
+    "name": "04_全場幫Peyz慶生_Oner像50歲老爸",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\04_全場幫Peyz慶生_Oner像50歲老爸\\short.mp4",
+    "seconds": 53,
+    "segments": 4,
+    "mode": "narrated",
+    "bgm": "Carefree",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb04/c1_rb04.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/cache/redbull_1206/Kqh_jk9lK4U.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb04/c3_rb04.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb04/c4_rb04.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "全場幫Peyz慶生|Oner像50歲老爸",
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "url": "data/work/2026-12-06_rb04/c1_rb04.mp4",
+    "id": "youtube:Kqh_jk9lK4U@16.5",
+    "yt_title": "巴塞隆納全場幫 Peyz 驚喜慶生！角落 Oner 舉機狂拍，Caedrel 笑虧「像 50 歲老爸」？ #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "elegant",
+    "avg_seg": 13.2,
+    "callouts": 4,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 12,
+    "first_say": "全場幫Peyz驚喜慶生！"
+  },
+  {
+    "name": "01_T1紅牛盃兩勝一敗_Caps借給T1",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\01_T1紅牛盃兩勝一敗_Caps借給T1\\short.mp4",
+    "seconds": 53,
+    "segments": 4,
+    "mode": "narrated",
+    "bgm": "Wallpaper",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Caedrel / Red Bull Esports",
+        "data/work/2026-12-06_rb01/c1_stack.mp4"
+      ],
+      [
+        "Caedrel / Red Bull Esports",
+        "data/work/2026-12-06_rb01/c2_stack.mp4"
+      ],
+      [
+        "Caedrel / Red Bull Esports",
+        "data/work/rb01_src/mxt_c3.mp4"
+      ],
+      [
+        "Caedrel Clips / Red Bull Esports",
+        "data/work/2026-12-06_rb01/c4_stack.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "T1紅牛盃兩勝一敗|Caps借給T1",
+    "credit": "Caedrel / Red Bull Esports",
+    "url": "data/work/2026-12-06_rb01/c1_stack.mp4",
+    "id": "youtube:MxtI-0Q18zw@3.4",
+    "yt_title": "T1 紅牛盃 2 勝 1 敗！Caps 現場借給 T1 打輔助贏 G2，賽後笑認「完全不會韓文」？ #Shorts",
+    "layout": "fill",
+    "zoom": 1.45,
+    "look": "news",
+    "avg_seg": 13.2,
+    "callouts": 5,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 15,
+    "first_say": "T1兩勝一敗，Caps借給T1"
+  },
+  {
+    "name": "01_T1躲貓貓笑瘋_Faker繪畫教室",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\01_T1躲貓貓笑瘋_Faker繪畫教室\\short.mp4",
+    "seconds": 58,
+    "segments": 2,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v3/s1_b1_robot.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v3/s1_b2_farm.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "T1躲貓貓笑瘋|Faker繪畫教室",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v3/s1_b1_robot.mp4",
+    "id": "youtube:idea5zqo020@934.0",
+    "yt_title": "金教練變身藍白機器人笑瘋 Faker！鬼貼臉找不到乳牛崩潰，Oner 怒喊：旺乎哥看台啦！ #Shorts",
+    "layout": "fill",
+    "zoom": 1.0,
+    "look": "classic",
+    "avg_seg": 28.8,
+    "callouts": 1,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "02_Faker神級偽裝_肉牌貓咪與生牛肉",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\02_Faker神級偽裝_肉牌貓咪與生牛肉\\short.mp4",
+    "seconds": 46,
+    "segments": 2,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v3/s2_b1_izakaya.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v3/s2_b2_steak.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Faker神級偽裝|肉牌貓咪與生牛肉",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v3/s2_b1_izakaya.mp4",
+    "id": "youtube:idea5zqo020@1109.8",
+    "yt_title": "這根本玩成精！Faker 變身居酒屋「肉」牌貓咪，結果頭頂掉漆破功；下一秒變「生牛肉」就在腳邊！ #Shorts",
+    "layout": "fill",
+    "zoom": 1.0,
+    "look": "meme",
+    "avg_seg": 23.1,
+    "callouts": 1,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "03_Keria狂刷破千分_Oner變身窗簾",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\03_Keria狂刷破千分_Oner變身窗簾\\short.mp4",
+    "seconds": 46,
+    "segments": 1,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v3/s3_b1_kitchen1k.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Keria狂刷破千分|Oner變身窗簾",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v3/s3_b1_kitchen1k.mp4",
+    "id": "youtube:idea5zqo020@565.2",
+    "yt_title": "把鬼當肥羊刷破 1,000 分！Keria 才剛得意就被抓，抬頭驚見 Oner 變身天花板窗簾！ #Shorts",
+    "layout": "fill",
+    "zoom": 1.0,
+    "look": "news",
+    "avg_seg": 46.1,
+    "callouts": 1,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "02_Faker神級偽裝掉漆",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\02_Faker神級偽裝掉漆\\short.mp4",
+    "seconds": 46,
+    "segments": 2,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v4/s2_b1_izakaya.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v4/s2_b2_steak.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Faker神級偽裝掉漆",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v4/s2_b1_izakaya.mp4",
+    "id": "youtube:idea5zqo020@1109.8",
+    "yt_title": "這根本玩成精！Faker 變身居酒屋「肉」牌貓咪，結果頭頂掉漆破功；下一秒變「生牛肉」就在腳邊！ #Shorts",
+    "layout": "fill",
+    "zoom": 1.0,
+    "look": "meme",
+    "avg_seg": 23.1,
+    "callouts": 1,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "03_Keria破千分Oner窗簾",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\03_Keria破千分Oner窗簾\\short.mp4",
+    "seconds": 46,
+    "segments": 1,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v4/s3_b1_kitchen1k.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Keria破千分Oner窗簾",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v4/s3_b1_kitchen1k.mp4",
+    "id": "youtube:idea5zqo020@565.2",
+    "yt_title": "把鬼當肥羊刷破 1,000 分！Keria 才剛得意就被抓，抬頭驚見 Oner 變身天花板窗簾！ #Shorts",
+    "layout": "fill",
+    "zoom": 1.0,
+    "look": "news",
+    "avg_seg": 46.1,
+    "callouts": 1,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "01_Faker繪畫教室笑瘋",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\01_Faker繪畫教室笑瘋\\short.mp4",
+    "seconds": 58,
+    "segments": 2,
+    "mode": "highlight",
+    "bgm": null,
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v4/s1_b1_robot.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/short_stack_v4/s1_b2_farm.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Faker繪畫教室笑瘋",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "url": "data/work/2026-12-06_chameleon/short_stack_v4/s1_b1_robot.mp4",
+    "id": "youtube:idea5zqo020@934.0",
+    "yt_title": "金教練變身藍白機器人笑瘋 Faker！鬼貼臉找不到乳牛崩潰，Oner 怒喊：旺乎哥看台啦！ #Shorts",
+    "layout": "fill",
+    "zoom": 1.0,
+    "look": "classic",
+    "avg_seg": 28.8,
+    "callouts": 1,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 0,
+    "first_say": null
+  },
+  {
+    "name": "01_Faker的繪畫教室_T1躲貓貓偽裝笑瘋",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-06\\gaming\\01_Faker的繪畫教室_T1躲貓貓偽裝笑瘋\\long.mp4",
+    "seconds": 262,
+    "segments": 35,
+    "mode": "narrated",
+    "bgm": "Carefree、Sneaky Snitch、Fluffing a Duck",
+    "aspect": "16:9",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/idea5zqo020.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v5_anim/an01_candy_rule.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_freeze/fz03_farm_cow.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_anim/an02_viewpoint1_farm.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_freeze/fz00_keria_table.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_freeze/fz02_oner_wall.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_freeze/fz01_beef.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_freeze/fz04_robot.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v5_anim/an03_viewpoint2_toy.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_freeze/fz05_meat_sign.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_freeze/fz06_paint_peel.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "data/work/2026-12-06_chameleon/v6_anim/an04_conclusion_vote.mp4"
+      ],
+      [
+        "T1 官方 YouTube（2026-12-06）",
+        "assets/outro/bear_outro_16x9.mp4"
+      ]
+    ],
+    "chapters": [
+      [
+        0.0,
+        "開場：喊第一次玩的 Faker，怎麼把 T1 躲貓貓玩成精？"
+      ],
+      [
+        17.73,
+        "第 5 名：糖果屋當鬼為何反而狂送分？"
+      ],
+      [
+        44.629999999999995,
+        "第 4 名：農場貼臉都抓不到人？"
+      ],
+      [
+        94.13,
+        "第 3 名：廚房破千分後還有哪兩大驚喜？"
+      ],
+      [
+        149.37,
+        "第 2 名：玩具屋誰笑翻全隊、誰又後來居上？"
+      ],
+      [
+        206.37,
+        "第 1 名壓軸：公認最強的偽裝撐得住嗎？"
+      ],
+      [
+        243.6,
+        "總結投票：誰才是 T1 繪畫教室偽裝冠軍？"
+      ]
+    ],
+    "start": 924,
+    "auto_window": false,
+    "title": "Faker的繪畫教室|T1躲貓貓偽裝笑瘋",
+    "credit": "T1 官方 YouTube（2026-12-06）",
+    "url": "data/work/idea5zqo020.mp4",
+    "id": "youtube:idea5zqo020@924.2",
+    "yt_title": "你能 3 秒找到 Faker 嗎？熊博士拆解 T1 繪畫教室 5 大神級偽裝排行，連隊友都說絕對找不到！",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "look": "classic",
+    "avg_seg": 7.5,
+    "callouts": 0,
+    "fx": [
+      "none"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 602,
+    "first_say": "T1七人躲貓貓，依難度與反應排五強！"
+  }
+]

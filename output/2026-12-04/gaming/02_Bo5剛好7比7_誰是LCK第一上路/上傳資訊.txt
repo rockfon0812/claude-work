@@ -1,0 +1,41 @@
+【YouTube Shorts】
+標題：生涯 Bo5 剛好 7 比 7 平手！Zeus 回 T1、Kiin 接管 HLE，2027 誰才是 LCK 第一上路？ #Shorts
+說明：
+Zeus 和 Kiin 誰才是 LCK 第一上路？翻開 Leaguepedia 官方賽事資料庫全生涯交手紀錄，結果比想像更戲劇化！
+
+・總交手紀錄：兩人共打 120 局（Zeus 51 勝 vs Kiin 69 勝）、39 個系列賽，整體其實是 Kiin 以 24 勝 15 敗領先。
+・五戰三勝 Bo5：14 次對決竟然剛好 7 比 7 完全平手！2022 至 2025 年初 Zeus 先拉出 7 勝 1 敗，但從 2025 年中開始，Kiin 靠著 2025 LCK 決賽、2025 世界賽八強與 2026 LCK 季後賽等戰役，一口氣打出 Bo5 六連勝追平。
+・榮譽對比：22 歲的 Zeus 手握兩座世界賽冠軍（2023、2024 T1）；27 歲的 Kiin 統治國內賽場，卻至今獨缺一座世界賽獎盃。
+・2027 同年換隊：T1 官宣 Zeus 回家重返老東家，HLE 則以高空跳傘官宣 Kiin 空降接管他在 HLE 的上路位置！
+
+資料來源：Leaguepedia 官方賽事資料庫（ScoreboardPlayers）、T1 官方《Welcome Back Home, Zeus》（https://www.youtube.com/watch?v=gfVF1LRvluY）、Gen.G 官方《Thank You, Kiin》（https://www.youtube.com/watch?v=PbUKlL4CmVc）、LoL Esports 2025 世界賽宣傳片（https://www.youtube.com/watch?v=yZKi0i1aA7U）、HLE 官方《HLE OFFICIAL #2》（https://www.youtube.com/watch?v=HC1UHGlhjt0）、韓媒 Inven（news=323842、323897）。旁白為 AI 語音，資訊截至 2026-12-04。
+
+延伸看：T1 Zeus回家了，明年誓言為LCK討回顏面!（https://www.youtube.com/watch?v=Vsz2fNrdR58）
+訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！
+原出處：T1 官方 YouTube（2023–2024 世界賽）
+https://www.youtube.com/watch?v=gfVF1LRvluY
+音樂：Crossing the Chasm — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#Shorts #英雄聯盟 #LOL #LCK #T1 #HLE #Zeus #Kiin #電競科普
+
+【TikTok】
+文案：
+生涯 Bo5 剛好 7 比 7 平手！Zeus 回 T1、Kiin 接管 HLE，2027 誰才是 LCK 第一上路？ #Shorts #英雄聯盟 #LOL #LCK #T1 #HLE #Zeus #Kiin #電競科普
+（來源：T1 官方 YouTube（2023–2024 世界賽）｜音樂：Crossing the Chasm — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：51 秒｜片段數：18｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+
+【自查】（fix1 依 docs/reviews/2026-12-04_kr-lol.md 修 3 項並 --reuse 重算）
+- 修改項目（其餘未動）：① 第 12 段旁白改「最扯的是2027年，兩人同一年官宣換隊！」；② 數據卡 c2_2027_swap.png 第 3 行改「2027｜Zeus回T1、Kiin接HLE」並重出圖；③ 拿掉第 6 段 callout「2025 世界賽」。
+- 長度與規格：51.3s（esports_lore std 48–55s，≤58s）、18 段、look=impact（黃底黑字 3 秒開頭大標）、sub_font=rounded 逐詞白字黑框無黑底字幕（word_y=0.78）、配樂 epic/Crossing the Chasm（bgm_volume=0.95、全片原音靜音）、白閃 3 次、無進度條、無片尾。
+- 技術音訊：say_check 全過、gap_check=0、audio_check 0 死寂段／片尾 2s -20.3 dB、ebur128 I=-14.6 LUFS / LRA=3.4 LU / True Peak=-1.4 dBFS。
+- 轉換元素與 A/B：series=esports_lore、cover.tag=「電競科普」（#3B82F6，雙拼設計封面清晰不壓臉）、E1=A（第 12 段 72% 安全區 y=0.23 放 9 字亮藍跳字「看長片，訂閱熊博士」）、E3=A（12-05 奇數日，置頂投票交 Growth Ops）、說明欄已含「延伸看（Vsz2fNrdR58）」與訂閱兩行及全部官方來源。
+- 事實關與念法確認：整體系列賽 Kiin 24:15、五戰三勝的 BO5、獎盃僅提兩項、未動🔒鎖定念法，所有舊畫面皆標註年份。
+- listen.py --file short.mp4（zh）驗收：35.0–39.4s 辨識「對扯的是二零二七年／兩人同一年官宣換隊」準確無誤，其餘全段數據、BO5、Kiin、還沒（還梅）、回到 T1、HLE 與第 8 勝均正常。
+- 52 格重抽 sheet.jpg、c2_2027_swap.png 與 cover.jpg 目視確認：00:15–18 第 6 段已無「2025 世界賽」角標、00:35–38 數據卡第 3 行清晰顯示「2027 Zeus回T1、Kiin接HLE」且無貼邊無撞字。
+- 待人耳確認：配樂與旁白音量平衡、Kiin 鎖定念法與循環接點。

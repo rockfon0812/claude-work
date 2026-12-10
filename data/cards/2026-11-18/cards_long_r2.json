@@ -1,0 +1,7 @@
+[
+  {"out": "data/cards/2026-11-18/flip_1.png", "title": "到期 ≠ 離隊", "scale": 1.1, "rows": [["前例", "2025：Canyon 合約到期", "report"], ["續約", "隔天早上就和 GEN 續約", "report"]], "note": "出處：Inven Global 2025-11-18"},
+  {"out": "data/cards/2026-11-18/count_2.png", "title": "開市第一天（11/17）", "rows": [["加盟", "明星選手「加盟」官方公告：0 條", "none"]], "note": "統計到台灣時間 11/18 上午；Zeus、Kanavi、Doran、ShowMaker 所屬隊伍都還沒公告"},
+  {"out": "data/cards/2026-11-18/t1_coach.png", "title": "T1 監督", "scale": 0.85, "rows": [["報導", "Roach 有望回 T1 當監督（Inven 獨家）", "report"], ["報導", "2023、2024 T1 兩連霸時的教練；今年 8 月退伍", "report"], ["未公告", "T1 還沒公告", "none"]], "note": "出處：Inven 2026-11-17"},
+  {"out": "data/cards/2026-11-18/canyon_rumor.png", "title": "網友在傳（聽聽就好）", "rows": [["傳聞", "HLE 接觸過 Canyon（匿名爆料，未證實）", "rumor"]], "note": "源頭：韓國 YouTube 頻道轉述匿名爆料者（11/17）；沒有媒體證實"},
+  {"out": "data/cards/2026-11-18/reveal.png", "title": "到今天為止", "scale": 1.3, "rows": [["傳聞", "Zeus 回 T1 ＝ 傳聞", "rumor"]], "note": "源頭是匿名微博；外媒陸續跟進，T1、HLE 都還沒公告（截至台灣時間 11/18 晚間）"}
+]

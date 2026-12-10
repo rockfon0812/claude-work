@@ -1,0 +1,107 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+8%",
+    "id": "youtube:l6Z2e4STbKY@t1_civil_war_v2",
+    "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+    "credit": "T1 Stream（YouTube @CN SoloMid）",
+    "title": "T1世紀內戰|Faker帶Peyz欺負Oner和Keria",
+    "design": "v2 修正 AI 配音語速（+6% 搭配 YunjianNeural 更自然）、修正中英空格造成的斷句卡頓，並統一改用台灣官方英雄譯名「厄薩斯」（Aatrox）。保留百萬觀看快切節奏、0 張靜態卡與 T1 原聲反應。",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "focus": 0.5,
+    "bgm": "funny/Fluffing a Duck",
+    "bgm_volume": 0.30,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 613.0,
+        "end": 618.3,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @CN SoloMid）",
+        "mute": false,
+        "vol": 0.45,
+        "say": "T1世紀內戰！Oner打到懷疑人生，直接崩潰大喊！",
+        "callout": {"text": "T1 世紀內戰失和？！", "at": 0.2, "dur": 2.4, "y": 0.70},
+        "sfx": [{"name": "pop", "at": 0.0}, {"name": "boom", "at": 0.2}],
+        "note": "冷開場：615s Oner 滿臉懷疑人生特寫大臉（前 3 秒強視覺反差）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 0.5,
+        "end": 9.7,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @CN SoloMid）",
+        "mute": false,
+        "vol": 0.45,
+        "say": "原本只是韓服菁英排位，Oner一進讀取就傻眼，自家Keria在同隊，對面竟然撞到Faker跟新隊友Peyz！",
+        "callout": {"text": "Faker+Peyz VS Oner+Keria", "at": 0.3, "dur": 2.6, "y": 0.70},
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "開局讀取畫面：Oner 看到撞車 Faker 與 Peyz"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 13.8,
+        "end": 24.0,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @CN SoloMid）",
+        "mute": false,
+        "vol": 0.45,
+        "say": "更爆笑的是，Keria以為在大師場，手滑鎖了厄薩斯輔助！Oner問他幹嘛選這隻，Keria只能無奈說，這把寄了！",
+        "callout": {"text": "Keria：我手滑鎖厄薩斯", "at": 0.3, "dur": 2.6, "y": 0.70},
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "Keria 搞笑自首選錯厄薩斯輔助"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 324.2,
+        "end": 333.4,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @CN SoloMid）",
+        "mute": false,
+        "vol": 0.45,
+        "say": "進場果然變成單方面霸凌！Peyz跟Faker河道聯手追殺，Oner瘋狂怪下路，直喊根本沒法玩！",
+        "callout": {"text": "Peyz＋Faker 聯手霸凌！", "at": 0.3, "dur": 2.6, "y": 0.70},
+        "sfx": [{"name": "boom", "at": 0.3}],
+        "note": "河道團戰雙視角：Peyz＋Faker 聯手制裁 Oner"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 596.8,
+        "end": 609.8,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @CN SoloMid）",
+        "mute": false,
+        "vol": 0.50,
+        "say": "最高潮來了！Faker安妮草叢一套秒殺Oner！Oner怒吼，哥你幹嘛，安妮怎麼這麼痛！你看右下角老李，欺負完自己打野竟然笑超開心！",
+        "callout": {"text": "Faker 秒殺 Oner 笑開花！", "at": 0.4, "dur": 2.8, "y": 0.70},
+        "sfx": [{"name": "boom", "at": 0.4}],
+        "note": "0.65 全場最高重播熱度：Faker 秒殺 Oner 雙人表情超反差"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l6Z2e4STbKY",
+        "start": 670.5,
+        "end": 680.9,
+        "transition": "cut",
+        "credit": "T1 Stream（YouTube @CN SoloMid）",
+        "mute": false,
+        "vol": 0.45,
+        "say": "最後Oner崩潰苦笑，直喊自己快瘋了！這場T1內戰，你站Faker配Peyz，還是Oner配Keria？留言告訴我！",
+        "sfx": [{"name": "ding", "at": 0.4}],
+        "note": "爆笑收尾：Oner 崩潰大笑＋二選一互動投票"
+      }
+    ],
+    "emphasis": ["T1", "世紀內戰", "Faker", "Peyz", "Oner", "Keria", "厄薩斯輔助", "秒殺", "笑得超開心"],
+    "facts": [
+      "實況來源：YouTube @CN SoloMid（l6Z2e4STbKY，29 萬觀看，含官方人工 zh-TW 字幕，2026-06-01 上傳）。",
+      "全部英雄名稱改用台灣官方譯名（厄薩斯、安妮），配音已修正斷句與中英空格卡頓。"
+    ],
+    "yt_title": "T1韓服世紀內戰失和？！Faker帶新隊友Peyz聯手霸凌Oner和Keria，老李秒殺自家打野竟然笑開花！ #shorts #lol #t1 #faker",
+    "description": "T1 最爆笑的韓服菁英世紀內戰！原本只是普通排位，Oner 一進讀取就傻眼發現自家 Keria 手滑鎖了厄薩斯輔助，對面竟然還撞到 Faker 跟新隊友 Peyz！結果 Faker 草叢安妮一套直接把 Oner 秒殺還笑得超開心！\n（旁白為 AI 語音；實況精華來源：T1 Stream／YouTube @CN SoloMid。）",
+    "hashtags": ["英雄聯盟", "LOL", "T1", "Faker", "Peyz", "Oner", "Keria", "厄薩斯", "Shorts"]
+  }
+]

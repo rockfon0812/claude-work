@@ -1,0 +1,1721 @@
+[
+  {
+    "aspect": "16:9",
+    "max_seconds": 600,
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+10%",
+    "id": "youtube:pVou5L2Fw4Y@162",
+    "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+    "credit": "T1／Sheep Esports／THIRD／LCK／Lolmin Ilbo／YouTube 新聞頻道",
+    "title": "Zeus 回 T1 了嗎？|2027 LCK 轉會期開市整理",
+    "design": "長片整支 v5：一個完整句子＝一個 say、跨 2–3 鏡；同句內一律 cut、白閃只在『揭曉』『到期≠離隊』兩處，換章用 dip，whoosh 只在換章／換話題。配樂：開場 epic/Crossing the Chasm → 規則～CH3 upbeat/Life of Riley（Zeus 原話段 calm/Deliberate Thought）→ CH4 epic/Heroic Age（ShowMaker 原話 calm/Inspired）→ 結尾回 Crossing the Chasm。數據卡與人物畫面交替，卡片最多連 2 張。",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.9,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 162.0,
+        "end": 165.2,
+        "transition": "cut",
+        "zoom": 1.12,
+        "focus": 0.5,
+        "focus_y": 0.45,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "兩年前，T1對Zeus說了謝謝；那時，他們剛連拿兩座世界冠軍。",
+        "note": "T1 告別卡 THANK YOU ZEUS，Zeus 抱獎盃（靜態圖，四周細黑邊）；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音",
+        "fx": "zoomin",
+        "chapter": "開場",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 150.6,
+        "end": 153.2,
+        "transition": "cut",
+        "zoom": 1.1,
+        "focus": 0.45,
+        "focus_y": 0.4,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 白 T 抱世界賽獎盃微笑，背板 WORLD CHAMPIONS（150 起換鏡）；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音",
+        "fx": "zoomout",
+        "callout": {
+          "text": "世界賽二連霸",
+          "at": 0.3,
+          "dur": 1.9,
+          "y": 0.68
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 9.5,
+        "end": 12.3,
+        "transition": "cut",
+        "zoom": 1.75,
+        "focus": 0.533,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "say": "之後Zeus去了HLE，Doran則從HLE來到T1，兩個上路互換了隊伍。",
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音靜音",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 17.1,
+        "end": 20.6,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.55,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "Doran 正面近景（T1 外套），16 秒是片頭所以從 17.1 起；THIRD 新聞頻道畫面；zoom 1.45 以上、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音",
+        "callout": {
+          "text": "上路互換",
+          "at": 1.4,
+          "dur": 1.8,
+          "y": 0.68
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 1.4
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-11-18/expire.png",
+        "seconds": 3.4,
+        "transition": "cut",
+        "say": "兩年後，兩人的合約，在同一天到期。",
+        "note": "自製數據卡 expire",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 104.2,
+        "end": 107.6,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.62,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "say": "台灣時間11月17號早上8點，LCK自由市場正式開門。",
+        "note": "Zeus 坐比賽席雙手抵嘴（HLE 外套）；THIRD 新聞頻道畫面；zoom 1.45 以上、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音",
+        "fx": "zoomout",
+        "callout": {
+          "text": "11/17 08:00",
+          "at": 0.3,
+          "dur": 2.4,
+          "y": 0.68
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 47.6,
+        "end": 50.4,
+        "transition": "cut",
+        "zoom": 1.75,
+        "focus": 0.533,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音靜音",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 100.3,
+        "end": 102.6,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "say": "所有人都在問：Zeus，到底回T1了嗎？",
+        "note": "Zeus 背影 ZEUS 10 揮手；THIRD 新聞頻道畫面；zoom 1.45 以上、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 0.0
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 108.0,
+        "end": 111.2,
+        "transition": "cut",
+        "zoom": 1.9,
+        "focus": 0.578,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音靜音",
+        "fx": "zoomin",
+        "callout": {
+          "text": "HLE → T1？",
+          "at": 0.4,
+          "dur": 2.4,
+          "y": 0.7
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.4
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-11-18/teaser_r5.png",
+        "seconds": 3.0,
+        "transition": "cut",
+        "say": "是官方、報導，還是傳聞？這支影片，只講查得到的。",
+        "note": "自製數據卡 teaser_r5",
+        "source_text": "無（自製卡）",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          },
+          {
+            "name": "ding",
+            "at": 0.8
+          },
+          {
+            "name": "ding",
+            "at": 1.4
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 97.0,
+        "end": 100.4,
+        "transition": "cut",
+        "zoom": 1.75,
+        "focus": 0.533,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音靜音",
+        "fx": "zoomout",
+        "callout": {
+          "text": "只講查得到的",
+          "at": 0.5,
+          "dur": 2.4,
+          "y": 0.7
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.5
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-11-18/rule_2.png",
+        "seconds": 3.4,
+        "transition": "dip",
+        "say": "合約在台灣時間17號早上7點59分到期，一分鐘後，8點開市。",
+        "note": "自製數據卡 rule_2",
+        "source_text": "無（自製卡）",
+        "chapter": "規則",
+        "bgm": "upbeat/Life of Riley",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.9
+          }
+        ],
+        "callout": {
+          "text": "UTC≠台灣時間",
+          "at": 0.9,
+          "dur": 2.4,
+          "color": "rumor",
+          "y": 0.7
+        }
+      },
+      {
+        "image": "data/cards/2026-11-18/rule_3.png",
+        "seconds": 2.4,
+        "transition": "cut",
+        "note": "自製數據卡 rule_3",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YgciMyEHT-0",
+        "start": 8.0,
+        "end": 10.8,
+        "transition": "cut",
+        "zoom": 1.8,
+        "focus": 0.1,
+        "focus_y": 0.65,
+        "credit": "YouTube 新聞頻道（影片 YgciMyEHT-0）",
+        "mute": true,
+        "say": "開市才一分鐘，GEN官方已經公告：Kiin、Canyon合約結束，成為自由球員。",
+        "note": "GEN THANK YOU KIIN／CANYON、KT FAREWELL EFFORT 公告圖（11 秒淡出）；新聞影片裡的官方公告圖，只取公告圖、裁掉韓文字卡",
+        "source_text": "原音靜音",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=BpO1u-s2JUg",
+        "start": 27.8,
+        "end": 30.0,
+        "transition": "cut",
+        "zoom": 1.15,
+        "focus": 0.5,
+        "focus_y": 0.615,
+        "credit": "YouTube Lolmin Ilbo",
+        "mute": true,
+        "note": "27.8–30 Kiin 頭頂較低，裁切上緣 0.08 不貼頂；Kiin 正面（GEN 外套），世界賽採訪；裁掉上緣韓文字幕與浮水印",
+        "source_text": "原音靜音",
+        "callout": {
+          "text": "官方｜GEN 官方 X",
+          "at": 0.1,
+          "dur": 2.0,
+          "color": "official",
+          "y": 0.72
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.1
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3812.0,
+        "end": 3814.0,
+        "transition": "cut",
+        "zoom": 2.6,
+        "focus": 0.76,
+        "focus_y": 1.0,
+        "credit": "YouTube Cielo-聯盟精華（官方轉播）",
+        "mute": true,
+        "note": "第 2 輪換：決賽第四局右下選手鏡頭 CANYON 名牌（3810–3814 peek 確認），推近右下、裁掉小地圖；取代 U9Vm 40.3 第二次出現",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/level_3.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "我們把消息分成三級：官方、報導、傳聞。",
+        "note": "自製數據卡 level_3",
+        "source_text": "無（自製卡）",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 1.4
+          },
+          {
+            "name": "ding",
+            "at": 2.0
+          },
+          {
+            "name": "ding",
+            "at": 2.6
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-11-18/t1_r5.png",
+        "seconds": 5.4,
+        "transition": "cut",
+        "say": "11月19號T1送別Doran，20號DK官方宣布簽下Doran與Kanavi。",
+        "note": "自製數據卡 t1_r5",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 21.3,
+        "end": 22.9,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "T1 五人穿隊服站台上（23 秒換 Faker 背影）；THIRD 新聞頻道畫面；zoom 1.45 以上、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/count_2_r4.png",
+        "seconds": 4.2,
+        "transition": "cut",
+        "say": "開市頭兩天，明星選手的加盟官方公告，是零條。",
+        "note": "自製數據卡 count_2",
+        "source_text": "無（自製卡）",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 0.2
+          },
+          {
+            "name": "boom",
+            "at": 2.4
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 100.4,
+        "end": 103.4,
+        "transition": "cut",
+        "zoom": 1.75,
+        "focus": 0.533,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "say": "那Zeus呢？我們從頭查起。",
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音靜音",
+        "fx": "zoomin"
+      },
+      {
+        "image": "data/cards/2026-11-18/z_1.png",
+        "seconds": 3.6,
+        "transition": "dip",
+        "say": "先看Zeus本人。Inven報導，世界賽前，他拒絕了HLE的提前續約。",
+        "note": "自製數據卡 z_1",
+        "source_text": "無（自製卡）",
+        "chapter": "Zeus",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 100.1,
+        "end": 102.6,
+        "transition": "cut",
+        "zoom": 1.6,
+        "focus": 0.5,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "第 2 輪換：Zeus 背影 ZEUS 10 揮手（HLE 白外套；99.3 起這一鏡，peek 0.5 秒確認）；修改單建議的 98.0–99.3 是 Zeus 舞台微笑另一鏡，頭頂在畫面最上緣、裁標籤會切到眼睛，所以不用；這一鏡全片只在 #7 與這裡",
+        "source_text": "原音靜音",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+        "start": 2041.0,
+        "end": 2045.3,
+        "transition": "cut",
+        "zoom": 1.3,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "say": "HLE說還在談；結果，世界賽止步瑞士輪。",
+        "note": "第 2 輪換：WORLDS 2026 瑞士輪 BLG 14–3 HLE 結算畫面（2040–2056 同一畫面，peek 確認），推近上緣比分列；取代糊掉的 THIRD 104.4",
+        "source_text": "原音靜音",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 15.6,
+        "end": 18.9,
+        "transition": "cut",
+        "zoom": 1.4,
+        "focus": 0.3,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "say": "淘汰後，他在採訪裡這樣說：",
+        "note": "訪問者提問時 Zeus 站著聽；Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 19.0,
+        "end": 22.6,
+        "transition": "cut",
+        "zoom": 1.75,
+        "focus": 0.533,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "note": "Zeus 原音 19–41（listen.py 韓文辨識，與人工字幕一致）；Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 2.5,
+        "bgm": "calm/Deliberate Thought",
+        "callout": {
+          "text": "Zeus 原話",
+          "at": 0.2,
+          "dur": 1.6,
+          "y": 0.18
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 22.6,
+        "end": 26.0,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.4,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 2.5
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 26.0,
+        "end": 29.6,
+        "transition": "cut",
+        "zoom": 1.9,
+        "focus": 0.578,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 2.5
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 29.6,
+        "end": 33.0,
+        "transition": "cut",
+        "zoom": 1.6,
+        "focus": 0.467,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 2.5
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 33.0,
+        "end": 37.0,
+        "transition": "cut",
+        "zoom": 1.75,
+        "focus": 0.533,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 2.5
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 37.0,
+        "end": 41.0,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.4,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 2.5,
+        "fx": "zoomin"
+      },
+      {
+        "image": "data/cards/2026-11-18/z_2.png",
+        "seconds": 4.3,
+        "transition": "cut",
+        "say": "他的HLE合約16號到期，開市當天卻沒公告。",
+        "note": "自製數據卡 z_2（第 2 輪：Sheep 44–48 拿掉，整句收在這張卡）",
+        "source_text": "無（自製卡）",
+        "bgm": "upbeat/Life of Riley",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YgciMyEHT-0",
+        "start": 137.8,
+        "end": 141.6,
+        "transition": "cut",
+        "zoom": 2.4,
+        "focus": 0.0,
+        "focus_y": 0.4,
+        "credit": "YouTube 新聞頻道（影片 YgciMyEHT-0）",
+        "mute": true,
+        "say": "那天只送走教練團，選手一則都沒有。",
+        "note": "第 2 輪換：HLE 官方『THANK YOU Farewell』公告圖（Homme、Shin；選題單 F9 evidence，peek 137–141 確認），只取左側公告圖、裁掉右側韓文字卡與下緣字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/hle_zeus.png",
+        "seconds": 4.3,
+        "transition": "cut",
+        "say": "直到19號早上，HLE才發出：THANK YOU, ZEUS。",
+        "note": "第 3 輪新增：自製數據卡 hle_zeus（HLE 官方 X 11/19 08:21 與 Zeus 合約結束；X 上的告別圖無法下載，用數據卡）",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-11-18/hle.png",
+        "seconds": 3.6,
+        "transition": "cut",
+        "say": "一個多小時後，隊長Kanavi也合約結束。",
+        "note": "自製數據卡 hle（第 3 輪改：HLE 送走了誰？11/17 教練團、11/19 Zeus、Kanavi，全部官方 X）",
+        "source_text": "無（自製卡）",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 22.5,
+        "end": 25.4,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "接著是傳聞：外媒說Zeus已和T1談好兩年加一年，原本預計17號公告。",
+        "note": "Zeus 穿 T1 隊服坐在紅色 T1 標誌前（22–25 同一鏡）；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 40.0,
+        "end": 42.0,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 背面 ZEUS 隊服（2022）；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 10.0,
+        "end": 11.8,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 練習生時期近景；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 103.2,
+        "end": 104.1,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "很多人開始想像：兩連霸的上路，要回來了？",
+        "note": "T1 舉獎盃，ZEUS 隊服背面；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 109.2,
+        "end": 111.0,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 拿麥克風（世界賽）；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 124.0,
+        "end": 125.8,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "場館大螢幕 Zeus 與獎盃；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/chain_1.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "但我們往回追：外媒的消息來源，只寫『內部人士』。",
+        "note": "自製數據卡 chain_1",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "image": "data/cards/2026-11-18/chain_2.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "再往前，源頭是11月15號的一則匿名微博；更早，只是韓國論壇的傳言。",
+        "note": "自製數據卡 chain_2",
+        "source_text": "無（自製卡）",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 82.3,
+        "end": 84.6,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 比賽席（T1 時期，嵌框畫面）；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 21.3,
+        "end": 22.9,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "say": "到18號，都還沒有韓媒用自己的消息來源報導，條件也沒有獨立證實。",
+        "note": "THIRD 新聞頻道畫面；zoom 1.45 以上、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 67.0,
+        "end": 69.4,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 受訪（T1 外套）；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 115.2,
+        "end": 117.0,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "Zeus 戴耳機近景；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/t1_reply.png",
+        "seconds": 3.8,
+        "transition": "cut",
+        "say": "韓媒去問T1，T1只說：Zeus的合約如果確定，會另外公告。",
+        "note": "自製數據卡 t1_reply",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 49.0,
+        "end": 50.6,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "ZEUS 背影走在通道；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/reveal.png",
+        "seconds": 4.5,
+        "transition": "flash",
+        "say": "答案在19號早上更新：HLE官方，已經送走Zeus。",
+        "note": "自製數據卡 reveal",
+        "source_text": "無（自製卡）",
+        "chapter": "揭曉",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 165.5,
+        "end": 169.5,
+        "transition": "cut",
+        "zoom": 1.12,
+        "focus": 0.5,
+        "focus_y": 0.45,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "回T1，也從傳聞升級成報導：Sheep說是三年約，但T1還沒公告。",
+        "note": "THANK YOU ZEUS 告別卡（165–171 同一張靜態圖）；T1 官方 2024 Zeus 告別片；第 2 輪旁白加 esportnow 11-18 跟進（總監 19:00 查 X：T1、HLE 仍無 Zeus 公告）",
+        "source_text": "原音靜音",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 13.7,
+        "end": 15.6,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "第 2 輪換：Zeus 穿 T1 紅色隊服＋黑羽絨外套走進練習室（13–15.9 同一鏡，peek 確認）；修改單建議的 11.0–13.3 和 #38（10–11.8）是同一鏡、12.5 起低頭糊掉，所以改用下一鏡；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 17.1,
+        "end": 20.6,
+        "transition": "dip",
+        "zoom": 1.9,
+        "focus": 0.55,
+        "focus_y": 0.4,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "say": "那Zeus真回T1的話，Doran呢？",
+        "note": "THIRD 新聞頻道畫面；zoom 1.45 以上、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音",
+        "chapter": "T1 上路",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=EZC69nAoOMs",
+        "start": 604.3,
+        "end": 607.6,
+        "transition": "cut",
+        "zoom": 1.6,
+        "focus": 1.0,
+        "focus_y": 0.3,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "say": "四強，T1以1比3輸BLG。",
+        "note": "LCK 官方轉播 T1 vs BLG 四強結束，BLG 選手擁抱；左下 3-1 字卡裁掉，改用自己的跳字",
+        "source_text": "原音靜音",
+        "callout": {
+          "text": "BLG 3-1 T1",
+          "at": 0.3,
+          "dur": 2.0,
+          "y": 0.3
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "image": "data/cards/2026-11-18/t1_roster_r5.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "Sheep報導的T1 2027陣容：Zeus、Oner、Faker、Peyz、Keria，沒有Doran。",
+        "note": "自製數據卡 t1_roster_r5",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=EZC69nAoOMs",
+        "start": 582.0,
+        "end": 584.4,
+        "transition": "cut",
+        "zoom": 2.6,
+        "focus": 0.13,
+        "focus_y": 1.0,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "note": "第 2 輪換：四強 T1 vs BLG 第四局，左下選手鏡頭 DORAN 名牌（580–585 peek 確認），推近左下；取代 THIRD 21.3 第三次出現",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 24.2,
+        "end": 25.6,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "Faker 背影 FAKER（24 秒）；THIRD 新聞頻道畫面；zoom 1.45 以上、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/t1_r5.png",
+        "seconds": 4.4,
+        "transition": "cut",
+        "say": "19號T1送別Doran，20號他官宣加入DK；Zeus加入，T1還沒公告。",
+        "note": "自製數據卡 t1_r5",
+        "source_text": "無（自製卡）",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 93.0,
+        "end": 95.4,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "Faker 站在比賽席旁（THIRD『페이커 인터뷰』段落）；THIRD 新聞頻道畫面；zoom 1.45 以上、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/t1_coach.png",
+        "seconds": 3.8,
+        "transition": "cut",
+        "say": "教練這邊，Inven獨家報導：Roach有望回T1當監督。",
+        "note": "自製數據卡 t1_coach",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 148.1,
+        "end": 149.5,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "2024 世界賽頒獎舞台遠景；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 154.3,
+        "end": 156.6,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "say": "他是T1 2023、2024兩連霸時的教練，今年8月才退伍。",
+        "note": "Zeus 抱獎盃（另一角度）；T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 30.0,
+        "end": 31.8,
+        "transition": "cut",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "第 2 輪換：2026 世界賽 T1 五人站在台上（31 秒鞠躬；peek 確認）；THIRD 畫面，zoom 1.45、focus_y 0.47 裁掉左上標誌與下緣韓文字幕條",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vfkLAOq-bxA",
+        "start": 32.1,
+        "end": 33.4,
+        "transition": "cut",
+        "zoom": 1.75,
+        "focus": 0.35,
+        "focus_y": 0.47,
+        "credit": "YouTube THIRD",
+        "mute": true,
+        "note": "第 2 輪換：T1 五人站台另一角度（32 秒起、33 秒轉身離台；34 秒是韓文黑卡所以 33.4 收）；zoom 1.75 推近",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/t1_roster_r5.png",
+        "seconds": 3.9,
+        "transition": "cut",
+        "say": "T1的上路，報導是Zeus；官方，還是問號。",
+        "note": "第 2 輪換：自製數據卡 t1_roster_r5 第二次（上路『?』）；取代 THIRD Doran 17–20.6 第三次出現",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+        "start": 652.0,
+        "end": 653.8,
+        "transition": "dip",
+        "zoom": 1.05,
+        "focus": 0.5,
+        "focus_y": 0.5,
+        "credit": "YouTube Gen.G Esports（官方）",
+        "mute": true,
+        "say": "再看亞軍GEN：決賽1比3輸給BLG。",
+        "note": "GEN 選手在選手席，左下 WORLDS GRAND FINAL GEN 1:3 BLG 字卡；GEN 官方決賽幕後",
+        "source_text": "原音靜音",
+        "chapter": "GEN 上野",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3979.3,
+        "end": 3981.6,
+        "transition": "cut",
+        "zoom": 1.05,
+        "focus": 0.5,
+        "focus_y": 0.3,
+        "credit": "YouTube Cielo-聯盟精華（官方轉播）",
+        "mute": true,
+        "note": "決賽後 GEN 選手在選手席，外套背面 KIIN、CANYON、CHOVY、RULER",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/gen_1.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "開市第一天，Kiin、Canyon就都成了自由球員。",
+        "note": "自製數據卡 gen_1",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3802.0,
+        "end": 3804.2,
+        "transition": "cut",
+        "zoom": 2.6,
+        "focus": 0.76,
+        "focus_y": 1.0,
+        "credit": "YouTube Cielo-聯盟精華（官方轉播）",
+        "mute": true,
+        "note": "第 2 輪換：決賽第四局右下選手鏡頭 KIIN 名牌（3800–3808 peek 確認），推近右下、裁掉小地圖與左下 Red Bull 廣告；取代 Kiin 採訪第二次出現",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=U9VmBYCPhdc",
+        "start": 40.3,
+        "end": 43.3,
+        "transition": "cut",
+        "zoom": 1.1,
+        "focus": 0.45,
+        "focus_y": 0.0,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "say": "GEN感謝Kiin一直穩定帶隊，也說會記得和Canyon一起寫下的榮耀。",
+        "note": "Canyon 正面持麥（GEN 外套），LCK 官方採訪",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=U9VmBYCPhdc",
+        "start": 43.3,
+        "end": 46.5,
+        "transition": "cut",
+        "zoom": 1.3,
+        "focus": 0.5,
+        "focus_y": 0.0,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "note": "Canyon 正面持麥（GEN 外套），LCK 官方採訪",
+        "source_text": "原音靜音",
+        "fx": "zoomin"
+      },
+      {
+        "image": "data/cards/2026-11-18/gen_1.png",
+        "seconds": 3.6,
+        "transition": "cut",
+        "say": "同一天，GEN也公告教練Lyn、Nova和總教練Jerry合約結束。",
+        "note": "自製數據卡 gen_1",
+        "source_text": "無（自製卡）",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+        "start": 655.0,
+        "end": 656.8,
+        "transition": "cut",
+        "zoom": 1.05,
+        "focus": 0.5,
+        "focus_y": 0.5,
+        "credit": "YouTube Gen.G Esports（官方）",
+        "mute": true,
+        "note": "GEN 選手背影走向 BLG 選手席；GEN 官方決賽幕後",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/gen_2.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "合約到2027的，是Chovy、Ruler、Duro；上野兩格空著。",
+        "note": "自製數據卡 gen_2",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+        "start": 640.8,
+        "end": 643.0,
+        "transition": "cut",
+        "zoom": 2.5,
+        "focus": 0.0,
+        "focus_y": 1.0,
+        "credit": "YouTube Gen.G Esports（官方）",
+        "mute": true,
+        "note": "第 2 輪換：決賽輸掉當下，畫面下方五人選手鏡頭（左起 KIIN、CANYON 名牌；640–643 peek 確認），推近左下只留上野兩人；修改單建議的 994–995.6 畫面中央有大段韓文字卡，不能用",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3979.3,
+        "end": 3981.6,
+        "transition": "cut",
+        "zoom": 1.3,
+        "focus": 0.5,
+        "focus_y": 0.4,
+        "credit": "YouTube Cielo-聯盟精華（官方轉播）",
+        "mute": true,
+        "say": "上野這兩件外套，明年還是GEN的嗎？",
+        "note": "第 3 輪換：取代 canyon_rumor 卡（匿名傳聞已被 11/19 國民日報報導取代，答案移到反轉段）；決賽後 GEN 外套背面 KIIN、CANYON（這一鏡全片第 2 次）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=U9VmBYCPhdc",
+        "start": 33.3,
+        "end": 34.9,
+        "transition": "cut",
+        "zoom": 1.3,
+        "focus": 0.45,
+        "focus_y": 0.0,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "note": "Canyon 正面持麥（GEN 外套），LCK 官方採訪",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/move_1.png",
+        "seconds": 4.0,
+        "transition": "dip",
+        "say": "KT這邊：五名選手和教練合約結束，報導說Cuzz也回到了DNS。",
+        "note": "自製數據卡 move_1",
+        "source_text": "無（自製卡）",
+        "chapter": "已經動起來的",
+        "bgm": "epic/Heroic Age",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YgciMyEHT-0",
+        "start": 8.4,
+        "end": 10.6,
+        "transition": "cut",
+        "zoom": 2.5,
+        "focus": 0.64,
+        "focus_y": 0.575,
+        "credit": "YouTube 新聞頻道（影片 YgciMyEHT-0）",
+        "mute": true,
+        "note": "第 2 輪：只露 KT FAREWELL EFFORT／GHOST 兩張公告圖（x 0.42–0.75、y 0.35–0.69，peek 確認；8 秒前 GHOST 還在淡入）；新聞影片裡的官方公告圖，裁掉韓文字卡",
+        "source_text": "原音靜音",
+        "review_note": "統籌第2輪（未渲染）：原 zoom 2.8／focus 0.63／focus_y 0.51 時，旁白字幕壓在 EFFORT 名字下半；改成名字約在畫面 0.79 高、字幕之上。重剪前 peek 8.4–10.6 確認下緣沒露出韓文字卡、左緣沒露出 CANYON 公告圖。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=BfSuv8AWBKE",
+        "start": 20.0,
+        "end": 23.8,
+        "transition": "cut",
+        "zoom": 1.1,
+        "focus": 0.5,
+        "focus_y": 0.3,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "say": "Raptor、Taeyoon、Kellin合約結束，報導說三人要去KT，KT還沒公告。",
+        "note": "Raptor 正面持麥（BNK 隊服），LCK 官方採訪；20 秒後名牌消失",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/move_1.png",
+        "seconds": 2.6,
+        "transition": "cut",
+        "note": "自製數據卡 move_1",
+        "source_text": "無（自製卡）",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+        "start": 18.0,
+        "end": 22.0,
+        "transition": "cut",
+        "zoom": 2.0,
+        "focus": 0.8,
+        "focus_y": 0.32,
+        "credit": "YouTube 媒體頻道（影片 FbveTaX6RgE）",
+        "mute": true,
+        "say": "Deft在11月18號退伍；19號晚上，NS官方公布2027陣容，有Deft。",
+        "note": "Deft 記者會（2024 LCK 世界賽代表選拔賽最終戰 T1 vs KT，不是世界賽；統籌 11-18 更正），zoom 2.0 只留 Deft，裁掉左上賽事標、下方問題字卡與右上頻道名；背板是贊助商標誌",
+        "source_text": "原音靜音",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=FbveTaX6RgE",
+        "start": 23.0,
+        "end": 25.6,
+        "transition": "cut",
+        "zoom": 2.0,
+        "focus": 0.8,
+        "focus_y": 0.32,
+        "credit": "YouTube 媒體頻道（影片 FbveTaX6RgE）",
+        "mute": true,
+        "note": "Deft 記者會（2024 LCK 世界賽代表選拔賽最終戰 T1 vs KT，不是世界賽；統籌 11-18 更正），zoom 2.0 只留 Deft，裁掉左上賽事標、下方問題字卡與右上頻道名；背板是贊助商標誌",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/move_2.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "NS四名主力合約結束，Kingen不在名單。",
+        "note": "自製數據卡 move_2",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "image": "data/cards/2026-11-18/move_3.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "KRX：一軍和教練團，全數合約結束。",
+        "note": "自製數據卡 move_3",
+        "source_text": "無（自製卡）",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YgciMyEHT-0",
+        "start": 232.4,
+        "end": 236.2,
+        "transition": "cut",
+        "zoom": 2.3,
+        "focus": 0.0,
+        "focus_y": 0.25,
+        "credit": "YouTube 新聞頻道（影片 YgciMyEHT-0）",
+        "mute": true,
+        "say": "BNK則留下VicLa，2027年當隊長。",
+        "note": "BNK CONTRACT EXTENSION VicLa 公告圖；新聞影片裡的官方公告圖，只取公告圖、裁掉韓文字卡",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/move_4.png",
+        "seconds": 3.8,
+        "transition": "cut",
+        "say": "DNS監督Gogoong，官方續約到2028。",
+        "note": "自製數據卡 move_4",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "image": "data/cards/2026-11-18/flip_1.png",
+        "seconds": 4.0,
+        "transition": "flash",
+        "say": "去年Canyon到期，隔天早上就和GEN續約；到期，不一定是離隊。",
+        "note": "自製數據卡 flip_1（第 3 輪：改當「去年」的對照）",
+        "source_text": "無（自製卡）",
+        "chapter": "今年不一樣：Kiin、Canyon 去 HLE？",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
+        "review_note": "統籌 11-19 第3輪：互換只有 HLE 那半是報導（GEN 只是考慮），章節／卡標題／CTA 不用定案句「上野互換」"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+        "start": 945.0,
+        "end": 947.3,
+        "transition": "cut",
+        "zoom": 1.5,
+        "focus": 0.65,
+        "focus_y": 0.0,
+        "credit": "YouTube Gen.G Esports（官方）",
+        "mute": true,
+        "note": "第 2 輪換：GEN 選手在舞台上擁抱（945–947 同一鏡，peek 確認；944 是採訪鏡、948 換場館遠景）；zoom 1.5、focus_y 0 裁掉下緣韓文提問字幕；取代 Cielo 3979 第二次出現",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/swap_1.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "但今年不一樣：國民日報獨家報導，HLE簽下了Kiin和Canyon。",
+        "note": "第 3 輪新增：自製數據卡 swap_1（kmib 獨家 11/19＝報導；GEN 11/17 官方合約結束；HLE 未公告）",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=BpO1u-s2JUg",
+        "start": 27.8,
+        "end": 30.0,
+        "transition": "cut",
+        "zoom": 1.15,
+        "focus": 0.5,
+        "focus_y": 0.615,
+        "credit": "YouTube Lolmin Ilbo",
+        "mute": true,
+        "note": "第 3 輪新增：Kiin 正面（GEN 外套），世界賽採訪；這一鏡全片第 2 次",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8fXw3nQ-5PE",
+        "start": 3812.0,
+        "end": 3814.0,
+        "transition": "cut",
+        "zoom": 2.6,
+        "focus": 0.76,
+        "focus_y": 1.0,
+        "credit": "YouTube Cielo-聯盟精華（官方轉播）",
+        "mute": true,
+        "note": "第 3 輪新增：決賽右下選手鏡頭 CANYON 名牌；這一鏡全片第 2 次",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/swap_2b.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "HLE送走上路Zeus、打野Kanavi；報導說換來的，正是Kiin和Canyon。",
+        "note": "第 3 輪新增：自製數據卡 swap_2（送走＝HLE 官方 X 11/19；換來＝國民日報獨家，HLE 未公告）；全片新高潮",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 2.6
+          }
+        ],
+        "review_note": "統籌 11-19 第3輪：互換只有 HLE 那半是報導（GEN 只是考慮），章節／卡標題／CTA 不用定案句「上野互換」"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+        "start": 2085.4,
+        "end": 2088.4,
+        "transition": "cut",
+        "zoom": 2.6,
+        "focus": 0.76,
+        "focus_y": 1.0,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "note": "第 3 輪新增：世界賽瑞士輪 BLG vs HLE，右下選手鏡頭 KANAVI（到 2087.3）→ ZEUS（2087.5–2088.9；2089 換場景，peek 0.5 秒確認）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/gen_next.png",
+        "seconds": 4.0,
+        "transition": "cut",
+        "say": "GEN呢？OSEN報導，上路可能簽Siwoo，打野考慮Sharvel和Kanavi。",
+        "note": "第 3 輪新增：自製數據卡 gen_next（OSEN 獨家 11/19，經 X 轉述、原文待補；考慮中不是定案）",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6LFBpAXyego",
+        "start": 652.0,
+        "end": 653.8,
+        "transition": "cut",
+        "zoom": 1.4,
+        "focus": 0.65,
+        "focus_y": 0.0,
+        "credit": "YouTube Gen.G Esports（官方）",
+        "mute": true,
+        "note": "第 3 輪新增：GEN 選手在選手席（決賽後）；這一鏡全片第 2 次，zoom 1.3 換構圖",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-18/board_r5.png",
+        "seconds": 4.4,
+        "transition": "cut",
+        "say": "看板更新：20號DK官方宣布簽下Doran與Kanavi，和續約的ShowMaker組隊。",
+        "note": "自製數據卡 board_r5（截至 11/21 中午）",
+        "source_text": "無（自製卡）",
+        "fx": "zoomin"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=UEGOFxU0-zk",
+        "start": 2082.0,
+        "end": 2084.3,
+        "transition": "cut",
+        "zoom": 2.6,
+        "focus": 0.76,
+        "focus_y": 1.0,
+        "credit": "YouTube LCK（官方轉播）",
+        "mute": true,
+        "note": "第 2 輪換：世界賽瑞士輪 BLG vs HLE，右下選手鏡頭 KANAVI 名牌（2082–2086 peek 確認），推近右下、裁掉小地圖；取代 THIRD 100.3 第四次出現",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "start": 354.2,
+        "end": 357.6,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.54,
+        "credit": "YouTube Lolmin Ilbo",
+        "mute": true,
+        "say": "DK的ShowMaker也到期；世界賽淘汰後，他這樣說：",
+        "note": "ShowMaker 世界賽淘汰後採訪（DK 外套；原片 2026-11-06 上傳，標題沒寫輪次）；裁掉上緣章節字卡與浮水印",
+        "source_text": "原音靜音",
+        "sfx": [
+          {
+            "name": "riser",
+            "at": 1.4
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "start": 357.6,
+        "end": 361.6,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.54,
+        "credit": "YouTube Lolmin Ilbo",
+        "note": "ShowMaker 世界賽淘汰後採訪（DK 外套）；裁掉上緣章節字卡與浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 0.35,
+        "bgm": "calm/Inspired",
+        "callout": {
+          "text": "ShowMaker 原話",
+          "at": 0.2,
+          "dur": 1.6,
+          "y": 0.18
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "start": 361.6,
+        "end": 366.4,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "focus_y": 0.54,
+        "credit": "YouTube Lolmin Ilbo",
+        "note": "ShowMaker 世界賽淘汰後採訪（DK 外套）；裁掉上緣章節字卡與浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 0.35
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "start": 366.4,
+        "end": 370.4,
+        "transition": "cut",
+        "zoom": 1.2,
+        "focus": 0.5,
+        "focus_y": 0.54,
+        "credit": "YouTube Lolmin Ilbo",
+        "note": "ShowMaker 世界賽淘汰後採訪（DK 外套）；裁掉上緣章節字卡與浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 0.35
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvhFJnGucak",
+        "start": 370.4,
+        "end": 374.2,
+        "transition": "cut",
+        "zoom": 1.4,
+        "focus": 0.5,
+        "focus_y": 0.54,
+        "credit": "YouTube Lolmin Ilbo",
+        "note": "ShowMaker 世界賽淘汰後採訪（DK 外套）；裁掉上緣章節字卡與浮水印",
+        "source_text": "原音保留（見 subs）",
+        "volume": 0.35,
+        "fx": "zoomin"
+      },
+      {
+        "image": "data/cards/2026-11-18/cta_b.png",
+        "seconds": 3.8,
+        "transition": "dip",
+        "say": "官方一公告，我們就分級更新。你覺得，HLE換上野，誰賺到？",
+        "note": "自製數據卡 cta",
+        "source_text": "無（自製卡）",
+        "chapter": "結尾",
+        "bgm": "epic/Crossing the Chasm",
+        "fx": "zoomin",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ],
+        "review_note": "統籌 11-19 第3輪：互換只有 HLE 那半是報導（GEN 只是考慮），章節／卡標題／CTA 不用定案句「上野互換」"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pVou5L2Fw4Y",
+        "start": 162.0,
+        "end": 165.0,
+        "transition": "cut",
+        "zoom": 1.12,
+        "focus": 0.5,
+        "focus_y": 0.45,
+        "credit": "YouTube @T1（官方）",
+        "mute": true,
+        "note": "T1 官方 2024 Zeus 告別片（T1 時期畫面）；zoom 1.2、focus_y 0 裁掉下緣韓英字幕",
+        "source_text": "原音靜音",
+        "fx": "zoomout"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+        "start": 97.0,
+        "end": 101.0,
+        "transition": "cut",
+        "zoom": 1.75,
+        "focus": 0.533,
+        "focus_y": 0.05,
+        "credit": "YouTube Sheep Esports",
+        "mute": true,
+        "say": "留言告訴我們，訂閱，等下一次更新。",
+        "note": "Sheep Esports 世界賽淘汰後採訪，Zeus 正面（HLE 白外套）；zoom ≥1.5、裁切右緣 ≤0.80 避開右上浮水印",
+        "source_text": "原音靜音",
+        "fx": "zoomin"
+      },
+      {
+        "image": "assets/outro/endscreen_16x9.png",
+        "seconds": 12,
+        "transition": "dip",
+        "chapter": "片尾",
+        "mute": true,
+        "say": "下一支影片就在畫面上，點下去馬上看。",
+        "note": "頻道片尾（tools/endscreen.py），上架時在 Studio 片尾畫面放 2 支影片＋訂閱",
+        "source_text": "無對白"
+      }
+    ],
+    "emphasis": [
+      "Zeus",
+      "Doran",
+      "T1",
+      "HLE",
+      "同一天",
+      "8點",
+      "7點59分",
+      "官方",
+      "報導",
+      "傳聞",
+      "Kiin",
+      "Canyon",
+      "零公告",
+      "0條",
+      "查得到"
+    ],
+    "facts": [
+      "2024 年 Zeus／Doran 互換：T1 官方告別片 pVou5L2Fw4Y（2024-11-23 上傳，T1 頻道）THANK YOU ZEUS 告別卡、生涯時間軸到 2024.11.19（peek 親眼看到）；HLE 同期公告 Zeus 加入（總監 11-18 確認為公開事實）；Doran 2026 年在 T1（THIRD 畫面 T1 外套、選題單 F14）。",
+      "開市那一刻：GEN 官方 X——Kiin 合約結束 UTC 11-17 00:00、Canyon 00:01（＝台灣 08:00、08:01）https://x.com/GenG/status/2122479835192918393 、https://x.com/GenG/status/2122480083319308699（總監 `data/briefs/2026-11-18_lck-fa_官方網址.md`）。",
+      "T1 開市後官方 X 只有二軍 Guti、Cypher、Cloud 三則合約結束，一軍（含 Doran）零公告（同上檔，查詢時間 11-18）。",
+      "不寫官方總條數（GEN 另公告總教練 Jerry 等教練合約結束，素材部門清單漏列；總監 11-18 指示）。",
+      "T1 2023、2024 世界賽二連霸：選題單 F12（Inven）；告別卡時間軸 2023、2024 WORLD CHAMPION、Zeus 抱獎盃（peek 親眼看到）。",
+      "Zeus（HLE）、Doran（T1）合約 11-16 到期：選題單 F13、F14（etoday 2026-11-13 引 Riot 全球合約資料庫）→ 等級＝報導（卡片黃標）。",
+      "合約到期基準 11-16 23:59 UTC＝台灣 11-17 07:59；LCK 自由市場 11-17 00:00 UTC＝韓國 09:00＝台灣 08:00：選題單 chapters_need_cards 與 2026-11-16 選題單 N1（etoday 2026-11-13 引 Riot《2026 全球規章》）。",
+      "等級定義＝選題單 _note：official 要親眼看到原公告圖或截圖；report＝具名媒體（含標 [오피셜] 但沒看到原公告的）；rumor＝匿名爆料或社群傳聞。",
+      "明星選手加盟官方公告 0 則＝選題單 not_found；Zeus、Kanavi、Doran、ShowMaker 所屬隊伍都沒公告＝not_found 第 1 條。",
+      "鉤子只拋問題：Zeus 回 T1 的等級（傳聞，F13）這一段不講，留到 3:00 揭曉；沒有使用 do_not_use 任何一條。",
+      "Zeus 原話：Sheep Esports hs1rAgeB-kw 19–41 秒（listen.py 韓文辨識＋人工韓文字幕：아직 잘 믿기지 않는다／많은 분들이 기대…지원／안 좋은 결과…책임감…죄송），中文字幕是我們的翻譯，三句的切點是估計值。",
+      "Zeus 拒絕 HLE 提前續約、HLE 稱持續協商：Inven 2026-11-02（選題單 F13 可講事實①、2026-11-16 選題單 N3）。HLE 世界賽止步瑞士輪：選題單 F9 quote。",
+      "HLE 11-17 發監督 Homme、教練 Shin 合約結束（official）與新監督 Mowgli（report），沒有任何選手公告：F9、F13 observed。",
+      "Zeus 回 T1 傳聞鏈：esport.vision（insiders，2+1、原預計 11-17 公告）→ Strafe 追到 11-15 匿名微博、再往前是韓國論壇傳言，條件沒有獨立證實 → 沒有韓媒用自己的消息來源報導 → T1 對 글로벌이코노믹：確定了會另外公告（F13）。揭曉等級＝rumor。",
+      "T1 四強 1–3 BLG：LCK 官方轉播 EZC69nAoOMs 604 秒字卡（畫面裁掉，改用自製跳字）。Faker、Keria 到 2029：2026-11-16 選題單 N5（媒體轉述 T1 過去公告）→ 標報導。",
+      "T1 二軍 Guti、Cypher、Cloud 合約結束（official）、一軍零公告：總監 `2026-11-18_lck-fa_官方網址.md`。Roach：F12（Inven 獨家，report；2023、2024 兩連霸、2024 季後入伍、8 月退伍）。",
+      "GEN：F1（官方 X 時間見官方網址檔）；GEN 公告內容轉述＝F1 quote；教練 Lyn、Nova、總教練 Jerry 合約結束＝官方網址檔；Chovy、Ruler、Duro 到 2027＝選題單 F 舊 N6（report）；GEN 決賽 1:3 BLG＝GEN 官方幕後 652 秒字卡。Canyon→HLE＝F22 rumor。",
+      "CH4：KT 五人＋教練＝F2（official）；Cuzz→DNS＝F3（report）；Raptor、Taeyoon、Kellin 合約結束＝F4（report）、去 KT＝F5（report，KT 未公告）；Deft→NS＝F17（report，11-18 退伍）；NS 四人＝F7（report）；KRX＝F8（official）；VicLa＝F6（official，붐바야 232 秒公告圖）；BRION＝F18（report）；DNS Gogoong＝F19（official）、DuDu＝F19（report）；BNK Ladder＝F20（report）；Nuguri＝F21（report）。",
+      "到期≠離隊前例：Inven Global 2025-11-18 Canyon 到期隔天續約（F1 caveat）。到期看板：etoday 11-13；Zeus、Kanavi、Doran、ShowMaker 所屬隊伍沒公告＝not_found 第 1 條。",
+      "ShowMaker 原話：롤민일보 NvhFJnGucak 人工韓文字幕 357.6–374.1（transcript.py），中文是翻譯；內容沒有提到離隊。原片 2026-11-06 上傳、標題沒寫輪次 → 旁白只說「世界賽淘汰後」（統籌 11-18）。",
+      "揭曉段「外媒陸續跟進，但T1和HLE都還沒公告」：esportnow X 2026-11-18 報 Zeus『set to return』https://x.com/esportnow_com/status/2122993221915574580 ；總監 11-18 約 19:00（台灣）查 X：T1 開市後仍只有二軍三則、HLE 沒有 Zeus 公告，沒有新的一手來源 → 等級仍是傳聞。",
+      "Roach 用語：F12 寫他 2023、2024 以一軍教練身分拿下二連霸、這次是回來當監督 → 旁白與卡片寫「兩連霸時的教練」，不寫「帶 T1」（統籌 11-18）。KT 不寫「動作最大」（沒有全量資料）。Canyon→HLE 只寫「匿名爆料說 HLE 接觸過 Canyon，沒有媒體證實」，不替 Canyon 表態。",
+      "第 3 輪（11-19 更新，`data/briefs/2026-11-19_lck-fa_更新.md`，總監 11-19 約 10:30 查 X）官方：HLE 11-19 08:21 與 Zeus 合約結束 THANK YOU, ZEUS https://x.com/HLEofficial/status/2123210041985761285 ；09:37 與 Kanavi（本季隊長）合約結束 https://x.com/HLEofficial/status/2123229103595860182 ；11-17 08:01 Homme、Sin 合約結束 https://x.com/HLEofficial/status/2122480194363822104 ；11-17 19:31 Mowgli 升任總教練 https://x.com/HLEofficial/status/2122653854001246438 。",
+      "第 3 輪報導：Sheep Esports [SOURCES] 11-19 02:21 Zeus 與 T1 達成 3 年協議、先發上路 https://x.com/Sheep_Esports/status/2123119301636825115 ；04:20 T1 2027 陣容 Zeus／Oner／Faker／Peyz／Keria（Doran 不在名單）https://x.com/Sheep_Esports/status/2123149325358473300 ；國民日報（kmib）獨家 HLE 簽下 Kiin、Canyon https://naver.me/5IfZYYlL ；OSEN 獨家 GEN 可能簽 Siwoo 上路、打野考慮 Sharvel 與 Kanavi（X 轉述 https://x.com/caelophos/status/2123240891301191859 ，原文待補→旁白與卡片寫「考慮」「可能」）。年限只寫「Sheep 報導 3 年」；Kiin、Canyon 年限不寫。",
+      "第 3 輪未公告：T1 官方仍沒公告 Zeus 加入、Doran 去向（@T1LoL 11-18 起沒新貼文）；GEN 沒有新公告；HLE 沒公告 Kiin、Canyon 加盟。Doran 只寫「Sheep 報導的陣容裡沒有他、T1 未公告」，不寫去向。",
+      "第 4 輪（11-20）官方：T1 11-19 17:00 Thank you, Doran（合約結束、提到世界賽三連冠）https://x.com/T1LoL/status/2123340508978454951 ；DK ShowMaker 續約 2027（Sheep [OFFICIAL] 轉述）https://x.com/Sheep_Esports/status/2123409565345526218 ；NS 2027 陣容 Kingen／Pyosik／Calix／Deft／Andil（Sheep [OFFICIAL]）https://x.com/Sheep_Esports/status/2123417413270094092 。",
+      "第 5 輪（11-21 更新）官方：DK 11-20 晚間官宣簽下上路 Doran（前 T1）與打野 Kanavi（前 HLE），與續約的 ShowMaker、Smash、監督 cvMax 組成 2027 核心（Inven [오피셜] https://www.inven.co.kr/webzine/news/?news=323666&site=lol ）。截至 11-21 中午 T1 仍未公告 Zeus 加入。",
+      "第 2 輪新鏡頭（peek 親眼確認）：UEGOFxU0-zk 2040–2056 WORLDS 2026 BLG 14–3 HLE 結算、2082–2086 KANAVI 名牌；YgciMyEHT-0 137–141 HLE THANK YOU Farewell 公告圖；EZC69nAoOMs 580–585 DORAN 名牌；Cielo 3800–3808 KIIN、3810–3814 CANYON 名牌；6LFBpAXyego 640–643 下方五人選手鏡頭（KIIN、CANYON…）、945–947 GEN 擁抱；vfkLAOq 30–33 T1 五人站台（34 是韓文黑卡）；pVou 13–15.9 Zeus 走進練習室。"
+    ],
+    "yt_title": "Zeus 回 T1 了嗎？2027 LCK 轉會期開市整理：官方、報導、傳聞一次分清楚",
+    "description": "2027 LCK 自由市場在台灣時間 11 月 17 日上午 8 點開市（韓媒 etoday 引 Riot 全球規章）。本片把開市後的消息分成官方／報導／傳聞三級，並把「Zeus 回 T1」從匿名微博一路追到 11/21：HLE 官方送走 Zeus、Kanavi，Sheep Esports 引述消息來源報導 Zeus 將與 T1 達成 3 年協議，國民日報獨家報導 HLE 簽下 Kiin、Canyon。11/19 T1 官方送別 Doran、DK 官方 ShowMaker 續約 2027、NS 官方公布 Deft 加入 2027 陣容；11/20 DK 官方正式宣布簽下 Doran 與 Kanavi！資訊截至台灣時間 2026-11-21 中午，T1、HLE、GEN 官方一公告新援會再更新。旁白為 AI 語音；Zeus、ShowMaker 原話為韓文原音，中文字幕為翻譯。\n畫面：T1（2024 Zeus 告別片）、Sheep Esports（Zeus 採訪）、THIRD、LCK／LoL Esports 官方轉播、Cielo-聯盟精華、Gen.G Esports 官方幕後、Lolmin Ilbo（Kiin、ShowMaker 採訪）、YouTube 新聞頻道 YgciMyEHT-0（官方公告圖）、FbveTaX6RgE（Deft 記者會）；數據卡為本頻道自製。",
+    "hashtags": [
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "轉會",
+      "Zeus",
+      "Doran",
+      "T1",
+      "HLE"
+    ],
+    "orig_volume": 1.0,
+    "subs": [
+      [
+        19.0,
+        22.6,
+        "首先，被淘汰這件事，"
+      ],
+      [
+        22.6,
+        26.0,
+        "我到現在還不太敢相信。"
+      ],
+      [
+        26.0,
+        29.6,
+        "很多人對我們有期待，"
+      ],
+      [
+        29.6,
+        33.0,
+        "隊伍也給了很多支持，"
+      ],
+      [
+        33.0,
+        37.0,
+        "結果卻拿出這樣的成績，"
+      ],
+      [
+        37.0,
+        41.0,
+        "我感到很大的責任，也很抱歉。"
+      ],
+      [
+        357.6,
+        361.6,
+        "今天真的以為能贏，讓大家看到這樣子，很抱歉；"
+      ],
+      [
+        361.6,
+        366.4,
+        "但我們選手都很努力了。明年會怎樣，我不知道，"
+      ],
+      [
+        366.4,
+        370.4,
+        "如果明年，我還能打世界賽或 LCK，"
+      ],
+      [
+        370.4,
+        374.1,
+        "到時候會再讓大家看到好表現，請多多支持。"
+      ]
+    ]
+  }
+]

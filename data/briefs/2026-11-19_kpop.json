@@ -1,0 +1,559 @@
+{
+  "project": {
+    "name": "韓團女星（新市場測試）：aespa Karina／ITZY Yuna＋本週流量高的 Winter、IVE 張員瑛、LE SSERAFIM",
+    "checked_at": "2026-11-19 中午（台灣時間）",
+    "style": "entertainment",
+    "who_and_why": {
+      "method": "yt-dlp 搜尋『本週上傳』，各名字取前 30 支加總公開觀看（長影片為主；Shorts 搜不到，YouTube 搜尋不回傳 Shorts 觀看數）。數字是公開數字、含重播。",
+      "karina": "本週最高：前 16 支合計約 155 萬；aespa 官方 LA 環球影城 vlog 4oAA6esif9E（11-16）98.4 萬、ae:scenes 幕後 rr39g9rl4ZU（11-13）25.9 萬；MMA 2026 直拍多支 3–5 萬。",
+      "yuna": "偏低：前 26 支合計約 34 萬，大多是 Chaeryeong 個人出道（M2 接力舞 17.7 萬）與 ITZY 官方 TOUR-LOG 8.8 萬；11 月查不到 Yuna 個人新聞（Sports Kyunghyang 11-09『第 3 棒』那篇是 Chaeryeong）。中文搜尋『申有娜』本週結果被短劇洗版。→ 只排 1 支、優先度 3。",
+      "added": [
+        "Winter（aespa）：和 Karina 同框的 ae:scenes 25.9 萬、MMA 直拍 5.1 萬；跟 Karina 素材互通，成本最低。",
+        "IVE 張員瑛：MMA 2026 直拍 22.1 萬（本週單支直拍最高）；IVE 拿下 MMA 年度歌曲（IBTimes、Herald）；11-16 香港迪士尼聖誕亮燈，港台媒體（Viu1 HK、星島、緯來新聞）都有拍 → 中文市場有現成素材。",
+        "LE SSERAFIM：11-14／15 台北林口兩場（約 1.7 萬人，鏡週刊／三立）；Vogue Taiwan 專訪 5.4 萬（11-14）、Kazuha Allure 24 萬、Weverse LIVE 多支 3–4 萬；台灣在地話題最強。"
+      ]
+    },
+    "market_judgement": {
+      "worth_long_term": "流量大，但不建議在這個頻道長期主打。理由：①經紀公司（SM、JYP、HYBE）與電視台對音樂、綜藝的 Content ID 很積極，舞台、MV 幾乎一定被認領；②觀眾是 K-pop 粉絲（年齡較輕、女性比例高），和 LoL 觀眾重疊低；③粉絲對剪輯的錯誤、斷章很敏感，留言風險高。值得做的是『講話型』素材（官方 vlog、綜藝、訪談、演唱會 MENT），每支都加繁中字幕與吐槽。",
+      "weekly": "測試期 2 支／週，跑 2 週；每支分開看選擇觀看比例。若兩週內有一支明顯高於頻道平均，建議使用者考慮開獨立的 K-pop 頻道（使用者決定）。",
+      "conflict_with_lol": "中到高。種子觀眾配錯的風險比 GTA 大；建議 K-pop 與 LoL 在不同日上架，播放清單分開。"
+    },
+    "upcoming_events": [
+      "11-20 aespa 日文單曲〈Kiss and Tell〉m-flo ☆Taku Takahashi 混音版（Sports Kyunghyang 11-13）",
+      "11-20／21 2026 MAMA AWARDS（大阪京瓷巨蛋）：LE SSERAFIM、IVE 在演出名單（Soompi 首波名單、Complex；IVE 只有 Complex 一個來源）；aespa 是否出席未查證",
+      "11-28／29 aespa 粉絲見面會『I Miss MY ae』（高麗大學和政體育館，3 年來首次；Sports Kyunghyang 10-22）",
+      "已發生：11-13 aespa 驚喜釋出〈Santa Baby〉（與已故 Eartha Kitt 原聲合作）；11-14 aespa 拿 MMA 首屆 Global-K 大賞（Herald Corp）"
+    ],
+    "heat_method": "find_videos.py entertainment --range week --topic kpop（7 組 query）＋ yt-dlp 本週搜尋各名字＋ transcript.py（官方影片的中文人工字幕）＋ peek（鬼屋段）。",
+    "trend": [
+      {
+        "point": "爽點：偶像私下『反差萌』（怕鬼、講錯話、NG）",
+        "evidence": "aespa 官方 Karina 環球影城 vlog 98.4 萬（3 天，日均約 33 萬）；粉絲剪的『aespa speaking english is pure comedy』y042doDGSPI 8.6 萬、爆款比 12.9（小頻道爆款＝題材強）。"
+      },
+      {
+        "point": "爭議點：Karina 的朋友被網暴（Han Soo-a 事件）",
+        "evidence": "SBS《우리 사이엔 편지가 있다2》EP.11 R6snzVYjYF8 41.2 萬（11-10）；Han Soo-a 被留言說『蹭 Karina』，Karina 11-10 分享影片並寫『為什麼又讓我哭』、之後表態『希望沒有人受傷』（Sports Kyunghyang 11-11、Star News 11-11）。注意：低觀看頻道已在用『一起洗澡、互叫老婆、我們在交往嗎』炒作（LRyNXEVM90c 等），我們不跟。"
+      },
+      {
+        "point": "爽點：頒獎季（MMA 剛過、MAMA 明天）",
+        "evidence": "MMA 2026 直拍：張員瑛 22.1 萬、Karina 4.5 萬、Winter 5.1 萬；修揪藝起去追星的 MMA aespa 直拍 14.6 萬、爆款比 25.6（小頻道爆款）。MAMA 11-20／21 會再帶一波。"
+      },
+      {
+        "point": "在地：LE SSERAFIM 台北場、張員瑛香港迪士尼",
+        "evidence": "LE SSERAFIM 台北兩場約 1.7 萬人、成員逛夜市遇粉絲約『明天演出見』（鏡週刊轉三立 11-15）；Vogue Taiwan 專訪 5.4 萬；張員瑛香港迪士尼（MoreForms 4.7 萬、Viu1 HK 1.3 萬、星島 8.6 千）。"
+      }
+    ],
+    "materials": [
+      {
+        "type": "官方 vlog（SM／aespa 官方頻道）",
+        "url": "https://www.youtube.com/watch?v=4oAA6esif9E",
+        "ranges": [
+          [
+            0,
+            29,
+            "片頭精華（鬼屋尖叫、電鋸殺人魔）"
+          ],
+          [
+            29,
+            65,
+            "抵達環球影城、復古捲髮、超興奮"
+          ],
+          [
+            78,
+            140,
+            "挑包包：被說像《馴龍高手》沒牙、不喜歡瑪利歐"
+          ],
+          [
+            213,
+            290,
+            "人生第一次鬼屋：『說了不哭，又沒說不怕』"
+          ],
+          [
+            381,
+            404,
+            "哈利波特主題曲哼唱『音準一百分』"
+          ],
+          [
+            430,
+            500,
+            "恐怖電車、ENFP 想跟外面的人打招呼又害羞"
+          ],
+          [
+            510,
+            576,
+            "電鋸殺人魔、長腿怪物"
+          ],
+          [
+            577,
+            613,
+            "和殺人魔合照後『被背叛的感覺』"
+          ]
+        ],
+        "use": "長片第 2 章＋Shorts K1"
+      },
+      {
+        "type": "官方幕後（SM／aespa 官方頻道）",
+        "url": "https://www.youtube.com/watch?v=rr39g9rl4ZU",
+        "ranges": [
+          [
+            11,
+            68,
+            "Karina 揉狗狗 Pponyo、學射箭"
+          ],
+          [
+            99,
+            130,
+            "Winter 『新月…不是新月…首爾之月』講不出來"
+          ],
+          [
+            237,
+            270,
+            "Karina 背台詞一次過→被要求再來一遍『呃呃呃呃』"
+          ],
+          [
+            278,
+            290,
+            "Karina 炫耀自己畫的畫求誇獎"
+          ],
+          [
+            307,
+            318,
+            "Winter 即興古裝劇『殿下』"
+          ]
+        ],
+        "use": "長片第 2 章＋Shorts K3"
+      },
+      {
+        "type": "網路綜藝（SBS 스브스뉴스 製作）",
+        "url": "https://www.youtube.com/watch?v=R6snzVYjYF8",
+        "ranges": [
+          [
+            0,
+            26,
+            "片頭精華"
+          ],
+          [
+            656,
+            760,
+            "怎麼跟 Karina 變好朋友（透過 ITZY Ryujin）"
+          ],
+          [
+            1037,
+            1060,
+            "Karina 心情不好時，Han Soo-a 買藍色花束"
+          ],
+          [
+            1107,
+            1184,
+            "Karina 察覺她心情不好、她一進門就哭"
+          ],
+          [
+            1978,
+            2181,
+            "朗讀寫給 Karina 的信（未聽）"
+          ]
+        ],
+        "use": "長片第 3 章＋Shorts K2"
+      },
+      {
+        "type": "新聞報導",
+        "url": "https://sports.khan.co.kr/en/article/202611111729017",
+        "ranges": [],
+        "use": "長片第 3 章（Karina 回應的出處；Karina 的回應是文字，沒有影片）"
+      },
+      {
+        "type": "頒獎典禮直拍（個人飯拍）",
+        "url": "https://www.youtube.com/watch?v=5PIKKfsM7gY",
+        "search_terms": [
+          "261115 장원영 MMA 직캠",
+          "MMA 2026 IVE 올해의 노래 수상소감"
+        ],
+        "ranges": [],
+        "use": "長片第 4 章（只用無音樂段或極短；舞台有歌）"
+      },
+      {
+        "type": "港台新聞台現場（電視台）",
+        "url": "https://www.youtube.com/watch?v=PBJCt03B6Ig",
+        "search_terms": [
+          "張員瑛 迪士尼 亮燈",
+          "Wonyoung Hong Kong Disneyland tree lighting"
+        ],
+        "ranges": [],
+        "use": "長片第 4 章＋Shorts K4"
+      },
+      {
+        "type": "雜誌專訪（Vogue Taiwan）",
+        "url": "https://www.youtube.com/watch?v=rOg5XHKgxMk",
+        "ranges": [],
+        "use": "長片第 4 章＋Shorts K5（韓語原音、11-14 上傳，秒數未驗）"
+      },
+      {
+        "type": "演唱會 MENT（個人飯拍）",
+        "url": "https://www.youtube.com/watch?v=uL0wLzx5qnw",
+        "search_terms": [
+          "LE SSERAFIM 台北 MENT 261114",
+          "LE SSERAFIM Taipei ment 261115"
+        ],
+        "ranges": [],
+        "use": "Shorts K5（說話段，無歌曲）"
+      },
+      {
+        "type": "官方 TOUR-LOG（JYP／ITZY 官方頻道）",
+        "url": "https://www.youtube.com/watch?v=AetidQJikdA",
+        "ranges": [
+          [
+            14,
+            37,
+            "Yuna 講錯『把準備好的…消耗全都體力了』，成員已經聽懂她的語言"
+          ],
+          [
+            55,
+            63,
+            "大家幫老么挑華麗的紋身貼"
+          ],
+          [
+            79,
+            121,
+            "巴士燈關不掉、老么出動"
+          ],
+          [
+            152,
+            163,
+            "『YUNA 是花，所以蝴蝶落上去了』"
+          ]
+        ],
+        "use": "Shorts K6"
+      },
+      {
+        "type": "數據圖表（我們自製）",
+        "search_terms": [],
+        "ranges": [],
+        "use": "card.py：aespa 11 月行程表（11-13 Santa Baby、11-14 MMA 大賞、11-20 混音、11-28/29 見面會）；本週觀看排行卡"
+      }
+    ],
+    "long_video": {
+      "title_idea": "Karina 的 11 月：大賞、鬼屋、還有一個被網暴的朋友",
+      "length": "8–10 分鐘",
+      "chapters": [
+        "1. 頒獎季：MMA 首屆 Global-K 大賞、IVE 年度歌曲（典禮只用無歌曲片段＋我們的字卡）",
+        "2. 私下的 Karina：環球影城第一次進鬼屋、Winter 講不出『首爾之月』（官方 vlog、幕後）",
+        "3. 朋友 Han Soo-a 的信與被網暴：她在節目裡說了什麼、Karina 怎麼回應（只講原話與報導，不評論私生活）",
+        "4. 接下來：MAMA（11-20/21）、〈Kiss and Tell〉混音（11-20）、3 年首次粉絲見面會（11-28/29）",
+        "CTA：你最想看 Karina 哪種綜藝？"
+      ]
+    },
+    "transform": [
+      "繁中字幕：韓語原話全部重翻成台灣用語（官方中文字幕是簡體、Han Soo-a 那支的繁中是機翻且錯很多，要用 listen.py --lang ko 重聽）。",
+      "吐槽字卡／OS：把官方 vlog 的笑點用我們的字卡重講（例『說了不哭，沒說不怕』『音準一百分？』），不照抄原片的韓文花字。",
+      "敘事重組：K1 把散在 213–613 秒的三段驚嚇重排成『嘴硬→腿軟→被背叛』；K2 把 36 分鐘節目濃縮成『她說了什麼→發生什麼→Karina 怎麼回』。",
+      "局部放大：表情（驚嚇、憋笑）推近；原片韓文花字被我們的字蓋住或裁掉（剪輯部規則：畫面字不可有韓文）。",
+      "加快節奏：走路、排隊段 2 倍快轉或剪掉，只留反應。",
+      "不做：鏡像、變調、縮小加框；不剪舞台長段（音樂一定被認領）。"
+    ],
+    "tone": "待總監確認（建議：K1／K3 幽默吐槽、K2 溫暖敘事、K4／K5 輕快）",
+    "hard_rules_check": [
+      "成年：Karina 2000 年生、Winter 2001、張員瑛 2004、Yuna 2003、Kazuha 2003（維基百科，本週未重查）；Han Soo-a（片中提到演出電影《Noise》，MyDramaList 列 1998 年生）",
+      "不做身材角度：MoreForms 張員瑛影片標題寫『九頭身完美身段』『露肩』，我們的標題與字卡不跟這種寫法；Karina 本週新聞裡的比基尼、身形報導全部排除。",
+      "不炒戀愛：Han Soo-a 片中『互叫老公老婆、一起洗澡、我們在交往嗎』是她們的玩笑，低觀看頻道已在炒，我們不剪這段、標題不寫。",
+      "不用偷拍、私生：機場、私下行程的路人拍攝不用；演唱會 MENT 只用公開演出中的說話段。"
+    ],
+    "excluded": [
+      "Sonnie『Koreans criticized for saying Karina eats like a pig』XHBuvVU-Q08：放大外貌／飲食批評，不做",
+      "粉絲剪輯合集（y042doDGSPI、vCA5oL1yfs8 等）：別人剪好的，只當趨勢證據",
+      "直拍舞台長段（MMA、KGMA）：音樂 Content ID，且多是凸顯身形的鏡位",
+      "SBS 人氣歌謠 BABYMONSTER 吃播 5r5WKleBa28（80.9 萬）：電視台、非本次人物",
+      "Allure Kazuha 核心訓練 7AGRBN1Iw2w（24 萬）：容易變成身材向剪輯，不做"
+    ]
+  },
+  "items": [
+    {
+      "id": "K1",
+      "topic": "Karina 人生第一次進鬼屋：說了不哭，又沒說不怕",
+      "angle": "反差萌：舞台上的『隊長』進好萊塢鬼屋嘴硬→腿軟→跟殺人魔合照後『被背叛』。鉤子是她入場前的自信對比出來後的崩潰。",
+      "why_now": "aespa 官方 11-16 上傳，3 天 98.4 萬（日均約 33 萬，本週 Karina 相關最高）；官方影片片頭就用鬼屋當精華，代表官方也認為這是最強段。",
+      "latest_upload": "2026-11-21 22:00（官方影片熱度還在前 7 天）",
+      "domain": "entertainment",
+      "first_frame": "258 秒：Karina 在紅光鬼屋裡轉身逃跑（親眼從縮圖看到，原片花字『도망가자／快逃』）；或 230 秒入口前心虛的臉。大字『隊長第一次進鬼屋』。",
+      "no_context": "是：不認識 Karina 也看得懂『怕鬼』；字卡交代『aespa 隊長』就夠。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=4oAA6esif9E",
+          "channel": "aespa（SM 官方）",
+          "what": "Karina 環球影城 vlog（aepisode）",
+          "ranges": [
+            [
+              213,
+              232,
+              "『我真的第一次來鬼屋』『有信心不哭嗎？』『當然不會哭啦！』"
+            ],
+            [
+              236,
+              290,
+              "鬼屋內：『說了不哭，又沒說不怕』、快逃、『姐姐我頭好暈』『真的好可怕』"
+            ],
+            [
+              510,
+              549,
+              "恐怖電車：電鋸殺人魔、大腦當機"
+            ],
+            [
+              590,
+              613,
+              "和殺人魔合照後『全都好討厭 TT』"
+            ]
+          ],
+          "subs": "有人工字幕（en、zh 簡體、ja、id）；畫面有韓文花字"
+        }
+      ],
+      "facts": [
+        "影片是 aespa 官方頻道 2026-11-16 上傳，標題『왜요 제가 좀 신나 보여요?』，地點好萊塢環球影城（原片字幕）",
+        "Karina 說『我真的第一次來鬼屋』、『當然不會哭啦』；花字『說了不哭，又沒說不怕』（原片人工中文字幕 220–245 秒）",
+        "鬼屋內花字與對白『快逃』『姐姐我頭好暈』『真的好可怕』（字幕 256–278 秒、peek 縮圖 244–272 秒）"
+      ],
+      "suggest": {
+        "mode": "highlight",
+        "look": "meme",
+        "length": "45–55 秒",
+        "note": "meme 本週若已用完改 pop／classic；原音（尖叫、對白）是賣點，配樂壓低；結尾『全都好討厭』接回開頭『當然不會哭』循環"
+      },
+      "transform": "我們加的：繁中重翻字幕＋吐槽字卡（『嘴硬 1 分鐘、腿軟 3 分鐘』）、三段驚嚇重排成一條敘事、表情推近；不是官方片段直接轉貼。",
+      "risk": "版權：SM 官方影片（中高；vlog 內有背景音樂，可能被認領）。畫面有大量韓文花字，要用我們的字蓋住或裁掉；鬼屋內畫面暗，剪輯部要確認亮度。內容：無身材、無私生活。",
+      "priority": 1
+    },
+    {
+      "id": "K2",
+      "topic": "她只是說 Karina 是最好的朋友，就被罵『蹭熱度』",
+      "angle": "人物故事：Han Soo-a 在節目裡講 Karina 怎麼在她崩潰時出現（買零食、她一進門就哭），播出後卻被網暴；Karina 怎麼回應。溫暖＋不平。",
+      "why_now": "節目 EP.11 11-10 上傳 41.2 萬；11-10／11 事件與 Karina 回應（Sports Kyunghyang、Star News）。已過 9 天 → 時效降級，但節目還在漲，可當長片主章。",
+      "latest_upload": "2026-11-22（之後只放長片）",
+      "domain": "entertainment",
+      "first_frame": "Han Soo-a 講到『一進門看到她的臉，眼淚就流出來』的哭臉（1107–1184 秒內；畫面未 peek，剪輯部選格），大字『她只說了 Karina 是好友』。",
+      "no_context": "否：不知道事件的人第一秒看不懂。補救：第一格放哭臉＋大字『她只說了 Karina 是好友』，第 2 秒立刻接惡評截圖式字卡（我們自己打字、不放真實帳號），3 秒內交代衝突。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=R6snzVYjYF8",
+          "channel": "우리 사이엔 편지가 있다（SBS 스브스뉴스）",
+          "what": "Han Soo-a 寫信給 Karina 的節目（36 分）",
+          "ranges": [
+            [
+              656,
+              760,
+              "透過 ITZY Ryujin 認識、交換電話"
+            ],
+            [
+              1037,
+              1060,
+              "Karina 心情不好時她買藍色花束"
+            ],
+            [
+              1107,
+              1184,
+              "Karina 察覺她心情不好、帶零食來，她一進門就哭"
+            ]
+          ],
+          "subs": "有 zh-TW 字幕軌，但是機翻、錯很多 → 一定要 listen.py --lang ko 重聽重翻"
+        }
+      ],
+      "facts": [
+        "Han Soo-a 11-10 在 YouTube 節目《우리 사이엔 편지가 있다2》提到 Karina 是最親的朋友，之後 IG 被留言說她『利用 Karina 博關注』，也有人叫她『跟 Karina 絕交』（Sports Kyunghyang 11-11、otakukart 轉述）",
+        "Karina 11-10 分享節目連結並寫『為什麼又讓我哭』；之後的表態是『希望沒有人受傷』，沒有點名（Sports Kyunghyang 11-11 https://sports.khan.co.kr/en/article/202611111729017 ；Star News 11-11）",
+        "片中提到透過 ITZY Ryujin 認識 Karina（節目 656–760 秒，機翻字幕，需重聽確認）"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "elegant",
+        "length": "50–58 秒",
+        "note": "旁白只交代事件，Han Soo-a 的話用原音＋繁中字幕；結尾回到她的信，接回開頭"
+      },
+      "transform": "我們加的：把 36 分鐘節目＋兩則新聞濃縮成一條時間線，繁中重翻、旁白交代場合；不評論、不猜測兩人關係。",
+      "risk": "版權：SBS 系網路節目（高）。敏感度：網暴議題，不放任何真實惡評帳號、不點名酸民；不剪『互叫老婆／一起洗澡』玩笑段（已被炒成戀愛話題）。引述要完整交代是節目裡說的。",
+      "priority": 2
+    },
+    {
+      "id": "K3",
+      "topic": "Winter 講不出『首爾之月』，Karina 背好台詞卻被要求再來一遍",
+      "angle": "NG 合集：拍攝現場兩個人輪流翻車。鉤子是 Winter 卡在『新月…不是新月…』的那一秒。",
+      "why_now": "aespa 官方 ae:scenes 11-13 上傳 25.9 萬；搭配 Karina vlog 同週熱度；粉絲剪的『aespa speaking english is pure comedy』爆款比 12.9 → 『講話翻車』正在被點。",
+      "latest_upload": "2026-11-22",
+      "domain": "entertainment",
+      "first_frame": "Winter 說『還有新月…不是新月…』卡住的表情（110–113 秒；畫面未 peek）。大字『新月？首爾之月！』。",
+      "no_context": "是：講錯話、NG 不需要前情。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=rr39g9rl4ZU",
+          "channel": "aespa（SM 官方）",
+          "what": "Karina、Winter 首爾觀光宣傳片幕後",
+          "ranges": [
+            [
+              99,
+              130,
+              "Winter 視訊台詞：新月→首爾之月，講了 4 次"
+            ],
+            [
+              237,
+              270,
+              "Karina 一次背完台詞→被要求加動作再來一遍『呃呃呃呃』"
+            ],
+            [
+              278,
+              290,
+              "Karina 炫耀自己畫的畫求誇獎"
+            ],
+            [
+              307,
+              318,
+              "Winter 即興古裝劇『殿下』"
+            ]
+          ],
+          "subs": "有人工字幕（zh 簡體等）"
+        }
+      ],
+      "facts": [
+        "拍攝是首爾觀光財團的 SEOUL SYNDROME（原片字幕 15–18 秒）",
+        "Winter 台詞『新月…不是新月…首爾之月』（原片字幕 110–123 秒）",
+        "Karina『真的全背下來了』→『還要再來一遍…！』（原片字幕 248–258 秒）"
+      ],
+      "suggest": {
+        "mode": "highlight",
+        "look": "classic",
+        "length": "45–50 秒",
+        "note": "原音對白＋繁中字幕；『再來一遍』當結尾接回開頭的 NG"
+      },
+      "transform": "我們加的：繁中字幕、NG 次數計數字卡、重播慢動作、把兩人翻車剪成對打節奏。",
+      "risk": "版權：SM 官方（中高）；畫面可能有韓文花字。內容乾淨。",
+      "priority": 2
+    },
+    {
+      "id": "K4",
+      "topic": "前一晚拿年度歌曲哭了，隔天在香港迪士尼當公主",
+      "angle": "48 小時反差：IVE MMA 年度歌曲（11-15）→ 張員瑛香港迪士尼聖誕亮燈（11-16）。中文市場：港台媒體現場有中文原音。",
+      "why_now": "MMA 張員瑛直拍 22.1 萬（本週單支直拍最高）；IVE 年度歌曲（IBTimes：IVE tearfully claims SOTY）；香港迪士尼 MoreForms 4.7 萬、Viu1 HK、星島、緯來都有現場。MAMA 11-21 IVE 可能再上台（只有 Complex 一個來源）。",
+      "latest_upload": "2026-11-21（趁 MAMA 前後）",
+      "domain": "entertainment",
+      "first_frame": "張員瑛在亮燈台上向港粉單眼裝可愛（星島標題『單眼扮Cute冧港粉』；畫面待 peek 確認）。",
+      "no_context": "是：『公主在迪士尼』畫面本身成立；MMA 只當第 2 段背景。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=PBJCt03B6Ig",
+          "channel": "星島娛樂",
+          "what": "香港迪士尼亮燈現場（266 秒）",
+          "ranges": [],
+          "subs": "listen.py 0–266 秒：沒有辨識到說話聲（多半是現場音樂＋畫面）→ 這支不是講話素材，只能當畫面；講話段要另找 Viu1 HK j8uFrtp3OWk"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=j8uFrtp3OWk",
+          "channel": "Viu1 HK",
+          "what": "現場直擊（22 分）",
+          "ranges": [],
+          "subs": "無"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yZ1qLjFWz14",
+          "channel": "kpopminiworld",
+          "what": "IVE MMA 年度歌曲成員落淚（61 秒，可能是別人剪的直式 → 只當查證線索）",
+          "ranges": [],
+          "subs": "未驗"
+        }
+      ],
+      "facts": [
+        "MMA 2026 11-14／15 在首爾高尺巨蛋，IVE 拿年度歌曲（Herald Corp 照片說明、IBTimes 標題）",
+        "張員瑛出席香港迪士尼『夢想成真聖誕樹亮燈禮』（多家港台媒體 11-16 影片標題：Viu1 HK、星島、緯來新聞、致夢想家；網頁新聞搜尋沒找到文字報導 → 以影片畫面為準）",
+        "『5 冠王』只見於 Newsen 影片標題，未查證，不用"
+      ],
+      "suggest": {
+        "mode": "narrated",
+        "look": "elegant",
+        "length": "45–55 秒"
+      },
+      "transform": "我們加的：把兩天兩個場合串成『哭→笑』的時間線，旁白交代、字卡標日期地點；不用 MMA 舞台長段。",
+      "risk": "版權：港台電視台／媒體（高）；MMA 典禮（Kakao／Melon 轉播，高，舞台有歌）。內容：MoreForms 標題用『九頭身、露肩』，我們只講活動與互動，不做穿著身材角度。素材秒數未驗。",
+      "priority": 2
+    },
+    {
+      "id": "K5",
+      "topic": "LE SSERAFIM 在台北逛夜市遇到粉絲，約好『明天演出見』",
+      "angle": "在地共鳴：台灣觀眾最有感的韓團新聞——成員在台北夜市巧遇粉絲、隔天在演唱會上自己講出來；搭配 Vogue Taiwan 專訪的『拷問』笑點。",
+      "why_now": "台北林口 11-14／15 兩場、約 1.7 萬人（鏡週刊轉三立 11-15）；Vogue Taiwan 專訪 11-14 上傳 5.4 萬；MENT 飯拍多支本週上傳；LE SSERAFIM 明天（11-21）MAMA 再上台。",
+      "latest_upload": "2026-11-21",
+      "domain": "entertainment",
+      "first_frame": "演唱會上成員講到夜市的那一刻（MENT 飯拍，秒數待 listen 確認），大字『在台北夜市被認出來』。",
+      "no_context": "是（給台灣觀眾）：夜市＋偶像巧遇本身就懂。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=uL0wLzx5qnw",
+          "channel": "（飯拍）",
+          "what": "11-14 台北場 MENT（290 秒）",
+          "ranges": [],
+          "subs": "無；listen.py 下載失敗 3 次（超過 420 秒），內容未聽"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rOg5XHKgxMk",
+          "channel": "VOGUE Taiwan",
+          "what": "專訪『犀利拷問』（15 分，韓語）",
+          "ranges": [],
+          "subs": "自動字幕；畫面可能有中文字幕（未 peek）"
+        }
+      ],
+      "facts": [
+        "LE SSERAFIM 2026 TOUR ‘PUREFLOW’ IN TAIPEI 11-14／15 林口兩場，約 1.7 萬人（鏡週刊轉三立）",
+        "許允真說她和金采源趁空檔去夜市，在路上遇到粉絲、聊了一下，約好『明天演出見』（鏡週刊轉三立 11-15 https://www.mirrormedia.mg/external/setn_1939443 ；哪個夜市未寫）"
+      ],
+      "suggest": {
+        "mode": "highlight",
+        "look": "pop",
+        "length": "45–55 秒",
+        "note": "pop 本週額度已滿就改 classic"
+      },
+      "transform": "我們加的：新聞事實字卡＋MENT 原音繁中字幕＋專訪笑點穿插，敘事重組成『夜市巧遇→隔天兌現』。",
+      "risk": "版權：演唱會飯拍（中；場館通常禁錄，HYBE 可能申訴）、Vogue Taiwan（中高）。只用說話段，不用歌曲段。MENT 實際內容未聽完，若找不到夜市那句就降為優先度 3。",
+      "priority": 2
+    },
+    {
+      "id": "K6",
+      "topic": "ITZY 老么 Yuna 的語言，只有姐姐們聽得懂",
+      "angle": "講錯話的可愛瞬間：『把準備好的…消耗全都體力了』，成員秒懂；接紋身貼、巴士燈關不掉。",
+      "why_now": "ITZY 官方 TOUR-LOG EP13 11-13 上傳 8.8 萬（Yuna 本週最高的講話素材）；Yuna 本身本週沒有新聞，流量偏低。",
+      "latest_upload": "2026-11-25（非事件型）",
+      "domain": "entertainment",
+      "first_frame": "Yuna 講錯話後成員愣住的反應（26–33 秒；未 peek）。大字『這是哪國語言？』",
+      "no_context": "是：講錯話不需前情；但不認識 ITZY 的人點進來動機弱。",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=AetidQJikdA",
+          "channel": "ITZY（JYP 官方）",
+          "what": "巡演紀錄 EP13 法蘭克福",
+          "ranges": [
+            [
+              14,
+              37,
+              "Yuna 講錯話、成員秒懂『答對了！』"
+            ],
+            [
+              79,
+              121,
+              "巴士燈關不掉，老么出動"
+            ],
+            [
+              152,
+              163,
+              "『YUNA 是花，所以蝴蝶落上去了』"
+            ]
+          ],
+          "subs": "有人工字幕（en、ja、zh-Hans）"
+        }
+      ],
+      "facts": [
+        "TOUR-LOG EP13 是 ITZY 3RD WORLD TOUR ‘TUNNEL VISION’ 法蘭克福站，今天是巡演最後一次坐巴士（原片字幕 14–19 秒）",
+        "原片花字『已經完全適應YUNA的語言了』（34.7 秒）"
+      ],
+      "suggest": {
+        "mode": "highlight",
+        "look": "classic",
+        "length": "45 秒"
+      },
+      "transform": "我們加的：繁中字幕、『Yuna 語翻譯機』字卡把她的話翻回正常句子。",
+      "risk": "版權：JYP 官方（中高）。素材笑點偏小、Yuna 本週流量低 → 可以放。",
+      "priority": 3
+    }
+  ]
+}

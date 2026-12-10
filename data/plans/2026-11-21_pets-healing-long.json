@@ -1,0 +1,141 @@
+[
+  {
+    "aspect": "16:9",
+    "max_seconds": 360,
+    "style": "pets",
+    "mode": "highlight",
+    "look": "elegant",
+    "id": "youtube:h3u-4RAwZSA@long",
+    "url": "https://www.youtube.com/watch?v=h3u-4RAwZSA",
+    "credit": "YouTube @Melodic Wildlife 4K／REST EASY FILMS／4K Animals Relaxation",
+    "title": "4K 治癒貓狗慢生活|五分鐘瞬間融化紓壓",
+    "design": "16:9 4K 寵物療癒紓壓長片（無片尾、無旁白、純白噪音＋柔美輕音樂）：精選 4 個不同 4K 療癒萌寵頻道畫面交替慢切，每源均低於 65 秒，無旁白無字幕干擾，疊加溫潤不刺耳的療癒白噪音與輕柔鋼琴配樂，適合下班放空、唸書專注與睡前降壓。",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "focus": 0.5,
+    "bgm": "calm/Deliberate Thought",
+    "bgm_volume": 0.48,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "image": "data/cards/2026-11-21/p2_intro.png",
+        "seconds": 5.0,
+        "transition": "cut",
+        "chapter": "開場：放下今天的疲憊",
+        "note": "自製療癒開場卡（無旁白）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=h3u-4RAwZSA",
+        "start": 20.0,
+        "end": 38.0,
+        "transition": "cut",
+        "credit": "YouTube @Melodic Wildlife 4K",
+        "mute": true,
+        "note": "4K 幼貓草地特寫"
+      },
+      {
+        "image": "data/cards/2026-11-21/p2_cats.png",
+        "seconds": 4.5,
+        "transition": "cut",
+        "bgm": "calm/Inspired",
+        "chapter": "第1章：陽光下的軟萌小貓",
+        "note": "自製章節卡：小貓"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=h3u-4RAwZSA",
+        "start": 120.0,
+        "end": 140.0,
+        "transition": "cut",
+        "credit": "YouTube @Melodic Wildlife 4K",
+        "mute": true,
+        "note": "4K 草地小貓互動"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=PzGI-FBzcNE",
+        "start": 60.0,
+        "end": 82.0,
+        "transition": "cut",
+        "credit": "YouTube @REST EASY FILMS",
+        "mute": true,
+        "note": "4K 小貓放鬆畫面"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=h3u-4RAwZSA",
+        "start": 260.0,
+        "end": 280.0,
+        "transition": "cut",
+        "credit": "YouTube @Melodic Wildlife 4K",
+        "mute": true,
+        "note": "4K 草地小貓慢步"
+      },
+      {
+        "image": "data/cards/2026-11-21/p2_dogs.png",
+        "seconds": 4.5,
+        "transition": "cut",
+        "bgm": "calm/Bossa Antigua",
+        "chapter": "第2章：治癒系幼犬的溫柔",
+        "note": "自製章節卡：小狗"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=uYJQIKAVBw8",
+        "start": 45.0,
+        "end": 67.0,
+        "transition": "cut",
+        "credit": "YouTube @REST EASY FILMS",
+        "mute": true,
+        "note": "4K 幼犬療癒特寫"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=nnjXKnsPOGs",
+        "start": 100.0,
+        "end": 122.0,
+        "transition": "cut",
+        "credit": "YouTube @4K Animals Relaxation",
+        "mute": true,
+        "note": "4K 軟萌幼獸特寫"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=uYJQIKAVBw8",
+        "start": 180.0,
+        "end": 202.0,
+        "transition": "cut",
+        "credit": "YouTube @REST EASY FILMS",
+        "mute": true,
+        "note": "4K 幼犬慢節奏畫面"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=nnjXKnsPOGs",
+        "start": 320.0,
+        "end": 342.0,
+        "transition": "cut",
+        "bgm": "calm/Deliberate Thought",
+        "credit": "YouTube @4K Animals Relaxation",
+        "mute": true,
+        "chapter": "第3章：晚安，願今晚有個好夢",
+        "note": "4K 療癒幼獸安靜時刻"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=PzGI-FBzcNE",
+        "start": 240.0,
+        "end": 262.0,
+        "transition": "cut",
+        "credit": "YouTube @REST EASY FILMS",
+        "mute": true,
+        "note": "4K 小貓熟睡療癒畫面"
+      },
+      {
+        "image": "data/cards/2026-11-21/p2_sleep.png",
+        "seconds": 5.0,
+        "transition": "cut",
+        "note": "自製晚安互動卡"
+      }
+    ],
+    "facts": [
+      "4K 畫面均取自 YouTube 公開療癒萌寵頻道（Melodic Wildlife 4K、REST EASY FILMS、4K Animals Relaxation），單源皆低於 60 秒並完整標註出處。",
+      "無 AI 配音，搭配柔和白噪音（粉紅噪聲柔化濾波）與 Kevin MacLeod CC BY 4.0 授權輕音樂。"
+    ],
+    "yt_title": "4K 治癒貓狗慢生活｜療癒白噪音 × 軟萌瞬間，下班睡前純放鬆紓壓（無人聲）",
+    "description": "辛苦了一整天，讓自己暫時放空幾分鐘吧 🌿\n本片精選 4K 治癒系小貓、小狗與軟萌幼獸的慢生活瞬間，全程無人聲打擾，搭配柔和療癒白噪音與輕柔舒緩音樂，陪你放下壓力、放鬆肩膀，適合讀書專注、下班放空與睡前助眠。\n\n畫面皆標註原始出處，章節卡為本頻道自製。\n畫面來源：YouTube @Melodic Wildlife 4K、YouTube @REST EASY FILMS、YouTube @4K Animals Relaxation。",
+    "hashtags": ["寵物紓壓", "白噪音", "療癒", "可愛貓咪", "可愛狗狗", "睡前放鬆", "4K療癒"]
+  }
+]

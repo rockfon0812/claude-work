@@ -1,0 +1,56 @@
+【YouTube Shorts】
+標題：Viper壓軸官宣回LCK！KRX一口氣公布Scout與完整七人陣容，2027誰扛得住？ #Shorts
+說明：
+壓軸官宣！剛隨 BLG 拿下 2026 世界賽冠軍的下路 Viper，於 2026 年 12 月 4 日正式官宣回歸 LCK 加盟 KIWOOM DRX（KRX）！KRX 官方 X 貼文更特別以中文詩「不問來時風與雨，青龍相伴護君途。蒼藍月色映通碧，與君攜手繪宏圖。」迎接壓軸主角。
+
+KRX 2027 完整官宣陣容一次看（教練團由官方 X 圖卡標示；五名選手圖卡未標位置，對照 Leaguepedia 賽事資料庫）：
+・教練團：總教練 Helper（HEAD COACH）、教練 Fury（COACH）
+・上路：HaeTae（Suhyeon Sim）
+・打野：Lucid（Yonghyeok Choi）
+・中路：Scout（Yechan Lee，官方貼文：「等了太久的傳聞，今天正式結束」）
+・下路：Viper（Dohyeon Park，2026 世界冠軍）
+・輔助：Duro（Mingyu Ju）
+
+至於 Viper 離隊後的 BLG 下路空缺，據韓媒 Inven 報導傳出由 19 歲下路 Diable 接替，目前尚未官宣。
+
+資料來源：KIWOOM DRX 官方 X（@DRX_LCK）、KIWOOM DRX 官方 YouTube（https://www.youtube.com/watch?v=TDMaMj5o2HY）、DRX 官網冠名公告（https://www.drx.gg/news/?bmode=view&idx=170456386）、LCK 官方 YouTube（2026 世界賽決賽 https://www.youtube.com/watch?v=huFH_r9JjPA ／2026 First Stand https://www.youtube.com/watch?v=CD7_8Iwc2YA ）、韓媒 Inven（news=323996）、Leaguepedia Players API。旁白為 AI 語音（zh-CN-YunxiNeural +16%），資訊截至 2026-12-04。
+
+延伸看：BLG 奪冠慶功宴大翻車？現場驚見「DORAN OUT」卡車全體臉垮，Viper 感性致詞更被網喊像散夥飯！（https://www.youtube.com/watch?v=x3cyx2HiMeg）
+訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！
+原出處：KIWOOM DRX 官方 YouTube（2026-12-04）
+https://www.youtube.com/watch?v=TDMaMj5o2HY
+原出處：LCK 官方 YouTube（2026 世界賽決賽）
+https://www.youtube.com/watch?v=huFH_r9JjPA
+原出處：LCK 官方 YouTube（2026 First Stand）
+https://www.youtube.com/watch?v=CD7_8Iwc2YA
+音樂：Heroic Age — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#Shorts #英雄聯盟 #LOL #LCK #KRX #DRX #Viper #Scout #LCK快報 #電競
+
+【TikTok】
+文案：
+Viper壓軸官宣回LCK！KRX一口氣公布Scout與完整七人陣容，2027誰扛得住？ #Shorts #英雄聯盟 #LOL #LCK #KRX #DRX #Viper #Scout #LCK快報 #電競
+（來源：KIWOOM DRX 官方 YouTube（2026-12-04）｜音樂：Heroic Age — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：50 秒｜片段數：17｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】（2026-12-04 Editor 誠實自查，fix1 重算後全套重跑）
+- 依 fix_krx_order.md 逐條修正 7 項：
+  1. Diable 句（Seg 14）：say 改「Viper留下的BLG下路，韓媒報導由Diable接棒，但還沒官宣！」，end 18.0→19.5（5.3s），callout dur 2.8→3.4；說明欄「19 歲新人」→「19 歲下路」；實測旁白 5.0s 與字幕皆於 42.3s 前在 First Stand 比賽段內講完，42.9s 進 Seg 15 KRX 五人名單時零殘句、零疊字。
+  2. 單機位放大：Seg 1／4／6／17 全改 layout fill（focus 維持 0.55／0.42／0.58／0.65）；Seg 3／14 zoom 改 1.6；Seg 13／16 五人同框實測 zoom 1.6 會裁到邊緣選手（Seg 13 裁左一、Seg 16 裁掉最左 Duro），已微調至最大不裁人倍率——Seg 13 zoom 1.38 / focus 0.44、Seg 16 改取同景 129.7–133.2s 並用 zoom 1.42 / focus 0.43，抽格確認首尾五人皆完整入鏡。
+  3. 圖卡字幕不壓字：sub_margin 330→240、credit_y 0.875→0.94；抽格確認 3.6s（Viper 卡）、19.6s（教練卡）、33.0s（陣容卡）字幕皆落於圖卡文字／贊助列之下，零壓字。
+  4. Seg 12 旁白「2027先發五人」→「2027五名選手」（不稱先發）。
+  5. Seg 15 end 147.9→147.2（實測 147.6 末 0.1s 仍已開始字樣溶解，再多收 0.4s 徹底去除暗格與溶解；callout dur 同步收為 1.9s 不越界）。
+  6. Seg 8 替換：原奔跑人物改為官方影片 148.6–151.3s 純 KIWOOM DRX 隊徽畫面（layout fill，無任何人物，避免誤認為教練 Fury）；Seg 7 教練卡微調 2.8→2.9s。
+  7. 出處補齊：說明欄資料來源與原出處區塊皆補上 LCK 官方 2026 世界賽決賽（huFH_r9JjPA）與 2026 First Stand（CD7_8Iwc2YA）完整網址。
+- 基本規格與實測數據：總長 50.33 秒（1080x1920，17 段，≤58s）、look news、wenkai 68px 白字黑框無黑底、配音維持本支限定 zh-CN-YunxiNeural +16%（算圖時 2 句自動降 +15% 重試成功，未改 config／規則）、配樂 epic/Heroic Age（CC BY 4.0，bgm_volume 0.95）、白閃 3 次、無進度條、無片尾。
+- say_check：8/8 OK（Seg 14 旁白 5.0s 完整收於該段 5.3s 內）。
+- 音訊與響度：gap_check 數位靜音空洞 0 個；audio_check 0 死寂段、片尾 2 秒平均 -19.1 dB；ebur128 整合響度 I = -14.5 LUFS、LRA = 5.3 LU、True Peak = -1.4 dBFS（≤ -1.0 dBFS）。
+- 語音辨識（listen.py --file short.mp4 --lang zh，medium，把握度 1.00）：全 8 段旁白完整無漏詞，「2027五名選手加教練團一次官宣到位」「Viper留下的BLG下路…由迪亞不接棒、但還沒官宣」皆清楚；註：13.8–15.4s「Scout」Whisper 聽成近音「Spell 局」，依審片結論列上架包請使用者人耳確認。
+- 逐格目視（由新版 short.mp4 重抽 51 格 sheet.jpg＋check.jpg＋cover.jpg＋3.6／19.6／22.5／33.0／35.2／36.8／42.3／42.9／44.8／45.5／47.8s 大圖）：全片無壓臉、無壓圖卡文字、無殘句、無暗格、五人同框零裁人、封面不變維持過關。
+- 需人耳確認：13.8–15.4s Scout（及 Lucid／HaeTae）英文咬字、Heroic Age 配樂與旁白平衡、循環接點。
+- 版權風險：高（含 LCK 官方賽事轉播＋KIWOOM DRX 官方影片與圖卡；全片靜音配 CC BY 4.0 配樂且 50.33s ≤58s）。

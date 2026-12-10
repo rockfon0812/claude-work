@@ -1,0 +1,210 @@
+[
+  {
+    "out": "data/cards/2026-12-10_w50_2/c01_intro_rule.png",
+    "title": "2027 T1 新五人化學反應排行",
+    "rows": [
+      [
+        "陣容",
+        "Zeus、Oner、Faker、Peyz、Keria 休賽期首週",
+        "official"
+      ],
+      [
+        "標準",
+        "依「互動自然度 × 綜藝反差」由第 5 倒數到第 1",
+        "report"
+      ],
+      [
+        "聲明",
+        "化學反應指數為熊博士主觀評分，非官方數據",
+        "3B82F6"
+      ]
+    ],
+    "note": "資料來源：T1／T1 Faker 官方 YouTube（2026-11-22～12-04）",
+    "bg_frame": {
+      "video": "data/work/2026-12-10_w50_2/src/8aZLkgHa61M.mp4",
+      "t": 469.5
+    },
+    "bg_dim": 0.35,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-10_w50_2/c02_rank5_setup.png",
+    "title": "第 5 名｜Faker × Keria：老搭檔不演了？",
+    "rows": [
+      [
+        "組合",
+        "Faker × Keria（長期並肩作戰，默契底盤最穩）",
+        "official"
+      ],
+      [
+        "看點",
+        "一開實況，Keria 為何當場困惑吐槽相赫哥？",
+        "report"
+      ],
+      [
+        "懸念",
+        "連官方短劇，Keria 都要順手補上哪一刀？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士主觀評分（非官方數據）｜T1／T1 Faker 官方畫面",
+    "bg_frame": {
+      "video": "data/work/2026-12-10_w50_2/src/AdBgUm18rNs.mp4",
+      "t": 46.0
+    },
+    "bg_dim": 0.35,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-10_w50_2/c03_rank4_setup.png",
+    "title": "第 4 名｜Oner × Zeus：重逢竟然零客套？",
+    "rows": [
+      [
+        "組合",
+        "Oner × 回歸上路 Zeus（分開兩年再次同隊）",
+        "official"
+      ],
+      [
+        "看點",
+        "睽違兩年回到 T1，大家第一反應為何超淡定？",
+        "report"
+      ],
+      [
+        "懸念",
+        "首播聊到一半，門縫突然冒出誰的身影？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士主觀評分（非官方數據）｜T1 官方畫面",
+    "bg_frame": {
+      "video": "data/work/2026-12-10_w50_2/src/8aZLkgHa61M.mp4",
+      "t": 124.0
+    },
+    "bg_dim": 0.35,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-10_w50_2/c04_rank3_setup.png",
+    "title": "第 3 名｜Faker × Peyz：跨代反差有多鬧？",
+    "rows": [
+      [
+        "組合",
+        "老大哥 Faker × 新下路 Peyz（全新隊友組合）",
+        "official"
+      ],
+      [
+        "看點",
+        "官方 Spotify 短劇一開拍，蛋糕為何讓全場愣住？",
+        "report"
+      ],
+      [
+        "懸念",
+        "大哥拋出冷笑話，學弟竟然一臉認真怎麼接？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士主觀評分（非官方數據）｜T1 × Spotify 官方短劇",
+    "bg_frame": {
+      "video": "data/work/2026-12-10_w50_2/src/JsBe9FLio40.mp4",
+      "t": 38.0
+    },
+    "bg_dim": 0.35,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-10_w50_2/c05_rank2_setup.png",
+    "title": "第 2 名｜Zeus × Peyz：20 分鐘光速破冰？",
+    "rows": [
+      [
+        "組合",
+        "回歸上路 Zeus × 新下路 Peyz（首次當隊友）",
+        "official"
+      ],
+      [
+        "看點",
+        "開播前才剛見面，兩人怎麼馬上就變熟？",
+        "report"
+      ],
+      [
+        "懸念",
+        "首播彩蛋幕後，竟藏著一個被駁回的神秘計畫？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士主觀評分（非官方數據）｜T1 官方畫面",
+    "bg_frame": {
+      "video": "data/work/2026-12-10_w50_2/src/8aZLkgHa61M.mp4",
+      "t": 24.0
+    },
+    "bg_dim": 0.35,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-10_w50_2/c06_rank1_setup.png",
+    "title": "第 1 名壓軸｜Oner × Peyz：為何奪冠？",
+    "rows": [
+      [
+        "組合",
+        "Oner × Peyz（從開場對話到單排一路互虧）",
+        "official"
+      ],
+      [
+        "回收",
+        "開場那段兩台車對話，前因後果到底是怎麼爆的？",
+        "report"
+      ],
+      [
+        "懸念",
+        "單排撞成敵隊，Oner 為什麼氣到睜大雙眼？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士主觀評分（非官方數據）｜T1 官方畫面",
+    "bg_frame": {
+      "video": "data/work/2026-12-10_w50_2/src/YHHzLYWUFTA.mp4",
+      "t": 45.0
+    },
+    "bg_dim": 0.35,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-10_w50_2/c07_vote_cta.png",
+    "title": "你心中第一名是哪組？留言投一票！",
+    "rows": [
+      [
+        "選項 A",
+        "兩台車兄弟：Oner × Peyz（9.8 分）",
+        "official"
+      ],
+      [
+        "選項 B",
+        "20 分鐘破冰組：Zeus × Peyz（9.4 分）",
+        "report"
+      ],
+      [
+        "選項 C",
+        "跨代冷幽默組：Faker × Peyz（9.0 分）",
+        "3B82F6"
+      ],
+      [
+        "下週見",
+        "預告：2026 Faker 與 T1 年度回顧長片",
+        "rumor"
+      ]
+    ],
+    "note": "點旁邊看下一支，訂閱熊博士追 2027 LCK！",
+    "bg_frame": {
+      "video": "data/work/2026-12-10_w50_2/src/JsBe9FLio40.mp4",
+      "t": 64.0
+    },
+    "bg_dim": 0.36,
+    "bg_blur": 18,
+    "scale": 0.86
+  }
+]

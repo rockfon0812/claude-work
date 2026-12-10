@@ -1,0 +1,16 @@
+[
+  {"out": "data/cards/2026-11-18/teaser.png", "title": "Zeus 回 T1：是哪一級？", "rows": [["官方", "？", "official"], ["報導", "？", "report"], ["傳聞", "？", "rumor"]], "note": "答案在本片揭曉（資料截至台灣時間 11/19 上午）"},
+  {"out": "data/cards/2026-11-18/count_2.png", "title": "開市後（11/17 起）", "rows": [["加盟", "明星選手「加盟」官方公告：0 條", "none"]], "note": "統計到台灣時間 11/19 上午（各隊官方 X）"},
+  {"out": "data/cards/2026-11-18/t1.png", "title": "T1：開市後的官方公告", "rows": [["官方", "二軍 3 人：合約結束", "official"], ["未公告", "Zeus 加入、Doran 去向：都沒公告", "none"]], "note": "出處：T1 官方 X（查詢時間：台灣 11/19 上午）"},
+  {"out": "data/cards/2026-11-18/z_2.png", "title": "Zeus：查得到的事", "rows": [["報導", "世界賽前，拒絕 HLE 提前續約", "report"], ["報導", "HLE 合約 11/16 到期", "report"], ["未公告", "開市當天（11/17），HLE 沒發 Zeus 公告", "none"]], "note": "出處：Inven 11/02、etoday 11/13；HLE 官方 X"},
+  {"out": "data/cards/2026-11-18/hle_zeus.png", "title": "HLE 官方　11/19 08:21", "scale": 1.3, "rows": [["官方", "THANK YOU, ZEUS", "official"]], "note": "HLE 宣布與 Zeus 合約結束｜出處：HLE 官方 X（x.com/HLEofficial）"},
+  {"out": "data/cards/2026-11-18/hle.png", "title": "HLE 送走了誰？", "scale": 0.9, "rows": [["官方", "11/17　監督 Homme、教練 Shin　合約結束", "official"], ["官方", "11/19 08:21　Zeus　合約結束", "official"], ["官方", "11/19 09:37　隊長 Kanavi　合約結束", "official"]], "note": "出處：HLE 官方 X（台灣時間）"},
+  {"out": "data/cards/2026-11-18/reveal.png", "title": "答案更新（11/19 上午）", "scale": 1.1, "rows": [["官方", "HLE 已送走 Zeus", "official"], ["報導", "回 T1：Sheep Esports 報導 3 年約", "report"], ["未公告", "T1 還沒公告", "none"]], "note": "11/18 以前：源頭是匿名微博的傳聞；11/19 Sheep Esports 引述消息來源報導"},
+  {"out": "data/cards/2026-11-18/t1_roster.png", "title": "T1 2027：Sheep 報導的陣容", "scale": 0.82, "rows": [["報導", "上 Zeus／野 Oner／中 Faker／下 Peyz／輔 Keria", "report"], ["未公告", "Doran：不在名單，T1 沒公告去向", "none"], ["報導", "Faker、Keria 合約到 2029", "report"]], "note": "出處：Sheep Esports（11/19，引述消息來源）、etoday 11/13；T1 官方 X 查詢 11/19 上午"},
+  {"out": "data/cards/2026-11-18/flip_1.png", "title": "去年：到期 ≠ 離隊", "scale": 1.1, "rows": [["前例", "2025：Canyon 合約到期", "report"], ["續約", "隔天早上就和 GEN 續約", "report"]], "note": "出處：Inven Global 2025-11-18"},
+  {"out": "data/cards/2026-11-18/swap_1.png", "title": "今年不一樣", "scale": 1.1, "rows": [["報導", "HLE 簽下 Kiin、Canyon", "report"], ["官方", "GEN 11/17 已公告兩人合約結束", "official"], ["未公告", "HLE 還沒公告加盟", "none"]], "note": "出處：國民日報（kmib）獨家 11/19；GEN、HLE 官方 X"},
+  {"out": "data/cards/2026-11-18/swap_2.png", "title": "HLE、GEN：上野互換", "rows": [["官方", "HLE 送走：上路 Zeus、打野 Kanavi", "official"], ["報導", "HLE 換來：上路 Kiin、打野 Canyon", "report"]], "note": "送走＝HLE 官方 X 11/19；換來＝國民日報獨家 11/19（HLE 未公告）"},
+  {"out": "data/cards/2026-11-18/gen_next.png", "title": "GEN 下一步（考慮中）", "rows": [["報導", "上路：可能簽 Siwoo", "report"], ["報導", "打野：考慮 Sharvel、Kanavi", "report"], ["未公告", "GEN 沒有新公告", "none"]], "note": "出處：OSEN 獨家 11/19（經 X 轉述，原文待補）；考慮中，不是定案"},
+  {"out": "data/cards/2026-11-18/board.png", "title": "到期看板（截至 11/19 上午）", "scale": 0.8, "rows": [["官方", "Zeus：HLE 送走（報導：回 T1）", "official"], ["官方", "Kanavi：HLE 送走", "official"], ["官方", "Kiin、Canyon：GEN 送走（報導：去 HLE）", "official"], ["未公告", "Doran（T1）", "none"], ["未公告", "ShowMaker（DK）", "none"]], "note": "官方＝隊伍官方 X；報導＝Sheep Esports、國民日報 11/19；到期名單 etoday 11/13"},
+  {"out": "data/cards/2026-11-18/cta.png", "title": "上野互換，誰賺到？", "scale": 1.2, "rows": [["HLE", "Kiin、Canyon（報導）", "report"], ["GEN", "？", "none"]], "note": "留言告訴我們；官方一公告，我們分級更新"}
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "out": "data/cards/2026-11-21/s1_hle_roster.png",
+    "title": "HLE 陣容地震",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "14101C",
+    "rows": [
+      ["報導", "上野 Kiin + Canyon", "report"],
+      ["留隊", "下路 Gumayusi 續戰", "official"],
+      ["報導", "輔助傳換 Career", "report"]
+    ],
+    "note": "來源：Sheep / 國民日報 11-21"
+  },
+  {
+    "out": "data/cards/2026-11-21/s1_delight_dk.png",
+    "title": "Delight 去 DK?",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "14101C",
+    "rows": [
+      ["官方", "DK 已簽 Doran/Kanavi", "official"],
+      ["官方", "ShowMaker/Smash 續約", "official"],
+      ["報導", "Delight 傳接近加盟", "report"]
+    ],
+    "note": "來源：Inven 獨家與 DK 官方"
+  },
+  {
+    "out": "data/cards/2026-11-21/s2_ns_drx.png",
+    "title": "DRX 三人重聚",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "0E141F",
+    "rows": [
+      ["官方", "上路 Kingen (FMVP)", "official"],
+      ["官方", "打野 Pyosik + AD Deft", "official"],
+      ["官方", "中輔 Calix / Andil", "official"]
+    ],
+    "note": "來源：農心 NS 官方 11-19"
+  },
+  {
+    "out": "data/cards/2026-11-21/s2_deft_back.png",
+    "title": "Deft 退伍回歸",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "0E141F",
+    "rows": [
+      ["2022", "DRX 奇蹟奪世界冠軍", "official"],
+      ["2026", "11月退伍秒重返賽場", "official"],
+      ["2027", "披農心紅衣再拚一次", "official"]
+    ],
+    "note": "你看好這支農心 NS 嗎？"
+  },
+  {
+    "out": "data/cards/2026-11-21/s3_gen_shift.png",
+    "title": "GEN 全面洗牌",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "14120D",
+    "rows": [
+      ["官方", "送走 Kiin 與 Canyon", "official"],
+      ["官方", "提拔 Cloud / 放行 Duro", "official"],
+      ["報導", "上路傳簽 18歲 Siwoo", "report"]
+    ],
+    "note": "來源：GEN 官方 / Sheep 11-21"
+  },
+  {
+    "out": "data/cards/2026-11-21/s3_t1_stable.png",
+    "title": "T1 鎖到 2029",
+    "size": "1080x1920",
+    "scale": 0.44,
+    "bg": "1C0E10",
+    "rows": [
+      ["官方", "Faker/Keria 到 2029", "official"],
+      ["官方", "Oner/Peyz 到 2028", "official"],
+      ["報導", "Zeus 傳 3年約待官宣", "report"]
+    ],
+    "note": "2027 LCK 你最看好哪一隊？"
+  }
+]

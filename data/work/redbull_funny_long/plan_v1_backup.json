@@ -1,0 +1,1380 @@
+[
+ {
+  "_role": "W49_REDBULL_FUNNY_LONGFORM_PROD_V2（2026-12-06 依 data/growth/longform/2026-W49_方案書.md 第二十節有條件 PASS 8 點指令＋開剪前實景抽格與音訊實測更新：全面套用使用者 12-06 12:30 確認之「對手比賽中衝去跟 Faker 自拍」、修正 C1-6 聚餐人選〔Untara＋T1總教練＋Peyz，無 Faker〕、修正 C2-1 為 KC 選角亮提摩挑釁並收緊 280.0s 前切點零髒話、C2-4 改用已確認乾淨音訊之 fJngvO5dr-0 1287.0-1300.5s、C3-3b 加 T-O-N-E-W 紅框標註、C3-4 紅框標註 G2 Caps 擊殺橫幅、C1-5 加角落 Oner 2.4x 放大框、C5-3 紅框標註自拍貼文、C5-5 明標 Caedrel 開玩笑、C6-2 照原話「我覺得這裡比世界賽還棒」不加氣氛）",
+  "_script_doc": "data/growth/longform/2026-W49_方案書.md（第十九節）",
+  "_schedule": {
+   "script_gate_deadline_tw": "2026-12-06 18:00",
+   "final_review_deadline_tw": "2026-12-07 15:00",
+   "target_publish_tw": "2026-12-07 19:00"
+  },
+  "_title_candidates": [
+   "這真的是職業比賽嗎？T1 紅牛盃 2 勝 1 敗笑點全紀錄：Caps 借將幫 Faker、對手比賽中衝去跟 Faker 自拍、Faker 12 殺雷葛爾",
+   "Faker 雷葛爾 12 殺還說這比世界賽還棒？T1 巴塞隆納紅牛盃全場爆笑名場面，Caedrel 看完當場嚇傻",
+   "Caps 穿 G2 隊服幫 T1 贏球、Oner 偷拍像 50 歲老爸！沒看這場巴塞隆納紅牛盃，你錯過今年 T1 最扯整活"
+  ],
+  "_thumbnail_variants": [
+   {
+    "id": "V1",
+    "text_le4": "借將贏球",
+    "source": "data/cache/redbull_1206/MxtI-0Q18zw.mp4 @ 36.0s",
+    "visual": "舞台左右分割畫面：穿紅 G2 隊服的 Caps 緊鄰 Faker 坐進 T1 席位，對照穿黑 T1 隊服坐回老東家 G2 席位的 Rekkles；亮黃粗體黑框大字置中下暗底不壓臉，左上紅牛紅小標「紅牛盃」。"
+   },
+   {
+    "id": "V2",
+    "text_le4": "場中自拍",
+    "source": "data/cache/redbull_1206/cPy4Am-I8Zg.mp4 @ 45.5s + 58.0s",
+    "visual": "左半放大 45.5s 曝光的 Jojopyun 與 Faker 戴耳機比讚自拍貼文，右半放大 58.0s Caedrel 目瞪口呆張嘴震驚表情；白字配警戒紅粗外框置下緣暗區不壓臉。"
+   },
+   {
+    "id": "V3",
+    "text_le4": "全場整活",
+    "source": "data/cache/redbull_1206/Glj5DQ5jNOY.mp4 @ 5.0s + 306.0s",
+    "visual": "左半 Untara 戴著鮮豔紅綠超大提摩帽，右半 Faker 舞台說完「比世界賽還好」露出偷笑表情與翻譯笑開花；高對比螢光黃綠粗體大字置下方暗區不壓臉。"
+   }
+  ],
+  "aspect": "16:9",
+  "max_seconds": 540,
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "classic",
+  "layout": "zoom",
+  "zoom": 1.0,
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "+0%",
+  "orig_volume": 1.0,
+  "bgm": "upbeat/Carefree",
+  "bgm_volume": 0.68,
+  "auto_sfx": false,
+  "progress_bar": false,
+  "loudness": -14,
+  "loudnorm": "linear",
+  "sub_font": "wenkai",
+  "sub_size": 70,
+  "id": "youtube:cPy4Am-I8Zg@42.5",
+  "url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+  "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+  "credit": "Caedrel / Caedrel Clips / MoreCaedrel / Red Bull Esports / Untara YouTube",
+  "title": "這真的是職業比賽嗎？|T1 紅牛盃笑點全紀錄",
+  "yt_title": "這真的是職業比賽嗎？T1 紅牛盃 2 勝 1 敗笑點全紀錄：Caps 借將幫 Faker、對手比賽中衝去跟 Faker 自拍、Faker 12 殺雷葛爾",
+  "description": "2026 年 12 月 5 日西班牙巴塞隆納紅牛盃（Red Bull League of Its Own），T1 單日連戰 KC、G2 與地主 Movistar KOI 拿下 2 勝 1 敗，結果三場打下來徹底變成大型整活現場！\n從全場幫 Peyz 驚喜慶生、Oner 躲角落偷拍像 50 歲老爸，到 Caps 現場借將坐進 T1 席位幫 Faker 打輔助、對手比賽中衝去跟 Faker 自拍、Faker 操刀 12 殺打野雷葛爾，完整原聲＋繁中翻譯字幕一次看過癮。",
+  "hashtags": [
+   "T1",
+   "Faker",
+   "紅牛盃",
+   "Caps",
+   "Caedrel",
+   "Rekkles",
+   "Untara",
+   "Oner",
+   "Peyz",
+   "G2",
+   "LCK",
+   "英雄聯盟"
+  ],
+  "emphasis": [
+   "T1 Caps",
+   "2勝1敗",
+   "借將",
+   "交換隊伍",
+   "自拍",
+   "雷葛爾",
+   "12殺",
+   "提摩",
+   "50歲老爸",
+   "pure vibes",
+   "比世界賽還好",
+   "Caedrel"
+  ],
+  "design": "W49 紅牛盃 T1 爆笑全紀錄長片（正片＋固定 8 秒熊熊片尾，總長約 7:54）：原聲佔全片約 83%（≥80%）、AI 旁白（zh-TW-HsiaoChenNeural +0%）僅 4 句約 25s（≤30s；只在開場、兩次換章、收尾，笑點中零旁白）；全螢幕靜態數據卡 0%，全部資訊條、人名標註、3 處「熊博士觀點｜推論」與 4 處視覺加工（C1-5 角落 Oner 2.4x 放大框、C3-3b G2 Ban 位 T-O-N-E-W 字母紅框、C3-4 G2 Caps 擊殺橫幅紅框、C5-3 自拍貼文紅框）採實景疊加；穿插 Untara 西班牙官方 Vlog 非轉播實景；所有髒話已依本機 listen.py 實測精準切開，全片零髒話；全面落實第二十節 8 點修改與開剪前抽格查核。",
+  "facts": [
+   {
+    "id": "F1",
+    "level": "report",
+    "text": "Leaguepedia 2026 Red Bull League of Its Own MatchSchedule 與 Liquipedia 確認：2026-12-05 西班牙巴塞隆納 6 場 Bo1，T1 依序為 Match 4 0–1 負 KC、Match 5 1–0 勝 G2、Match 6 1–0 勝 Movistar KOI，總戰績 2 勝 1 敗（bo3.gg 與 Sheep Esports 同步佐證）。",
+    "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own"
+   },
+   {
+    "id": "F2",
+    "level": "official",
+    "text": "Red Bull Gaming 2026-11-27 官方 X 公布巴塞隆納紅牛盃 T1 名單為 Untara、Oner、Faker、Peyz、Rekkles。",
+    "url": "https://x.com/redbullgaming/status/2126257247974039763"
+   },
+   {
+    "id": "F3",
+    "level": "official",
+    "text": "MoreCaedrel（fJngvO5dr-0，277.5–292s、338.5–357.5s、1287–1300.5s，已本機抽格與 listen.py 驗證）與 Red Bull Esports 官方 Match 4 VOD（2cPzSz7pT5A）確認：Match 4 選角 KC 中路 kyeahoo 亮出提摩挑釁惹怒 Caedrel（後改選維克特，未 Ban 提摩），Faker 打波比輔助搭檔 Rekkles 燼，終場 34:28 KC 39–28 擊敗 T1（T1 0–1 KC）。",
+    "url": "https://www.youtube.com/watch?v=fJngvO5dr-0"
+   },
+   {
+    "id": "F4",
+    "level": "official",
+    "text": "Caedrel 主頻道（MxtI-0Q18zw，4–51s、166–197s、544–564s、1300–1315s，已本機抽格與 listen.py 驗證）確認：Match 5 賽前 Caps 與 Rekkles 現場交換隊伍，主播播報 Caps 登入「T1 Caps」帳號、Rekkles 穿黑 T1 隊服回老東家 G2；G2 五個 Ban 位（Talon/Olaf/Nunu/Ekko/Warwick）拼出 T-O-N-E-W（T1 W）；實際進遊戲擊殺橫幅顯示「G2 Caps has slain G2 Hans Sama!」（與 C3-2 形成 ID 反差，Caedrel 笑虧 G2 搞混）；終場 40:11 T1 以 32–25 擊敗 G2。",
+    "url": "https://www.youtube.com/watch?v=MxtI-0Q18zw"
+   },
+   {
+    "id": "F5",
+    "level": "official",
+    "text": "Caedrel Clips（eBbgrrEPkzY，213–265s、338–396s）確認：Match 5 隊內語音 Rekkles 在 G2 席討論選姍娜、Oner 仰頭大笑、G2 擊殺 Caps 喊「Nice! We killed Caps! Worth!」；賽後 Caps 坐上 Caedrel 現場實況台坦言不會韓文，僅賽前問 Rekkles「我有線權」並笑稱純靠感覺（pure vibes）。",
+    "url": "https://www.youtube.com/watch?v=eBbgrrEPkzY"
+   },
+   {
+    "id": "F6",
+    "level": "official",
+    "text": "Caedrel Clips（Glj5DQ5jNOY，0–35s、222–261s、263–313s）與 Red Bull Match 6 VOD（lS6eMWs72NM）確認：Match 6 Untara 戴提摩帽選提摩、Faker 選打野雷葛爾最終 12/6/9、終場 31:22 T1 以 31–25 擊敗 MKOI；Caps 在實況台開玩笑自嘲若幫 T1 打 0/5 像打假賽；賽後主持問西班牙現場觀眾氣氛，Faker 韓文答「월즈 때보다 좋은 것 같습니다」、翻譯「I feel like this is better than Worlds」、Caedrel 驚呼「Hey, what the hell?!」。",
+    "url": "https://www.youtube.com/watch?v=Glj5DQ5jNOY"
+   },
+   {
+    "id": "F7",
+    "level": "official",
+    "text": "Caedrel Clips（cPy4Am-I8Zg，36.5–68.5s）＋使用者 12-06 12:30 確認：Match 6 期間 Jojopyun 比賽中衝去跟 Faker 自拍，並於遊戲 18:48 滑手機時由 Caedrel 舉機展示 @jojopyunlol 約 40 秒前發布的與 Faker 比讚自拍貼文。",
+    "url": "https://www.youtube.com/watch?v=cPy4Am-I8Zg"
+   },
+   {
+    "id": "F8",
+    "level": "official",
+    "text": "Caedrel Clips（Kqh_jk9lK4U，18–60.5s、131–171.5s）確認：現場主持宣布前一天為 Peyz 生日並號召全場唱生日快樂歌送上蛋糕，Peyz 感動回應會記一輩子；Caedrel 抓包舞台右後方 Oner 舉機拍攝並笑虧像 50 歲老爸看兒子過生日。",
+    "url": "https://www.youtube.com/watch?v=Kqh_jk9lK4U"
+   },
+   {
+    "id": "F9",
+    "level": "official",
+    "text": "Untara 官方 YouTube 巴塞隆納 Vlog Day 1（DK-uYJQBbbE，40.4 萬觀看）與 Red Bull Esports 官方巴塞隆納進場秀（0w-gP0D2b1s／DPFI3jGh26Y）為真實幕後與現場實拍素材。",
+    "url": "https://www.youtube.com/watch?v=DK-uYJQBbbE"
+   }
+  ],
+  "segments": [
+   {
+    "id": "H1",
+    "url": "data/cache/redbull_1206/cPy4Am-I8Zg.mp4",
+    "source_url": "https://www.youtube.com/watch?v=cPy4Am-I8Zg",
+    "start": 42.5,
+    "end": 47.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "chapter": "先看巴塞隆納最扯兩幕！",
+    "note": "【冷開場 0:00–0:05｜5.0s 原聲】第 0 格即動作與聲音：Caedrel 舉起手機展示 Jojopyun 比賽中發的與 Faker 自拍並驚呼（埋 Loop 1）",
+    "source_text": "Caedrel: 'Wait! He got a selfie with Faker? What?!'",
+    "subs": [
+     [
+      42.7,
+      44.2,
+      "（Caedrel）等等！"
+     ],
+     [
+      44.5,
+      46.2,
+      "他跟 Faker 自拍了？！"
+     ],
+     [
+      46.2,
+      47.4,
+      "啥？！"
+     ]
+    ],
+    "callout": {
+     "text": "對手比賽中衝去\n跟 Faker 自拍？！",
+     "at": 2.4,
+     "dur": 2.5,
+     "color": "E11D48",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.05
+     }
+    ]
+   },
+   {
+    "id": "H2",
+    "url": "data/cache/redbull_1206/MxtI-0Q18zw.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 38.8,
+    "end": 45.8,
+    "credit": "Caedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【冷開場 0:05–0:12｜7.0s 原聲】穿紅 G2 隊服的 Caps 坐 Faker 旁登入 T1 Caps 帳號＋Caedrel 笑翻（埋 Loop 2，38.8s 起零髒話）",
+    "source_text": "Caster: '...which the username is T1 Caps.' Caedrel: 'No, there's no way! There's no way!'",
+    "subs": [
+     [
+      38.9,
+      41.8,
+      "（主播）帳號 ID 竟然叫做「T1 Caps」！"
+     ],
+     [
+      41.9,
+      45.6,
+      "（Caedrel）不可能吧！（大笑）真的假的啦！"
+     ]
+    ],
+    "callout": {
+     "text": "T1 Caps 借將登場！",
+     "at": 0.4,
+     "dur": 4.2,
+     "color": "E11D48",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.15
+     }
+    ]
+   },
+   {
+    "id": "H3",
+    "url": "data/cache/redbull_1206/0w-gP0D2b1s.mp4",
+    "source_url": "https://www.youtube.com/watch?v=0w-gP0D2b1s",
+    "start": 28.5,
+    "end": 37.0,
+    "credit": "Red Bull Esports",
+    "mute": true,
+    "fx": "zoomin",
+    "transition": "flash",
+    "note": "【極簡背景 0:12–0:23｜11.0s 靜音避西班牙饒舌音樂＋開場旁白 N1（34 字，預估 ~6.2s）】BNET 介紹 Faker 酷酷擊掌走進巴塞隆納萬人紅海",
+    "source_text": "靜音（避現場饒舌音樂版權，疊開場旁白 N1）",
+    "say": "巴塞隆納紅牛盃，T1拿下二勝一敗，但三場打下來根本變成大型整活現場！",
+    "callout": {
+     "text": "2026-12-05 巴塞隆納\nT1 單日 2 勝 1 敗",
+     "at": 0.6,
+     "dur": 5.0,
+     "color": "3B82F6",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.15
+     }
+    ]
+   },
+   {
+    "id": "H4a",
+    "url": "data/cache/redbull_1206/DK-uYJQBbbE.mp4",
+    "source_url": "https://www.youtube.com/watch?v=DK-uYJQBbbE",
+    "start": 268.0,
+    "end": 274.0,
+    "credit": "Untara YouTube（非轉播幕後 Vlog）",
+    "mute": true,
+    "cover_subs": 0.18,
+    "fx": "zoomin",
+    "transition": "cut",
+    "note": "【極簡背景 0:23–0:29｜6.0s 非轉播實景】Untara 巴塞隆納機場拍到 Peyz，純視覺跳字標出場陣容（不談缺席原因）",
+    "source_text": "靜音（Untara Vlog 實景 B-roll，遮底端韓字）",
+    "callout": {
+     "text": "本次陣容：Untara／Oner／Faker\n下路搭檔：Peyz／Rekkles",
+     "at": 0.3,
+     "dur": 5.2,
+     "color": "22C55E",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "H4b",
+    "url": "data/cache/redbull_1206/DK-uYJQBbbE.mp4",
+    "source_url": "https://www.youtube.com/watch?v=DK-uYJQBbbE",
+    "start": 388.0,
+    "end": 394.0,
+    "credit": "Untara YouTube（非轉播幕後 Vlog）",
+    "mute": true,
+    "cover_subs": 0.18,
+    "fx": "zoomout",
+    "transition": "cut",
+    "note": "【極簡背景 0:29–0:35｜6.0s 非轉播實景】機場保母車旁微笑的 Faker，全片視覺地圖條一覽（0:35 正式進第 1 章，嚴格 ≤45s）",
+    "source_text": "靜音（Untara Vlog 實景 B-roll）",
+    "callout": {
+     "text": "慶生偷拍｜借將換隊\n場中自拍｜雷葛爾 12 殺",
+     "at": 0.3,
+     "dur": 5.2,
+     "color": "F59E0B",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 4.2
+     }
+    ]
+   },
+   {
+    "id": "C1-1",
+    "url": "data/cache/redbull_1206/DK-uYJQBbbE.mp4",
+    "source_url": "https://www.youtube.com/watch?v=DK-uYJQBbbE",
+    "start": 628.0,
+    "end": 636.0,
+    "credit": "Untara YouTube（非轉播幕後 Vlog）",
+    "mute": true,
+    "cover_subs": 0.18,
+    "transition": "cut",
+    "chapter": "全場幫 Peyz 慶生，Oner 在角落幹嘛？",
+    "note": "【第 1 章 0:35–0:43｜8.0s 非轉播轉場】Untara 抵西班牙拉 Peyz 夜跑實景，無旁白靠視覺章節條進場",
+    "source_text": "靜音（Untara Vlog 夜跑實景）",
+    "callout": {
+     "text": "Ch.1 萬人幫 Peyz 慶生\n角落出現 50 歲老爸？",
+     "at": 0.3,
+     "dur": 6.5,
+     "color": "22C55E",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C1-2",
+    "url": "data/cache/redbull_1206/Kqh_jk9lK4U.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Kqh_jk9lK4U",
+    "start": 18.0,
+    "end": 33.0,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 1 章 0:43–0:58｜15.0s 原聲】主持人宣布前一天是 Peyz 生日、邀巴塞隆納全場驚喜合唱（照原話不寫新加入 T1）",
+    "source_text": "Host: 'Yesterday was Peyz's birthday. I would like it if we could give him a surprise and you help me with singing happy birthday.'",
+    "subs": [
+     [
+      18.5,
+      22.8,
+      "（主持）昨天其實是 Peyz 的生日！"
+     ],
+     [
+      23.0,
+      28.0,
+      "我想給他一個大驚喜"
+     ],
+     [
+      28.2,
+      32.8,
+      "請全場一起幫他唱生日快樂歌！"
+     ]
+    ],
+    "callout": {
+     "text": "巴塞隆納萬人驚喜企劃",
+     "at": 0.6,
+     "dur": 3.5,
+     "color": "7FDBFF",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C1-3",
+    "url": "data/cache/redbull_1206/Kqh_jk9lK4U.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Kqh_jk9lK4U",
+    "start": 48.0,
+    "end": 60.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 1 章 0:58–1:10.5｜12.5s 原聲】工作人員捧著超大白蛋糕上台、萬人齊唱生日快樂歌，Peyz 害羞接過蛋糕",
+    "source_text": "Crowd singing Happy Birthday; Caedrel: 'That's a big cake.'",
+    "subs": [
+     [
+      48.5,
+      55.5,
+      "（巴塞隆納全場觀眾合唱生日快樂歌）"
+     ],
+     [
+      55.8,
+      59.8,
+      "（Caedrel）哇那蛋糕有夠大！"
+     ]
+    ]
+   },
+   {
+    "id": "C1-4",
+    "url": "data/cache/redbull_1206/Kqh_jk9lK4U.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Kqh_jk9lK4U",
+    "start": 131.0,
+    "end": 150.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 1 章 1:10.5–1:30｜19.5s 原聲】翻譯轉述 Peyz 暖心感言「會記一輩子」→ 143.4s Caedrel 突然抓包角落舉相機的 Oner",
+    "source_text": "Translator: 'Honestly, everything happened so wonderful and I was not expecting to get my birthday cake here on stage... this memory is going to last my lifetime.' Caedrel: 'Ah, Oner's vlogging! I see you rat in the corner! What's he got his camera out for?'",
+    "subs": [
+     [
+      131.2,
+      136.5,
+      "（翻譯轉述 Peyz）真的太棒了，我完全沒想過"
+     ],
+     [
+      136.6,
+      141.4,
+      "會在舞台上收到生日蛋糕跟大家一起慶祝"
+     ],
+     [
+      141.5,
+      143.4,
+      "這段回憶我會記一輩子！"
+     ],
+     [
+      143.6,
+      147.8,
+      "（Caedrel）欸 Oner 在拍 Vlog 啦！我看到你躲在角落了！"
+     ],
+     [
+      147.9,
+      150.4,
+      "他把相機掏出來幹嘛啦？！"
+     ]
+    ],
+    "callout": {
+     "text": "注意右後方角落\nOner 掏相機！",
+     "at": 12.6,
+     "dur": 5.5,
+     "color": "E11D48",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 12.6
+     }
+    ]
+   },
+   {
+    "id": "C1-5",
+    "url": "data/work/redbull_funny_long/c1_5_oner_zoom.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Kqh_jk9lK4U",
+    "start": 0.0,
+    "end": 13.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 1 章 13.5s 原聲＋視覺加工】已於 3.8–12.2s 加右後方 Oner 黃框＋右上 2.4x 放大特寫子畫面（避開右上出處條）",
+    "source_text": "Host: 'Happy birthday again.' Caedrel: 'Look at Oner vlogging, he's vlogging like a 50-year-old dad! He's like this! It's like watching his son have a birthday!'",
+    "subs": [
+     [
+      0.4,
+      3.9,
+      "（主持）不確定蛋糕他會怎麼處理，總之再祝他生日快樂！"
+     ],
+     [
+      4.1,
+      7.8,
+      "（Caedrel）快看 Oner 拍 Vlog 的樣子，超像 50 歲老爸！"
+     ],
+     [
+      7.8,
+      11.5,
+      "他就這樣舉著相機，根本在看自己兒子過生日！"
+     ]
+    ],
+    "callout": {
+     "text": "50 歲老爸！\nOner 躲角落跟拍",
+     "at": 4.2,
+     "dur": 6.5,
+     "color": "E11D48",
+     "y": 0.11
+    }
+   },
+   {
+    "id": "C1-6",
+    "url": "data/cache/redbull_1206/DK-uYJQBbbE.mp4",
+    "source_url": "https://www.youtube.com/watch?v=DK-uYJQBbbE",
+    "start": 830.0,
+    "end": 837.5,
+    "credit": "Untara YouTube（非轉播幕後 Vlog）",
+    "mute": true,
+    "cover_subs": 0.18,
+    "transition": "cut",
+    "note": "【第 1 章收束 7.5s 非轉播實景｜已抽格查核】Untara＋T1 總教練（784s 韓字確認監督）＋Peyz 西班牙餐廳聚餐（原 856s 無 Faker，已改寫觀點並換三人同框鏡頭）",
+    "source_text": "靜音（Untara Vlog 聚餐實景，疊熊博士觀點 #1）",
+    "callout": {
+     "text": "熊博士觀點｜推論：Peyz 融入自在\n舞台慶生跟拍＋賽前和總教練聚餐",
+     "at": 0.4,
+     "dur": 6.6,
+     "color": "3B82F6",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C2-1",
+    "url": "data/cache/redbull_1206/fJngvO5dr-0.mp4",
+    "source_url": "https://www.youtube.com/watch?v=fJngvO5dr-0",
+    "start": 277.5,
+    "end": 279.7,
+    "credit": "MoreCaedrel / Red Bull Esports",
+    "transition": "cut",
+    "chapter": "首戰對 KC 亮提摩挑釁，Faker 改打輔助波比？",
+    "note": "【第 2 章 2.5s 原聲｜已抽格與 listen.py 驗證】Match 4 選角 KC 中路 kyeahoo 亮出提摩挑釁 Untara（非 Ban 提摩），Caedrel 驚呼；嚴格停 280.0s 避開 280.0–286.0s 髒話",
+    "source_text": "Caedrel: 'They took his Teemo!'",
+    "subs": [
+     [
+      277.7,
+      279.6,
+      "（Caedrel）他們竟然搶了他的提摩！"
+     ]
+    ],
+    "callout": {
+     "text": "Ch.2 第一戰 T1 vs KC\nKC 選角亮提摩挑釁！",
+     "at": 0.2,
+     "dur": 1.9,
+     "color": "E11D48",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C2-2",
+    "url": "data/cache/redbull_1206/fJngvO5dr-0.mp4",
+    "source_url": "https://www.youtube.com/watch?v=fJngvO5dr-0",
+    "start": 287.2,
+    "end": 292.0,
+    "credit": "MoreCaedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 2 章 4.8s 原聲｜已 listen.py 驗證】跳過 280.0–286.0s 髒話後接 Caedrel 替 Untara 抱不平「我要告他們！」",
+    "source_text": "Caedrel: 'No, I gotta stand up for my goat, I'm going to take them to court!'",
+    "subs": [
+     [
+      287.8,
+      291.8,
+      "（Caedrel）不行，我要替我偶像討公道，我要告他們！"
+     ]
+    ]
+   },
+   {
+    "id": "C2-3",
+    "url": "data/cache/redbull_1206/fJngvO5dr-0.mp4",
+    "source_url": "https://www.youtube.com/watch?v=fJngvO5dr-0",
+    "start": 338.5,
+    "end": 357.5,
+    "credit": "MoreCaedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 2 章 1:59.5–2:18.5｜19.0s 原聲】Faker 改打輔助波比搭檔 Rekkles 下路燼，Caedrel 笑虧這輩子不敢喊輔助差距",
+    "source_text": "Caedrel: 'Imagine playing AD Carry and your support is Faker... Maybe it's Jhin support, Faker AD Carry Poppy. What do you mean KC tryhard? They're all off-role. I think Rekkles can never ever ever say anything to his support this game. It's impossible. It's Faker on the support. There's nothing you can say. Impossible.'",
+    "subs": [
+     [
+      339.0,
+      342.8,
+      "（Caedrel）想像一下你打 AD，結果你的輔助是 Faker！"
+     ],
+     [
+      342.9,
+      345.7,
+      "還是其實是燼輔助、Faker 打 AD 波比？"
+     ],
+     [
+      345.8,
+      348.4,
+      "什麼叫 KC 很認真？他們也全員換位啦！"
+     ],
+     [
+      348.5,
+      353.5,
+      "我覺得 Rekkles 這場一輩子都不敢對輔助說半句話"
+     ],
+     [
+      353.6,
+      357.4,
+      "根本不可能，那可是 Faker 打輔助欸，完全沒話好講！"
+     ]
+    ],
+    "callout": {
+     "text": "T1 全員換位！\n上Oner・野Peyz・中Untara\n下Rekkles・輔Faker",
+     "at": 1.0,
+     "dur": 6.5,
+     "color": "7FDBFF",
+     "y": 0.17
+    }
+   },
+   {
+    "id": "C2-4",
+    "url": "data/cache/redbull_1206/fJngvO5dr-0.mp4",
+    "source_url": "https://www.youtube.com/watch?v=fJngvO5dr-0",
+    "start": 1287.0,
+    "end": 1300.5,
+    "credit": "MoreCaedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 2 章 13.5s 原聲｜已抽格與 listen.py 驗證】Match 4 終局 34:28 KC 39–28 拆爆主堡＋Caedrel 鼓掌笑虧算國際賽勝場",
+    "source_text": "Caedrel: 'GG!' Caster: 'It's done! There we go! The first victory of Europe over T1!' Caedrel: 'I mean, we'll count that on international wins, right? Surely.'",
+    "subs": [
+     [
+      1287.2,
+      1289.2,
+      "（Caedrel）GG！"
+     ],
+     [
+      1289.3,
+      1293.0,
+      "（主播）結束了！KC 拿下來了！"
+     ],
+     [
+      1293.2,
+      1297.0,
+      "歐洲隊對 T1 的首場勝利！"
+     ],
+     [
+      1297.2,
+      1300.3,
+      "（Caedrel 笑虧）這場應該算進國際賽勝場吧？一定算吧！"
+     ]
+    ],
+    "callout": {
+     "text": "Match 4 終場｜T1 0–1 KC\n擊殺 28–39",
+     "at": 1.0,
+     "dur": 5.5,
+     "color": "E11D48",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "T2",
+    "url": "data/cache/redbull_1206/DPFI3jGh26Y.mp4",
+    "source_url": "https://www.youtube.com/watch?v=DPFI3jGh26Y",
+    "start": 218.0,
+    "end": 224.4,
+    "credit": "Red Bull Esports",
+    "mute": true,
+    "fx": "zoomin",
+    "transition": "flash",
+    "bgm": "funny/Sneaky Snitch",
+    "chapter": "對 G2 現場交換隊伍！Caps 借將 T1 真的會贏嗎？",
+    "note": "【換章旁白 N2（27 字，預估 ~4.9s）｜2:33–2:39｜6.0s 靜音巴塞隆納主場全景】二次鉤子 #1（埋 Loop 3：現場交換隊員），全片第 2 次白閃",
+    "source_text": "靜音（疊換章旁白 N2）",
+    "say": "首戰輸KC只是暖身，第二場對G2更離譜，現場交換隊員！",
+    "callout": {
+     "text": "Ch.3 第二戰 T1 vs G2\n現場交換隊伍！",
+     "at": 0.4,
+     "dur": 4.5,
+     "color": "F59E0B",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 3.5
+     }
+    ]
+   },
+   {
+    "id": "C3-1",
+    "url": "data/cache/redbull_1206/MxtI-0Q18zw.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 4.2,
+    "end": 14.6,
+    "credit": "Caedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 3 章 2:38.5–2:48.9｜10.4s 原聲】Caps 與 Rekkles 舞台迎面交換隊伍（起點 4.2s 避開導購，終點 14.6s 嚴格早於 15.1s 髒話）",
+    "source_text": "Caster: 'Oh, here we are! Caps and Rekkles are switching sides!' Caedrel: 'What?!' Caster: 'Caps is gonna play with T1, Rekkles gonna go back to G2!'",
+    "subs": [
+     [
+      4.6,
+      8.6,
+      "（主播）來了！Caps 跟 Rekkles 要現場交換隊伍了！"
+     ],
+     [
+      8.6,
+      9.6,
+      "（Caedrel）啥？！"
+     ],
+     [
+      9.6,
+      13.5,
+      "（主播）Caps 要借給 T1 打，Rekkles 要回老東家 G2！"
+     ]
+    ],
+    "callout": {
+     "text": "表演賽現場換隊\nCaps 借 T1 ⇄ Rekkles 回 G2",
+     "at": 0.6,
+     "dur": 6.0,
+     "color": "E11D48",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C3-2",
+    "url": "data/cache/redbull_1206/MxtI-0Q18zw.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 36.0,
+    "end": 50.8,
+    "credit": "Caedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 3 章 2:48.9–3:03.7｜14.8s 原聲】嚴格 ≥36.0s（避開 31–34.9s 髒話），Caps 穿紅 G2 隊服坐 Faker 旁登入「T1 Caps」，Caedrel 笑崩",
+    "source_text": "Caster: 'Caps is logging on to an account which the username is T1 Caps.' Caedrel: 'No, there's no way! [laughter] There's no way! It's gonna be T1 Caps! That's gonna look so strange.'",
+    "subs": [
+     [
+      36.2,
+      41.2,
+      "（主播）Caps 正在登入一個帳號，名字居然叫做「T1 Caps」！"
+     ],
+     [
+      41.3,
+      46.2,
+      "（Caedrel）不可能吧！（大笑）不會吧！"
+     ],
+     [
+      46.3,
+      50.6,
+      "真的要叫 T1 Caps 喔，這畫面看起來也太怪了吧！"
+     ]
+    ],
+    "callout": {
+     "text": "左：紅衣坐 T1 席的 Caps\n右：黑衣坐 G2 席的 Rekkles",
+     "at": 0.5,
+     "dur": 6.5,
+     "color": "7FDBFF",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C3-3a",
+    "url": "data/cache/redbull_1206/MxtI-0Q18zw.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 166.0,
+    "end": 181.5,
+    "credit": "Caedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 3 章 3:03.7–3:19.2｜15.5s 原聲】G2 Ban 位字母拼出「T1」，主播跟 Caedrel 半天才反應過來笑場",
+    "source_text": "Casters/Caedrel: 'Oh, T1! Wow... I didn't think about it either, too hard to see.'",
+    "subs": [
+     [
+      166.5,
+      170.0,
+      "（主播）喔——T1！"
+     ],
+     [
+      172.5,
+      175.0,
+      "（Caedrel）哇……"
+     ],
+     [
+      175.5,
+      180.5,
+      "我也完全沒發現欸，這藏得太難看出來了吧！"
+     ]
+    ],
+    "callout": {
+     "text": "G2 Ban 位藏彩蛋\n字母拼出 T-O-N-E-W（T1 W）",
+     "at": 0.8,
+     "dur": 5.5,
+     "color": "F59E0B",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C3-3b",
+    "url": "data/work/redbull_funny_long/c3_3b_bans_t1w.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 0.0,
+    "end": 8.0,
+    "credit": "Caedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 3 章 8.0s 原聲＋視覺加工】已抽格確認 G2 五 Ban（Talon/Olaf/Nunu/Ekko/Warwick）並於 0.3–7.6s 加紅框與黃字 T O N E W 標註",
+    "source_text": "Caedrel: 'The bans from G2 spell T1 W... Look guys, I'm sorry, we're not smart enough. Oh my god.'",
+    "subs": [
+     [
+      0.2,
+      2.8,
+      "（Caedrel）G2 的 Ban 位竟然拼出 T1 W……"
+     ],
+     [
+      4.4,
+      7.8,
+      "各位抱歉，是我們不夠聰明，我的天啊！"
+     ]
+    ]
+   },
+   {
+    "id": "C3-4",
+    "url": "data/work/redbull_funny_long/c3_4_kill_banner.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 0.0,
+    "end": 19.5,
+    "credit": "Caedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 3 章 19.5s 原聲＋視覺加工】已抽格確認畫面橫幅字樣為「G2 Caps has slain G2 Hans Sama!」（進遊戲 ID 仍為 G2 Caps，與 C3-2 賽前登入 T1 Caps 形成笑點），於 5.0–9.5s 加紅框強調",
+    "source_text": "Caster: 'Hans Sama goes down, double for the cow! He could role-swap to support any day by the way!' Caedrel: 'I think they got it confused because it says G2 Caps!'",
+    "subs": [
+     [
+      3.5,
+      9.0,
+      "（主播）Hans Sama 也倒了！"
+     ],
+     [
+      9.5,
+      12.7,
+      "牛頭拿下雙殺！他隨時可以轉打輔助欸！"
+     ],
+     [
+      13.5,
+      19.0,
+      "（Caedrel）我覺得 G2 搞混了啦，因為頭上寫著 G2 Caps，還以為是自己人！"
+     ]
+    ],
+    "callout": {
+     "text": "進遊戲 ID 還是 G2 Caps！\nG2 Caps 擊殺 G2 Hans Sama",
+     "at": 5.0,
+     "dur": 6.0,
+     "color": "E11D48",
+     "y": 0.32
+    },
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 5.2
+     }
+    ]
+   },
+   {
+    "id": "C3-5",
+    "url": "data/cache/redbull_1206/MxtI-0Q18zw.mp4",
+    "source_url": "https://www.youtube.com/watch?v=MxtI-0Q18zw",
+    "start": 1300.5,
+    "end": 1315.5,
+    "credit": "Caedrel / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 3 章 3:46.7–4:01.7｜15.0s 原聲】40:11 拆爆 G2 主堡（32–25）T1 拿下首勝；主播與 Caedrel 玩笑吐槽歐洲人梗（依 leader_fact_gate 明標為現場玩笑，絕不提觀眾撞臉）",
+    "source_text": "Caster: 'T1 will take the win and secure their first win of the day! All it took was a European player on their team!' Caedrel: 'True! That's all it took to win!'",
+    "subs": [
+     [
+      1302.5,
+      1306.8,
+      "（主播）T1 拿下勝利，終於拿到今天的第一勝！"
+     ],
+     [
+      1307.2,
+      1311.5,
+      "（主播開玩笑）原來只需要隊裡多一個歐洲選手就好！"
+     ],
+     [
+      1311.8,
+      1315.2,
+      "（Caedrel 笑虧）真的！有歐洲人就贏了！"
+     ]
+    ],
+    "callout": {
+     "text": "Match 5 終場｜T1 1–0 G2\n32–25｜現場玩梗調侃",
+     "at": 2.0,
+     "dur": 6.5,
+     "color": "22C55E",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C3-6",
+    "url": "data/cache/redbull_1206/DPFI3jGh26Y.mp4",
+    "source_url": "https://www.youtube.com/watch?v=DPFI3jGh26Y",
+    "start": 182.0,
+    "end": 191.8,
+    "credit": "Red Bull Esports",
+    "mute": true,
+    "transition": "cut",
+    "note": "【第 3 章緩衝 4:01.7–4:11.5｜9.8s 靜音進場實景】Rekkles 巴塞隆納登場受全場歡呼，承接轉入第 4 章隊內語音與 Caps 受訪（回收 Loop 2＆3 前半）",
+    "source_text": "靜音（Rekkles 巴塞隆納進場畫面）",
+    "callout": {
+     "text": "下一秒曝光：\n隊內語音＋Caps 實況受訪",
+     "at": 0.6,
+     "dur": 7.5,
+     "color": "F59E0B",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C4-1",
+    "url": "data/cache/redbull_1206/eBbgrrEPkzY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=eBbgrrEPkzY",
+    "start": 213.5,
+    "end": 232.0,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "chapter": "隊內語音與實況訪談曝光：Caps 坦言全靠感覺！",
+    "note": "【第 4 章 4:11.5–4:30｜18.5s 原聲】Rekkles 穿黑 T1 隊服在 G2 席認真討論 BP，對面 Oner 抱著紅牛笑到仰頭（嚴格停在 232.0s 避開 234s 髒話）",
+    "source_text": "Rekkles: 'If they pick aggressive you can pick strong, or passive you can pick weak... Just pick Senna, just pick Senna, it doesn't matter. I will be weak, but the game is crazy, so anyway... I'm analyzing!'",
+    "subs": [
+     [
+      214.8,
+      220.4,
+      "（Rekkles 在 G2 語音）看他們選強勢還是保守，你再配角色"
+     ],
+     [
+      223.0,
+      225.4,
+      "就選姍娜、就選姍娜，沒關係啦"
+     ],
+     [
+      225.5,
+      228.5,
+      "我會偏弱沒錯，但這場本來就很瘋，總之……"
+     ],
+     [
+      231.0,
+      232.0,
+      "我在認真分析喔！"
+     ]
+    ],
+    "callout": {
+     "text": "Ch.4 隊內語音反差\nRekkles 認真分析 vs Oner 笑翻",
+     "at": 0.5,
+     "dur": 6.5,
+     "color": "7FDBFF",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C4-2",
+    "url": "data/cache/redbull_1206/eBbgrrEPkzY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=eBbgrrEPkzY",
+    "start": 253.5,
+    "end": 264.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 4 章 4:30–4:41｜11.0s 原聲】Faker 與紅衣 Caps 同框，G2 隊內語音擊殺自己人 Caps 興奮喊賺（不寫 Caps 進 T1 語音曝光）",
+    "source_text": "G2 comms: 'Nice! Nice! We killed Caps! Worth!'",
+    "subs": [
+     [
+      257.2,
+      260.4,
+      "（G2 隊內語音）漂亮！漂亮！"
+     ],
+     [
+      260.8,
+      263.5,
+      "我們把 Caps 殺了！賺！"
+     ]
+    ],
+    "callout": {
+     "text": "G2 隊內語音\n殺掉自家隊友 Caps 喊「賺」！",
+     "at": 3.2,
+     "dur": 6.0,
+     "color": "E11D48",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 7.3
+     }
+    ]
+   },
+   {
+    "id": "C4-3",
+    "url": "data/cache/redbull_1206/eBbgrrEPkzY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=eBbgrrEPkzY",
+    "start": 338.5,
+    "end": 366.0,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 4 章 4:41–5:08.5｜27.5s 原聲＋加工】Caps 穿紅 G2 隊服直接坐上 Caedrel 實況台受訪，坦言完全不會韓文（算圖可對左下雙人視訊框做子母放大加工，保留原畫面出處）",
+    "source_text": "Caedrel: 'Well, well, well, look who it is. It's the new support of T1... Bro, what was that like playing with T1? What was the comms? Do you know any Korean?' Caps: 'No, I don't know. I was asking Rekkles a bit before, like some lines like \"I have prio\", you know...'",
+    "subs": [
+     [
+      338.8,
+      344.2,
+      "（Caedrel）哎喲喂看看誰來了！這不是 T1 的新輔助嗎！"
+     ],
+     [
+      346.6,
+      351.2,
+      "等一下我調小音量，聽得到嗎？遊戲聲會太大嗎？"
+     ],
+     [
+      351.9,
+      354.8,
+      "兄弟，跟 T1 一起打是什麼感覺？語音都在講什麼？你會韓文嗎？"
+     ],
+     [
+      354.9,
+      362.5,
+      "（Caps）不會啊！賽前我還有問幾句，像是「我有線權」怎麼講……"
+     ],
+     [
+      362.6,
+      365.8,
+      "（Caedrel）結果上場全忘了？（Caps）對哈哈哈！"
+     ]
+    ],
+    "callout": {
+     "text": "Caps 賽後直衝\nCaedrel 現場實況台受訪！",
+     "at": 0.5,
+     "dur": 5.5,
+     "color": "22C55E",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C4-4",
+    "url": "data/cache/redbull_1206/eBbgrrEPkzY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=eBbgrrEPkzY",
+    "start": 372.5,
+    "end": 396.0,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 4 章 5:08.5–5:32｜23.5s 原聲】Caps 笑認聽不懂要不要打小龍「純粹靠感覺（pure vibes）」並稱讚 Faker 英文不錯＋熊博士觀點 #2（無聲藍標推論，回收 Loop 3）",
+    "source_text": "Caps: 'To be fair, most of the time it was a bit hard, I didn't know if we were fighting Drake and whatever... it was just pure vibes! Faker's English is actually pretty decent, more like before the game because we were talking about draft.'",
+    "subs": [
+     [
+      373.5,
+      378.8,
+      "（Caps）老實說大部分時候有點難懂，我根本不知道要不要打小龍"
+     ],
+     [
+      379.0,
+      383.2,
+      "大家位置散來散去，就只能跟著感覺走……"
+     ],
+     [
+      383.3,
+      387.8,
+      "完全就是純粹靠感覺（pure vibes）在玩！"
+     ],
+     [
+      388.2,
+      395.5,
+      "不過 Faker 英文其實滿不錯的，特別是賽前討論選角的時候。"
+     ]
+    ],
+    "callout": {
+     "text": "熊博士觀點｜推論：聽不懂也能贏\n這反差正是紅牛盃最迷人的地方",
+     "at": 15.0,
+     "dur": 8.0,
+     "color": "3B82F6",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "T3",
+    "url": "data/cache/redbull_1206/Glj5DQ5jNOY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Glj5DQ5jNOY",
+    "start": 0.0,
+    "end": 7.0,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "mute": true,
+    "fx": "zoomin",
+    "transition": "flash",
+    "bgm": "upbeat/Life of Riley",
+    "chapter": "壓軸對 KOI：12 殺雷葛爾＋對手比賽中衝去跟 Faker 自拍！",
+    "note": "【換章旁白 N3（31 字，預估 ~5.6s）｜5:32.5–5:39｜6.5s 靜音慢推 Untara 超大提摩帽】二次鉤子 #2（埋 Loop 4），全片第 3 次白閃（上限 3 次）",
+    "source_text": "靜音（疊換章旁白 N3）",
+    "say": "壓軸對KOI，Faker拿出打野雷葛爾，中途對手竟然衝去跟Faker自拍！",
+    "callout": {
+     "text": "Ch.5 壓軸戰 T1 vs KOI\n高潮三連發！",
+     "at": 0.4,
+     "dur": 5.5,
+     "color": "E11D48",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 4.5
+     }
+    ]
+   },
+   {
+    "id": "C5-1",
+    "url": "data/cache/redbull_1206/Glj5DQ5jNOY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Glj5DQ5jNOY",
+    "start": 0.0,
+    "end": 15.0,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 5 章 5:38.5–5:53.5｜15.0s 原聲】Untara 戴鮮豔紅綠提摩帽鎖上路提摩，Faker 鎖打野雷葛爾，Caedrel 驚呆",
+    "source_text": "Caster: 'Oh, it's coming ladies and gentlemen!' Caedrel: 'Oh my god, Rengar! Surely! ... Because why not?'",
+    "subs": [
+     [
+      0.4,
+      3.8,
+      "（主播）各位觀眾，真的要來了！"
+     ],
+     [
+      3.9,
+      7.2,
+      "（Caedrel）我的天啊，雷葛爾！真的要鎖嗎？！"
+     ],
+     [
+      12.6,
+      14.8,
+      "（Caedrel）反正不選白不選嘛！"
+     ]
+    ],
+    "callout": {
+     "text": "Untara 戴提摩帽鎖提摩\nFaker 鎖打野雷葛爾！",
+     "at": 0.6,
+     "dur": 6.0,
+     "color": "22C55E",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C5-2",
+    "url": "data/cache/redbull_1206/Glj5DQ5jNOY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Glj5DQ5jNOY",
+    "start": 19.5,
+    "end": 34.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 5 章 5:53.5–6:08.5｜15.0s 原聲】開局 3 分鐘 Faker 雷葛爾草叢連跳收掉 Elyoya，主播驚呼（只寫 Faker 雷葛爾最終 12 殺，不放其他人 KDA）",
+    "source_text": "Caster/Caedrel: 'Rengar... Oh the resets on Rengar, don't do it please! Jump in the bush! Double kill... OH MY GOD!'",
+    "subs": [
+     [
+      20.5,
+      24.5,
+      "（主播）Faker 雷葛爾直接撲向 Elyoya 收下人頭！"
+     ],
+     [
+      26.2,
+      29.2,
+      "（Caedrel）天啊這草叢重置，別這樣吧！"
+     ],
+     [
+      29.8,
+      34.2,
+      "跳進草叢再跳！我的天啊！"
+     ]
+    ],
+    "callout": {
+     "text": "本尊「Hide on bush」\nFaker 雷葛爾終場狂砍 12 殺！",
+     "at": 1.5,
+     "dur": 6.0,
+     "color": "E11D48",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C5-3",
+    "url": "data/work/redbull_funny_long/c5_3_selfie_box.mp4",
+    "source_url": "https://www.youtube.com/watch?v=cPy4Am-I8Zg",
+    "start": 0.0,
+    "end": 24.1,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 5 章 24.1s 原聲＋視覺加工】已於 8.4–11.2s 加自拍貼文紅框；依第二十節第 1 點拿掉「猜測」標籤並更新為「對手比賽中衝去跟 Faker 自拍」；嚴格停 60.6s 避開 61.0–62.0s 髒話",
+    "source_text": "Caedrel: 'Jojo is on his phone while he's laning, is he scrolling TikTok? ... Wait! He got a selfie with Faker? What?! Did he run over to Faker and selfie him after he killed him? ... No way! That was last game— That was 40 seconds ago!'",
+    "subs": [
+     [
+      0.4,
+      3.3,
+      "（Caedrel）Jojo 對線還在滑手機，他在滑 TikTok 嗎？"
+     ],
+     [
+      6.2,
+      10.7,
+      "等等！他跟 Faker 自拍了？！啥？！"
+     ],
+     [
+      12.7,
+      15.0,
+      "他殺完 Faker 後衝去找他自拍嗎？"
+     ],
+     [
+      18.2,
+      21.1,
+      "不可能吧！那是上一場的吧？"
+     ],
+     [
+      21.3,
+      24.0,
+      "那是 40 秒前發的欸！！"
+     ]
+    ],
+    "callout": {
+     "text": "Jojopyun 比賽中\n衝去跟 Faker 自拍！",
+     "at": 8.4,
+     "dur": 6.5,
+     "color": "E11D48",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 8.4
+     }
+    ]
+   },
+   {
+    "id": "C5-4",
+    "url": "data/cache/redbull_1206/cPy4Am-I8Zg.mp4",
+    "source_url": "https://www.youtube.com/watch?v=cPy4Am-I8Zg",
+    "start": 62.6,
+    "end": 68.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 5 章 6:32.6–6:38.5｜5.9s 原聲】跳過 61.0–62.0s 髒話後接 Caedrel 捂嘴笑翻（完整回收 Loop 1）",
+    "source_text": "Caedrel: 'There's no way he did that mid-game to Faker.'",
+    "subs": [
+     [
+      63.5,
+      67.8,
+      "（Caedrel 捂嘴狂笑）太扯了，他竟然在比賽打到一半對 Faker 這樣搞！"
+     ]
+    ]
+   },
+   {
+    "id": "C5-5",
+    "url": "data/cache/redbull_1206/Glj5DQ5jNOY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Glj5DQ5jNOY",
+    "start": 222.5,
+    "end": 261.0,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 5 章 6:38.5–7:17｜38.5s 原聲】Caps 邊看 Faker 雷葛爾狂殺邊開玩笑自嘲打假賽（明標 Caps 自嘲玩笑）→ 252s 31:22 拆爆主堡 T1 31–25 勝 MKOI（回收 Loop 4：總戰績 2 勝 1 敗）",
+    "source_text": "Caedrel/Caps: 'Faker's Rengar is actually insane.' Caps: 'And I was like, if I'm playing with T1 and I'm just like 0/5 and like level 3 at 10 minutes, maybe it looks like I'm actually win-trading! I joined T1 and then I start running them down, just like classic European experience!' Caedrel: 'If you dance on the Nexus you get perma-banned by Riot... yeah that's a new rule. GG!'",
+    "subs": [
+     [
+      223.0,
+      226.2,
+      "（Caedrel）Faker 的雷葛爾也太扯了吧！"
+     ],
+     [
+      226.8,
+      233.5,
+      "（Caps 開玩笑自嘲）我剛剛就在想，要是我幫 T1 打 10 分鐘 0/5 才 3 等"
+     ],
+     [
+      233.6,
+      238.5,
+      "大家會不會以為我在打假賽（買分）啊！"
+     ],
+     [
+      238.6,
+      244.5,
+      "「我加入 T1 然後開始瘋狂送頭」，經典歐洲體驗！"
+     ],
+     [
+      248.0,
+      255.8,
+      "（Caedrel 開玩笑）在主堡前跳舞會被 Riot 永久封鎖喔，新規定啦！"
+     ],
+     [
+      258.5,
+      260.8,
+      "我的天啊，GG！"
+     ]
+    ],
+    "callout": {
+     "text": "Caps 開玩笑自嘲｜T1 1–0 MKOI\n終場 31–25｜本日 2 勝 1 敗！",
+     "at": 26.0,
+     "dur": 8.0,
+     "color": "22C55E",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C6-1",
+    "url": "data/cache/redbull_1206/Glj5DQ5jNOY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Glj5DQ5jNOY",
+    "start": 263.5,
+    "end": 271.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "chapter": "Faker 談現場氣氛「比世界賽還好」嚇傻 Caedrel！",
+    "note": "【第 6 章 7:17–7:25｜8.0s 原聲｜必留前文防斷章】主持人明確提問西班牙現場觀眾氣氛與環境感受，確保 Faker 回答不會被誤會為看不起世界賽",
+    "source_text": "Host: 'I want to ask you about the crowd, how do you feel here in this country and what is your general vibe and the environment for you here?'",
+    "subs": [
+     [
+      263.6,
+      267.8,
+      "（主持）想問問你關於現場觀眾，在西班牙這裡感覺怎麼樣？"
+     ],
+     [
+      267.9,
+      271.4,
+      "對巴塞隆納的整體氣氛跟環境有什麼感受？"
+     ]
+    ],
+    "callout": {
+     "text": "Ch.6 賽後舞台訪問\n主持提問：西班牙氣氛如何？",
+     "at": 0.4,
+     "dur": 6.5,
+     "color": "7FDBFF",
+     "y": 0.14
+    }
+   },
+   {
+    "id": "C6-2",
+    "url": "data/cache/redbull_1206/Glj5DQ5jNOY.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Glj5DQ5jNOY",
+    "start": 297.5,
+    "end": 312.5,
+    "credit": "Caedrel Clips / Red Bull Esports",
+    "transition": "cut",
+    "note": "【第 6 章 7:25–7:40｜15.0s 原聲】Faker 韓文原聲「월즈 때보다 좋은 것 같습니다」＋官方翻譯「I feel like this is better than Worlds.」＋Caedrel 嚇傻尖叫（寫嚇傻 Caedrel 不寫主播）＋熊博士觀點 #3（無聲藍標推論）",
+    "source_text": "Faker (ko): '월즈 때보다 좋은 것 같습니다.' Translator: 'I feel like this is better than Worlds.' Caedrel: 'Hey, what the hell?! Yo, Faker saying this is better than Worlds! Oh my god!'",
+    "subs": [
+     [
+      298.8,
+      301.8,
+      "（Faker 韓文原聲）感覺比世界賽的時候還要好。"
+     ],
+     [
+      302.1,
+      304.2,
+      "（官方翻譯）我覺得這裡比世界賽還棒！"
+     ],
+     [
+      304.8,
+      309.2,
+      "（Caedrel 嚇傻）欸什麼鬼？！Faker 竟然說這比世界賽還棒？！"
+     ],
+     [
+      309.5,
+      312.2,
+      "我的天啊！我的天啊！"
+     ]
+    ],
+    "callout": {
+     "text": "熊博士觀點｜推論：零勝負壓力\n讓 Faker 與歐洲觀眾都玩得更放鬆",
+     "at": 8.0,
+     "dur": 6.5,
+     "color": "3B82F6",
+     "y": 0.14
+    },
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 7.3
+     }
+    ]
+   },
+   {
+    "id": "E1a",
+    "url": "data/cache/redbull_1206/DPFI3jGh26Y.mp4",
+    "source_url": "https://www.youtube.com/watch?v=DPFI3jGh26Y",
+    "start": 102.0,
+    "end": 107.0,
+    "credit": "Red Bull Esports",
+    "mute": true,
+    "transition": "cut",
+    "bgm": "upbeat/Carefree",
+    "note": "【收尾 7:40.5–7:45｜4.5s 靜音＋收尾旁白 N4（47 字，預估 ~8.6s，跨 E1a+E1b 共 10.5s）】Oner 湊鏡頭壞笑＋三選一投票條（零「感謝收看」）",
+    "source_text": "靜音（疊收尾旁白 N4）",
+    "say": "你最愛哪一幕？留言選A借將、B自拍、C慶生偷拍。點旁邊看下一支，訂閱熊博士追二零二七LCK！",
+    "callout": {
+     "text": "留言投票｜你最愛哪一幕？\nA 借將｜B 場中自拍｜C 慶生偷拍",
+     "at": 0.3,
+     "dur": 4.0,
+     "color": "F59E0B",
+     "y": 0.16
+    }
+   },
+   {
+    "id": "E1b",
+    "url": "data/cache/redbull_1206/0w-gP0D2b1s.mp4",
+    "source_url": "https://www.youtube.com/watch?v=0w-gP0D2b1s",
+    "start": 39.5,
+    "end": 46.2,
+    "credit": "Red Bull Esports",
+    "mute": true,
+    "transition": "cut",
+    "note": "【收尾 7:44.5–7:50.5｜6.0s 靜音（接續收尾旁白 N4）】Faker 巴塞隆納萬人擊掌歡樂實拍，平順接 8 秒熊熊片尾",
+    "source_text": "靜音（收尾旁白 N4 後半）",
+    "callout": {
+     "text": "點旁邊看下一支\n訂閱熊博士追 2027 LCK",
+     "at": 0.3,
+     "dur": 5.2,
+     "color": "22C55E",
+     "y": 0.16
+    }
+   },
+   {
+    "id": "OUTRO",
+    "url": "assets/outro/bear_outro_16x9.mp4",
+    "start": 0.0,
+    "end": 8.0,
+    "credit": "",
+    "transition": "cut",
+    "mute": false,
+    "volume": 0.6,
+    "bgm": "none",
+    "note": "【固定熊熊片尾 7:50.5–7:58.5｜8.0s】volume 0.6 維持 True Peak ≤ -1.0 dBFS；Studio 疊加下一支長片＋導流 Short＋訂閱按鈕",
+    "source_text": "片尾原音"
+   }
+  ],
+  "title_y": 0.1,
+  "title_seconds": 2.3,
+  "title_anim": false
+ }
+]

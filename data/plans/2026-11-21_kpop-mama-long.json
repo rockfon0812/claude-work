@@ -1,0 +1,179 @@
+[
+  {
+    "aspect": "16:9",
+    "max_seconds": 360,
+    "style": "entertainment",
+    "mode": "narrated",
+    "look": "elegant",
+    "voice": "zh-TW-HsiaoYuNeural",
+    "rate": "+5%",
+    "id": "youtube:tstehANJQs8@long",
+    "url": "https://www.youtube.com/watch?v=tstehANJQs8",
+    "credit": "YouTube @Luz Liz／星島娛樂／VOGUE Taiwan／aespa",
+    "title": "2026 MAMA 兩日風暴|40%評審分論戰與催淚瞬間",
+    "design": "16:9 韓團娛樂深度解說長片（無片尾）：溫柔沉穩台灣女聲 zh-TW-HsiaoYuNeural（+5%），全片避開任何 K-pop 原曲（外部畫面全部靜音＋Kevin MacLeod CC BY 4.0 柔美配樂），結合 5 張 16:9 數據拆解卡與飯拍感言、香港活動、台灣專訪畫面，客觀溫和地帶觀眾看懂 2026 MAMA 大阪兩日四大爆點。",
+    "layout": "zoom",
+    "zoom": 1.0,
+    "focus": 0.5,
+    "bgm": "calm/Inspired",
+    "bgm_volume": 0.45,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=tstehANJQs8",
+        "start": 10.0,
+        "end": 22.0,
+        "transition": "cut",
+        "credit": "YouTube @Luz Liz（2026 MAMA 飯拍）",
+        "mute": true,
+        "chapter": "開場",
+        "say": "2026 MAMA 頒獎典禮剛剛在大阪京瓷巨蛋落幕，短短兩天內，卻留下了滿滿的淚水與熱議。",
+        "callout": {"text": "2026 MAMA 大阪", "at": 0.5, "dur": 2.8, "y": 0.72},
+        "sfx": [{"name": "pop", "at": 0.0}],
+        "note": "IVE 獲獎走上台領獎感言畫面（靜音避版權）"
+      },
+      {
+        "image": "data/cards/2026-11-21/k1_mama_winners.png",
+        "seconds": 15.0,
+        "transition": "cut",
+        "say": "從 BTS 橫掃五項大獎、CORTIS 奪下年度歌曲，到 BIGBANG 太陽在台上淚崩，還有 IVE 拿下最佳女團引發的討論，這支影片帶你一次溫柔看懂。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：2026 MAMA 大阪兩日主要大獎"
+      },
+      {
+        "image": "data/cards/2026-11-21/k1_40pct.png",
+        "seconds": 16.0,
+        "transition": "dip",
+        "bgm": "calm/Deliberate Thought",
+        "chapter": "第1章：最佳女團 40% 評審分論戰",
+        "say": "首日討論度最高的，就是最佳女團獎。依照官方計分，評審團分數佔了高達四成，實體銷量三成，音源與全球評審各佔一成五。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：40% 評審分拆解"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=tstehANJQs8",
+        "start": 25.0,
+        "end": 45.0,
+        "transition": "cut",
+        "credit": "YouTube @Luz Liz（2026 MAMA 飯拍）",
+        "mute": true,
+        "say": "事前不少網友只看音源與銷量預測其他女團領先，但最終由擁有百萬銷量與熱門主打歌的 IVE 抱走獎盃。支持派認為實至名歸，數據派則希望未來能更透明公開評審標準。",
+        "callout": {"text": "兩派觀點熱議", "at": 2.0, "dur": 2.8, "y": 0.72},
+        "note": "IVE 發表得獎感言特寫（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=tstehANJQs8",
+        "start": 50.0,
+        "end": 64.0,
+        "transition": "cut",
+        "credit": "YouTube @Luz Liz（2026 MAMA 飯拍）",
+        "mute": true,
+        "say": "而 IVE 成員們在台上也真誠致謝粉絲，承諾會繼續成為帶來正面影響力的團體，溫柔的語氣讓現場掌聲不斷。",
+        "note": "IVE 成員致謝畫面（靜音）"
+      },
+      {
+        "image": "data/cards/2026-11-21/k1_ive_6days.png",
+        "seconds": 18.0,
+        "transition": "dip",
+        "bgm": "upbeat/Life of Riley",
+        "chapter": "第2章：IVE 與張員瑛的魔鬼六天",
+        "say": "其實光看她們這一週的行程就讓人佩服。十一月十五日在首爾拿下 MMA 年度歌曲，隔天張員瑛就飛往香港迪士尼參加亮燈儀式，二十日又現身大阪領獎。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：魔鬼六天行程"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=PBJCt03B6Ig",
+        "start": 40.0,
+        "end": 55.0,
+        "transition": "cut",
+        "credit": "YouTube @星島娛樂",
+        "mute": true,
+        "say": "在香港迪士尼現場，張員瑛特地準備了廣東話向大家打招呼，親切的模樣融化大批粉絲，展現滿滿敬業精神。",
+        "callout": {"text": "六天飛三地", "at": 1.0, "dur": 2.6, "y": 0.72},
+        "note": "張員瑛香港迪士尼聖誕亮燈活動畫面（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=PBJCt03B6Ig",
+        "start": 95.0,
+        "end": 109.0,
+        "transition": "cut",
+        "credit": "YouTube @星島娛樂",
+        "mute": true,
+        "say": "短短六天橫跨首爾、香港與大阪三座城市，每一場公開活動依然維持最佳狀態，也讓粉絲紛紛心疼叮嚀她要多休息。",
+        "note": "活動互動畫面（靜音）"
+      },
+      {
+        "image": "data/cards/2026-11-21/k1_taeyang.png",
+        "seconds": 17.0,
+        "transition": "dip",
+        "bgm": "calm/Inspired",
+        "chapter": "第3章：BIGBANG 太陽台上淚崩",
+        "say": "來到第二天典禮，全場最催淚的一幕，屬於迎來成團二十週年的 BIGBANG。太陽拿下最佳男歌手舞蹈演出獎時，竟然在台上忍不住哽咽落淚。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：BIGBANG 太陽淚崩致詞"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=4oAA6esif9E",
+        "start": 215.0,
+        "end": 232.0,
+        "transition": "cut",
+        "credit": "YouTube @aespa（官方幕後紀錄）",
+        "mute": true,
+        "say": "太陽在感言中特別感謝妻子閔孝琳一路陪伴，並真情向年幼的兒子道歉，因為行程滿檔錯過了他的生日。巨星褪去光環後的溫柔父愛，感動了無數觀眾。",
+        "callout": {"text": "舞台背後的柔軟", "at": 1.5, "dur": 2.8, "y": 0.72},
+        "note": "女團巡演幕後氛圍過場（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOg5XHKgxMk",
+        "start": 45.0,
+        "end": 61.0,
+        "transition": "dip",
+        "bgm": "calm/Bossa Antigua",
+        "credit": "YouTube @VOGUE Taiwan",
+        "mute": true,
+        "chapter": "第4章：LE SSERAFIM 從台北到大阪",
+        "say": "另一組讓台灣粉絲特別有共鳴的，是睽違三年重返 MAMA 的 LE SSERAFIM。她們前幾天剛在林口連開兩場演唱會，還在台北夜市巧遇粉絲。",
+        "callout": {"text": "台北林口到大阪", "at": 1.0, "dur": 2.8, "y": 0.72},
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "LE SSERAFIM VOGUE Taiwan 專訪畫面（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOg5XHKgxMk",
+        "start": 180.0,
+        "end": 196.0,
+        "transition": "cut",
+        "credit": "YouTube @VOGUE Taiwan",
+        "mute": true,
+        "say": "接受台灣時尚媒體專訪時，五位成員徹底卸下偶像包袱，不只聊到櫻花轉扭蛋失心瘋，忙內恩採還搞笑警告大家千萬不要去找她的小帳。",
+        "note": "專訪互動笑點畫面（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rOg5XHKgxMk",
+        "start": 320.0,
+        "end": 334.0,
+        "transition": "cut",
+        "credit": "YouTube @VOGUE Taiwan",
+        "mute": true,
+        "say": "帶著台灣滿滿的熱情飛往大阪，她們也在今年 MAMA 抱回最佳合作與粉絲選擇前十名，七十人舞群舞台更掀起全場高潮。",
+        "note": "專訪笑容畫面（靜音）"
+      },
+      {
+        "image": "data/cards/2026-11-21/k1_lssfm.png",
+        "seconds": 16.5,
+        "transition": "dip",
+        "say": "今年的 MAMA 有爭議、有淚水，也有滿滿感動。你覺得頒獎典禮應該看純數據，還是保留評審分數呢？歡迎在留言區溫柔分享你的看法。",
+        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "note": "自製數據卡：收尾與互動"
+      }
+    ],
+    "emphasis": ["2026 MAMA", "40%", "IVE", "BIGBANG", "LE SSERAFIM", "張員瑛"],
+    "facts": [
+      "2026 MAMA Chapter 1（11-20 大阪）：Best Female Group IVE、Artist of the Year BTS、Fans' Choice Female Top 10 含 LE SSERAFIM 等（Soompi 11-20）。",
+      "2026 MAMA Chapter 2（11-21 大阪）：Album of the Year BTS《ARIRANG》、Song of the Year CORTIS《REDRED》、Music Visionary of the Year BIGBANG、太陽奪最佳男歌手舞蹈演出獎並於感言感謝閔孝琳與向兒子道歉（Koreaboo / When In Manila 11-21）。",
+      "LE SSERAFIM 11-14/15 台北林口演出與 VOGUE Taiwan 專訪 rOg5XHKgxMk。"
+    ],
+    "yt_title": "2026 MAMA 大阪兩日總整理：IVE 奪最佳女團為何引發 40% 論戰？BIGBANG 太陽淚崩 × LE SSERAFIM 台北到大阪",
+    "description": "2026 MAMA Awards 在日本大阪京瓷巨蛋圓滿落幕！本片以溫柔清晰的視角，一次為你整理兩日典禮四大焦點：\n1. IVE 奪最佳女團為何引發「40% 評審團分數」兩派熱議？\n2. 張員瑛與 IVE 橫跨首爾 MMA、香港迪士尼到大阪 MAMA 的魔鬼六天行程\n3. 成團 20 週年 BIGBANG 太陽台上哽咽致詞，感謝妻子並向兒子道歉\n4. LE SSERAFIM 從台北林口演唱會、夜市巧遇、VOGUE Taiwan 專訪一路紅到大阪奪獎\n\n本片旁白為 AI 語音合成，全程避開原曲片段並附完整資料出處；數據卡為本頻道自製。\n畫面來源：YouTube @Luz Liz、YouTube @星島娛樂、YouTube @VOGUE Taiwan、YouTube @aespa。",
+    "hashtags": ["2026MAMA", "KPOP", "IVE", "BIGBANG", "LESSERAFIM", "張員瑛", "韓團"]
+  }
+]

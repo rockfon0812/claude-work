@@ -1,0 +1,200 @@
+{
+  "project_id": "proj_20261124_mama2026_top5",
+  "job_id": "job_20261124_mama2026_top5_short",
+  "title": "03_2026_MAMA五大封神舞台精華盤點",
+  "category": "entertainment",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 48200,
+  "style": "kpop_highlights_review",
+  "language": "zh-TW",
+  "audience": "K-Pop 與台灣短影音娛樂觀眾",
+  "bgm_path": "assets/bgm/epic/Volatile Reaction.mp3",
+  "bgm_volume": 0.16,
+  "assets": [
+    {"asset_id": "bm_a", "path": "data/cache/mama2026/01_babymonster.mp4"},
+    {"asset_id": "bm_b", "path": "data/cache/mama2026/01_babymonster.mp4"},
+    {"asset_id": "ive_a", "path": "data/cache/mama2026/02_ive.mp4"},
+    {"asset_id": "ive_b", "path": "data/cache/mama2026/02_ive.mp4"},
+    {"asset_id": "lsf_a", "path": "data/cache/mama2026/03_lesserafim.mp4"},
+    {"asset_id": "lsf_b", "path": "data/cache/mama2026/03_lesserafim.mp4"},
+    {"asset_id": "illit_a", "path": "data/cache/mama2026/04_illit.mp4"},
+    {"asset_id": "illit_b", "path": "data/cache/mama2026/04_illit.mp4"},
+    {"asset_id": "bb_a", "path": "data/cache/mama2026/05_bigbang.mp4"},
+    {"asset_id": "bb_b", "path": "data/cache/mama2026/05_bigbang.mp4"},
+    {"asset_id": "bb_c", "path": "data/cache/mama2026/05_bigbang.mp4"}
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261124_mama2026_top5",
+      "job_id": "job_20261124_mama2026_top5_short",
+      "title": "03_2026_MAMA五大封神舞台精華盤點",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 48200,
+      "style": "kpop_highlights_review",
+      "audience": "K-Pop 與台灣短影音娛樂觀眾"
+    },
+    "assets": [
+      {"asset_id": "bm_a", "path": "data/cache/mama2026/01_babymonster.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "bm_b", "path": "data/cache/mama2026/01_babymonster.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "ive_a", "path": "data/cache/mama2026/02_ive.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "ive_b", "path": "data/cache/mama2026/02_ive.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "lsf_a", "path": "data/cache/mama2026/03_lesserafim.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "lsf_b", "path": "data/cache/mama2026/03_lesserafim.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "illit_a", "path": "data/cache/mama2026/04_illit.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "illit_b", "path": "data/cache/mama2026/04_illit.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "bb_a", "path": "data/cache/mama2026/05_bigbang.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "bb_b", "path": "data/cache/mama2026/05_bigbang.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "bb_c", "path": "data/cache/mama2026/05_bigbang.mp4", "media_type": "video", "credit": "Mnet K-POP 2026 MAMA"},
+      {"asset_id": "bgm_energy", "path": "assets/bgm/epic/Volatile Reaction.mp3", "media_type": "audio", "credit": "Kevin MacLeod (CC BY 4.0)"}
+    ],
+    "timeline": {
+      "duration_ms": 48200,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": ["video_main", "audio_main", "audio_bgm", "subtitle_main"]
+    },
+    "clips": [
+      {"clip_id": "c01_hook_bb", "asset_id": "bb_a", "source_in_ms": 10000, "source_out_ms": 12500, "timeline_start_ms": 0, "track": "video_main", "purpose": "hook", "mute": true, "effects": ["fill_vertical", "glow_pop", "flash_hit", "beat_zoom"], "note": "BIGBANG 2026 MAMA teaser hook"},
+      {"clip_id": "c02_hook_bm", "asset_id": "bm_a", "source_in_ms": 20000, "source_out_ms": 22450, "timeline_start_ms": 2500, "track": "video_main", "purpose": "intro", "mute": true, "effects": ["fill_vertical", "glow_pop", "flash_hit", "shake"], "note": "BABYMONSTER explosive teaser"},
+      {"clip_id": "c03_hook_ive", "asset_id": "ive_a", "source_in_ms": 24000, "source_out_ms": 26450, "timeline_start_ms": 4950, "track": "video_main", "purpose": "intro", "mute": true, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "IVE Kyocera Dome teaser"},
+      {"clip_id": "c04_bm_a", "asset_id": "bm_b", "source_in_ms": 5000, "source_out_ms": 8250, "timeline_start_ms": 7400, "track": "video_main", "purpose": "main", "mute": true, "effects": ["fill_vertical", "glow_pop", "flash_hit", "beat_zoom"], "note": "Stage 1 BABYMONSTER part 1"},
+      {"clip_id": "c05_bm_b", "asset_id": "bm_a", "source_in_ms": 38000, "source_out_ms": 41250, "timeline_start_ms": 10650, "track": "video_main", "purpose": "main", "mute": true, "effects": ["fill_vertical", "glow_pop", "shake"], "note": "Stage 1 BABYMONSTER part 2"},
+      {"clip_id": "c06_ive_a", "asset_id": "ive_b", "source_in_ms": 6000, "source_out_ms": 9600, "timeline_start_ms": 13900, "track": "video_main", "purpose": "main", "mute": true, "effects": ["fill_vertical", "glow_pop", "flash_hit"], "note": "Stage 2 IVE part 1"},
+      {"clip_id": "c07_ive_b", "asset_id": "ive_a", "source_in_ms": 36000, "source_out_ms": 39600, "timeline_start_ms": 17500, "track": "video_main", "purpose": "main", "mute": true, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "Stage 2 IVE part 2"},
+      {"clip_id": "c08_lsf_a", "asset_id": "lsf_a", "source_in_ms": 4000, "source_out_ms": 7700, "timeline_start_ms": 21100, "track": "video_main", "purpose": "main", "mute": true, "effects": ["fill_vertical", "glow_pop", "flash_hit", "shake"], "note": "Stage 3 LE SSERAFIM part 1"},
+      {"clip_id": "c09_lsf_b", "asset_id": "lsf_b", "source_in_ms": 22000, "source_out_ms": 25700, "timeline_start_ms": 24800, "track": "video_main", "purpose": "main", "mute": true, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "Stage 3 LE SSERAFIM part 2"},
+      {"clip_id": "c10_illit_a", "asset_id": "illit_a", "source_in_ms": 4000, "source_out_ms": 7750, "timeline_start_ms": 28500, "track": "video_main", "purpose": "main", "mute": true, "effects": ["fill_vertical", "glow_pop", "flash_hit"], "note": "Stage 4 ILLIT part 1"},
+      {"clip_id": "c11_illit_b", "asset_id": "illit_b", "source_in_ms": 18000, "source_out_ms": 21750, "timeline_start_ms": 32250, "track": "video_main", "purpose": "main", "mute": true, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "Stage 4 ILLIT part 2"},
+      {"clip_id": "c12_bb_a", "asset_id": "bb_b", "source_in_ms": 3000, "source_out_ms": 7100, "timeline_start_ms": 36000, "track": "video_main", "purpose": "climax", "mute": true, "effects": ["fill_vertical", "glow_pop", "flash_hit", "shake"], "note": "Stage 5 BIGBANG 20th anniversary climax 1"},
+      {"clip_id": "c13_bb_b", "asset_id": "bb_c", "source_in_ms": 16000, "source_out_ms": 20100, "timeline_start_ms": 40100, "track": "video_main", "purpose": "climax", "mute": true, "effects": ["fill_vertical", "glow_pop", "beat_zoom"], "note": "Stage 5 BIGBANG climax 2"},
+      {"clip_id": "c14_bb_c", "asset_id": "bb_a", "source_in_ms": 28000, "source_out_ms": 32000, "timeline_start_ms": 44200, "track": "video_main", "purpose": "cta", "mute": true, "effects": ["fill_vertical", "glow_pop", "flash_hit"], "note": "Stage 5 BIGBANG finale CTA"}
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "mama_00_intro",
+        "text": "2026 MAMA 大獎剛在大阪炸翻全網！這五組封神現場舞台，你絕對不能錯過！",
+        "timeline_start_ms": 120,
+        "volume": 1.30,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/df68d431dfcce15b2f1c8d51.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "mama_01_baemon",
+        "text": "第一組，BABYMONSTER！全開麥狂炸京瓷巨蛋，怪物新人氣場直接拉滿！",
+        "timeline_start_ms": 7550,
+        "volume": 1.30,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/18282a90342b13ece3010a5a.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "mama_02_ive",
+        "text": "第二組，剛奪下最佳女團的 IVE！多首神曲連發萬人大合唱，顏值實力雙在線！",
+        "timeline_start_ms": 14050,
+        "volume": 1.30,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/a3e7a9f00c624c4d473c21cb.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "mama_03_lsf",
+        "text": "第三組，強勢重返 MAMA 的 LE SSERAFIM！特別版刀群舞編排，直接把典禮變成個人演唱會！",
+        "timeline_start_ms": 21250,
+        "volume": 1.30,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/701d44815d2031efee72c920.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "mama_04_illit",
+        "text": "第四組，ILLIT 化身特務少女！從甜美反轉酷帥舞台，超強視覺反差瞬間洗版！",
+        "timeline_start_ms": 28650,
+        "volume": 1.30,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/449da44d3be00afc44e125cb.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "mama_05_bigbang",
+        "text": "壓軸王者 BIGBANG 二十週年傳奇回歸！四首連發讓全場起立歡呼，這才是真正的時代傳奇！今年 MAMA 你最愛哪一場？留言告訴熊博士！",
+        "timeline_start_ms": 36150,
+        "volume": 1.30,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/722a9ed6ca50a866d43c73ce.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 14,
+      "entries": [
+        {"index": 1, "start_ms": 120, "end_ms": 3700, "text": "2026 MAMA 大獎在大阪炸翻全網！"},
+        {"index": 2, "start_ms": 3800, "end_ms": 7250, "text": "這 5 組封神現場舞台你絕不能錯過！"},
+        {"index": 3, "start_ms": 7550, "end_ms": 10600, "text": "① BABYMONSTER：全開麥狂炸京瓷巨蛋"},
+        {"index": 4, "start_ms": 10700, "end_ms": 13750, "text": "怪物新人氣場與現場實力直接拉滿！"},
+        {"index": 5, "start_ms": 14050, "end_ms": 17450, "text": "② 最佳女團 IVE：神曲連發萬人大合唱"},
+        {"index": 6, "start_ms": 17550, "end_ms": 20950, "text": "顏值與舞台實力雙在線！"},
+        {"index": 7, "start_ms": 21250, "end_ms": 24750, "text": "③ LE SSERAFIM：強勢重返 MAMA 舞台"},
+        {"index": 8, "start_ms": 24850, "end_ms": 28350, "text": "特別版刀群舞把典禮變成演唱會！"},
+        {"index": 9, "start_ms": 28650, "end_ms": 32200, "text": "④ ILLIT：化身特務少女甜美反轉酷帥"},
+        {"index": 10, "start_ms": 32300, "end_ms": 35850, "text": "超強視覺反差瞬間洗版全網！"},
+        {"index": 11, "start_ms": 36150, "end_ms": 40050, "text": "⑤ 壓軸王者 BIGBANG 20 週年傳奇回歸！"},
+        {"index": 12, "start_ms": 40150, "end_ms": 44100, "text": "四首連發全場起立歡呼，真正的時代傳奇！"},
+        {"index": 13, "start_ms": 44200, "end_ms": 48000, "text": "2026 MAMA 你最愛哪一場？留言告訴熊博士！"}
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bgm_volatile",
+        "asset_id": "bgm_energy",
+        "source_in_ms": 0,
+        "source_out_ms": 48200,
+        "timeline_start_ms": 0,
+        "volume": 0.16,
+        "fade_in_ms": 250,
+        "fade_out_ms": 1200,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {"from_clip_id": "c03_hook_ive", "to_clip_id": "c04_bm_a", "type": "flash", "duration_ms": 260},
+      {"from_clip_id": "c05_bm_b", "to_clip_id": "c06_ive_a", "type": "flash", "duration_ms": 180},
+      {"from_clip_id": "c07_ive_b", "to_clip_id": "c08_lsf_a", "type": "flash", "duration_ms": 180},
+      {"from_clip_id": "c09_lsf_b", "to_clip_id": "c10_illit_a", "type": "flash", "duration_ms": 180},
+      {"from_clip_id": "c11_illit_b", "to_clip_id": "c12_bb_a", "type": "flash", "duration_ms": 260}
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261124_mama2026_top5_short/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261124_mama2026_top5_short/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 18,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

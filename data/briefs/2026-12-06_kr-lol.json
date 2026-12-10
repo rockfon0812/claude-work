@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-06",
+ "for_upload": "2026-12-06（週日）：10:00–12:00 W49_S1（紅牛盃賽後導流 standby，12-06 早事實關後開剪）、13:00 kr01（Zeus 總部導覽）、16:00 kr02（LCK《롤리나잇》Ep.71 漢江團）；18:00 後不排 Shorts，讓路 19:00 W49 紅牛盃復盤長片",
+ "domain": "gaming",
+ "topic_code": "kr-lol",
+ "checked_at_tw": "2026-12-05 13:45",
+ "leader_gate_applied": "完整依 Claude Code 2026-12-05 13:50 leader_gate 執行：1) kr01 交 Zeus 總部導覽（T1 官方 NsNrkN_SqMY，12-04 上傳 112 萬播，用 ko/en 人工字幕＋listen.py 雙核切點，t1_live／E2=A 25–35s／E1=B／E3=B）；2) kr02 改交使用者指定之 LCK《롤리나잇》原片（採 Ep.71 P6XNKpeJQvs『只是單純喜歡漢江的青年們』張員瑛·Karina·薛侖·Yuna 漢江團 vs 黃仁勳·李在鎔吃炸雞 vs 世界五排第一，避開已做過的海底撈題材；嚴格只用 LCK 原片畫面與韓文原聲，自己翻繁中，完全不用蛋狗 qq6BEXwC_l4 畫面與字幕；t1_live／E2=B 46–56s／E1=A／E3=B；版權風險：高）；3) 另附 W49_S1 紅牛盃賽後導流 standby（lck_news，嚴禁預寫比分、嚴禁缺席角度）；4) 配音全批依 leader_gate 暫用 zh-TW-HsiaoChenNeural（Shorts +10%），不碰鎖定念法；5) 原本 T1scord（2Y7n348Lbdg、mDlfw7Y_VBc）與 Ep.59 非海底撈遲到段留待日後批次。",
+ "ab_assignment_from_leader_gate": {
+  "W49_S1_1206_1000": "E1=A（65–75% 角落跳字或倒數第 2 句提熊博士＋指路 19:00 W49 長片，≤14 字）／E2=null（lck_news 標準 46–55s，≤58s）／E3=不列入（置頂直接指路 W49 紅牛盃復盤長片）",
+  "kr01_1206_1300": "E1=B（零頻道名、零訂閱提示，純故事循環）／E2=A（25–35 秒單一高密度爆笑導覽直切）／E3=B（12-06 偶數日單純開放式問句，不放選項投票與長片指路句）",
+  "kr02_1206_1600": "E1=A（65–75% 高潮點加 2 秒角落跳字或倒數第 2 句提熊博士＋指路長片，≤14 字不壓臉不破循環）／E2=B（46–56 秒多段串聯＋旁白鋪陳，嚴控 ≤58s）／E3=B（12-06 偶數日單純開放式問句）"
+ },
+ "news_scan_24h": {
+  "scanned_at_tw": "2026-12-05 13:35",
+  "sources": [
+   "T1 官方 YouTube（UCJprx3bX49vNl6Bcw01Cwfg）：NsNrkN_SqMY（2026-12-04）",
+   "LCK 官方 YouTube（@LCK）：ECnI3TT9jYA（Ep.59）、P6XNKpeJQvs（Ep.71）",
+   "find_videos.py gaming --range day --topic kr-lol（T1 오피셜 / LCK 오피셜 / Red Bull League of Its Own T1）",
+   "Inven LoL（news=324168）、Red Bull 官方／Liquipedia 2026 巴塞隆納紅牛盃賽前核對"
+  ],
+  "summary": [
+   "T1 官方 2026-12-04 上傳〈제우스의 T1 사옥 정착기〉（NsNrkN_SqMY，12:55）不到 24 小時已衝上 1,120,544 觀看，具官方 ko/en 人工字幕，為今日外部最高熱度 T1 實拍新片。",
+   "過去 24 小時 LCK 圈其餘熱議為 KIWOOM DRX 2027 陣容（Viper、Scout、Lucid、Duro、HaeTae，本頻道 12-04 晚已發 Om91YcueWYk 破萬播）與今晚 22:00 台灣時間開打的 2026 巴塞隆納紅牛盃（SOOP 韓語直播、Red Bull Esports 全球直播）；截至 12-05 13:45 尚無新比賽結果。",
+   "已核對 data/used.json：NsNrkN_SqMY、P6XNKpeJQvs、ECnI3TT9jYA 三支原片皆從未使用過。"
+  ]
+ },
+ "items": [
+  {
+   "id": "kr01",
+   "priority": 1,
+   "urgent": true,
+   "series": "t1_live",
+   "length_class": "A",
+   "ab_notes": "依 leader_gate：E1=B（零頻道名、零訂閱提示，純故事循環）、E2=A（嚴控 25–35 秒，建議 31–34 秒高密度快切）、E3=B（12-06 偶數日單純開放式問句）；排 2026-12-06（日）13:00 上架。",
+   "related_long_video": {
+    "id": "Vsz2fNrdR58",
+    "title": "T1 Zeus回家了，明年誓言為LCK討回顏面!"
+   },
+   "topic": "Zeus 拖行李箱重返 T1 總部實拍導覽！自爆忘帶耳機、30 秒光速設完座位、鑽回紅白太空艙指定席，吃員工餐還反嘴工作人員「菜鳥嘛」！",
+   "why_now": "使用者 12-05 指定必排，T1 官方 12-04 新片〈제우스의 T1 사옥 정착기〉（NsNrkN_SqMY）1 天破 112 萬觀看；自家 Zeus 首播（eByMUW_xDtg 破 12.2 萬）與發表會 NPC（b_Rwhk3lmws 破萬）剛把 Zeus 長片 Vsz2fNrdR58 一天拉升 +368% 至 712 播。本支鎖定 E2=A（25–35 秒），一鏡接一鏡橫跨沙發、練習室座位、紅白太空艙睡眠室、T1 BAP 員工餐廳 4 大場景，零冷場接棒導流 Vsz2fNrdR58。",
+   "first_frame": "第 1 格立刻有動作與聲音（禁淡入、禁靜態卡）：96.0s Zeus 坐在 T1 練習室黑皮沙發雙手捧起鍵盤滑鼠、一臉淡定開箱自爆「本來應該要有耳機，但我忘記帶了！」，搭配 1.5–2s 快速前提旁白或直切原聲破題。",
+   "no_context_ok": true,
+   "no_context_reason": "「世界冠軍回歸老東家第一天拍總部開箱：行李箱忘帶耳機、30 秒敷衍設好電腦、秒鑽進超酷紅色太空艙午睡、最後在員工餐廳對新工作人員擺資歷喊『菜鳥嘛，我比一軍還早住進這棟樓』」——全實拍反差萌，不懂 LoL 也能 30 秒笑完。",
+   "angle": "兩屆世界冠軍 Zeus 拖著行李箱搬回 T1 總部第一天，反差萌直接拉滿！才剛打開行李箱就淡定自招「忘記帶耳機」；坐上紅黑電競椅摸兩下滑鼠就宣布「30 秒設定完畢」；接著熟門熟路帶看紅白太空艙睡眠室「2 號跟 4 號下鋪都是我的指定席」，當場鑽進 2 號紅艙躺平！最後吃到睽違兩年的 T1 員工餐，竟舉著叉子反問工作人員「你什麼時候進公司的？菜鳥嘛！我當練習生時比一軍還早搬進這棟大樓呢！」",
+   "title_ideas": [
+    "重返 T1 總部第一天就忘帶耳機？Zeus 30 秒設好座位鑽紅白太空艙，吃飯竟嘴工作人員「菜鳥嘛」！ #Shorts",
+    "Zeus 搬回 T1 總部狂擺老住戶架子！直擊 2 號太空艙指定席，自爆「我比一軍還早搬進這棟樓」！ #Shorts"
+   ],
+   "next_hook": "T1 Zeus回家了，明年誓言為LCK討回顏面!（自家深度長片 Vsz2fNrdR58）",
+   "poll_question": "Zeus 重返 T1 總部第一天哪一幕最可愛？A. 開箱行李箱淡定自爆忘帶耳機 / B. 直擊紅白太空艙指定席直接鑽進去躺平 / C. 吃員工餐反問工作人員入職時間秒喊「菜鳥嘛」",
+   "used_check": "已查 data/used.json 全表：NsNrkN_SqMY 從未使用過。",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "T1 官方 YouTube 於 2026-12-04 上傳〈제우스의 T1 사옥 정착기〉（NsNrkN_SqMY，長 12:55，2026-12-05 實查 1,120,544 觀看），附 T1 官方人工韓文（ko）與英文（en）字幕軌，記錄 Zeus 拖行李箱重返 T1 江南總部整理個人裝備、參觀睡眠室與吃 T1 BAP 員工餐的過程。",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "time_tw": "2026-12-05 13:26",
+     "checked_by": "hotspots.py + transcript.py (manual ko & en)"
+    },
+    {
+     "id": "F2",
+     "level": "official",
+     "text": "片中 95.8–104.8s（經官方人工 ko/en 字幕、listen.py --lang ko 與 peek 93–105s 驗證）：Zeus 在練習室黑沙發打開行李箱拿出用了很久的滑鼠墊、鍵盤與滑鼠，淡定自爆「本來應該要有耳機的，但我忘記帶了（사실 원래 헤드셋이 있어야 되는데 헤드셋을 제가 안 챙겨 와가지고）」，官方畫面在 102s 壓上吐槽字樣「헤드셋은 다음 기회에...（耳機下次再說…）」。",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "time_tw": "2026-12-05 13:37",
+     "checked_by": "transcript.py (ko/en) + listen.py (95-105s) + peek.py (92-108s)"
+    },
+    {
+     "id": "F3",
+     "level": "official",
+     "text": "片中 194.6–215.7s（經官方人工 ko/en 字幕、listen.py --lang ko 與 peek 160–214s 驗證）：Zeus 坐進練習室紅黑 T1 電競椅鋪好墊子放上鍵鼠，笑說「現在都還沒特別調就覺得超合手，好像不用另外設定了（지금 딱히 세팅 안 했는데도 되게 딱 맞는데요 느낌이. 따로 세팅 안 해도 될 것 같아요）」，202s 畫面壓字「세팅 종료 (약 30초 소요)（設定結束，耗時約 30 秒）」，被工作人員追問條件時笑回「感覺我跟鍵盤滑鼠合而為一了」。",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "time_tw": "2026-12-05 13:39",
+     "checked_by": "transcript.py (ko/en) + listen.py (194-216s) + peek.py (158-216s)"
+    },
+    {
+     "id": "F4",
+     "level": "official",
+     "text": "片中 280.0–322.7s（經官方人工 ko/en 字幕、listen.py --lang ko 與 peek 277–322s 驗證）：Zeus 走進 T1 總部紅白太空艙睡眠室介紹「我以前常睡 2 號跟 4 號 1 樓（下鋪）」（287s 畫面字「제우스 지정석 (2번, 4번)」），並在 317–322s 實際鑽進 2 號紅色太空艙拍枕頭喊「就寢（취침）」。",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "time_tw": "2026-12-05 13:38",
+     "checked_by": "transcript.py (ko/en) + listen.py (280-292s) + peek.py (275-325s)"
+    },
+    {
+     "id": "F5",
+     "level": "official",
+     "text": "片中 336.1–345.0s 與 436.0–454.4s（經官方人工 ko/en 字幕、listen.py --lang ko 與 peek 335–355s、437–461s 驗證）：Zeus 來到 T1 BAP 員工餐廳與穿黑衣 T1 標誌制服的主廚睽違兩年重逢，主廚笑說「兩年了，一直在等你（2년 만에 / 기다리고 있었습니다）」；用餐時聊到天台烤肉特餐，Zeus 舉著叉子突然反問工作人員「你什麼時候進公司的？（언제 입사하셨어요?）」，聽完笑虧「菜鳥嘛！（새까맣구먼）」，並自豪透露「我當練習生時，這棟江南總部剛蓋好，我比一軍選手還早搬進來呢（제가 연습생일 때 1군보다 여기 먼저 들어왔었거든요, 강남에 처음 다 지었을 때）」。",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "time_tw": "2026-12-05 13:39",
+     "checked_by": "transcript.py (ko/en) + listen.py (336-346s, 436-454s) + peek.py (334-358s, 436-464s)"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "start": 95.8,
+     "end": 103.5,
+     "sees": "96s Zeus 坐 T1 練習室黑沙發雙手捧起鍵盤滑鼠→ 99s 放下裝備皺眉→ 102s 對鏡頭尷尬微笑、下緣出現官方韓文吐槽字「헤드셋은 다음 기회에...」（peek 93、96、99、102、105s 確認；僅此 1 句短字卡，無常駐內嵌字幕）。右上 T1 白色標誌。",
+     "says_ko": "사실 원래 헤드셋이 있어야 되는데, 헤드셋을 제가 안 챙겨 와가지고. 일단 오늘은 이 정도만 세팅하려고 왔습니다.",
+     "says_zh": "其實本來應該要有耳機的，但我忘記帶耳機了，所以今天先裝這些就好。",
+     "burned_subs": false,
+     "burned_subs_note": "無常駐字幕，僅 101–103s 下緣有單句官方綜藝字卡「헤드셋은 다음 기회에...」",
+     "voice_located": "已用官方人工 ko/en 字幕（96.2–104.8s）＋listen.py --lang ko（95.8–104.8s）雙核對齊；建議精剪 95.8–102.5s（6.7s，講完忘帶耳機剛好帶到尷尬笑臉）",
+     "watermark": "右上 T1 白色標誌（保留不遮蓋）",
+     "credit": "T1 官方 YouTube（2026-12-04〈제우스의 T1 사옥 정착기〉）",
+     "use": "第 1 段開場破題（可剪 5.0–6.5s；96.0s 雙手拿鍵盤直接動作進場，開頭 1.8s 疊快節奏前提旁白或直接進原聲）"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "start": 194.6,
+     "end": 203.0,
+     "sees": "196s Zeus 坐進 T1 紅白電競椅雙手放鍵鼠測手感→ 202s 滿意點頭、下緣出現官方吐槽字「세팅 종료 (약 30초 소요)」（peek 196、202、208s 確認）。右上 T1 標誌。",
+     "says_ko": "뭔가 지금 딱히 세팅 안 했는데도 되게 딱 맞는데요, 느낌이. 따로 세팅 안 해도 될 것 같아요.",
+     "says_zh": "現在都還沒特別調就覺得超合手，好像不用另外設定了。",
+     "burned_subs": false,
+     "burned_subs_note": "僅 200.5–203.0s 有單句官方字卡「세팅 종료 (약 30초 소요)」",
+     "voice_located": "已用官方人工 ko/en 字幕（194.9–203.4s）＋listen.py --lang ko（194.6–201.9s）雙核對齊；若要更緊可剪 194.6–202.4s（7.8s，或只切 194.6–200.0s 5.4s）",
+     "watermark": "右上 T1 白色標誌",
+     "credit": "T1 官方 YouTube（2026-12-04〈제우스의 T1 사옥 정착기〉）",
+     "use": "第 2 段練習室座位（約 5.5–7.0s，搭配跳字「30秒光速完工」，與 c1 沙發秒切場景）"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "start": 285.5,
+     "end": 290.5,
+     "sees": "287s Zeus 站在紅白太空艙睡眠室（牆上超大紅字 1 號、後方 3 號艙）伸手指著床位，下緣官方字「제우스 지정석 (2번, 4번)」（peek 282、287、292s 確認）。右上 T1 標誌。",
+     "says_ko": "여기 2번 자리랑 4번 1층 자리 썼었던 것 같고",
+     "says_zh": "我以前好像都睡這張 2 號跟 4 號下鋪",
+     "burned_subs": false,
+     "burned_subs_note": "僅 286–290s 有單句官方字卡「제우스 지정석 (2번, 4번)」",
+     "voice_located": "已用官方人工 ko/en 字幕（285.7–290.5s）＋listen.py --lang ko（285.7–290.3s）雙核對齊（5.0s）",
+     "watermark": "右上 T1 白色標誌",
+     "credit": "T1 官方 YouTube（2026-12-04〈제우스의 T1 사옥 정착기〉）",
+     "use": "第 3 段紅白太空艙睡眠室導覽（5.0s，視覺超吸睛，直切 c4）"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "start": 316.8,
+     "end": 322.7,
+     "sees": "317s 畫面切進鮮紅色 2 號太空艙內部，Zeus 彎腰鑽進床位（字卡「수면실」）→ 322s 直接用手拍平枕頭準備躺平（peek 317、322s 確認）。右上 T1 標誌。",
+     "says_ko": "취침",
+     "says_zh": "就寢！",
+     "burned_subs": false,
+     "burned_subs_note": "317–319s 有「수면실」、320–322s 有「취침」短字卡",
+     "voice_located": "已用官方人工 ko/en 字幕（316.7–322.7s）＋peek 317/322s 確認；可精剪 319.5–322.7s（3.2s）只留鑽進去拍枕頭喊「就寢！」超有節奏感",
+     "watermark": "右上 T1 白色標誌",
+     "credit": "T1 官方 YouTube（2026-12-04〈제우스의 T1 사옥 정착기〉）",
+     "use": "第 4 段睡眠室視覺笑點（3.0–3.5s，極佳快切節奏過場）"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "start": 338.2,
+     "end": 344.9,
+     "sees": "339s、343s T1 BAP 明亮員工餐廳廚房口，Zeus 與身穿黑色 T1 主廚服戴黑手套的大廚笑著握手打招呼重逢（peek 335、339、343、355s 確認）。無內嵌字幕，右上 T1 標誌。",
+     "says_ko": "[Zeus] 오랜만에 뵙네요. [Chef] 잘 지냈어요? 2년 만에. [Zeus] 잘 지내고 있었습니다. [Chef] 아 기다리고 있었습니다.",
+     "says_zh": "（Zeus）好久不見！（大廚）過得好嗎？隔了兩年呢。（Zeus）我過得很好。（大廚）一直在等你呢！",
+     "burned_subs": false,
+     "voice_located": "已用官方人工 ko/en 字幕（339.6–344.9s）＋listen.py --lang ko（338.1–344.9s）雙核對齊（約 5.5–6.5s；可選精簡或用 3s 旁白帶過切入 c6）",
+     "watermark": "右上 T1 白色標誌",
+     "credit": "T1 官方 YouTube（2026-12-04〈제우스의 T1 사옥 정착기〉）",
+     "use": "第 5 段暖心過場（若控制 E2=A 在 30–33s 內，此段可壓 3.5–4.5s 疊旁白帶到員工餐廳「吃睽違兩年的 T1 員工餐，他竟反過來電工作人員」，順接 c6 爆笑收尾！）"
+    },
+    {
+     "id": "c6",
+     "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
+     "start": 436.9,
+     "end": 453.2,
+     "sees": "437s Zeus 坐白色餐桌前吃早午餐盤（炒蛋、沙拉、濃湯、義大利麵），右手握叉子反問工作人員→ 441s 邊往嘴裡送一口邊笑虧「菜鳥嘛！」→ 445–453s 舉叉子得意炫耀自己當練習生時比一軍還早搬進這棟總部大樓（peek 437、441、445、449、453s 確認）。完全無內嵌字幕！右上 T1 標誌。",
+     "says_ko": "언제 입사하셨어요? 새까맣구먼. 제가 연습생일 때 1군보다 여기 먼저 들어왔었거든요, 강남에 처음 다 지었을 때.",
+     "says_zh": "你什麼時候進公司的？菜鳥嘛！我當練習生時，這棟江南總部剛蓋好，我比一軍選手還早搬進來呢！",
+     "burned_subs": false,
+     "voice_located": "已用官方人工 ko/en 字幕（436.9–454.4s）＋listen.py --lang ko（436.0–453.0s）雙核對齊；注意 441.5–446.3s 中間有停頓與吃東西，建議拆成兩小段硬切：436.9–441.6s（4.7s：你何時進公司的？菜鳥嘛！）＋446.4–453.0s（6.6s：我當練習生時比一軍還早搬進這棟江南總部！），合計僅 11.3s 零冷場！",
+     "watermark": "右上 T1 白色標誌",
+     "credit": "T1 官方 YouTube（2026-12-04〈제우스의 T1 사옥 정착기〉）",
+     "use": "第 6 段爆笑壓軸收尾（拆兩段共 10.5–11.3s，有聲音收尾直接無縫接回開頭循環！）"
+    }
+   ],
+   "cover": "首推 c3 的 287.0s（Zeus 站在超吸睛紅白 T1 太空艙睡眠室指床位，視覺辨識度與總部感最強！）或 c6 的 441.0s（Zeus 邊吃員工餐拿叉子笑虧工作人員特寫）；tag 填「T1實況」（綠 #22C55E，照 series.json），大字「搬回T1總部|竟嘴員工菜鳥」或「直擊T1太空艙|Zeus搬回家」（每行 ≤7 字不壓臉）。",
+   "copyright_risk": "中：T1 隊伍官方 YouTube 實拍長片（標註出處、保留右上 T1 標誌、總長嚴控 25–35 秒）。",
+   "suggest": {
+    "mode": "highlight（開頭 2s 快節奏前提旁白＋中段 1 句 2.5s 過場解說旁白，主體 c1–c6 保留韓文原聲＋繁中字幕，總長嚴控 31–34 秒）",
+    "length": "25–35 秒（E2 A 組）",
+    "look": "pop（與 kr02 錯開）",
+    "sub_font": "huninn"
+   },
+   "editor_notes": [
+    "【配音必守（leader_gate 2_voice）】本批旁白一律暫用台灣女聲 zh-TW-HsiaoChenNeural、Shorts 語速 +10%（嚴禁改用 Yunxi，嚴禁動 assets/tts_pronunciation.json 鎖定念法）。",
+    "【A/B 規格】E1=B（零頻道名、零訂閱提示，純故事循環）、E2=A（嚴格控制在 25–35 秒，建議 31–34 秒；c6 中間 441.6–446.4s 吃飯停頓務必切掉保持高密度）、E3=B（12-06 偶數日開放問句）。",
+    "【營利審核 12-04 新規】1) 第 1 格（0.0s）立刻有動作＋聲音，禁淡入、禁靜態卡；2) 必有自家加工：開頭前提旁白＋中段 1 句過場旁白＋≥3 個解說跳字（例「忘帶耳機」「30秒完工」「T1紅白太空艙」「原住民炫資歷」）＋5 場景跨時間重組；3) 單機位段（c1/c2/c3/c6）務必 zoom 放大補滿畫面、臉清楚且不裁掉右上 T1 標誌；4) 循環片結尾要有聲音，無縫接回開頭。",
+    "【字幕乾淨優勢】NsNrkN_SqMY 無常駐內嵌字幕（僅 c1/c2/c3 偶爾有 1 句短綜藝字），版面超乾淨；剪完必跑 listen.py --file short.mp4 驗證原聲與字幕同步。"
+   ]
+  },
+  {
+   "id": "kr02",
+   "priority": 2,
+   "urgent": false,
+   "series": "t1_live",
+   "length_class": "B",
+   "ab_notes": "依 leader_gate：E1=A（於 65–75% 高潮點加 2 秒角落跳字「訂閱熊博士｜追T1日常」或倒數第 2 句提熊博士＋指路長片，≤14 字不壓臉不破循環）、E2=B（46–56 秒多段串聯＋旁白鋪陳，嚴控 ≤58 秒）、E3=B（12-06 偶數日單純開放式問句）；排 2026-12-06（日）16:00 上架。",
+   "related_long_video": {
+    "id": "1DsmJmlKfG8",
+    "title": "敢在神面前囂張？盤點 Faker 生涯最恐怖的 5 大絕境逆轉名場面，連對手賽後都直接破防！"
+   },
+   "topic": "LCK《롤리나잇》靈魂三選一：跟張員瑛·Karina 漢江外送 vs 跟黃仁勳吃炸雞 vs 世界五排！Faker 喊餓選炸雞、Oner 與 Peyz 嘴硬「只喜歡漢江」，Doran 竟當場叛變拉李哥下水！",
+   "why_now": "使用者 12-05 13:45 與 leader_gate 指定 16:00 做 LCK《롤리나잇》，且本頻道已做過海底撈（KuG36Ib2yYs 19,476 播），故依 leader_gate 避開遲到海底撈段、改挑 Ep.71（P6XNKpeJQvs，20.9 萬播）全片熱度第 1–5 名重播巔峰（46:34–50:51，熱度 0.46→1.00）的「張員瑛·Karina 漢江團 vs 黃仁勳炸雞團」神級問答！全段涵蓋 T1 五人（Keria、Faker、Oner 預錄＋Doran、Peyz 現場），與頻道 #1 爆款（Oner×Peyz 16.8 萬）人物完全重疊，零 K-pop 音軌、零私生活八卦、純綜藝嘴硬反差笑料，完美對應 E2=B（46–56s）！",
+   "source_compliance_note": "嚴格遵守 leader_gate：100% 僅使用 LCK 官方原片 P6XNKpeJQvs 畫面與韓文原聲，所有韓文逐字稿與繁中翻譯皆經 transcript.py (ko)＋listen.py --lang ko＋peek.py 逐格自力完成，完全未使用蛋狗二創（qq6BEXwC_l4）之任何畫面或中文字幕。",
+   "first_frame": "第 1 格立刻有動作與聲音（禁淡入、禁靜態卡）：2807.4s 畫面三分割 Keria／Oner／Faker 並排→ 2808s 亮出「張·卡·薛·瑜（장·카·설·유）」四女團頭像＋2817s「李在鎔·鄭義宣·崔泰源·黃仁勳（용·선·원·황）」四會長頭像，開頭 3 秒超快節奏旁白破題「張員瑛 Karina 漢江野餐，還是黃仁勳請吃炸雞？T1 全員答案笑翻全場！」",
+   "no_context_ok": true,
+   "no_context_reason": "「三個夢幻聚會只能選一個：1. 張員瑛、Karina 等四位女神揪你去漢江叫外送；2. 跟世界級電競中路衝世界五排第一；3. 三星、現代、SK 會長加黃仁勳揪吃炸雞。結果 Faker 說『我現在肚子餓，覺得他們會請吃炸雞』，兩名隊友選女神團卻死鴨子嘴硬說『純粹喜歡漢江氣氛』，剛裝清高說要學打遊戲的隊友還秒叛變拉 Faker 湊 4v4！」——黃仁勳＋四代女團神顏＋T1 全員嘴硬反差，路人也能秒懂爆笑。",
+   "angle": "LCK 節目《롤리나잇》丟給 T1 全員一道靈魂三選一：去漢江跟張員瑛、Karina、薛侖、Yuna 叫外送，還是跟黃仁勳與三大韓國財閥會長吃炸雞，還是跟世界頂級中路打五排？Keria 正經選會長團求成長，Faker 秒跟進卻只是「因為現在肚子餓，覺得他們會請吃炸雞配飯」！輪到 Oner 選了漢江團，竟一本正經狂吹「純粹喜歡漢江舒壓，外送點那幾位想吃的～」；現場 Doran 先裝清高選打五排學中路，結果 Peyz 面無表情複讀「我也喜歡漢江、外送點那幾位想吃的」——主持人剛起鬨讓 Oner 跟 Peyz 一起去，28 秒前還在學中路的 Doran 竟然當場叛變喊「那人數剛好我也去！」，被吐槽還少一人後還直接拉 Faker 下水「相赫哥有交情嘛」，把 Keria 孤單丟去跟會長吃炸雞！",
+   "title_ideas": [
+    "張員瑛 Karina 漢江外送 vs 黃仁勳吃炸雞？Faker 喊餓選炸雞，Oner 跟 Peyz 嘴硬「只喜歡漢江」笑翻全場！ #Shorts",
+    "上一秒說要打五排學中路，下一秒秒叛變？T1 全員靈魂三選一，Doran 拉 Faker 湊漢江團把 Keria 丟包！ #Shorts"
+   ],
+   "next_hook": "敢在神面前囂張？盤點 Faker 生涯 5 大絕境逆轉（自家長片 1DsmJmlKfG8）；另 Ep.59《롤리나잇》（ECnI3TT9jYA）尚留「Faker 遲到聽證會：沒看公告＋總部只有一台電梯」非海底撈角度可作下集！",
+   "poll_question": "如果換作是你，LCK《롤리나잇》這三個聚會你會選哪一團？A. 張員瑛·Karina·薛侖·Yuna 漢江叫外送（Oner／Peyz 派） / B. 李在鎔·鄭義宣·崔泰源·黃仁勳揪吃炸雞（Faker／Keria 派） / C. Faker·Caps·Knight·APA 世界五排第一（原本的 Doran 派）",
+   "used_check": "已查 data/used.json 全表：P6XNKpeJQvs 與 ECnI3TT9jYA 皆從未使用過；且本題材為 Ep.71 漢江三選一，與舊片海底撈（KuG36Ib2yYs）完全無重疊。",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "LCK 官方 YouTube 於 2026-05-31 上傳《[롤리나잇] Ep.71 그저 한강을 좋아하는 청년들 (feat. Doran, Peyz)》（P6XNKpeJQvs，長 54:05，2026-12-05 實查 209,224 觀看），節目副標正是「只是單純喜歡漢江的青年們」，全片最高熱度重播區間即落在 46:34–50:51（2794–3051s，熱度最高 1.00）。",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "time_tw": "2026-12-05 13:26",
+     "checked_by": "hotspots.py + transcript.py (auto ko)"
+    },
+    {
+     "id": "F2",
+     "level": "official",
+     "text": "片中 2807.4–2824.8s（經 listen.py --lang ko 與 peek 2806–2822s 逐秒畫面字卡雙核確認）：節目預錄出題給 Keria、Oner、Faker 三選一聚會——選項 1「去漢江叫外送吃的：張員瑛、Karina、薛侖、Yuna（畫面頭像標『장·카·설·유』）」；選項 2「衝全世界伺服器五排彈性第一：Faker、Caps、Knight、APA（畫面頭像標『페·캡·나·A』）」；選項 3「說有好消息晚上揪吃炸雞的：三星會長李在鎔、現代會長鄭義宣、SK 會長崔泰源、NVIDIA 執行長黃仁勳（畫面頭像標『용·선·원·황』）」。",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "time_tw": "2026-12-05 13:36",
+     "checked_by": "listen.py (2805-2852s) + peek.py --every 1 (2806-2812s) + peek.py (2805-2850s)"
+    },
+    {
+     "id": "F3",
+     "level": "official",
+     "text": "片中 2824.8–2846.5s（經 listen.py --lang ko 與 peek 2827–2842s 確認說話者，務必對準人臉不可張冠李戴！）：首先回答的是 Keria（2827、2832s 畫面），選了「용·선·원·황」炸雞團，理由是「人生價值觀以成長為目標，跟成功會長們對話能獲得很多啟發」；緊接著是 Faker（2837s 字卡『Faker도 용선원황 모임 선택!』、2842s 字卡『지금 배가 고파서... 치킨 사주실 것 같은 모임에 가겠습니다』），同樣選炸雞團，但理由超直白：「總覺得我現在肚子好餓，感覺他們會請我吃炸雞配飯，應該會吃得很香」。",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "time_tw": "2026-12-05 13:36",
+     "checked_by": "listen.py (2805-2852s) + peek.py (2805-2850s)"
+    },
+    {
+     "id": "F4",
+     "level": "official",
+     "text": "片中 2921.0–2946.3s（經 listen.py --lang ko 與 peek 2922–2947s 驗證）：揭曉 Oner 選了第 1 組（漢江外送團），被 PD 問「有什麼特別理由嗎？」當場憋不住笑場，隨即一臉正經強辯「純粹因為我喜歡漢江，氣氛好又很舒壓，絕對是加分要素所以選漢江！」；被追問「去漢江要點什麼外送？」時笑答「看那幾位想吃什麼就點什麼（저분들이 원하는 거）」。",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "time_tw": "2026-12-05 13:35",
+     "checked_by": "listen.py (2920-2950s) + peek.py (2920-2950s)"
+    },
+    {
+     "id": "F5",
+     "level": "official",
+     "text": "片中 2971.2–3047.2s（經 listen.py --lang ko 與 peek 2971–3048s 逐 2 秒確認持麥者）：現場兩位嘉賓作答——Doran（左）先一本正經選第 2 組「彈性積分第一名不錯，可以跟 Faker、Caps、Knight、APA 打五排順便學點中路」（2971–2982s）；輪到 Peyz（右）則面無表情秒答「我應該會去漢江…對，我喜歡漢江」，被問點什麼外送竟原封不動複製 Oner 答案「那幾位想吃的」（3001–3020s）。主持人笑說「跟 Oner 一起去就好」，Doran（3026s 舉麥）立刻當場叛變「啊那人數剛剛好我也去！」，被男主持人단군（3032s 指著 Doran）吐槽「哪有人數剛好，還少一個人！要再帶誰？」後，Doran（3034s 舉手拿麥）直接拉 Faker 下水「相赫哥…因為他有交情嘛」，兩位主持人當場笑瘋：「把 Faker 也拉進來湊齊，直接把 Keria 丟去跟會長吃炸雞！」",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "time_tw": "2026-12-05 13:38",
+     "checked_by": "listen.py (2968-3050s) + peek.py --every 2 (2999-3022s, 3022-3046s)"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "start": 2807.4,
+     "end": 2822.3,
+     "sees": "2807s Keria/Oner/Faker 三分割→ 2808–2810s Keria 旁浮現『장·카·설·유』四女團頭像＋字幕「한강에서 배달음식 시켜먹자는」→ 2812s Oner 旁浮現『페·캡·나·A』頭像＋「전세계 서버 팀랭크 1위 먹자는」→ 2817s Faker 旁浮現『용·선·원·황』四會長頭像＋「좋은 소식 있으니 저녁에 치킨 먹자는」（peek --every 1 的 2807–2811s 與 2812、2817、2822s 確認）。左上 LoLLy night 標誌、左下 Doran/Peyz 棚內小視窗。",
+     "says_ko": "[Keria] 한강 놀러가서 배달 먹자는 장원영·카리나·설윤·유나. [Oner] 전 세계 자유랭크 1위 먹자는 페이커·캡스·나이트·APA. [Faker] 좋은 소식이 있으니까 저녁에 치킨 먹자는 이재용·정의선·최태원·젠슨 황.",
+     "says_zh": "（Keria）揪去漢江叫外送的張員瑛、Karina、薛侖、Yuna。（Oner）揪衝世界彈性積分第一的 Faker、Caps、Knight、APA。（Faker）說有好消息揪吃炸雞的李在鎔、鄭義宣、崔泰源、黃仁勳。",
+     "burned_subs": true,
+     "burned_subs_note": "畫面下緣有官方韓文節目字幕＋右側四人頭像圖卡，剪輯時不要遮住右側頭像，也可用快節奏旁白搭配 3 個 2.5s 快切鏡頭（2808–2810.5s、2812–2814.5s、2817–2820s，共約 7.5s）快速交代題目省時間！",
+     "voice_located": "已用 listen.py --lang ko（2807.4–2822.3s）＋peek 2807–2822s 雙核確認",
+     "watermark": "左上 LoLLy night 標誌（保留不遮蓋）",
+     "credit": "LCK 官方 YouTube（2026-05-31《롤리나잇》Ep.71）",
+     "use": "第 1 段破題（強烈建議用 3 個快切鏡頭共 7.5–8.5s 疊旁白快速丟出三大夢幻選項，視覺資訊爆棚、第 0.0 秒立刻抓眼球！）"
+    },
+    {
+     "id": "c2",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "start": 2824.8,
+     "end": 2831.0,
+     "sees": "2827s Keria 正面認真回答（穿紅白邊 T1 外套）、2832s 右下浮現『용·선·원·황』頭像＋字卡「얻을 수 있는 인사이트가 많을 것 같은 그룹」（peek 2827、2832s 確認）。",
+     "says_ko": "[Keria] 저는 좋은 소식 있으니까 치킨 먹자는… 인생의 가치관이 또 발전이 목표기 때문에",
+     "says_zh": "（Keria）我選揪吃炸雞這組，因為我的人生價值觀是以自我成長為目標！",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（2824.8–2831.0s）確認（6.2s；若要壓緊總長，可只留 2827.3–2833.7s 或用 2.5s 旁白帶過 Keria 畫面直接接 c3 Faker 金句！）",
+     "watermark": "左上 LoLLy night 標誌",
+     "credit": "LCK 官方 YouTube（2026-05-31《롤리나잇》Ep.71）",
+     "use": "第 2 段鋪墊（3–5s，鋪陳「Keria 走正經成長路線」，同時為結尾「把 Keria 獨自丟去吃炸雞」埋伏筆！）"
+    },
+    {
+     "id": "c3",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "start": 2837.1,
+     "end": 2846.5,
+     "sees": "2837s Faker 點頭選炸雞團（字卡「Faker도 용선원황 모임 선택!」）→ 2842s Faker 一本正經盯鏡頭說自己現在很餓（小字「지금 배가 고파서... 치킨 사주실 것 같은 모임에 가겠습니다」）（peek 2837、2842s 確認）。",
+     "says_ko": "[Faker] 좋은 소식이 있으니까 저녁에 치킨 먹자는으로 하겠습니다. 왠지 지금 배고파 가지고 치킨에 밥을 사주실 것 같아 가지고 맛있게 먹을 것 같습니다.",
+     "says_zh": "（Faker）我也選揪吃炸雞這組。總覺得我現在好餓，感覺他們會請我吃炸雞配飯，應該會吃得很香！",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（2837.1–2846.5s）確認；建議精剪 2840.8–2846.5s（5.7s，直切「因為現在好餓，覺得他們會請吃炸雞配飯」超好笑！）",
+     "watermark": "左上 LoLLy night 標誌",
+     "credit": "LCK 官方 YouTube（2026-05-31《롤리나잇》Ep.71）",
+     "use": "第 3 段反差笑點 1（5.5–6.5s，Faker 選黃仁勳純粹因為肚子餓想蹭炸雞！）"
+    },
+    {
+     "id": "c4",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "start": 2927.5,
+     "end": 2946.0,
+     "sees": "2927s Oner 被 PD 問「有特別理由嗎」當場笑到瞇眼→ 2932–2937s Oner 強裝鎮定開始長篇大論吹漢江優點（字卡「구구절절 읊어보는 한강의 장점」「어쨌든 한강 때문에 첫번째 그룹을 선택한 Oner」）→ 2942s PD 追問「在漢江點什麼外送」Oner 笑答（peek 2922、2927、2932、2937、2942s 確認）。",
+     "says_ko": "[Oner] 아, 근데 제가 한강을 좋아해 가지고… 분위기가 너무 좋고 스트레스가 좀 날아가는 그런 현상들이 있기 때문에… [PD] 한강 가서 배달음식 어떤 거 시켜? [Oner] 저… 저분들이 원하는 거.",
+     "says_zh": "（Oner）就、純粹是我很喜歡漢江啦，氣氛超好又舒壓……（PD）去漢江要點什麼外送？（Oner）看、看那幾位想吃什麼就點什麼～",
+     "burned_subs": true,
+     "voice_located": "已用 listen.py --lang ko（2921.0–2946.3s）確認；強烈建議拆成兩小段去冗詞：2927.8–2935.8s（8.0s：笑場強辯喜歡漢江舒壓）＋2939.9–2945.5s（5.6s：點那幾位想吃的），或精簡到約 9–10s！",
+     "watermark": "左上 LoLLy night 標誌",
+     "credit": "LCK 官方 YouTube（2026-05-31《롤리나잇》Ep.71）",
+     "use": "第 4 段爆笑高潮 1（9–10s，Oner 嘴硬「只喜歡漢江」名場面！）"
+    },
+    {
+     "id": "c5",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "start": 2971.0,
+     "end": 2982.2,
+     "sees": "2971s、2978s 現場舞台雙人鏡頭：Doran（左，戴眼鏡）手握麥克風一臉誠懇選彈性五排，旁邊 Peyz（右）淡定聽著；2992s 切兩位主持人（단군、배혜지）憋笑不信表情（peek 2971、2978、2992s 確認）。現場鏡頭完全無內嵌字幕！",
+     "says_ko": "[Doran] 자유랭크 1위도 괜찮은 것 같은데, 페이커·캡스·나이트·APA… 미드도 좀 배우고 재밌을 것 같습니다.",
+     "says_zh": "（Doran）彈性積分第一名好像也不錯，跟 Faker、Caps、Knight、APA 打五排，還能順便學一下中路，應該挺好玩的。",
+     "burned_subs": false,
+     "voice_located": "已用 listen.py --lang ko（2971.0–2982.2s）確認；可精剪 2971.0–2980.5s（9.5s，或 2971.0–2978.8s 7.8s），務必留住 Doran「裝清高說要學中路」才能引爆 c7 叛變大反轉！",
+     "watermark": "左上 LoLLy night 標誌",
+     "credit": "LCK 官方 YouTube（2026-05-31《롤리나잇》Ep.71）",
+     "use": "第 5 段反轉伏筆（6–8s，從預錄切換到現場舞台黑底紫光，視覺大換場！）"
+    },
+    {
+     "id": "c6",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "start": 3001.5,
+     "end": 3020.5,
+     "sees": "3001–3003s 雙人框 Peyz 拿麥秒答→ 3005–3019s Peyz 超清晰單人大特寫，一臉淡定說喜歡漢江，3017–3019s 說完「那幾位想吃的」忍不住嘴角上揚偷笑（peek --every 2 的 3001–3021s 確認）。完全無內嵌字幕！",
+     "says_ko": "[Peyz] 저는 한강 갈 것 같습니다. [MC] 페이즈도 한강 좋아하나요? [Peyz] 아, 네. 한강 좋아합니다. [MC] 배달음식 어떤 거 드실 거예요? [Peyz] 저분들이 원하시는 거…",
+     "says_zh": "（Peyz）我應該會去漢江。（主持）Peyz 也喜歡漢江嗎？（Peyz）嗯，我喜歡漢江。（主持）去漢江點什麼外送？（Peyz）那幾位想吃的吧……",
+     "burned_subs": false,
+     "voice_located": "已用 listen.py --lang ko（3001.6–3020.9s）＋peek --every 2 雙核確認；可精剪 3001.6–3009.5s（7.9s）＋3016.2–3020.2s（4.0s，特寫偷笑收尾）共 10–11s，中間省略主持提問空拍！",
+     "watermark": "左上 LoLLy night 標誌",
+     "credit": "LCK 官方 YouTube（2026-05-31《롤리나잇》Ep.71）",
+     "use": "第 6 段爆笑連擊（8–10s，Peyz 面無表情完美複製 Oner 劇本！）"
+    },
+    {
+     "id": "c7",
+     "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+     "start": 3025.4,
+     "end": 3046.8,
+     "sees": "現場四人全景：3026s Doran（最左）立刻舉麥插話叛變→ 3028–3030s 女主持人 배혜지 笑到整個人趴在桌上→ 3032s 男主持人 단군 指著 Doran 大喊少一人→ 3034s Doran 舉起左手回答拉 Faker 下水→ 3036–3044s 全場笑成一團（peek --every 2 的 3026–3044s 確認）。完全無內嵌字幕！",
+     "says_ko": "[Doran] 아 그러면 수가 맞으니까 저도… [MC 단군] 뭔 수가 맞아! 한 명 모자라! 한 명 더 있어야 돼, 누구 데리고 갈 거예요? [Doran] 상혁이 형, 그 친분이 있으니까… [MC] 아 페이커까지 껴서! 케리아 두고! 케리아 저쪽(치킨) 간다고 했으니까!",
+     "says_zh": "（Doran）啊那人數剛好我也去！（主持）哪有人數剛好，還少一個啦！還要再帶誰？（Doran）相赫哥（Faker），他有交情嘛！（主持）哈哈把 Faker 也拉進來，把 Keria 丟去吃炸雞！",
+     "burned_subs": false,
+     "voice_located": "已用 listen.py --lang ko（3025.6–3046.9s）＋peek --every 2（3026–3044s）雙核確認講話者為 Doran（非 Peyz）；可精剪 3025.5–3036.8s（11.3s，Doran 秒叛變＋拉 Faker 下水）＋3040.5–3046.5s（6.0s，主持爆笑補刀把 Keria 丟包），或緊湊剪成 12–14s 收尾！",
+     "watermark": "左上 LoLLy night 標誌",
+     "credit": "LCK 官方 YouTube（2026-05-31《롤리나잇》Ep.71）",
+     "use": "第 7 段壓軸大反轉收尾（11–13s，28 秒前剛說要學中路的 Doran 當場叛變＋拉 Faker 下水＋丟包 Keria，笑聲收尾無縫循環！）"
+    }
+   ],
+   "future_sequel_candidate": {
+    "video_url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "title": "[롤리나잇] Ep.59 가시 듀오의 공약 이행을 응원합니다. (feat. Oner, Faker)",
+    "non_haidilao_angle": "Faker 遲到 16 個理由聽證會（3030–3078s「沒看到群組公告、總部只有一台電梯等太久」＋3230–3238s Faker 結尾吐槽「今天感覺像在開聽證會」），完全避開海底撈橋段，待日後批次如需《롤리나잇》Part 2 時再行 peek 進單。"
+   },
+   "cover": "首推 c6 的 3017.0s 或 3019.0s（Peyz 高畫質近景忍笑表情，黑底紫光質感極佳！）或 c4 的 2927.0s（Oner 聽到漢江理由當場笑場特寫）；tag 填「T1實況」（綠 #22C55E，照 series.json），大字「T1全都愛漢江|黃仁勳輸了？」或「說好學中路呢|Doran秒叛變」（每行 ≤7 字不壓臉；若用 c4 記得開 cover_subs 處理右側小字）。",
+   "copyright_risk": "高：LCK 官方節目《롤리나잇》Ep.71（嚴格控制總長 46–56 秒且一律 ≤58 秒、標註出處、保留左上 LoLLy night 標誌、不使用鏡像／變調／改速等規避手法）。",
+   "suggest": {
+    "mode": "highlight（開頭 7–8s 旁白快剪三選項破題＋中段 2 句短過場旁白串聯反轉，主體 c2–c7 保留韓文原聲＋繁中字幕，總長 50–55 秒）",
+    "length": "46–56 秒（E2 B 組，嚴控 ≤58 秒）",
+    "look": "classic 或 meme（與 kr01 的 pop 錯開）",
+    "sub_font": "wenkai"
+   },
+   "editor_notes": [
+    "【配音必守（leader_gate 2_voice）】本批旁白一律暫用台灣女聲 zh-TW-HsiaoChenNeural、Shorts 語速 +10%（嚴禁改用 Yunxi，嚴禁動鎖定念法）。",
+    "【A/B 規格】E1=A（於 65–75% 約 36–41s 放 2 秒角落跳字「訂閱熊博士｜追T1日常」，或倒數第 2 句提熊博士＋指路長片，≤14 字不壓臉不破循環）、E2=B（46–56 秒多段串聯，嚴控 ≤58 秒！）、E3=B（12-06 偶數日開放問句）。",
+    "【版權與防踩雷】1) 絕對不碰蛋狗 qq6BEXwC_l4 任何素材；2) 版權風險為「高（LCK 官方節目）」，務必 ≤58 秒、保留左上 LoLLy night 標誌、不移除浮水印；3) 零 K-pop 歌曲音軌、零身材或戀愛八卦角度，純聚焦 T1 隊友嘴硬「喜歡漢江」與 Doran 叛變反差；4) 嚴格核對人物：2827s 是 Keria 說自我成長、2837–2842s 才是 Faker 說肚子餓想蹭炸雞，3026–3035s 叛變拉 Faker 下水的是 Doran（左），切勿標錯人名！",
+    "【畫面處理】c1–c4（2807–2946s）原片為綠牆預錄＋左下小框＋下緣韓文字幕，切 c1 時請保留右側『장·카·설·유』『용·선·원·황』頭像不被裁掉；c5–c7（2971–3046s）為現場舞台無字幕畫面，c7 四人全景建議 zoom 適當聚焦或切換特寫，剪完必跑 listen.py --file short.mp4 驗證原聲與字幕同步！"
+   ]
+  },
+  {
+   "id": "W49_S1",
+   "standby": true,
+   "do_not_edit_until_leader_decision": true,
+   "decision_time_tw": "2026-12-06 早上（巴塞隆納紅牛盃三戰完賽後，由領導者過事實關核准官方賽果、比分與 VOD 後，再派 Scout 補齊實戰片段秒數與原話交 Editor 開剪）",
+   "priority": 3,
+   "urgent": false,
+   "series": "lck_news",
+   "length_class": "std",
+   "ab_notes": "依 leader_gate：E1=A（65–75% 角落跳字或倒數第 2 句提熊博士＋指路 19:00 W49 長片，≤14 字）、E2=null（lck_news 標準 46–55 秒，嚴控 ≤58 秒）、E3=不列入（置頂直接指路 12-06 19:00 W49 紅牛盃復盤長片）；排 2026-12-06（日）10:00–12:00 上架。",
+   "related_long_video": {
+    "id": "W49_TBD_1206_1900",
+    "title": "W49 巴塞隆納紅牛盃 T1 完整復盤長片（12-06 19:00 上架後補綁 ID）"
+   },
+   "topic": "【Standby 選題方向｜W49 長片導流 S1】2026 巴塞隆納紅牛盃 T1 三戰賽後速報：最炸團戰瞬間與選手賽後真實反應（嚴禁缺席角度、嚴禁預寫比分）",
+   "why_now": "2026-12-05 台灣時間 22:00 巴塞隆納紅牛盃開打、T1 三場於 12-06 凌晨登場，12-06 19:00 壓軸上架 W49 紅牛盃復盤長片（18:00 後不排任何 Shorts）。本支作為 10:00–12:00 第一波賽後導流 Short，今日（12-05）維持 standby，不預寫勝負，待 12-06 早上完賽並通過領導者事實關後即時補齊官方 VOD 秒數與賽後原話。",
+   "hard_redlines": [
+    "【禁用缺席角度】依 12-04 使用者裁示與 directive red_lines：標題、封面、開頭、旁白、跳字嚴禁再寫「少了兩人」「Zeus、Keria 缺席」「Untara、Rekkles 補位」，只聚焦『已驗證賽果、最炸團戰操作、選手賽後真實原話』！",
+    "【嚴禁預寫勝負】完賽前絕不猜測或預寫任何比分、勝敗或 MVP。",
+    "【時間寫法紅線】只寫「台灣 12/5 晚上 10 點開打、T1 三場在 12/6 凌晨」，不寫單場幾點幾分。",
+    "【轉播版權紅線】賽事轉播畫面一律靜音、全片嚴控 46–55 秒且一律 ≤58 秒、不遮浮水印、不用規避手法。"
+   ],
+   "first_frame": "【待 12-06 早賽後補齊】第 1 格直接切進巴塞隆納現場最炸瞬間（關鍵團戰收割／主堡爆破／選手起立歡呼或錯愕表情，靜音轉播配重擊開頭旁白），禁淡入、禁靜態卡。",
+   "no_context_ok": true,
+   "no_context_reason": "「世界冠軍 T1 遠征巴塞隆納單日連打歐洲三強 KC、G2、地主 MKOI，最新戰績＋全場最炸操作＋選手賽後原話 50 秒一次看懂」——純戰報＋名場面，零舊梗。",
+   "angle": "【待 12-06 早賽後定案】巴塞隆納紅牛盃剛打完！T1 單日連戰 KC、G2 與地主 Movistar KOI，最終交出【待確認戰績】——全場最炸裂的一幕出現在對決【待確認對手】的【待確認團戰／名場面】，賽後【待確認選手】的一句原話更是引爆全場！三場完整復盤今晚 7 點長片見！",
+   "title_ideas": [
+    "【待賽果】巴塞隆納紅牛盃剛打完！T1 連戰歐洲三強打出 X 勝 X 敗，這波操作全場沸騰！ #Shorts",
+    "【待賽果】T1 巴塞隆納紅牛盃最炸一幕！Faker 與 Peyz 聯手迎戰歐洲三強，賽後反應太真實！ #Shorts"
+   ],
+   "next_hook": "今晚 19:00 上架《巴塞隆納紅牛盃 T1 完整復盤》長片（W49，完整三場 BP 與團戰拆解）",
+   "poll_question": "【待賽果微調】巴塞隆納紅牛盃 T1 三場對決你覺得哪一場最精彩？A. T1 vs KC【待補焦點】 / B. T1 vs G2【待補焦點】 / C. T1 vs 地主 MKOI【待補焦點】",
+   "facts": [
+    {
+     "id": "F1",
+     "level": "official",
+     "text": "Red Bull Gaming 官方 X（status/2101717751211368519）確認：2026 Red Bull League of Its Own 於 2026-12-05（台灣 12/5 22:00 開打，T1 三場於 12/6 凌晨登場）在西班牙巴塞隆納 Olímpic Arena（Badalona）舉行。",
+     "url": "https://x.com/redbullgaming/status/2101717751211368519",
+     "time_tw": "2026-12-05 13:35",
+     "checked_by": "延續 12-04 實測通過之官方 X 連結＋12-05 web 複查賽事未異動"
+    },
+    {
+     "id": "F2",
+     "level": "report",
+     "text": "韓媒 Inven 報導（news=324168，記者 윤서호）：SOOP 轉播 12 月 5 日巴塞隆納紅牛盃韓國官方直播，四支參賽戰隊為 T1、Karmine Corp（KC）、Movistar KOI（MKOI）、G2 Esports。",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324168&site=lol",
+     "time_tw": "2026-12-05 13:35",
+     "checked_by": "延續 12-04 HTTP 200 實測＋12-05 web 複查一致"
+    },
+    {
+     "id": "F3",
+     "level": "report",
+     "text": "Leaguepedia 2026 Red Bull League of Its Own 條目（僅供賽後核對英雄與出賽選手，不炒作缺席）：T1（Untara、Oner、Faker、Peyz、Rekkles）將依序對陣 KC、G2、Movistar KOI。",
+     "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own",
+     "time_tw": "2026-12-05 13:35",
+     "checked_by": "12-05 複查賽程順序與參賽名單一致"
+    },
+    {
+     "id": "F4_TBD",
+     "level": "official",
+     "text": "【待 2026-12-06 早賽後補齊】三場正式比分、BP 英雄（必對英雄聯盟台灣官網中文名）、關鍵團戰起訖秒與選手賽後受訪原話（查 Red Bull Esports YouTube VOD／T1 官方 X／Leaguepedia Scoreboards）。",
+     "url": "https://www.youtube.com/@RedBullEsports",
+     "time_tw": "待 2026-12-06 早上補查",
+     "checked_by": "standby 占位，12-06 事實關前必補官方實證網址與 peek 縮圖"
+    }
+   ],
+   "clips": [],
+   "post_match_capture_plan_1206": [
+    "1. Red Bull Esports 官方 YouTube（https://www.youtube.com/@RedBullEsports）：抓 2026 巴塞隆納官方 VOD／精華，peek 親眼挑 3–4 段最高張力團戰與主堡瞬間（靜音、每段 4–7s），嚴格附每段畫面描述與起訖秒。",
+    "2. Red Bull Gaming／T1 官方 X 與 YouTube：抓巴塞隆納舞台慶祝與賽後受訪原聲，用 transcript.py＋listen.py 聲音定位 5–8s 選手賽後原話金句。",
+    "3. Leaguepedia 2026 條目：核對正式比分與登場英雄官方台灣中文名，供 Editor 做 1 張直式戰績速報卡（card.py 1080x1920, inline: true, title 留空）。"
+   ],
+   "cover": "【待 12-06 早賽後挑格】挑巴塞隆納官方畫面最具張力一格，tag 填「LCK快報」（紅 #E11D48，照 series.json），大字「紅牛盃剛打完！|T1三戰速報」（每行 ≤7 字，嚴禁缺席字眼）。",
+   "copyright_risk": "高：含 Red Bull Esports 官方賽事轉播（轉播段全靜音、總長 46–55 秒且一律 ≤58 秒、不遮浮水印、配 Kevin MacLeod CC BY 4.0 配樂）。",
+   "suggest": {
+    "mode": "narrated（快節奏賽果速報＋1 張直式戰績卡＋可選 1 段 5–8s 賽後原聲金句）",
+    "length": "46–55 秒（std，一律 ≤58 秒）",
+    "look": "news（與 kr01 pop、kr02 classic 錯開）",
+    "sub_font": "wenkai"
+   },
+   "editor_notes": [
+    "⚠️ 嚴禁在 12-06 早上領導者事實關核准官方賽果與片段前開剪！",
+    "【紅線】全片嚴禁出現「Zeus、Keria 缺席／少了兩人／Untara、Rekkles 補位」角度。",
+    "【配音必守】12-06 早先等領導者實測 YunJhe 是否恢復，未恢復則繼續使用 zh-TW-HsiaoChenNeural（Shorts +10%）；不碰鎖定念法；英雄名全對台灣官網中文名。"
+   ]
+  }
+ ],
+ "leader_fact_gate": {
+  "time": "2026-12-05 13:50",
+  "by": "Claude Code（事實關）",
+  "kr02": "PASS，急件今天上架（使用者 13:35 插隊）。transcript.py ko 自動字幕核對：Faker「왠지 지금 배고파 가지고 치킨에 밥을 사주실 것 같아」（2841–2846s）、Doran「수가 맞으니까 저도…상혁이 형 그 친분 있으니까」與主持人「페이커까지 껴서…케리아 두고」（3025–3044s）都對。條件：①**旁白要少**（使用者 13:40）：只在開頭留一句前提，≤3 秒，例「T1 靈魂三選一，答案一個比一個扯！」；不要中段過場旁白，三個選項和換人改用字卡、跳字、人名條；笑點後留 0.5–1 秒。②Karina 等人只是節目題目的選項，不寫成任何私人關係，標題和跳字不要有曖昧暗示。③字幕跟聲音走，說話者要對準人臉。④原片畫面有韓文字卡，中文字幕不能和它疊在一起（用 cover_subs 或調位置）。⑤單機位段放大。⑥今天當 W50《롤리나잇》長片的導流片，相關影片等長片上架後補綁，上架包先寫「長片上架後補綁」。版權風險：高（LCK 官方節目）。",
+  "kr01": "暫停（使用者插隊），12-06 13:00 前再過事實關。"
+ }
+}

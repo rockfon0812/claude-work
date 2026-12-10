@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-08",
+  "target_batch": "2026-12-09",
+  "based_on": [
+    "2026-12-08 10:15 快照（snapshots/2026-12-08.json，97 支公開片、總觀看 1,141,175、中位數 1,031、訂閱 104；vs 12-07 16:41 約 17.5h +3 訂／+76,969 播、Subs/10K=0.39；vs 7 天前 12-01 +54 訂／+835,175 播、Subs/10K=0.65；W1 目標 110–130 訂距下限還差 6 訂；本日無 Studio 數據）",
+    "主力長尾與紅牛盃續飆：UGyI0AkdiFg Faker 12 殺雷葛爾 +12,597→40,664（39.4x）；F_iE36obChQ Caps 借將 +6,971→66,331（64.3x）；FLbASHRB0qk +6,898→28,760；XBVSBXjeGzo Oner×Peyz 買兩台車 +6,300→225,223（218.5x）；eByMUW_xDtg Zeus 西裝首播 +4,912→176,687（171.4x）；dVLNR7QzZF0 Peyz 慶生 +4,636→15,636（讚率 1.53%）；1pn1wI4Dl0U Zeus 破功 +4,161→23,161",
+    "新上架 3 支首日表現：hS3HJ2r7la0 Deft 退伍首播 5,041（1.21% 讚、1 留言，48h 內破千爆款）；XnZBGMN9fas Doggo 凱莎 T1 語音 1,941（0.98% 讚、1 留言，48h 內破千）；pb1qsEZt11w 繪畫教室 #3 僅 810（同源 -HlWmqCh9K8 1,195、NjbJgCYETT8 716，三支全面低迷）",
+    "長片導流與賽道驗證：LoL/LCK/T1 中位 1,900（1.84x），非 LoL 僅 5–92（0.00x–0.09x）；長片 bXIuDeGhwLQ（紅牛盃）17.5h +69→170 漲幅居冠、Vsz2fNrdR58（Zeus 回家）+21→1,031 站穩破千、Fqec2dFEztg +8→96"
+  ],
+  "boost": [
+    {
+      "topic": "T1 選手個人官方頻道／實況爆笑反差（Oner、Peyz、Zeus、Faker、Keria）",
+      "series": "t1_live",
+      "weight": 3,
+      "people": ["Oner", "Peyz", "Zeus", "Faker", "Keria"],
+      "why": "頻道 Top2 與近 7 天流量核心皆為 T1 實況對話反差：XBVSBXjeGzo 225,223（+6,300）、eByMUW_xDtg 176,687（+4,912）、1pn1wI4Dl0U 23,161（+4,161）、b_Rwhk3lmws 14,807（+1,807）。今日外部驗證 Oner 官方頻道 이리오너라 新片（wr9h36dv3Mo）1 天 24,210 播且含英字，外部 Keria 實況話題亦達 3.7 萬/日（僅作熱度參考，素材只准用官方或選手本人頻道）"
+    },
+    {
+      "topic": "T1 官方幕後與新五人隊友互動笑點（T1 官方長片／紅牛盃花絮，排除繪畫教室）",
+      "series": "t1_live",
+      "weight": 2,
+      "people": ["Faker", "Zeus", "Oner", "Peyz", "Keria"],
+      "why": "紅牛盃 5 支 T1 互動 Shorts 近 17.5h 再漲 +33,156（合計 17.3 萬），其中 dVLNR7QzZF0 讚率 1.53%、ZlMw4GLjzL0 留言率 0.036% 表現亮眼；同時銜接 12-11 上架之 W50-2 長片《T1 新五人化學反應排行》受眾池"
+    },
+    {
+      "topic": "LCK 明星／前 T1 教練實況焦點發言（Tom 談 LCK 2027 與 Faker、Deft 退伍首播後續）",
+      "series": "lck_news",
+      "weight": 1,
+      "people": ["Deft", "Faker", "Tom"],
+      "why": "新上 Deft 退伍首播 hS3HJ2r7la0 首日達 5,041（4.9x 中位、讚率 1.21%）；今日外部 find_videos 實測 Caedrel Clips 談 Tom 看 LCK 2027（mNDHQgAo6nc）達 82,713/日，韓網熱議 Tom 實況談 Faker 與離隊（二創 36 萬/日僅作熱度訊號，須取官方或本人實況原源）"
+    }
+  ],
+  "avoid": [
+    {
+      "topic": "繪畫教室（idea5zqo020）——嚴禁再用",
+      "why": "已剪出 3 支 Shorts（-HlWmqCh9K8 1,195、pb1qsEZt11w 810、NjbJgCYETT8 716），均落在低檔且 agy_order.md 明確指示不再使用"
+    },
+    {
+      "topic": "非 LoL 題材（財經／寵物／K-pop／GTA6／搞笑）",
+      "why": "非 LoL 賽道中位數僅 5–92（頻道基準 1,031 的 0.00x–0.09x），12-09 批只做 T1／LoL"
+    },
+    {
+      "topic": "未官宣弱傳聞、純工具展示型片段、二創頻道與 T1 自己的 Shorts",
+      "why": "對照組 VHle7S2rsSY（弱傳聞）僅 391 播、1_HY_ru_gqQ（小遊戲展示）僅 1,352 播；二創與 T1 Shorts 違反素材來源規則"
+    }
+  ],
+  "format": {
+    "voice": "zh-TW-HsiaoChenNeural（Shorts +10%、長片 +0%；YunJhe 12-08 實測仍壞；旁白最多開頭一句）",
+    "length": "Shorts ≤58 秒；t1_live 依 E2 交錯 A 組 25–35 秒／B 組 46–56 秒；lck_news 46–56 秒",
+    "title_patterns": ["疑問懸念句（1.65x）", "情緒驚嘆句（1.65x）", "具體數字（1.36x）", "前 26 字講完誰＋反差"],
+    "first_frame": "第 1 格即動態表情或衝突動作＋聲音，零靜態卡零淡入",
+    "new_rules_1208": [
+      "視訊框的臉必須和字幕說話者一致：T1scord 多人框以原片名牌為準；對不上時改放大遊戲畫面或刪掉說話者標籤；T1 字幕左側圓形頭像代表鏡頭外說話者；不確定說話者就不寫名字",
+      "字幕不能比原話多：不可自行加『大家覺得』『太扯』等原片沒有的內容，翻譯須逐句對照韓文自動字幕＋listen.py",
+      "12-08 起短片不經領導者成品審核，Editor 必須照 03_EDITOR.md 確實逐格與聽力自查才交件"
+    ],
+    "unchanged_rules": [
+      "🔒 鎖定念法不改；不准鏡像、改速、變調、縮框、遮浮水印",
+      "只用官方頻道（T1／選手本人／LCK）與本人實況，不用二創頻道素材與 T1 Shorts",
+      "事實必附網址與分級（official／report／rumor）；不上架"
+    ]
+  },
+  "sequels": [
+    "Oner 官方頻道 이리오너라 新片（wr9h36dv3Mo，與原唱重唱 T1 演唱會歌曲，內建英字）切單一爆笑互動瞬間作 t1_live",
+    "承接 Deft 退伍首播（hS3HJ2r7la0 破 5 千）或 Tom 實況談 Faker／2027 LCK（須確認官方或本人原片）作 lck_news 備案",
+    "替 12-11 上架的 W50-2 長片《T1 新五人化學反應排行》累積 t1_live 互動素材池（避開已用過與繪畫教室）"
+  ],
+  "quota": {
+    "kr_lol": 3
+  },
+  "series_slots": {
+    "t1_live": 2,
+    "lck_news": 1,
+    "esports_lore": 0
+  },
+  "related_long_video": {
+    "id": "bXIuDeGhwLQ",
+    "title": "這真的是職業比賽嗎？T1 紅牛盃 2 勝 1 敗笑點全紀錄：Caps 借將幫 Faker、對手比賽中衝去跟 Faker 自拍！",
+    "why": "近 17.5h 增量 +69（累計 170）居全頻道長片第一；若 12-09 單支為 Zeus 主角則改綁 Vsz2fNrdR58（1,031 播，+21）、T1 綜藝互嘴類可綁 Fqec2dFEztg（96 播，+8）；待 12-11 W50-2 長片上架後統一回補綁定"
+  },
+  "community_poll_topic": "2027 T1 新五人剛組隊就笑料不斷！Zeus、Oner、Faker、Peyz、Keria 裡面，你覺得哪一組私下互動最有綜藝感？（1. Oner×Peyz 2. Zeus×Peyz 3. Faker×Oner 4. Keria×Zeus）",
+  "ab": {
+    "E1": "12-09 批（2–3 支）：第 1 支 A（65–75% 處 2 秒角落跳字 ≤14 字，講訂閱能得到什麼，不壓臉不破循環）、第 2 支 B（無片內提示）、第 3 支（備用）A",
+    "E2": "t1_live 兩支交錯：第 1 支 A（25–35 秒單一爆笑瞬間）、第 2 支 B（46–56 秒多段串聯）",
+    "E3": "給 2026-12-09（奇數日）→ A（明確選項投票＋長片指路），搶救目前僅 0.003%–0.020% 的低留言率與 0.39 Subs/10K"
+  },
+  "longform_feed": {
+    "schedule_today": false,
+    "active_longform": "W50-2《T1 新五人化學反應排行》（data/growth/longform/order_W50-2_proposal.md；12-09 18:00 交方案書、12-10 交成片、12-11 上架）",
+    "feed_short": "12-09 批 2 支 t1_live 先暖身 T1 新五人互動受眾，待 12-11 W50-2 上架後與 XBVSBXjeGzo、eByMUW_xDtg、1pn1wI4Dl0U 一併改綁相關影片"
+  }
+}

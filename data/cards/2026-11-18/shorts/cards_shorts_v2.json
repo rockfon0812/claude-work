@@ -1,0 +1,198 @@
+[
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_twice.png",
+  "size": "1080x1920",
+  "title": "兩次告別",
+  "scale": 0.6,
+  "rows": [
+   [
+    "2024",
+    "T1 送走 Zeus",
+    "official"
+   ],
+   [
+    "2026",
+    "HLE 送走 Zeus",
+    "official"
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_up.png",
+  "size": "1080x1920",
+  "title": "傳聞 → 報導",
+  "scale": 0.6,
+  "rows": [
+   [
+    "11/15",
+    "匿名微博",
+    "rumor"
+   ],
+   [
+    "11/19",
+    "Sheep Esports",
+    "report"
+   ],
+   [
+    "內容",
+    "3 年約、先發上路",
+    "report"
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_t1.png",
+  "size": "1080x1920",
+  "title": "T1 官方",
+  "scale": 0.6,
+  "rows": [
+   [
+    "未公告",
+    "Zeus 加入",
+    "none"
+   ],
+   [
+    "未公告",
+    "Doran 去向",
+    "none"
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_level.png",
+  "size": "1080x1920",
+  "title": "到 11/19 上午",
+  "scale": 0.6,
+  "rows": [
+   [
+    "官方",
+    "HLE：合約結束",
+    "official"
+   ],
+   [
+    "報導",
+    "回 T1、3 年約",
+    "report"
+   ],
+   [
+    "未公告",
+    "T1 官方",
+    "none"
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_swap.png",
+  "size": "1080x1920",
+  "title": "官方：合約結束",
+  "scale": 0.6,
+  "rows": [
+   [
+    "HLE",
+    "Zeus、Kanavi",
+    "official"
+   ],
+   [
+    "GEN",
+    "Kiin、Canyon",
+    "official"
+   ]
+  ],
+  "note": "出處：HLE 官方 X 11/19、GEN 11/17"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_kmib.png",
+  "size": "1080x1920",
+  "title": "國民日報獨家",
+  "scale": 0.6,
+  "rows": [
+   [
+    "報導",
+    "HLE 簽下 Kiin",
+    "report"
+   ],
+   [
+    "報導",
+    "HLE 簽下 Canyon",
+    "report"
+   ],
+   [
+    "未公告",
+    "HLE 官方",
+    "none"
+   ]
+  ],
+  "note": "出處：韓國國民日報 11/19（Naver 轉載）"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_osen.png",
+  "size": "1080x1920",
+  "title": "OSEN 獨家",
+  "scale": 0.6,
+  "rows": [
+   [
+    "上路",
+    "Siwoo（可能）",
+    "report"
+   ],
+   [
+    "打野",
+    "Sharvel（考慮）",
+    "report"
+   ],
+   [
+    "打野",
+    "Kanavi（考慮）",
+    "report"
+   ]
+  ],
+  "note": "出處：OSEN 11/19（X 轉述）"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_canyon.png",
+  "size": "1080x1920",
+  "title": "Canyon",
+  "scale": 0.6,
+  "rows": [
+   [
+    "2025",
+    "隔天續約 GEN",
+    "report"
+   ],
+   [
+    "2026",
+    "報導：簽 HLE",
+    "report"
+   ]
+  ],
+  "note": "出處：Inven Global、國民日報"
+ },
+ {
+  "out": "data/cards/2026-11-18/shorts/v2_kanavi.png",
+  "size": "1080x1920",
+  "title": "Kanavi",
+  "scale": 0.6,
+  "rows": [
+   [
+    "官方",
+    "HLE 本季隊長",
+    "official"
+   ],
+   [
+    "官方",
+    "HLE 合約結束",
+    "official"
+   ],
+   [
+    "報導",
+    "GEN 考慮中",
+    "report"
+   ]
+  ],
+  "note": "出處：HLE 官方 X 11/19、OSEN"
+ }
+]

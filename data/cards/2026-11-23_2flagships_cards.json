@@ -1,0 +1,119 @@
+[
+  {
+    "out": "data/cards/2026-11-23/f_top5.png",
+    "size": "1920x1080",
+    "bg": "0B132B",
+    "scale": 0.90,
+    "title": "TOP 5｜落後 1 萬經濟的奇蹟拉球",
+    "rows": [
+      ["賽事", "2017 世界賽小組賽 SKT vs EDG", "official"],
+      ["絕境", "經濟落後超過 1 萬，隊友全被逼進死角", "rumor"],
+      ["逆轉", "Faker 奧莉安娜完美衝擊波拉中關鍵多人", "report"]
+    ],
+    "note": "資料來源：LoL Esports 官方歷史賽事紀錄"
+  },
+  {
+    "out": "data/cards/2026-11-23/f_top4.png",
+    "size": "1920x1080",
+    "bg": "1A0B14",
+    "scale": 0.90,
+    "title": "TOP 4｜終結大滿貫的阿祈爾神推",
+    "rows": [
+      ["賽事", "2023 世界賽四強 T1 vs JDG 第三局", "official"],
+      ["絕境", "JDG 距離全年大滿貫只差兩步，團戰佔優", "rumor"],
+      ["逆轉", "Faker 閃現推回 Ruler，單手改寫世界賽劇本", "report"]
+    ],
+    "note": "資料來源：LoL Esports／Caedrel Clips 官方精華"
+  },
+  {
+    "out": "data/cards/2026-11-23/f_top3.png",
+    "size": "1920x1080",
+    "bg": "14110B",
+    "scale": 0.90,
+    "title": "TOP 3｜決賽第四局賽勒斯絕命開團",
+    "rows": [
+      ["賽事", "2024 世界賽總決賽 T1 vs BLG 第四局", "official"],
+      ["絕境", "T1 1 比 2 落後被逼入賽點，再輸就回家", "rumor"],
+      ["逆轉", "Faker 賽勒斯偷銳空大招果斷開團扳平比數", "report"]
+    ],
+    "note": "資料來源：LoL Esports 2024 世界賽決賽官方精華"
+  },
+  {
+    "out": "data/cards/2026-11-23/f_top2.png",
+    "size": "1920x1080",
+    "bg": "1A0B14",
+    "scale": 0.90,
+    "title": "TOP 2｜第五局加里歐 1 扛 3 奪五冠",
+    "rows": [
+      ["賽事", "2024 世界賽總決賽 T1 vs BLG 第五局", "official"],
+      ["絕境", "Zeus 上路遭集火倒下，T1 隨時可能潰敗", "rumor"],
+      ["逆轉", "Faker 空降喊救救我硬扛三人，帶隊奪下五冠", "report"]
+    ],
+    "note": "資料來源：LCK／LoL Esports 官方隊內語音"
+  },
+  {
+    "out": "data/cards/2026-11-23/f_top1.png",
+    "size": "1920x1080",
+    "bg": "0E1A2B",
+    "scale": 0.90,
+    "title": "TOP 1｜2026 MSI 2 打 4 硬守巴龍",
+    "rows": [
+      ["賽事", "2026 MSI 淘汰賽 T1 vs BLG", "official"],
+      ["絕境", "BLG 四人大優勢拿巴龍，T1 只剩雙 C 存活", "rumor"],
+      ["逆轉", "Faker 搭檔 Peyz 極限反殺兩人打廢巴龍效果", "report"]
+    ],
+    "note": "資料來源：LoL Esports／Caedrel Clips（MSI 2026）"
+  },
+  {
+    "out": "data/cards/2026-11-23/k_ch1.png",
+    "size": "1920x1080",
+    "bg": "0B132B",
+    "scale": 0.90,
+    "title": "第 1 章｜重新定義「輔助」的怪物操作",
+    "rows": [
+      ["傳統", "過去輔助只負責插眼、保排、開簡單團戰", "none"],
+      ["顛覆", "Keria 操作細膩度媲美頂級中路與 AD", "official"],
+      ["影響", "對手打 T1 常常得把前三個 Ban 位全給輔助", "report"]
+    ],
+    "note": "資料來源：LoL Esports／LCK 歷年賽事精華整理"
+  },
+  {
+    "out": "data/cards/2026-11-23/k_ch2.png",
+    "size": "1920x1080",
+    "bg": "1A0B14",
+    "scale": 0.90,
+    "title": "第 2 章｜冠軍造型級絕活：幽靈殺手派克",
+    "rows": [
+      ["絕活", "Keria 親自選出派克作為自己的世界冠軍造型", "official"],
+      ["威脅", "遊走全圖勾人、大招斬殺滾雪球讓對手絕望", "report"],
+      ["名言", "歐美賽評直言：把派克放給 Keria 就是自殺", "none"]
+    ],
+    "note": "資料來源：LoL Esports／Caedrel Clips 實戰解說"
+  },
+  {
+    "out": "data/cards/2026-11-23/k_ch3.png",
+    "size": "1920x1080",
+    "bg": "14110B",
+    "scale": 0.90,
+    "title": "第 3 章｜全聯盟最怕：必 Ban 巴德神大招",
+    "rows": [
+      ["絕活", "巴德穿牆隧道偷襲＋精準金身定住關鍵後排", "official"],
+      ["控場", "單靠一個大招就能強行分割戰場、改寫團戰", "report"],
+      ["評價", "Caedrel 看完直接喊話：巴德必須永久禁用", "none"]
+    ],
+    "note": "資料來源：LCK／Caedrel Clips 實戰精華"
+  },
+  {
+    "out": "data/cards/2026-11-23/k_ch4.png",
+    "size": "1920x1080",
+    "bg": "0E1A2B",
+    "scale": 0.90,
+    "title": "第 4 章｜黑科技體系：凱特琳＋拉克絲下路壓制",
+    "rows": [
+      ["體系", "從射手輔助到拉克絲，逼出全球戰隊集體模仿", "official"],
+      ["實戰", "2026 LCK 搭檔 Peyz，10 分鐘領先 2200 金", "report"],
+      ["秘密", "除了操作怪物，更是 T1 隊內最強戰術指揮大腦", "none"]
+    ],
+    "note": "資料來源：2026 LCK T1 vs BRO／Worlds 隊內語音"
+  }
+]

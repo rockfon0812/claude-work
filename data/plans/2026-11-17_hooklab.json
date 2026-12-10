@@ -1,0 +1,293 @@
+[
+  {
+    "style": "pets",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunxiaNeural",
+    "id": "youtube:WKgvmwHI1Nk@0",
+    "url": "https://www.youtube.com/shorts/WKgvmwHI1Nk",
+    "credit": "YouTube @KyleMiller-v2y",
+    "title": "小時候去超市的你",
+    "design": "hook-lab 選材（主對話 11-17 23:00）：#貓咪 hashtag 近 3 週每日播放第 1 名（11-11 上傳，6.5 天 1,290 萬次觀看、6.1 萬讚，10 秒）。極簡二創：原片整段幾乎不剪＋大標＋3 句貓咪 OS＋伸手抓魚那一下 0.5 倍重播＋角落『來源』。原片自帶迷因音樂（『哦哦…我的帽子』），當作配樂保留，不另加 bgm 以免兩首歌打架。結尾抱起來那格接回開頭購物車，循環。",
+    "facts": [
+      "原片 0–3.6 秒：橘色摺耳貓站在購物車裡，前方是米袋貨架，1 秒時伸爪搭向貨架；3.6–6.8 秒：推到魚缸旁，貓用爪子拍魚缸玻璃；6.8–10 秒：被人用兩手從腋下抱起，看鏡頭。（sheet.jpg 親眼確認）",
+      "上傳者 @KyleMiller-v2y 很可能也是搬運帳號，原作者不明；出處照我們看到的寫。"
+    ],
+    "layout": "fill",
+    "focus": 0.5,
+    "orig_volume": 0.5,
+    "bgm": "none",
+    "auto_sfx": false,
+    "sub_size": 80,
+    "title_anim": false,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.6,
+        "transition": "cut",
+        "say": "這個要，那個也要。",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "購物車裡的橘色摺耳貓，前爪搭向米袋貨架",
+        "source_text": "迷因音樂『哦哦…』（無對白）"
+      },
+      {
+        "start": 3.6,
+        "end": 6.8,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "魚！我要那條魚！",
+        "note": "魚缸旁，貓伸爪拍玻璃",
+        "source_text": "迷因音樂（無對白）"
+      },
+      {
+        "start": 3.8,
+        "end": 5.4,
+        "transition": "flash",
+        "speed": 0.5,
+        "callout": {
+          "text": "重播",
+          "at": 0.1,
+          "dur": 1.2,
+          "y": 0.2
+        },
+        "note": "同一下拍魚缸，0.5 倍慢動作重播",
+        "source_text": "迷因音樂（無對白）"
+      },
+      {
+        "start": 6.8,
+        "end": 10.0,
+        "transition": "cut",
+        "say": "……好，我不要了。",
+        "note": "被兩手抱起、看鏡頭",
+        "source_text": "迷因音樂『我的帽子，帽子帽子』（無對白）",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.1
+          }
+        ]
+      }
+    ],
+    "yt_title": "小時候去超市的你 🛒🐟 #貓咪 #Shorts",
+    "description": "每個人小時候在超市都是這樣吧😂 這個要、那個也要，最後被抱走。\n影片為二創（加上字幕與 OS），原影片版權屬原作者所有。",
+    "hashtags": [
+      "#Shorts",
+      "#貓咪",
+      "#萌寵",
+      "#哈基米",
+      "#搞笑貓咪"
+    ],
+    "rate": "+25%",
+    "review_note": "統籌 11-17 深夜：listen 只認出迷因歌、認不出前兩句 OS（原片音樂有人聲，0.85 蓋過 OS）→ orig_volume 0.5；9.93 秒慢動作接回原速有 30 毫秒數位空洞（工具 atempo 尾端補零），第 4 段加 whoosh（-0.1 秒）蓋住接點。"
+  },
+  {
+    "style": "pets",
+    "mode": "narrated",
+    "look": "elegant",
+    "voice": "zh-CN-YunxiaNeural",
+    "id": "youtube:CpP-EYxy31w@0",
+    "url": "https://www.youtube.com/shorts/CpP-EYxy31w",
+    "credit": "YouTube @JZbro.78 小石奶凶",
+    "title": "這算不算|貓生巔峰？",
+    "design": "hook-lab 選材：#萌宠 hashtag 近 3 週每日播放第 2 名（11-07 上傳，10.5 天 346 萬次觀看，13 秒）。極簡二創：原片整段＋大標問句＋2 句貓咪 OS（不改寫原作者的內嵌字『舒服到睡著』『快還給我!』，那兩段不放 OS）＋按摩那一下推近。原片自帶音樂（『叮叮叮咚咚咚』），保留當配樂，不另加 bgm。look 用 elegant（今天這批 classic 已 1 次）。",
+    "facts": [
+      "原片 0–3 秒：主人躺床上看平板，床邊是一張木頭嬰兒床；3–6.5 秒：嬰兒床裡放著筆電與條紋被；6.5–7.4 秒：貓躺在被子裡露出頭；7.4–10 秒：人手拿按摩器按貓頭，原作者內嵌字『*舒服到睡著*』；10–13 秒：按摩器拿走，內嵌字『快還給我!』。",
+      "原片人聲：『蠻寶』（貓名，listen.py 辨識，未確認寫法，不上字）。"
+    ],
+    "layout": "fill",
+    "focus": 0.5,
+    "orig_volume": 0.5,
+    "bgm": "none",
+    "auto_sfx": false,
+    "sub_size": 80,
+    "title_anim": false,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "transition": "cut",
+        "say": "你有的，本喵也要有。",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "主人在床上看平板，床邊的小木床",
+        "source_text": "音樂（無對白）"
+      },
+      {
+        "start": 3.0,
+        "end": 7.4,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "筆電、被子、獨立套房。",
+        "note": "小木床裡的筆電與被子，最後是貓露出頭",
+        "source_text": "『蠻寶、蠻寶』"
+      },
+      {
+        "start": 7.4,
+        "end": 13.0,
+        "transition": "cut",
+        "fx": "zoomin",
+        "note": "按摩器按貓頭→拿走→貓不滿；原作者內嵌字『舒服到睡著』『快還給我!』，這段不放 OS",
+        "source_text": "『叮叮叮咚咚咚』音樂、『啊』"
+      }
+    ],
+    "yt_title": "這算不算貓生巔峰？🛏️💻 #Shorts",
+    "description": "獨立套房、專屬筆電、還有按摩服務……這隻貓過得比我好😂\n影片為二創（加上字幕與 OS），原影片版權屬原作者所有。",
+    "hashtags": [
+      "#Shorts",
+      "#貓咪",
+      "#萌寵",
+      "#貓咪日常",
+      "#療癒"
+    ],
+    "rate": "+25%",
+    "review_note": "統籌 11-17 深夜：listen 只認出飼主喊『蠻寶』、認不出第 2 句 OS（原片音樂有人聲，0.85 蓋過 OS）→ orig_volume 0.5；第 2 句 OS 和飼主喊貓名疊在一起。"
+  },
+  {
+    "style": "gaming",
+    "mode": "highlight",
+    "look": "classic",
+    "id": "youtube:Uml8g26J-Is@0",
+    "url": "https://www.youtube.com/shorts/Uml8g26J-Is",
+    "credit": "YouTube @banglol Bang 同步觀看／LCK 官方",
+    "title": "Faker：BLG 在四強|遇到我們很可惜",
+    "design": "hook-lab 選材：#faker hashtag 近 3 週（11-07 上傳，10.5 天 83 萬次觀看）。BLG 11-15 剛奪冠，Faker 八強後那句『可惜 BLG 在四強遇到我們』現在變成反差梗。極簡二創：Bang 同步觀看原片幾乎不剪（上半 Bang 抱狗、下半 Faker 受訪，原作者的韓／英字幕保留不遮），加繁中字幕；最後接 LCK 官方『BLG VICTORY 3–1 T1』畫面當結果，結尾接回開頭的提問，循環。 第一版用 impact：逐詞字幕固定 y 0.66 壓在 Faker 臉上，改 classic（字幕在下緣）。",
+    "facts": [
+      "Faker 原話（listen.py 韓語辨識，對照原片英文字幕）：혹시 BLG에게 전하고 싶은 말씀이 있으실까요?／BLG가 이번 월드에서 굉장히 강한 모습을 보여주고 있고／LCK 팀들도 다 이기고 있어서 충분히 우승할 만한 팀이라고 생각하는데／아쉽게 저희를 4강에서 만나서 BLG에게 아쉬울 것 같습니다。",
+      "原片標題 To BLG From Faker｜T1 vs KC｜2026 WORLDS，11-07 上傳（八強 T1 vs KC 之後）。",
+      "四強 BLG 3–1 T1：LCK 官方精華 EZC69nAoOMs 604–610 秒畫面『BLG VICTORY! LPL#2 BLG 3-1 T1 LCK#3』。",
+      "決賽 BLG 3–1 GEN.G 奪冠：keengamer 報導（見 data/briefs/2026-11-16_worlds-final.json）。"
+    ],
+    "layout": "fill",
+    "focus": 0.5,
+    "bgm": "epic",
+    "bgm_volume": 1.2,
+    "segments": [
+      {
+        "start": 13.0,
+        "end": 16.2,
+        "transition": "cut",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "冷開場：先放重點那句『可惜在四強遇到我們』（同一句稍後在完整脈絡裡再出現一次），結尾 BLG 3–1 接回這句形成反差循環。",
+        "source_text": "可惜在四強遇到我們"
+      },
+      {
+        "start": 0.0,
+        "end": 7.5,
+        "transition": "flash",
+        "note": "上：Bang 抱白色小狗看直播；下：Faker 拿麥克風受訪",
+        "source_text": "記者提問＋Faker：BLG 這次世界賽很強"
+      },
+      {
+        "start": 7.5,
+        "end": 13.0,
+        "transition": "cut",
+        "fx": "zoomin",
+        "note": "同上，Faker 繼續講",
+        "source_text": "LCK 隊伍也都打贏，是有能力奪冠的隊伍"
+      },
+      {
+        "start": 13.0,
+        "end": 19.3,
+        "transition": "cut",
+        "fx": "zoomin",
+        "callout": {
+          "text": "這句話",
+          "at": 0.2,
+          "dur": 1.4,
+          "y": 0.3
+        },
+        "note": "Faker 講出重點那句",
+        "source_text": "可惜在四強遇到我們，BLG 應該會很遺憾"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=EZC69nAoOMs",
+        "start": 603.6,
+        "end": 610.0,
+        "mute": true,
+        "transition": "flash",
+        "callout": {
+          "text": "結果…",
+          "at": 0.3,
+          "dur": 1.6,
+          "color": "official",
+          "y": 0.3
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.3
+          }
+        ],
+        "note": "LCK 官方：BLG 選手擁抱，左下『BLG VICTORY! 3-1 T1』比分條（fit 版面才看得到比分）；第一版 fit 比分條太小，改 zoom 1.6 focus 0.32（左側比分條＋中間擁抱）",
+        "source_text": "無對白（靜音，配樂接手）",
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.32
+      }
+    ],
+    "subs": [
+      [
+        0.0,
+        3.0,
+        "有什麼話想對 BLG 說嗎？"
+      ],
+      [
+        3.0,
+        7.5,
+        "BLG 這次世界賽表現非常強"
+      ],
+      [
+        7.5,
+        10.2,
+        "連 LCK 的隊伍都打贏了"
+      ],
+      [
+        10.2,
+        13.0,
+        "我覺得是完全有能力奪冠的隊伍"
+      ],
+      [
+        13.0,
+        16.2,
+        "可惜在四強遇到我們"
+      ],
+      [
+        16.2,
+        19.3,
+        "BLG 應該會覺得很遺憾吧"
+      ]
+    ],
+    "emphasis": [
+      "四強遇到我們",
+      "很遺憾"
+    ],
+    "yt_title": "Faker：BLG 在四強遇到我們很可惜…結果 #Shorts",
+    "description": "八強後被問到想對 BLG 說什麼，Faker 說 BLG 很強、有能力奪冠，但「可惜在四強遇到我們」。\n結果四強 BLG 3:1 淘汰 T1，決賽再 3:1 贏 GEN.G 拿下 2026 世界賽冠軍。\n原片：Bang 同步觀看（@banglol）、LCK 官方精華。",
+    "hashtags": [
+      "#Shorts",
+      "#Faker",
+      "#BLG",
+      "#T1",
+      "#世界賽",
+      "#英雄聯盟",
+      "#LoL"
+    ],
+    "sub_size": 72,
+    "title_anim": false,
+    "review_note": "統籌 11-17 深夜：初審 12/16（前 3 秒是記者提問、前 19 秒同一個鏡頭、結尾 6 秒只剩 -28 dB）→ 加冷開場（13.0–16.2 那句先放）、問題段改白閃進入、bgm_volume 0.6→1.2（highlight 底數 0.10，結尾比分畫面才聽得到配樂）。"
+  }
+]

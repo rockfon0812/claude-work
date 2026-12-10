@@ -1,0 +1,43 @@
+【YouTube Shorts】
+標題：T1 紅牛盃 2 勝 1 敗！Caps 現場借將幫 Faker 打輔助贏 G2，賽後笑認「完全不會韓文」？ #Shorts
+說明：
+2026 巴塞隆納紅牛盃（Red Bull League of Its Own，2026-12-05）T1 三場表演賽拿下 2 勝 1 敗（0–1 負 KC、1–0 勝 G2、1–0 勝 Movistar KOI）。
+
+其中對陣 G2 的第二場最荒謬：賽前 Caps 與 Rekkles 現場交換隊伍，Rekkles 穿黑色 T1 隊服回老東家 G2 打下路，Caps 則穿著紅色 G2 隊服借給 T1 打一場輔助、搭檔 Faker 走下路，連帳號 ID 都直接叫「T1 Caps」！最後 T1 以 32–25 拿下當天第一勝，現場主播與 Caedrel 更開玩笑說「原來只要隊裡有個歐洲選手就贏了」。賽後 Caps 直接坐上 Caedrel 現場實況台受訪，笑認自己完全不會韓文，賽前只臨時問 Rekkles 幾句像是「我有線權」的說法，結果進場還是忘了！
+
+註：僅開頭 1 句前提為 AI 語音（zh-TW-HsiaoChenNeural），主體全程保留現場英文轉播與 Caedrel／Caps 原聲並配忠實繁中字幕。
+素材來源：
+・Caedrel 官方主頻道：https://www.youtube.com/watch?v=MxtI-0Q18zw
+・Caedrel Clips 官方精華：https://www.youtube.com/watch?v=eBbgrrEPkzY
+・Red Bull Esports 官方賽事 VOD：https://www.youtube.com/watch?v=8upNhyUFdWk
+・賽果核對（Leaguepedia）：https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own
+
+延伸看：W49 巴塞隆納紅牛盃 T1 爆笑全紀錄長片（預計 12-07 19:00 上架，上架後補綁）
+訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！
+原出處：Caedrel / Red Bull Esports
+https://www.youtube.com/watch?v=MxtI-0Q18zw
+音樂：Wallpaper — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#Shorts #英雄聯盟 #LOL #LCK #T1 #Faker #Caps #Rekkles #G2 #Caedrel #紅牛盃 #電競
+
+【TikTok】
+文案：
+T1 紅牛盃 2 勝 1 敗！Caps 現場借將幫 Faker 打輔助贏 G2，賽後笑認「完全不會韓文」？ #Shorts #英雄聯盟 #LOL #LCK #T1 #Faker #Caps #Rekkles #G2 #Caedrel #紅牛盃 #電競
+（來源：Caedrel / Red Bull Esports｜音樂：Wallpaper — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：53 秒｜片段數：4｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】
+- 技術指標：52.8s（4 段：11.25s／13.5s／14.1s／13.9s，皆 ≥8s 不零碎且 ≤15s 轉播紅線）、gap_check=0、audio_check 0 死寂段／片尾 2s -15.6 dB、ebur128 I=-14.1 LUFS／LRA=3.4 LU／Peak=-1.4 dBFS、無進度條、無片尾、白閃 3 次（11.25s／24.75s／38.85s）。
+- 語音與原聲對照（listen.py --file short.mp4，small zh 0–4s＋en 2–53s）：
+  1. 0.0–2.7s（TTS HsiaoChen +10%）：實聽「7-1兩勝一敗,Caps借給Faker」（T1 被 zh 模型聽成近音 7-1，建議人耳確認）↔ 字幕「T1兩勝一敗，Caps借給Faker」✅
+  2. 2.5–11.25s（MxtI-0Q18zw 3.05–14.30s，結束於 15.42s 髒話前）：實聽「Caps and Rekkles are switching sides / What / play with T1 / Rekkles gonna go back to G2 / Caps on T1」↔ 繁中字幕逐句吻合，零髒話 ✅
+  3. 11.25–24.75s（MxtI-0Q18zw 36.10–49.60s，起於 34.04s 髒話後）：實聽「Caps is logging onto an account which the username is T1 Caps / No there's no way / it's gonna be T1 Caps / that's gonna look so strange」↔ 繁中字幕逐句吻合，零髒話 ✅
+  4. 24.75–38.85s（MxtI-0Q18zw 1301.10–1315.20s）：實聽「T1 will take the win and secure that first win of the day / all it took was a European player on that team / true that's all it took to win」↔ 繁中字幕逐句吻合並明標開玩笑／笑回，未提台下觀眾 ✅
+  5. 38.85–52.75s（eBbgrrEPkzY 351.80–365.70s）：實聽「Bro what was that like playing with T1 / what was the comms / do you know any Korean / No I don't know / asking Rekkles a bit before like some lines like I have prio / yeah you forgot / yeah」↔ 繁中字幕逐句吻合 ✅
+- 畫面與轉換元素：53 格 sheet.jpg＋check.jpg＋cover.jpg（LCK快報 #E11D48、T1兩勝一敗！｜借Caps幫Faker）逐格目視確認無壓臉、無撞紅條、無裁切；E1=A 74% 處 11 字跳字「看爆笑長片｜訂閱熊博士」＋說明欄延伸看／訂閱兩行＋CC BY 授權＋雙來源網址均齊全；未用「跳槽」、未稱 G2 為 Caps 老東家、未放 KDA 字卡、未動🔒鎖定念法。
+- 版權風險：高（含 Red Bull Esports 官方賽事轉播＋Caedrel 現場實況畫面，≤58s，未做鏡像／變調／改速／遮浮水印）。

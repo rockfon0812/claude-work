@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-09",
+  "author": "shorts-scout（Claude Code 子代理）",
+  "series": "選手檔案 No.01 Keria（人物傳記長片 16:9，8–12 分鐘）＋從長片切出的 Shorts 模組",
+  "research_md": "data/work/keria_file/research.md（注意：data/work 會被 housekeeper 清掉，建議總監搬到 docs/ 或 data/briefs/；核心事實已複製在本檔）",
+  "rules_followed": [
+    "沒有拆解、也沒有參考任何頻道做的 Keria 傳記長片。",
+    "唯一例外是 LoL Esports 官方人物片 CASE FILES（-dyK1IYdbMo）：只抄了本人受訪原話與出生年和城市，標 [CF]，要總監裁示能不能算官方訪談。",
+    "每條事實都附網址與等級（official／report／rumor）；畫面上不打出處，全部放說明欄。"
+  ],
+  "decisions_needed": [
+    "[CF] 能不能用：不能用的話，Ch1 起點（網咖、MadLife）沒有其他來源，只能寫出生年、釜山、練習生。",
+    "系列名撞名：LoL Esports 有個系列叫 CASE FILES，我們叫「選手檔案」又用檔案夾母題，看起來像模仿官方，建議改名或避開 Case File 字樣。",
+    "Hall of Legends: Faker（xdfVomq3lAc）是 Riot 官方紀錄片，Content ID 風險最高：要放畫面，還是只把 Faker 父親的話做成字卡？"
+  ],
+  "project": {
+    "trend": [
+      {
+        "point": "痛點／爭議點：2022 世界賽決賽輸給老東家 DRX，對面是他的前搭檔 Deft 和同期練習生 Pyosik，他靠在他們肩上哭。",
+        "evidence": "官方 VOD TzsCRtzIhDE 有 81.9 萬觀看；Riot《Hall of Legends: Faker》xdfVomq3lAc 有 602 萬觀看，片中特地放了 Keria 哭的鏡頭。頻道沒做過這個題目。公開觀看數含重播。"
+      },
+      {
+        "point": "爽點：輔助刷下 LCK 助攻、一隊次數兩項紀錄，2026 世界賽和 Peyz 打出 11-0-5 的配合。",
+        "evidence": "官方轉播 3bjMhxxyc-4（T1 vs KC 八強 Day 4）有 262 萬觀看，熱度曲線最高的 30 秒區間在 9360–9510s。頻道 Keria 開團 Shorts XnZBGMN9fas 有 6,900 觀看。公開數字。"
+      },
+      {
+        "point": "時效：2027 T1 陣容 11-25 公布，Zeus 回歸、Keria 合約到 2029，休賽期 T1 選手題材正熱。",
+        "evidence": "頻道 T1 選手 Shorts：XBVSBXjeGzo 22.8 萬、eByMUW_xDtg 17.9 萬、R7mvXLY4MAs 6.7 萬；提到 Keria 的 CKu2wsIb0Lg 1.3 萬。但舊 Keria 長片 9tdQOEO11Vg 只有 184 觀看，代表「英雄池」角度不夠，這次改成人物故事。公開數字含重播。"
+      }
+    ],
+    "materials": [
+      {"type": "比賽片段（官方 VOD，C 級）", "url": "https://www.youtube.com/watch?v=TzsCRtzIhDE", "ranges": [[3542, 3550, "決勝局最後一波，下方選手名牌 KINGEN／PYOSIK／ZEKA／DEFT／BERYL，左下 KERIA 鏡頭"], [3560, 3578, "DRX 奪冠，官方字卡 DRX 2022 WORLD CHAMPIONS，DRX 選手擁抱"], [3614, 3622, "T1 選手抱頭趴桌，外套背面露出 K"], [3648, 3656, "背後印 KERIA 的外套被 DRX 選手擁抱（冷開場首選）"], [3656, 3664, "接續鏡頭：T1 選手掩面哭（推定是 Keria）"]], "use": "冷開場、Ch3、Shorts 模組 B"},
+      {"type": "官方紀錄片（Riot，Content ID 風險最高）", "url": "https://www.youtube.com/watch?v=xdfVomq3lAc", "ranges": [[1286, 1304, "2022 決勝局最後一波 → T1 選手席掩面"], [1306, 1316, "2017 年 Faker 紅外套掩面 → Faker 父親受訪"]], "use": "Ch3 熊博士觀點 1（最多 6–8 秒，或只用字卡）"},
+      {"type": "公開頒獎影片（Esports Awards，中）", "url": "https://www.youtube.com/watch?v=V3RGFtD2DFQ", "ranges": [[12, 14, "PC Rookie of the Year – Keria 卡片"], [27, 57, "18 歲 Keria 錄的得獎感言，提到 LCK 春季新人獎"]], "use": "Ch2、Shorts 模組 A"},
+      {"type": "比賽官方賽後數據卡（LCK，C 級，建議自製重做）", "url": "https://www.youtube.com/watch?v=QsHEsYUYa6E", "ranges": [[1476, 1490, "DRX 1 LOSS vs WIN 3 T1｜2020 LCK 春季季後賽第二輪"]], "use": "Ch2→Ch3 的橋（新人年被 T1 淘汰）"},
+      {"type": "比賽片段（官方轉播，C 級）", "url": "https://www.youtube.com/watch?v=3bjMhxxyc-4", "ranges": [[17652, 17666, "2026 世界賽八強第四局決戰團：KC 多人被打飛，T1 Peyz is legendary、DOUBLE KILL"], [17733, 17748, "官方重播：開團瞬間＋近景"], [17806, 17833, "推主堡；口播 Peyz 11-0-5 好運姐、T1 連續 11 次進四強"]], "use": "Ch4／Ch5 放大鏡（雙遍團戰法）、Shorts 模組 C、D"},
+      {"type": "官方照片（LoL Esports Flickr，All Rights Reserved）", "url": "https://www.flickr.com/photos/lolesports/55637385165/", "ranges": [], "use": "Ch5 拍立得框；另外 55637172774、55640090857（Peyz），52101287063、52101496459（2022 MSI 釜山媒體日）"},
+      {"type": "新聞／訪談（字卡引用）", "search_terms": ["Inven 316053 케리아 9년 동행", "스포츠서울 1612810 케리아 어시스트 1위", "Inven Global 18018 Deft Keria promise", "Strafe Keria Worlds 2026 exit interview"], "ranges": [], "use": "全片字卡、熊博士觀點的依據"},
+      {"type": "AI 場景圖（插畫或電影感，不畫選手的臉）", "search_terms": ["2000s Busan harbor night illustration", "2000s Korean PC bang CRT rows empty stools", "Seoul esports practice room at night empty chairs", "BEXCO exterior dusk", "San Francisco bay arena at night"], "ranges": [], "use": "Ch1、Ch2、Ch3 氛圍；清單見 research.md §5c"},
+      {"type": "自製數據卡與時間軸", "search_terms": ["6,191 助攻超越 Faker", "第 7 次 All-LCK 一隊", "2022 一年三個決賽：MSI 2–3、夏季 0–3、世界賽 2–3", "2023–2025 三連霸", "合約到 2029（T1 第 9 年）"], "ranges": [], "use": "每章骨架（零版權）"}
+    ],
+    "chapters_supported": "冷開場 15 秒 ＋ Ch1 起點（AI 場景與字卡為主）＋ Ch2 DRX（Esports Awards 片段、LCK 卡）＋ Ch3 2022（VOD 約 30 秒、Hall of Legends 6–8 秒、MSI 釜山照片）＋ Ch4 王朝與缺的 MSI（數據卡、照片）＋ Ch5 Peyz 與 2029（KC 放大鏡約 30 秒、照片、E2 字卡）＋ 收尾。原片合計約 75–90 秒，在 10 分鐘的片裡約 13–15%，低於轉播級上限 30%。",
+    "transform": [
+      "旁白解說主導：全片用熊博士紀錄片口吻講故事，原片只當「證據」穿插，每段 ≤15 秒、靜音。",
+      "畫面重組：用時間順序串起散在 5 年、4 個來源的畫面，對照兩組事件（2020 新人年被 T1 擋下 → 2021 加入 T1；2017 年 Faker 哭 ↔ 2022 年 Keria 哭），這是原片沒有的敘事。",
+      "局部放大：KC 第四局用雙遍團戰法，先原速播 3 秒，再倒回定格，圈出 Keria 開團位置和 Peyz 的走位，一句話點破。",
+      "畫中畫：Ch3 主畫面放 2022 VOD，角落放 Deft 那句話的剪報字卡；Ch5 主畫面放 KC 團戰，角落放 Strafe 的 E2 引言。",
+      "加快節奏：Ch4 王朝段把三年冠軍做成快速翻頁的檔案卡，每張 ≤3 秒，不放比賽畫面。",
+      "原創價值：兩段熊博士觀點（2022 那場輸對他是傷還是養分；Keria＋Peyz＋Zeus 的 2027 能不能補上 MSI），加上自製時間軸、數據卡與 AI 場景，自製畫面 ≥60%。"
+    ],
+    "tone": "紀錄片說故事，觀點段直接下判斷（使用者 12-09 在 longform_style.md 定案）"
+  },
+  "items": [
+    {
+      "id": "kf00",
+      "priority": 1,
+      "track": "A 長片",
+      "topic": "選手檔案 No.01 Keria：他在第一次世界賽決賽，輸給了曾經答應要幫忙奪冠的人",
+      "angle": "人物傳記：起點（釜山、網咖、MadLife）→ DRX 新人年被 T1 擋下 → 2022 一年輸掉三個決賽，最後一個輸給老隊友 → 三連霸但缺一座 MSI → 換 Peyz、續約到 2029、四強止步。鉤子是「承諾」的反諷。",
+      "why_now": "見 project.trend。休賽期加上 11-25 公布的 2027 陣容（Zeus 回歸）帶起 T1 熱度；舊 Keria 長片只有 184 觀看，所以這次換成人物故事的角度。非事件型題材，最晚上架時間不限，但建議 2027 LCK 開季（預計 2027-01）前上架。",
+      "domain": "gaming",
+      "first_frame": "背後印 KERIA 的 T1 黑外套被穿白色 DRX 球衣的選手抱住（TzsCRtzIhDE 3652s），靜音慢推，壓一行字卡「2022．舊金山」。",
+      "no_context": "是：第一秒就看得出「有人輸了在哭、對手在安慰他」，不需要知道是誰；旁白第二句才補「他曾經答應過要幫對面那個人奪冠」。",
+      "sources": [
+        {"url": "https://www.youtube.com/watch?v=TzsCRtzIhDE", "channel": "LoL Esports VODs and Highlights（官方）", "what": "2022 世界賽決賽第五局與賽後", "ranges": [[3542, 3550, "最後一波＋選手名牌"], [3560, 3578, "DRX 奪冠"], [3614, 3622, "T1 選手抱頭"], [3648, 3656, "KERIA 外套被擁抱"], [3656, 3664, "掩面哭"]], "subs": "無人工字幕（自動英文）"},
+        {"url": "https://www.youtube.com/watch?v=xdfVomq3lAc", "channel": "League of Legends（Riot 官方）", "what": "Hall of Legends: Faker，Faker 父親說 Keria 哭像 2017 的相赫", "ranges": [[1286, 1304, "2022 決賽 T1 席"], [1306, 1316, "2017 Faker 與父親受訪"]], "subs": "人工韓文字幕"},
+        {"url": "https://www.youtube.com/watch?v=V3RGFtD2DFQ", "channel": "Esports Awards（官方）", "what": "2020 PC 年度新人得獎感言", "ranges": [[12, 14, "得獎卡"], [27, 57, "感言"]], "subs": "燒錄英文字幕"},
+        {"url": "https://www.youtube.com/watch?v=QsHEsYUYa6E", "channel": "LCK（官方）", "what": "2020 春季季後賽 T1 3–1 DRX 精華", "ranges": [[1476, 1490, "賽後數據卡"]], "subs": "無"},
+        {"url": "https://www.youtube.com/watch?v=3bjMhxxyc-4", "channel": "LoL Esports（官方）", "what": "2026 世界賽八強 T1 vs KC 全天轉播", "ranges": [[17652, 17666, "第四局決戰團"], [17733, 17748, "官方重播"], [17806, 17833, "推主堡與 11-0-5 口播"]], "subs": "自動英文（口播把 Peyz 辨識成 Pays、Keria 辨識成 Carrier）"}
+      ],
+      "facts": [
+        "本名 류민석（Ryu Min-seok）｜official｜T1 2020-11-18 推文 https://x.com/T1LoL/status/1328895706887688193 （經 Liquipedia 引用）",
+        "生日 2002-10-14｜report（wiki）｜https://liquipedia.net/leagueoflegends/Keria",
+        "出身釜山｜official [CF] 61.2s https://www.youtube.com/watch?v=-dyK1IYdbMo ＋ report：Daily Esports 2026-08-10 本人說「나도 '부산 불주먹'이다」 https://gall.dcinside.com/dailyesports/11374",
+        "4 歲在網咖跟哥哥玩星海；哥哥給他看 MadLife 精華才開始玩 LoL｜official（本人）｜[CF] 74.3–84.8s、112.4–121.6s",
+        "DragonX 練習生出身，2019-12 和 Pyosik 一起升一軍，跟 Deft 組下路｜report｜https://dotesports.com/league-of-legends/news/dragonx-promotes-two-trainee-players-to-its-main-roster （經 Liquipedia 引用）",
+        "2020 春季 All-LCK 一隊＋新人獎｜report｜https://www.invenglobal.com/articles/12748/official-t1-acquires-keria",
+        "2020 春季季後賽第二輪 DRX 1–3 T1｜official｜LCK 官方精華 QsHEsYUYa6E 1476s 賽後卡",
+        "Esports Awards 2020 PC 年度新人｜official｜https://www.youtube.com/watch?v=V3RGFtD2DFQ",
+        "2020-11-16 DRX 與 Keria 等四人合意解約｜official｜https://x.com/DRXGlobal/status/1328517614369341440 （經 Liquipedia 引用）",
+        "2020-11-18 T1 官宣簽下 Keria；轉隊原因無官方說法｜official＋report｜Inven Global 12748",
+        "2022 春季常規賽 18–0、決賽 3–1 Gen.G、輔助首位常規賽 MVP｜report｜https://www.invenglobal.com/articles/16886/t1-defeat-geng-3-1-and-becomes-2022-lck-spring-champions-will-represent-the-lck-at-msi-2022 、https://dotesports.com/league-of-legends/news/keria-makes-lck-history-first-support-crowned-korean-mvp",
+        "2022 MSI 決賽在釜山 BEXCO，2022-05-29 T1 2–3 RNG，RNG 遠端比賽｜report｜https://upcomer.com/rng-defeat-t1-to-win-msi-2022",
+        "2022 LCK 夏季決賽 T1 0–3 Gen.G｜report｜https://invenglobal.com/articles/17784/curse-finally-broken-geng-finally-captures-their-first-lck-championship-victory-since-samsung-blue-era",
+        "Deft 2022-10-30：Keria 曾經答應要幫他拿世界冠軍｜report｜https://www.invenglobal.com/articles/18018/drx-deft-keria-once-promised-me-that-hell-help-me-win-worlds-its-time-for-him-to-keep-his-promise",
+        "2022-11-05 Chase Center 世界賽決賽 DRX 3–2 T1，DRX 陣中有 Pyosik、Deft｜official（VOD 名牌）＋report｜https://www.koreatimes.co.kr/amp/sports/20221106/koreas-drx-crowned-league-of-legends-world-champions",
+        "賽後在 Deft、Pyosik 身上哭；本人說這是最懷疑自己的系列賽｜report｜https://www.oneesports.gg/league-of-legends/t1-keria-doubt-worlds-2022/",
+        "Faker 父親：看到珉錫哭，想到 2017 年的相赫｜official｜xdfVomq3lAc 1305.6–1316.5s",
+        "2023、2024、2025 世界賽三連霸（3–0 WBG、3–2 BLG、3–2 KT）｜report｜https://www.oneesports.gg/league-of-legends/t1-worlds-2023-champion/ 、https://www.oneesports.gg/league-of-legends/faker-worlds-2024-final-mvp/ 、https://cache.esports.gg/news/league-of-legends/kt-t1-worlds-2025-grand-final",
+        "杭州亞運（2023）、愛知名古屋亞運（2026）兩面金牌｜report｜https://www.koreatimes.co.kr/amp/sports/20230929/korea-wins-gold-in-league-of-legends-competition-faker-tops-podium 、https://www.sheepesports.com/en/articles/team-korea-wins-gold-in-lol-at-2026-asian-games-without-dropping-a-single-game/en",
+        "至今沒有 MSI 冠軍（本人 2026-07-04：MSI 우승은 아직 없다）｜report｜https://v.daum.net/v/20260705104835925",
+        "Gumayusi 去 HLE，2025-11-19 T1 簽 Peyz（到 2028）｜report｜https://www.invenglobal.com/datalab/articles/19914/t1-signs-former-geng-ad-carry-peyz-as-kerias-new-bot-lane-partner",
+        "2026-04-26 仁川 Inspire Arena 宣布續約 3 年到 2029｜report｜https://www.invenglobal.com/articles/21320/keria-signs-3-year-extension-with-t1-staying-through-2029",
+        "2026-06-01 LCK 生涯助攻 6,191 超越 Faker｜report｜https://www.sportsseoul.com/news/read/1612810",
+        "2026 All-LCK 一隊，生涯第 7 次，超越 Canyon｜report｜https://www.invenglobal.com/articles/25233/msi-champions-hanwha-life-esports-put-entire-starting-roster-on-all-lck-teams",
+        "2026 MSI 敗部 1–3 被 G2 淘汰｜report｜https://dotesports.com/league-of-legends/news/g2-esports-eliminate-t1-from-msi-2026-ending-legendary-international-top-four-streak",
+        "2026 世界賽八強 3–1 KC（第四局 Peyz 好運姐 11-0-5），四強 1–3 BLG｜official（轉播口播）＋report｜https://www.invenglobal.com/articles/28298/impregnable-peyz-keria-duo-t1-beats-kc-3-1-to-face-blg-in-semifinals 、https://www.invenglobal.com/articles/28331/t1-stopped-short-of-3-peat-end-of-a-three-year-red-dynasty",
+        "出局後：今年沒能和 Peyz 一起贏很抱歉（英文）｜report｜https://www.strafe.com/news/read/t1-keria-reflects-on-worlds-2026-exit-interview/",
+        "2027 陣容 Zeus 回歸（2026-11-25 公布）｜report｜https://www.strafe.com/news/read/t1-officially-announces-zeus-return-for-2027-lck-season/"
+      ],
+      "transform": "見 project.transform。我們加的原創價值：兩組對照敘事（被 T1 淘汰 → 加入 T1；Faker 2017 ↔ Keria 2022）、「一年三個決賽」數據卡、雙遍放大鏡、兩段熊博士觀點（使用者回答 research.md §4 的問題後填入）。",
+      "suggest": {"mode": "narrated（解說主導）", "aspect": "16:9", "length": "9–10 分鐘", "look": "檔案夾母題（longform_style.md 第四節配色）", "voice": "HsiaoChen（YunJhe 恢復就換回）", "chapters": "冷開場 → 片頭章 → Ch1 起點 → Ch2 DRX → Ch3 2022 → Ch4 王朝與缺的 MSI → Ch5 Peyz 與 2029 → 收尾三連"},
+      "risk": "官方轉播與 VOD 屬 C 級（高）：靜音、單段 ≤15 秒、合計 ≤30%。Hall of Legends 是 Riot 剪好的成品，Content ID 風險最高。Flickr 照片 All Rights Reserved（中）。Riot 政策禁止「只加一點評論的賽事搬運」，所以要維持解說主導。哭泣畫面用紀錄片口吻，不配嘲諷音效。童年段只用空景，不畫小孩。先私人上傳，等 Studio「檢查」跑完再公開。",
+      "dup_check": {
+        "closest_uploaded": [
+          {"title": "為什麼 Keria 被公認是史上最強怪物輔助？從派克、巴德到黑科技選角", "id": "9tdQOEO11Vg"},
+          {"title": "Doggo凱莎肥到讓 T1 全員警戒！回顧2026 世界賽隊內語音，Keria關鍵開團時刻", "id": "XnZBGMN9fas"},
+          {"title": "敢把派克放給Keria等於投降？…", "id": "RV0D5eJ-l14"}
+        ],
+        "used_keria_sources_do_not_reuse": {
+          "nb1PiORQ_-8": [[131, 146], [365, 379], [448, 465]],
+          "q6v0gaB00xI": [[10, 25], [12, 20.8], [60, 71.8], [71, 87], [73, 80.5]],
+          "mQ5lcK4BD5I": [[34, 49], [74, 86.5], [85, 102], [86, 95.8]],
+          "HjdJVfd7x3o": [[18, 28.5], [92, 103], [94, 111], [122, 133.2]],
+          "KFYQ6CRbHc0": [[0.5, 12], [25, 41], [26, 37.2], [50, 57.5]],
+          "_4X3NYyllts": [[51.3, 84.6]],
+          "2Y7n348Lbdg": "@224.3 起（2026-12-08 stack c01–c06）",
+          "twitch caedrel/DoubtfulGrossVampireLeeroyJenkins": "整段"
+        },
+        "new_sources_checked": "TzsCRtzIhDE、3bjMhxxyc-4、xdfVomq3lAc、QsHEsYUYa6E、V3RGFtD2DFQ、-dyK1IYdbMo 在 used.json、data/plans、data/briefs 都是 0 筆。",
+        "why_not_duplicate": "舊長片講英雄池，這支是人物傳記。英雄池最多 15 秒帶過，而且不用舊片的派克、巴德畫面。2022 決賽、MSI 釜山、續約、Peyz 這些題目頻道都還沒做過。XnZBGMN9fas 是 2026 世界賽對 CFO 的語音，這支的放大鏡用的是八強對 KC，場次不同。"
+      }
+    },
+    {
+      "id": "kf01",
+      "priority": 1,
+      "track": "B Shorts（長片模組 B，從 Ch3 切）",
+      "topic": "他答應過要幫 Deft 拿世界冠軍——Deft 真的拿到了，站在他的對面",
+      "angle": "承諾的反諷：Deft 賽前公開說「Keria 答應過要幫我拿世界冠軍」，決賽 DRX 3–2 T1，賽後 Keria 靠在老隊友身上哭。結尾接 Faker 父親那句話，再回到第一格，形成循環。",
+      "why_now": "見 project.trend 第 1 點；長片上架當週切出。",
+      "domain": "gaming",
+      "first_frame": "KERIA 外套被 DRX 選手擁抱（TzsCRtzIhDE 3652s），上方大字「他答應過要幫對面奪冠」",
+      "no_context": "是：哭與擁抱一秒就懂；大字直接給出反諷，不需要知道 2022 年的背景。",
+      "sources": [{"url": "https://www.youtube.com/watch?v=TzsCRtzIhDE", "channel": "LoL Esports VODs（官方）", "what": "決賽與賽後", "ranges": [[3542, 3550, "最後一波"], [3560, 3566, "DRX 奪冠字卡"], [3648, 3664, "擁抱與掩面"]], "subs": "無"}],
+      "facts": ["同 kf00 的 Deft 承諾、決賽比分、哭、Faker 父親四條"],
+      "transform": "前提旁白（承諾）＋原片靜音證據＋2 張資訊字卡（Deft 原話英譯、2022 一年三個決賽）＋結尾熊博士觀點一句。",
+      "suggest": {"mode": "narrated", "aspect": "9:16", "length": "50 秒", "look": "elegant"},
+      "risk": "官方 VOD（高），原片合計 ≤20 秒。",
+      "dup_check": {"why_not_duplicate": "頻道沒有任何 2022 決賽的片。"}
+    },
+    {
+      "id": "kf02",
+      "priority": 2,
+      "track": "B Shorts（模組 C，從 Ch5 切）",
+      "topic": "一次開團看懂 Keria＋Peyz：八強第四局，他先手，Peyz 收掉全場",
+      "angle": "放大鏡雙遍：先原速播團戰 3 秒，再倒回定格，圈出 Keria 開團的位置與 Peyz 站位，最後打出 11-0-5 字卡。",
+      "why_now": "官方轉播 3bjMhxxyc-4 有 262 萬觀看；頻道 Keria 開團 Shorts XnZBGMN9fas 有 6,900 觀看。公開數字。",
+      "domain": "gaming",
+      "first_frame": "17655s 團戰中 KC 多人頭上同時跳出 AIRBORNE，紅圈框住",
+      "no_context": "是：「一招打飛一群人」不用懂比賽也看得懂。",
+      "sources": [{"url": "https://www.youtube.com/watch?v=3bjMhxxyc-4", "channel": "LoL Esports（官方）", "what": "T1 vs KC 第四局", "ranges": [[17652, 17666, "決戰團原速"], [17733, 17748, "官方重播近景"], [17826, 17833, "11-0-5 口播"]], "subs": "自動英文"}],
+      "facts": ["八強 3–1 KC、第四局 Peyz 11-0-5｜report＋official 口播｜Inven Global 28298；17826s"],
+      "transform": "定格＋局部放大＋圈選；旁白只描述畫面看得到的事，不寫「抓了幾個人」（報導寫 4、口播說 5）。",
+      "suggest": {"mode": "narrated", "aspect": "9:16", "length": "45 秒", "look": "impact"},
+      "risk": "官方轉播（高），原片 ≤25 秒。",
+      "dup_check": {"why_not_duplicate": "XnZBGMN9fas 是 2026 世界賽對 CFO 的語音片，來源 2Y7n348Lbdg；這支是八強對 KC，3bjMhxxyc-4 從沒用過。"}
+    },
+    {
+      "id": "kf03",
+      "priority": 2,
+      "track": "B Shorts（模組 A，從 Ch1–Ch2 切）",
+      "topic": "4 歲被留在網咖的小孩，17 歲出道，第一年就被 T1 淘汰——隔年他加入了 T1",
+      "angle": "時間軸翻頁：網咖空景 → MadLife → 練習生 → 新人獎 → DRX 1–3 T1 → T1 官宣。每 3 秒換一張檔案卡。",
+      "why_now": "長片上架同週切出；人物起點題材，頻道沒做過。",
+      "domain": "gaming",
+      "first_frame": "AI 插畫：2000 年代網咖一排 CRT 螢幕與兩張空矮凳，大字「4 歲」",
+      "no_context": "是：「4 歲在網咖」本身就是故事，不需要背景。",
+      "sources": [{"url": "https://www.youtube.com/watch?v=V3RGFtD2DFQ", "channel": "Esports Awards", "what": "新人獎感言", "ranges": [[27, 40, "18 歲 Keria 感言"]], "subs": "燒錄英文"}, {"url": "https://www.youtube.com/watch?v=QsHEsYUYa6E", "channel": "LCK", "what": "DRX 1–3 T1 賽後卡", "ranges": [[1476, 1480, "賽後卡（建議自製重做）"]], "subs": "無"}],
+      "facts": ["1-4、1-5 依賴 [CF]（待總監裁示）；2-2、2-3、2-5、3-1 見 research.md"],
+      "transform": "全片以自製卡片和 AI 場景為主，原片 ≤15 秒。",
+      "suggest": {"mode": "narrated", "aspect": "9:16", "length": "50 秒", "look": "pop"},
+      "risk": "如果 [CF] 不能用，就刪掉網咖段，改從「17 歲出道」開始。",
+      "dup_check": {"why_not_duplicate": "頻道沒有 Keria 起點或 DRX 時期的片。"}
+    },
+    {
+      "id": "kf04",
+      "priority": 3,
+      "track": "B Shorts（模組 D，從 Ch5 切）",
+      "topic": "可以走的那年他選擇留下：續約到 2029、助攻超越 Faker，然後輸在四強",
+      "angle": "數字會說話：6,191 助攻、第 7 次一隊、合約到 2029，最後接 E2「今年沒能和他一起贏，我很抱歉」。",
+      "why_now": "2027 陣容 11-25 公布；Keria 是 T1 合約最長的三人之一。",
+      "domain": "gaming",
+      "first_frame": "Flickr 官方照片 55637385165（Keria 進場）放進拍立得框，紅字「2029」",
+      "no_context": "否 → 補救：第一格大字直接寫「他本來可以離開」，不懂前情也知道這是一個選擇的故事。",
+      "sources": [{"url": "https://www.flickr.com/photos/lolesports/55637385165/", "channel": "LoL Esports Photos", "what": "官方照片", "ranges": [], "subs": "—"}, {"url": "https://www.youtube.com/watch?v=3bjMhxxyc-4", "channel": "LoL Esports", "what": "八強勝利", "ranges": [[17806, 17820, "推主堡"]], "subs": "自動英文"}],
+      "facts": ["6-2、6-3、6-6、6-9、6-10、Q5、Q7、E2 見 research.md"],
+      "transform": "數據卡＋本人原話字卡＋熊博士觀點；原片 ≤10 秒。",
+      "suggest": {"mode": "narrated", "aspect": "9:16", "length": "45 秒", "look": "news"},
+      "risk": "照片 All Rights Reserved（中）；E2 只有英文，字卡要註明「英譯」。",
+      "dup_check": {"why_not_duplicate": "KI6fmOoNqno 講五人陣容鎖約，這支只講 Keria 個人的選擇與紀錄，不放陣容官宣畫面。"}
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[
+ {"out": "data/cards/2026-11-20/n1a.png", "size": "1080x1920", "title": "NS 2027 陣容", "scale": 0.6,
+  "rows": [["上路", "Kingen", "official"], ["打野", "Pyosik", "official"], ["中路", "Calix", "official"]], "note": ""},
+ {"out": "data/cards/2026-11-20/n1b.png", "size": "1080x1920", "title": "NS 2027 陣容", "scale": 0.6,
+  "rows": [["下路", "Deft", "official"], ["輔助", "Andil", "official"]], "note": ""}
+]

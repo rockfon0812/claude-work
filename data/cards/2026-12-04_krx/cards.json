@@ -1,0 +1,23 @@
+[
+  {
+    "out": "data/cards/2026-12-04_krx/c1_krx_2027_roster.png",
+    "title": "",
+    "size": "1080x1920",
+    "inline": true,
+    "scale": 0.90,
+    "bg_frame": {
+      "video": "data/cache/kr_20261204_krx/krx_roster_2027_TDMaMj5o2HY.mp4",
+      "t": 136.0
+    },
+    "bg_dim": 0.36,
+    "bg_blur": 14,
+    "rows": [
+      ["教練", "Helper、Fury", "official"],
+      ["上路", "HaeTae", "official"],
+      ["打野", "Lucid", "official"],
+      ["中路", "Scout", "official"],
+      ["下路", "Viper", "official"],
+      ["輔助", "Duro", "official"]
+    ]
+  }
+]

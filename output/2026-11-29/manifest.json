@@ -1,0 +1,211 @@
+[
+  {
+    "name": "01_LPL轉會大地震_四大豪門全洗牌",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-29\\gaming\\01_LPL轉會大地震_四大豪門全洗牌\\short.mp4",
+    "seconds": 57,
+    "segments": 10,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @LoL Esports（官方）",
+        "data/cache/lpl2027_offseason/blg_final_teaser.mp4"
+      ],
+      [
+        "YouTube @LoL Esports（官方）",
+        "data/cache/lpl2027_offseason/knockout_teaser.mp4"
+      ],
+      [
+        "YouTube @LoL Esports（官方）",
+        "data/cache/lpl2027_offseason/semis_teaser.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "LPL轉會大地震|四大豪門全洗牌",
+    "credit": "LoL Esports／Liquipedia／DPM.LOL／直播吧／新浪電競",
+    "url": "data/cache/lpl2027_offseason/blg_final_teaser.mp4",
+    "id": "local:lpl2027_offseason_97k_v1",
+    "yt_title": "LPL轉會大地震！取消競拍廢除奢侈稅，BLG、TES、iG、JDG四大豪門誰最賺？ #Shorts #LOL #LPL",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "classic",
+    "avg_seg": 5.7,
+    "callouts": 5,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 292,
+    "first_say": "出大事了！LPL轉會期規則突然大地震，四大豪門名單全要洗牌！"
+  },
+  {
+    "name": "01_HLE五人到齊_最後拼圖官宣",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-29\\gaming\\01_HLE五人到齊_最後拼圖官宣\\short.mp4",
+    "seconds": 49,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Hanwha Life Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=M33sXEAWC1Y"
+      ],
+      [
+        "Hanwha Life Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=N1TUH8nlQYA"
+      ],
+      [
+        "Hanwha Life Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=HC1UHGlhjt0"
+      ],
+      [
+        "Hanwha Life Esports 官方 YouTube（2025）",
+        "https://www.youtube.com/watch?v=BnokuoGxgSc"
+      ]
+    ],
+    "chapters": [],
+    "start": 114,
+    "auto_window": false,
+    "title": "HLE五人到齊|最後拼圖官宣",
+    "credit": "Hanwha Life Esports 官方 YouTube",
+    "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+    "id": "youtube:M33sXEAWC1Y@114",
+    "yt_title": "出大事了！HLE 2027 五人到齊，最後一塊拼圖竟然是他！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "look": "impact",
+    "avg_seg": 3.3,
+    "callouts": 5,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 274,
+    "first_say": "出大事了！HLE最後一塊拼圖官宣，就是輔助Career！"
+  },
+  {
+    "name": "02_T1含一口水猜英雄_誰會先笑噴",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-29\\gaming\\02_T1含一口水猜英雄_誰會先笑噴\\short.mp4",
+    "seconds": 29,
+    "segments": 7,
+    "mode": "narrated",
+    "bgm": "Fluffing a Duck",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "T1 官方 YouTube（2026 世界賽期間）",
+        "https://www.youtube.com/watch?v=rOtUgt6ay2g"
+      ]
+    ],
+    "chapters": [],
+    "start": 1252,
+    "auto_window": false,
+    "title": "T1含一口水猜英雄|誰會先笑噴？",
+    "credit": "T1 官方 YouTube（2026 世界賽期間）",
+    "url": "https://www.youtube.com/watch?v=rOtUgt6ay2g",
+    "id": "youtube:rOtUgt6ay2g@1251",
+    "yt_title": "T1 嘴含一口水猜英雄，誰先噴？Oner 最後一棒竟猜中費德提克！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "meme",
+    "avg_seg": 4.2,
+    "callouts": 6,
+    "fx": [],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 45,
+    "first_say": "T1五人嘴裡含一口水，比手畫腳猜英雄，誰會先笑噴？"
+  },
+  {
+    "name": "03_G2紅牛盃只寫兩人_老隊友重逢對決",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-29\\gaming\\03_G2紅牛盃只寫兩人_老隊友重逢對決\\short.mp4",
+    "seconds": 47,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Wallpaper",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @Red Bull Esports（2024）",
+        "https://www.youtube.com/watch?v=81lnMlAp_NM"
+      ],
+      [
+        "YouTube @Red Bull Esports（2025）",
+        "https://www.youtube.com/watch?v=DZDsrh-inWY"
+      ],
+      [
+        "YouTube @T1（2023）",
+        "https://www.youtube.com/watch?v=aHQkoccinj0"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "G2紅牛盃只寫兩人|老隊友重逢對決",
+    "credit": "YouTube @Red Bull Esports／@T1",
+    "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+    "id": "youtube:81lnMlAp_NM@26134",
+    "yt_title": "紅牛盃倒數 5 天！G2 名單只公布 2 人？Rekkles 將對決 2021 年老隊友 Caps！ #Shorts",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "look": "elegant",
+    "avg_seg": 3.4,
+    "callouts": 7,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 266,
+    "first_say": "紅牛盃倒數五天，G2名單竟然只寫Caps跟Hans Sama，剩下三個位置全留白！"
+  },
+  {
+    "name": "01_HLE親手繡夾克_官宣最後拼圖",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-11-29\\gaming\\01_HLE親手繡夾克_官宣最後拼圖\\short.mp4",
+    "seconds": 53,
+    "segments": 15,
+    "mode": "narrated",
+    "bgm": "Crossing the Chasm",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Hanwha Life Esports 官方 YouTube",
+        "https://www.youtube.com/watch?v=M33sXEAWC1Y"
+      ]
+    ],
+    "chapters": [],
+    "start": 114,
+    "auto_window": false,
+    "title": "HLE親手繡夾克|官宣最後拼圖",
+    "credit": "Hanwha Life Esports 官方 YouTube",
+    "url": "https://www.youtube.com/watch?v=M33sXEAWC1Y",
+    "id": "youtube:M33sXEAWC1Y@114",
+    "yt_title": "HLE 不放選手照，親手繡一件夾克官宣 Career！2027 五人到齊 #Shorts",
+    "layout": "zoom",
+    "zoom": 1.15,
+    "look": "impact",
+    "avg_seg": 3.6,
+    "callouts": 4,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 224,
+    "first_say": "出大事了！HLE最後一塊拼圖官宣，就是輔助Career！"
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "s01_intro": {
+    "orig_start": 44.0,
+    "orig_end": 47.5,
+    "dur": 3.5,
+    "file": "data/work/2026-12-04_kr01/stack/s01_intro.mp4",
+    "crop": "game=(0, 140, 960, 600) cam=(980, 100, 940, 700)"
+  },
+  "s02_star": {
+    "orig_start": 48.0,
+    "orig_end": 50.85,
+    "dur": 2.85,
+    "file": "data/work/2026-12-04_kr01/stack/s02_star.mp4",
+    "crop": "game=(480, 95, 1180, 620) cam=(1242, 766, 404, 314)"
+  },
+  "s03_carpoor": {
+    "orig_start": 50.9,
+    "orig_end": 54.5,
+    "dur": 3.6,
+    "file": "data/work/2026-12-04_kr01/stack/s03_carpoor.mp4",
+    "crop": "face=(550, 0, 1340, 880, 380)"
+  },
+  "s04_twocars": {
+    "orig_start": 54.55,
+    "orig_end": 59.5,
+    "dur": 4.95,
+    "file": "data/work/2026-12-04_kr01/stack/s04_twocars.mp4",
+    "crop": "face=(550, 0, 1340, 880, 380)"
+  },
+  "s05_homedorm": {
+    "orig_start": 59.6,
+    "orig_end": 64.15,
+    "dur": 4.55,
+    "file": "data/work/2026-12-04_kr01/stack/s05_homedorm.mp4",
+    "crop": "face=(550, 0, 1340, 880, 380)"
+  },
+  "s06_bridge": {
+    "orig_start": 384.2,
+    "orig_end": 386.6,
+    "dur": 2.4,
+    "file": "data/work/2026-12-04_kr01/stack/s06_bridge.mp4",
+    "crop": "game=(400, 35, 1280, 730) cam=(0, 750, 412, 330)"
+  },
+  "s07_slowfast": {
+    "orig_start": 387.7,
+    "orig_end": 390.5,
+    "dur": 2.8,
+    "file": "data/work/2026-12-04_kr01/stack/s07_slowfast.mp4",
+    "crop": "face=(550, 0, 1340, 880, 380)"
+  },
+  "s08_ugood1": {
+    "orig_start": 390.6,
+    "orig_end": 392.6,
+    "dur": 2.0,
+    "file": "data/work/2026-12-04_kr01/stack/s08_ugood1.mp4",
+    "crop": "game=(400, 35, 1280, 730) cam=(0, 750, 412, 330)"
+  },
+  "s09_urfine": {
+    "orig_start": 401.5,
+    "orig_end": 403.1,
+    "dur": 1.6,
+    "file": "data/work/2026-12-04_kr01/stack/s09_urfine.mp4",
+    "crop": "game=(400, 35, 1280, 730) cam=(0, 750, 412, 330)"
+  },
+  "s10_peyzbanter": {
+    "orig_start": 403.2,
+    "orig_end": 411.8,
+    "dur": 8.6,
+    "file": "data/work/2026-12-04_kr01/stack/s10_peyzbanter.mp4",
+    "crop": "game=(420, 35, 1280, 675) cam=(1242, 766, 404, 314)"
+  },
+  "s11_imhere": {
+    "orig_start": 421.8,
+    "orig_end": 423.3,
+    "dur": 1.5,
+    "file": "data/work/2026-12-04_kr01/stack/s11_imhere.mp4",
+    "crop": "game=(400, 35, 1280, 730) cam=(0, 750, 412, 330)"
+  },
+  "s12_bush": {
+    "orig_start": 423.4,
+    "orig_end": 429.5,
+    "dur": 6.1,
+    "file": "data/work/2026-12-04_kr01/stack/s12_bush.mp4",
+    "crop": "game=(420, 35, 1280, 675) cam=(1242, 766, 404, 314)"
+  },
+  "s13_howuknow": {
+    "orig_start": 429.55,
+    "orig_end": 430.55,
+    "dur": 1.0,
+    "file": "data/work/2026-12-04_kr01/stack/s13_howuknow.mp4",
+    "crop": "face=(70, 0, 1440, 880, 400)"
+  },
+  "s14_dive": {
+    "orig_start": 491.3,
+    "orig_end": 496.65,
+    "dur": 5.35,
+    "file": "data/work/2026-12-04_kr01/stack/s14_dive.mp4",
+    "crop": "game=(400, 35, 1280, 730) cam=(0, 750, 412, 330)"
+  },
+  "s15_outro": {
+    "orig_start": 44.4,
+    "orig_end": 47.2,
+    "dur": 2.8,
+    "file": "data/work/2026-12-04_kr01/stack/s15_outro.mp4",
+    "crop": "game=(0, 140, 960, 600) cam=(980, 100, 940, 700)"
+  }
+}

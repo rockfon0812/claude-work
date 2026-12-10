@@ -1,0 +1,90 @@
+{
+ "W": 1920,
+ "H": 1080,
+ "fps": 30,
+ "aspect": "16:9",
+ "total": 7.487604166666666,
+ "frames": 225,
+ "bgm": null,
+ "title": "b49",
+ "character": "plush",
+ "glasses": false,
+ "scenes": [
+  {
+   "background": "gradient",
+   "realistic_bg": false,
+   "say": "一句話總結：他輸掉過最痛的一場決賽，然後用三年，把它寫成了開頭。",
+   "say_delay": 0.15,
+   "tail": 0.6,
+   "transition": "cut",
+   "subtitles": false,
+   "bear": {
+    "plush": {
+     "x": 0.78,
+     "y": 0.82,
+     "height": 0.7
+    },
+    "x": 0.78,
+    "y": 0.88,
+    "height": 0.66,
+    "facing": "left",
+    "poses": [
+     {
+      "t": 0,
+      "pose": "rest"
+     }
+    ]
+   },
+   "elements": [
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/bear_desk.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0,
+     "in": "none",
+     "layer": "world"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b49_frame.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0.1,
+     "in": "fade",
+     "layer": "overlay"
+    },
+    {
+     "type": "image",
+     "path": "data/cards/2026-12-09_keria/b49_text.png",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "start": 0.4,
+     "in": "wipe",
+     "layer": "overlay",
+     "sfx": "notebook/pen_write"
+    }
+   ],
+   "_start": 0.0,
+   "_dur": 7.487604166666666,
+   "_trans": "cut",
+   "_td": 0.0,
+   "_idx": 0,
+   "_cues": [],
+   "_char": "plush",
+   "_glasses": false
+  }
+ ]
+}

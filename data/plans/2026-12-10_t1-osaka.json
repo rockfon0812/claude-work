@@ -1,0 +1,157 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "id": "youtube:dW_FlNjUgf8@582",
+    "url": "https://www.youtube.com/watch?v=dW_FlNjUgf8",
+    "credit": "YouTube @쿡깸 / 쿠키뉴스 게임《제우스 선수 T1 입단식》",
+    "title": "T1全員到齊|明天大阪見粉絲",
+    "design": "重做 Muse v3：背景全換成跟主題相關的真人畫面（Zeus 入團式、粉絲人潮、球衣、回歸開台），不用舊賽季比賽畫面（v3 出現已離隊的 Doran）；4 張資訊卡用現場畫面模糊當底；look impact（頻道最近 news／pop）；循環：結尾問句接回開頭 Zeus 手勢。",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.85,
+    "loop": true,
+    "emphasis": [
+      "大阪",
+      "全員到齊",
+      "粉絲",
+      "抽中",
+      "混編",
+      "SOOP",
+      "十四萬",
+      "哪一天"
+    ],
+    "cover": {
+      "seg": 1,
+      "t": 583.5,
+      "fit": true,
+      "text": "T1全員到齊|明天大阪見",
+      "tag": "12/12"
+    },
+    "facts": [
+      "[official] 主辦 ONDO 活動頁：T1 SAGA:OSAKA，2026-12-12、13，INTEX 大阪；5 號館主場 13:00–18:00；第一天粉絲對抗賽（購票時報名、抽選），第二天 k4sen、yutapon 等 5 位日本實況主與 T1 混編特別賽：https://helloondo.com/event/t1-saga-osaka-2026/",
+      "[report] 日媒：T1 日本首場粉絲見面會、12/6 公布：https://www.appbank.net/2026/12/06/game/3193396.php",
+      "[report] 韓媒 12/10：SOOP 獨家直播、在 SOOP 的 T1 官方頻道；Zeus、Oner、Faker、Peyz、Keria 五人全員參加；第一天一天 4 場粉絲對抗賽＋選手訪談；11/25『2027 T1 發表』直播同時在線超過 14 萬：http://www.the-biz.co.kr/news/articleView.html?idxno=733170 ；https://www.etoday.co.kr/news/view/2659202",
+      "[report] Zeus 回歸後首次開台，Peyz 搶鏡（影片章節 Peyz takes over the stream）：https://www.youtube.com/watch?v=FeHKt4WPRMg"
+    ],
+    "original_value": [
+      "自寫解說旁白（全片）",
+      "4 張自製活動資訊卡（日期、兩天內容、台灣怎麼看）",
+      "把日韓兩地公告整理成台灣時間與收看方式"
+    ],
+    "segments": [
+      {
+        "start": 581.4,
+        "end": 586.0,
+        "fx": "zoomin",
+        "transition": "cut",
+        "say": "Zeus 回到 T1 之後，五個人第一次一起去日本見粉絲！",
+        "callout": {
+          "text": "就在明天 12/12",
+          "at": 1.6,
+          "dur": 1.8
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
+        "note": "Zeus 西裝在舞台比 T1 手勢，後方世界賽獎盃",
+        "source_text": "無對白（入團式現場）"
+      },
+      {
+        "start": 88.5,
+        "end": 94.0,
+        "transition": "flash",
+        "say": "這是 T1 在日本的第一場大型見面會，叫做 T1 SAGA 大阪。",
+        "note": "入團式現場：粉絲人潮舉手機拍、上方 T1 螢幕",
+        "source_text": "現場歡呼"
+      },
+      {
+        "image": "data/cards/2026-12-10_osaka/k1_when.png",
+        "seconds": 5.6,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "say": "十二月十二、十三號在 INTEX 大阪，台北時間中午十二點開場。",
+        "note": "資訊卡：日期、地點、時間",
+        "source_text": "無對白"
+      },
+      {
+        "start": 257.0,
+        "end": 263.5,
+        "transition": "slide",
+        "say": "名單是 Zeus、Oner、Faker、Peyz、Keria，全員到齊。",
+        "note": "Zeus 與工作人員展示 ZEUS 球衣",
+        "source_text": "入團式主持人介紹（韓語）"
+      },
+      {
+        "image": "data/cards/2026-12-10_osaka/k2_day1.png",
+        "seconds": 5.8,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "say": "第一天最狠：買票時報名、被抽中的粉絲，直接跟 T1 打一場。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
+        "note": "資訊卡：第一天粉絲對抗賽",
+        "source_text": "無對白"
+      },
+      {
+        "image": "data/cards/2026-12-10_osaka/k3_day2.png",
+        "seconds": 4.8,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "say": "第二天，T1 跟五位日本人氣實況主混編打表演賽。",
+        "note": "資訊卡：第二天混編表演賽",
+        "source_text": "無對白"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=FeHKt4WPRMg",
+        "credit": "YouTube @Golden Highlight T1",
+        "start": 14.0,
+        "end": 21.5,
+        "cover_subs": 0.14,
+        "transition": "slide",
+        "say": "Zeus 回歸後第一次開台，Peyz 就跑來搶鏡頭，這組默契已經有了。",
+        "note": "Peyz 穿白 T 坐在 Zeus 的電競椅上笑",
+        "source_text": "He went to the restroom and told me to sit here for a bit."
+      },
+      {
+        "image": "data/cards/2026-12-10_osaka/k4_watch.png",
+        "seconds": 5.3,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "say": "台灣怎麼看？兩天都在 SOOP 的 T1 官方頻道獨家直播。",
+        "note": "資訊卡：收看方式",
+        "source_text": "無對白"
+      },
+      {
+        "start": 552.0,
+        "end": 559.3,
+        "fx": "zoomin",
+        "transition": "flash",
+        "say": "上次發表會直播同時在線超過十四萬人。這次在大阪，你會守哪一天？",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 4.8
+          }
+        ],
+        "note": "Zeus 伸手指向世界賽獎盃",
+        "source_text": "無對白"
+      }
+    ]
+  }
+]

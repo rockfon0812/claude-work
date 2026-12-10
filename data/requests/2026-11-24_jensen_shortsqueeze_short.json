@@ -1,0 +1,201 @@
+{
+  "project_id": "proj_20261124_jensen_shortsqueeze",
+  "job_id": "job_20261124_jensen_shortsqueeze_55s_v2",
+  "title": "黃仁勳回歸單日嘎空122億美元！今日台股暴漲逾3360點破史紀錄",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 55000,
+  "style": "tech_finance_shorts",
+  "language": "zh-TW",
+  "audience": "台灣股民、科技與AI關注族群",
+  "bgm_path": "assets/bgm/epic/Volatile Reaction.mp3",
+  "bgm_volume": 0.14,
+  "assets": [
+    {"asset_id": "gtc_stage", "path": "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4"},
+    {"asset_id": "fans_selfie", "path": "data/cache/jensen_2026/casual/jensen_fans_selfies.mp4"},
+    {"asset_id": "ai_factory", "path": "data/cache/jensen_2026/casual/nvidia_ai_factory.mp4"},
+    {"asset_id": "hq_aerial", "path": "data/cache/jensen_2026/casual/nvidia_hq_aerial.mp4"},
+    {"asset_id": "nightmarket", "path": "data/cache/jensen_2026/casual/lex_jensen_nightmarket.mp4"},
+    {"asset_id": "cleo_chat", "path": "data/cache/jensen_2026/casual/cleo_jensen_fireside.mp4"}
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261124_jensen_shortsqueeze",
+      "job_id": "job_20261124_jensen_shortsqueeze_55s_v2",
+      "title": "黃仁勳回歸單日嘎空122億美元！今日台股暴漲逾3360點破史紀錄",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 55000,
+      "style": "tech_finance_shorts",
+      "audience": "台灣股民、科技與AI關注族群"
+    },
+    "assets": [
+      {"asset_id": "gtc_stage", "path": "data/cache/jensen_2026/casual/nvidia_gtc26_highlights.mp4", "media_type": "video", "credit": "NVIDIA 官方"},
+      {"asset_id": "fans_selfie", "path": "data/cache/jensen_2026/casual/jensen_fans_selfies.mp4", "media_type": "video", "credit": "DRM News"},
+      {"asset_id": "ai_factory", "path": "data/cache/jensen_2026/casual/nvidia_ai_factory.mp4", "media_type": "video", "credit": "NVIDIA 官方"},
+      {"asset_id": "hq_aerial", "path": "data/cache/jensen_2026/casual/nvidia_hq_aerial.mp4", "media_type": "video", "credit": "NVIDIA 官方"},
+      {"asset_id": "nightmarket", "path": "data/cache/jensen_2026/casual/lex_jensen_nightmarket.mp4", "media_type": "video", "credit": "Lex Fridman"},
+      {"asset_id": "cleo_chat", "path": "data/cache/jensen_2026/casual/cleo_jensen_fireside.mp4", "media_type": "video", "credit": "Cleo Abram"},
+      {"asset_id": "bgm_epic", "path": "assets/bgm/epic/Volatile Reaction.mp3", "media_type": "audio", "credit": "Kevin MacLeod (CC BY 4.0)"}
+    ],
+    "info_cards": [
+      {
+        "card_id": "ic_ws_squeeze",
+        "asset_id": "card_ws_squeeze",
+        "output_path": "data/cards/2026-11-24/short_ws_squeeze_9x16.png",
+        "title": "華爾街史詩大嘎空！",
+        "rows": [
+          ["輝達", "單日狂飆 31.48% 暴增 9,540 億鎂", "official"],
+          ["空軍", "放空機構單日慘賠 122 億美元", "rumor"],
+          ["費半", "費城半導體指數單日大漲 14.03%", "report"]
+        ],
+        "note": "來源：FT／Ortex／S3 Partners（2026-11-23）",
+        "size": "1080x1920",
+        "scale": 0.72
+      },
+      {
+        "card_id": "ic_tw_record",
+        "asset_id": "card_tw_record",
+        "output_path": "data/cards/2026-11-24/short_tw_record_9x16.png",
+        "title": "11/24 台股創史上最大漲點",
+        "rows": [
+          ["大盤", "盤中暴衝逾 3,360 點重返 4 萬", "official"],
+          ["神山", "台積電 2,230 元跳空亮燈漲停", "official"],
+          ["盛況", "鴻海、聯發科逾 500 檔齊鎖死", "report"]
+        ],
+        "note": "來源：聯合報／鉅亨網／永豐金證券（2026-11-24）",
+        "size": "1080x1920",
+        "scale": 0.72
+      }
+    ],
+    "timeline": {
+      "duration_ms": 55000,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": ["video_main", "audio_main", "audio_bgm", "subtitle_main"]
+    },
+    "clips": [
+      {"clip_id": "c01_hook_a", "asset_id": "gtc_stage", "source_in_ms": 10000, "source_out_ms": 13800, "timeline_start_ms": 0, "track": "video_main", "purpose": "hook", "volume": 0.5, "fade_in_ms": 100, "fade_out_ms": 100, "effects": ["none"], "note": "GTC arena sea of phones"},
+      {"clip_id": "c02_hook_b", "asset_id": "fans_selfie", "source_in_ms": 46000, "source_out_ms": 50000, "timeline_start_ms": 3800, "track": "video_main", "purpose": "b_roll", "volume": 0.5, "fade_in_ms": 80, "fade_out_ms": 80, "effects": ["none"], "note": "Jensen smiling signing autographs"},
+      {"clip_id": "c03_card_ws", "asset_id": "card_ws_squeeze", "source_in_ms": 0, "source_out_ms": 5500, "timeline_start_ms": 7800, "track": "video_main", "purpose": "main", "volume": 0.0, "mute": true, "effects": ["zoomin"], "note": "Wall Street $12.2B short squeeze card"},
+      {"clip_id": "c04_ai_chip", "asset_id": "ai_factory", "source_in_ms": 8000, "source_out_ms": 13000, "timeline_start_ms": 13300, "track": "video_main", "purpose": "b_roll", "volume": 0.5, "fade_in_ms": 80, "fade_out_ms": 80, "effects": ["none"], "note": "Golden Blackwell AI chip"},
+      {"clip_id": "c05_card_tw", "asset_id": "card_tw_record", "source_in_ms": 0, "source_out_ms": 7000, "timeline_start_ms": 18300, "track": "video_main", "purpose": "climax", "volume": 0.0, "mute": true, "effects": ["zoomin"], "note": "Taiwan stock market 3360pt record card"},
+      {"clip_id": "c06_hq_aerial", "asset_id": "hq_aerial", "source_in_ms": 35000, "source_out_ms": 42000, "timeline_start_ms": 25300, "track": "video_main", "purpose": "main", "volume": 0.5, "fade_in_ms": 80, "fade_out_ms": 80, "effects": ["none"], "note": "NVIDIA Santa Clara HQ aerial drone"},
+      {"clip_id": "c07_nightmkt", "asset_id": "nightmarket", "source_in_ms": 62000, "source_out_ms": 67500, "timeline_start_ms": 32300, "track": "video_main", "purpose": "b_roll", "volume": 0.5, "fade_in_ms": 80, "fade_out_ms": 80, "effects": ["none"], "note": "Jensen & Lori casual Taipei night market dinner"},
+      {"clip_id": "c08_datacenter", "asset_id": "ai_factory", "source_in_ms": 82000, "source_out_ms": 87000, "timeline_start_ms": 37800, "track": "video_main", "purpose": "main", "volume": 0.5, "fade_in_ms": 80, "fade_out_ms": 80, "effects": ["none"], "note": "32000 GPU AI factory data center"},
+      {"clip_id": "c09_twist", "asset_id": "cleo_chat", "source_in_ms": 35000, "source_out_ms": 41000, "timeline_start_ms": 42800, "track": "video_main", "purpose": "climax", "volume": 0.5, "fade_in_ms": 80, "fade_out_ms": 80, "effects": ["none"], "note": "Jensen reflective close-up for Congress hearing twist"},
+      {"clip_id": "c10_cta", "asset_id": "fans_selfie", "source_in_ms": 122000, "source_out_ms": 128200, "timeline_start_ms": 48800, "track": "video_main", "purpose": "cta", "volume": 0.5, "fade_in_ms": 80, "fade_out_ms": 250, "effects": ["none"], "note": "Jensen greeting cheering crowd CTA"}
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "tts_01_hook",
+        "text": "黃仁勳一回歸，直接把華爾街空軍嘎到懷疑人生，今天台股更創下史上最大漲點紀錄！",
+        "timeline_start_ms": 100,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/6bf83944e5e16d7a035500a4.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "tts_02_wallstreet",
+        "text": "昨晚輝達暴飆百分之三十一點四八，單日市值暴增九千五百四十億美元刷新美股紀錄，放空輝達的空軍一天慘賠一百二十二億美元！",
+        "timeline_start_ms": 7850,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/bdd1f9e77e085f23cc4fc0b6.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "tts_04_twstock",
+        "text": "今天十一月二十四日台股直接見證歷史！加權指數跳空暴衝超過三千三百六十點站回四萬大關，台積電飆上兩千兩百三十元漲停，超過五百檔個股全面鎖死！",
+        "timeline_start_ms": 18350,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/84b12165fbe649b4af1a6cc7.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "tts_05_taiwan",
+        "text": "從台北寧夏夜市走到矽谷算力帝國，黃仁勳一句回歸不只救了輝達，更把整個台灣半導體跟伺服器供應鏈瞬間點燃！",
+        "timeline_start_ms": 32350,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/84eb380ff27dd43a4b18543e.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "tts_06_twist_cta",
+        "text": "但別高興太早，美國國會聽證會跟出口管制審查都還在前面等著他！這波史詩反攻你有跟上嗎？留言告訴熊博士，記得訂閱看完整長片！",
+        "timeline_start_ms": 42800,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/30281bdf71c38155fad31064.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 17,
+      "entries": [
+        {"index": 1, "start_ms": 100, "end_ms": 3800, "text": "黃仁勳一回歸，華爾街空軍直接被嘎爆！"},
+        {"index": 2, "start_ms": 3900, "end_ms": 7600, "text": "今天台股更創下史上最大漲點紀錄！"},
+        {"index": 3, "start_ms": 7850, "end_ms": 13200, "text": "輝達單日狂飆 31.48%！市值暴增 9,540 億鎂"},
+        {"index": 4, "start_ms": 13300, "end_ms": 18100, "text": "放空輝達的華爾街空軍，一天慘賠 122 億美元！"},
+        {"index": 5, "start_ms": 18350, "end_ms": 24800, "text": "11/24 台股跳空暴衝逾 3,360 點重返 4 萬大關！"},
+        {"index": 6, "start_ms": 24900, "end_ms": 32100, "text": "台積電 2,230 元漲停，逾 500 檔個股全面鎖死！"},
+        {"index": 7, "start_ms": 32350, "end_ms": 37600, "text": "從台北寧夏夜市走到矽谷算力帝國"},
+        {"index": 8, "start_ms": 37700, "end_ms": 42500, "text": "一句回歸點燃整個台灣半導體與 AI 供應鏈！"},
+        {"index": 9, "start_ms": 42800, "end_ms": 48600, "text": "但美國國會聽證會與出口審查仍在前面等著他！"},
+        {"index": 10, "start_ms": 48700, "end_ms": 54800, "text": "這波史詩反攻你跟上了嗎？留言告訴熊博士並訂閱！"}
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bed_epic",
+        "asset_id": "bgm_epic",
+        "source_in_ms": 0,
+        "source_out_ms": 55000,
+        "timeline_start_ms": 0,
+        "volume": 0.14,
+        "fade_in_ms": 400,
+        "fade_out_ms": 800,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {"from_clip_id": "c02_hook_b", "to_clip_id": "c03_card_ws", "type": "cut", "duration_ms": 0},
+      {"from_clip_id": "c04_ai_chip", "to_clip_id": "c05_card_tw", "type": "flash", "duration_ms": 180},
+      {"from_clip_id": "c08_datacenter", "to_clip_id": "c09_twist", "type": "dip_to_black", "duration_ms": 220}
+    ],
+    "output": {
+      "output_path": "output/pipeline_runs/job_20261124_jensen_shortsqueeze_55s_v2/final.mp4",
+      "export_srt_path": "output/pipeline_runs/job_20261124_jensen_shortsqueeze_55s_v2/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 19,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

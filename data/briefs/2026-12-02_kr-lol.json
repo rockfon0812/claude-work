@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-02",
+  "for_upload": "2026-12-03",
+  "domain": "gaming",
+  "topic_code": "kr-lol",
+  "items": [
+    {
+      "id": "kr01",
+      "priority": 1,
+      "topic": "Keria 開台拉 Zeus、Peyz 玩恐怖遊戲 Pacify（11-30）：找不到 Zeus 大叫、鬼臉貼臉、贏了之後 Keria 頭暈全身汗想洗澡",
+      "mode": "highlight（原聲為主＋繁中字幕；開頭 1 句、結尾 1 句旁白）",
+      "why_now": "Zeus 11-25 回歸 T1 後，新組合第一次一起開台打遊戲；頻道 T1 實況互動類 17 小時 +7,578（directive 2026-12-02）",
+      "first_frame": "1529s 鬼臉突然貼滿畫面（Keria 視訊框同時往後縮）",
+      "angle": "世界冠軍輔助 Keria 帶新來的 Zeus、Peyz 玩恐怖遊戲：一下找不到 Zeus、一下被鬼貼臉，最後贏了卻說『頭好痛，全身都是汗，想洗澡』",
+      "facts": [
+        {"id": "F1", "level": "report", "text": "2026-11-30 Keria 直播 Pacify（合作恐怖遊戲）全程，Zeus、Peyz 透過 Discord 一起玩；YouTube 頻道『새벽 오브』轉載，說明寫『261130 케리아 방송 PACIFY 풀버전 제우스, 페이즈』", "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps", "checked_by": "Claude Code peek 140–170、436–460、576–630、1044–1062、1190–1226、1396–1432、1524–1560、2716–2800s"},
+        {"id": "F2", "level": "official", "text": "直播畫面燒有 Keria 原話英文字幕（直播本身的字幕，不是轉載者加的）：Let's just play with Discord（147s）／Is this even Zeus?（162–167s）／Hey, I can't open the door!（584–590s）／Zeus? Where are you?（596s）／It's a dead end!（602–608s）／My hands are sweating so much（626s）／Is the ghost there?（1046–1060s）／She's heading downstairs（1191–1211s）／Huh? Help you? Where are you?（1215–1223s）／You need to give the ghost a colored doll? That's how you resurrect your team?（1525–1549s）／Whoa, that surprised me（1553–1557s）／There's a kid inside the house? Is it a hidden mission?（2730s）／Can we stop playing then?（2770–2780s）／I'm sweating so much. I really want to take a shower（2790s）", "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps"},
+        {"id": "F3", "level": "report", "text": "韓文自動字幕（只當參考，以英文燒錄字幕為準）：2723.9s『이겼다』（贏了）；2727s『머리 너무 아파 지금』（頭好痛）；2794s『나 머리 아파. 진짜 어지러워』（頭痛、好暈）", "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps"},
+        {"id": "F4", "level": "official", "text": "T1 2026-11-25 官宣 Zeus 回歸，2027 名單 Zeus、Oner、Faker、Peyz、Keria", "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"}
+      ],
+      "clips": [
+        {"start": 147, "end": 168, "sees": "Discord 開語音、角色進屋；Keria 問『這真的是 Zeus 嗎？』", "subs_en": "Let's just play with Discord / Is this even Zeus?"},
+        {"start": 578, "end": 630, "sees": "閣樓找鑰匙、門打不開，Keria 大叫 Zeus 你在哪（596s 張嘴尖叫）、死路、手汗", "subs_en": "Hey, I can't open the door! / Zeus? Where are you? / It's a dead end! / My hands are sweating so much"},
+        {"start": 1044, "end": 1060, "sees": "1048–1052s 白衣鬼出現在樓梯口", "subs_en": "Is the ghost there?"},
+        {"start": 1190, "end": 1224, "sees": "鬼往樓下走、隊友喊救命", "subs_en": "She's heading downstairs / Huh? Help you? Where are you?"},
+        {"start": 1524, "end": 1558, "sees": "1529s 鬼臉貼滿畫面（jump scare）、1533s 白屏；Keria 後縮", "subs_en": "You need to give the ghost a colored doll? ... / Whoa, that surprised me"},
+        {"start": 2720, "end": 2795, "sees": "通關（2724s 이겼다）、Room 101 小孩、結算畫面；Keria 抱頭、扶額", "subs_en": "There's a kid inside the house? / Can we stop playing then? / I'm sweating so much. I really want to take a shower"}
+      ],
+      "editor_notes": [
+        "每段先 peek --every 1 讀完整英文燒錄字幕再翻，翻成自然台灣口語；原話沒有的內容不加。隊友（Zeus、Peyz）的聲音沒有字幕，聽不清楚就不要硬翻",
+        "Keria 視訊框在右下（約 x 0.78–1.0、y 0.73–0.97）：反應鏡頭用 zoom＋focus 1.0／focus_y 0.95 放大他的臉，遊戲畫面用一般 zoom；兩種交替",
+        "原片燒錄的英文字幕在畫面中下（y 約 0.78–0.82）：用 cover_subs 霧化後放繁中字幕",
+        "畫面很暗：可以用 fx 微提亮，不要改速、不要鏡像",
+        "版權：個人直播轉載（中風險）；出處寫『2026-11-30 Keria 直播｜YouTube 새벽 오브』；原聲片段控制在 58 秒內",
+        "結尾旁白一句就好，例如『Keria 說：可以不要再玩了嗎？』之後直接接原聲收尾"
+      ],
+      "cover": "1529s 鬼臉貼臉那格（cover_subs 霧化原片字幕），大字建議「找不到Zeus|Keria嚇到想洗澡」或「Zeus你在哪？|T1恐怖遊戲」；tag『T1 直播』",
+      "suggest": {"look": "meme 或 classic（避免連兩天 pop）", "sub_font": "huninn", "length": "45–58 秒"}
+    },
+    {
+      "id": "kr02",
+      "priority": 2,
+      "topic": "接替 Viper 的人選曝光：19 歲 Diable，3 月 First Stand 才當著 Viper 的面拿五殺；之後被下放二軍、轉隊、約滿，如今傳出簽約世界冠軍 BLG",
+      "mode": "narrated",
+      "why_now": "Inven 2026-11-30 23:49 報導（report）；LPL 上集 1 天 2,200；12-04 19:00 KRX 發表前，Viper 話題正熱",
+      "first_frame": "First Stand 2026 Diable 吉茵珂絲 QUADRA KILL 字樣（LCK 官方精華 1083s）",
+      "angle": "命運反轉：在 Viper 面前拿五殺的新人，一個月後被下放二軍，半年後卻可能接下 Viper 在世界冠軍隊的位置",
+      "facts": [
+        {"id": "F1", "level": "report", "text": "Inven 2026-11-30：多位電競相關人士指 BLG 已和 Diable（南大根）簽 1 年，接替 Viper，只差球團官宣；中國主要媒體同步報導。經紀公司 Shadow Corporation：『一開始就考慮 LPL，現在在辦公室合宿練習，一個月前開始學中文』", "url": "https://www.inven.co.kr/webzine/news/?news=323996&site=lol"},
+        {"id": "F2", "level": "report", "text": "Leaguepedia（Pentakills、ScoreboardPlayers，12-01 查）：2026-03-16 First Stand 小組賽第 1 天 BFX vs BLG 第 2 局，Diable 吉茵珂絲五殺（8/3/4），BFX 26 分 10 秒拿下該局；Viper 該局用伊澤瑞爾。整個系列賽 BLG 3:2 勝", "url": "https://lol.fandom.com/wiki/2026_First_Stand"},
+        {"id": "F3", "level": "report", "text": "Leaguepedia：Diable 同一屆 First Stand 3-18 對 Team Secret Whales 再拿一次五殺（伊澤瑞爾）→ 一屆國際賽兩次五殺", "url": "https://lol.fandom.com/wiki/Diable"},
+        {"id": "F4", "level": "report", "text": "Leaguepedia RosterChanges：2026-04-28 從 BFX 一軍下放 BFX 二軍（Youth）；04-30 轉到 Nongshim RedForce（NS）；11-16 離開 NS（約滿）。生日 2007-10-17（現 19 歲）", "url": "https://lol.fandom.com/wiki/Diable"},
+        {"id": "F5", "level": "official", "text": "BLG 為 2026 世界賽冠軍（LoL Esports 決賽轉播頒獎畫面）", "url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI"},
+        {"id": "F6", "level": "report", "text": "Viper 回韓國未官宣；KRX 預告 12-04 19:00 發表（沿用 11-30 LPL 下集 facts）", "url": "https://www.youtube.com/watch?v=99qTpnrM5GU"}
+      ],
+      "clips_candidates": [
+        {"url": "https://www.youtube.com/watch?v=CD7_8Iwc2YA", "use": "LCK 官方韓文精華（47 分）：1071s『BFX Diable has slain BLG ON』→1075 DOUBLE→1079 TRIPLE→1083 QUADRA→（五殺在 1084–1090 之間，peek --every 1 找 PENTAKILL 字樣）；1110–1136s 主播『첫 국제, 첫 세트승』『펜타 한잔 쏘고』、26:10 結束；2816s『BLG Viper is unstoppable!』、2824s BLG WIN 34:14 結算（系列賽最後一局）；畫面下方有選手鏡頭（Viper、Diable 本人）可找"},
+        {"url": "https://www.youtube.com/watch?v=c5ZgeZ0QdDI", "use": "2026 世界賽決賽（LoL Esports）：12621–12624s BLG 舉盃、12630.6–12633.1s Bin、Viper 捧盃（11-30 已 peek）"},
+        {"url": "https://www.youtube.com/watch?v=99qTpnrM5GU", "use": "KRX 12.04 19:00 預告圖 54–59.6s（11-30 已用過）"}
+      ],
+      "cards": ["Diable 經歷直式卡（card.py inline）：2026.03 First Stand 五殺 BLG／2026.04 下放二軍→轉 NS／2026.11 約滿／2026.12 傳簽 BLG 1 年（報導）"],
+      "editor_notes": [
+        "不能寫『已加入』『官宣』：只有 Inven 報導，旁白用『韓媒 Inven 報導』『傳出』『只差官宣』",
+        "不能寫『五殺擊敗 Viper』這種系列賽結論：五殺那局 BFX 贏，但系列賽 BLG 3:2 贏 → 正確講法『在 Viper 面前拿下五殺、扳回一局』",
+        "英雄念官方台灣中文：Jinx＝吉茵珂絲、Ezreal＝伊澤瑞爾；Diable 念『迪亞布』（字典已加）；BLG 念 B L G",
+        "舊畫面標年份（2026 First Stand／2026 世界賽決賽）",
+        "結尾接 Viper：『而 Viper 自己，12 月 4 號晚上 7 點揭曉』，問觀眾『19 歲的他扛得住世界冠軍的下路嗎？』"
+      ],
+      "cover": "First Stand 吉茵珂絲五殺／QUADRA KILL 字樣那格或 Diable 選手鏡頭；大字建議「五殺過Viper|如今接他位子」，tag『轉會傳聞』",
+      "suggest": {"look": "news 或 impact", "length": "45–58 秒"}
+    }
+  ]
+}

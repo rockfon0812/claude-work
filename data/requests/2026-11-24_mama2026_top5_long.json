@@ -1,0 +1,962 @@
+{
+  "project_id": "proj_20261124_mama2026_top5_long",
+  "job_id": "job_20261124_mama2026_top5_long_v2",
+  "title": "04_2026_MAMA五大封神舞台深度長片",
+  "category": "entertainment",
+  "platform": "youtube_long",
+  "aspect_ratio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "target_duration_ms": 416688,
+  "style": "kpop_deep_review_long",
+  "language": "zh-TW",
+  "audience": "K-Pop 與台灣娛樂觀眾",
+  "bgm_path": "assets/bgm/calm/Inspired.mp3",
+  "bgm_volume": 0.08,
+  "assets": [
+    {
+      "asset_id": "bm_a",
+      "path": "data/cache/mama2026/01_babymonster.mp4"
+    },
+    {
+      "asset_id": "bm_b",
+      "path": "data/cache/mama2026/01_babymonster.mp4"
+    },
+    {
+      "asset_id": "ive_a",
+      "path": "data/cache/mama2026/02_ive.mp4"
+    },
+    {
+      "asset_id": "ive_b",
+      "path": "data/cache/mama2026/02_ive.mp4"
+    },
+    {
+      "asset_id": "lsf_a",
+      "path": "data/cache/mama2026/03_lesserafim.mp4"
+    },
+    {
+      "asset_id": "lsf_b",
+      "path": "data/cache/mama2026/03_lesserafim.mp4"
+    },
+    {
+      "asset_id": "illit_a",
+      "path": "data/cache/mama2026/04_illit.mp4"
+    },
+    {
+      "asset_id": "illit_b",
+      "path": "data/cache/mama2026/04_illit.mp4"
+    },
+    {
+      "asset_id": "bb_a",
+      "path": "data/cache/mama2026/05_bigbang.mp4"
+    },
+    {
+      "asset_id": "bb_b",
+      "path": "data/cache/mama2026/05_bigbang.mp4"
+    },
+    {
+      "asset_id": "bear_outro",
+      "path": "assets/outro/bear_outro_16x9.mp4"
+    }
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261124_mama2026_top5_long",
+      "job_id": "job_20261124_mama2026_top5_long_v2",
+      "title": "04_2026_MAMA五大封神舞台深度長片",
+      "platform": "youtube_long",
+      "aspect_ratio": "16:9",
+      "language": "zh-TW",
+      "target_duration_ms": 416688,
+      "style": "kpop_deep_review_long",
+      "audience": "K-Pop 與台灣娛樂觀眾"
+    },
+    "assets": [
+      {
+        "asset_id": "bm_a",
+        "path": "data/cache/mama2026/01_babymonster.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "bm_b",
+        "path": "data/cache/mama2026/01_babymonster.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "ive_a",
+        "path": "data/cache/mama2026/02_ive.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "ive_b",
+        "path": "data/cache/mama2026/02_ive.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "lsf_a",
+        "path": "data/cache/mama2026/03_lesserafim.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "lsf_b",
+        "path": "data/cache/mama2026/03_lesserafim.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "illit_a",
+        "path": "data/cache/mama2026/04_illit.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "illit_b",
+        "path": "data/cache/mama2026/04_illit.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "bb_a",
+        "path": "data/cache/mama2026/05_bigbang.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "bb_b",
+        "path": "data/cache/mama2026/05_bigbang.mp4",
+        "media_type": "video",
+        "credit": "Mnet K-POP 2026 MAMA"
+      },
+      {
+        "asset_id": "bear_outro",
+        "path": "assets/outro/bear_outro_16x9.mp4",
+        "media_type": "video",
+        "credit": "熊博士 Bear Doctor"
+      },
+      {
+        "asset_id": "bgm_calm",
+        "path": "assets/bgm/calm/Inspired.mp3",
+        "media_type": "audio",
+        "credit": "Kevin MacLeod (CC BY 4.0)"
+      }
+    ],
+    "timeline": {
+      "duration_ms": 416688,
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "tracks": [
+        "video_main",
+        "audio_main",
+        "audio_bgm",
+        "subtitle_main"
+      ]
+    },
+    "clips": [
+      {
+        "clip_id": "c01_bb_a",
+        "asset_id": "bb_a",
+        "source_in_ms": 0,
+        "source_out_ms": 3234,
+        "timeline_start_ms": 0,
+        "track": "video_main",
+        "purpose": "hook",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Intro teaser bb"
+      },
+      {
+        "clip_id": "c02_bm_a",
+        "asset_id": "bm_a",
+        "source_in_ms": 0,
+        "source_out_ms": 3234,
+        "timeline_start_ms": 3234,
+        "track": "video_main",
+        "purpose": "intro",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Intro teaser bm"
+      },
+      {
+        "clip_id": "c03_ive_a",
+        "asset_id": "ive_a",
+        "source_in_ms": 0,
+        "source_out_ms": 3234,
+        "timeline_start_ms": 6468,
+        "track": "video_main",
+        "purpose": "intro",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Intro teaser ive"
+      },
+      {
+        "clip_id": "c04_lsf_a",
+        "asset_id": "lsf_a",
+        "source_in_ms": 0,
+        "source_out_ms": 3234,
+        "timeline_start_ms": 9702,
+        "track": "video_main",
+        "purpose": "intro",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Intro teaser lsf"
+      },
+      {
+        "clip_id": "c05_illit_a",
+        "asset_id": "illit_a",
+        "source_in_ms": 0,
+        "source_out_ms": 3236,
+        "timeline_start_ms": 12936,
+        "track": "video_main",
+        "purpose": "intro",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Intro teaser illit"
+      },
+      {
+        "clip_id": "c06_bm_a",
+        "asset_id": "bm_a",
+        "source_in_ms": 3234,
+        "source_out_ms": 10816,
+        "timeline_start_ms": 16172,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "bm commentary 1"
+      },
+      {
+        "clip_id": "c07_bm_b",
+        "asset_id": "bm_b",
+        "source_in_ms": 10816,
+        "source_out_ms": 18398,
+        "timeline_start_ms": 23754,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "bm commentary 2"
+      },
+      {
+        "clip_id": "c08_bm_a",
+        "asset_id": "bm_a",
+        "source_in_ms": 18398,
+        "source_out_ms": 76398,
+        "timeline_start_ms": 31336,
+        "track": "video_main",
+        "purpose": "climax",
+        "mute": false,
+        "volume": 0.92,
+        "effects": [],
+        "note": "bm PURE LIVE STAGE (58.0s)",
+        "fade_in_ms": 200,
+        "fade_out_ms": 400
+      },
+      {
+        "clip_id": "c09_ive_a",
+        "asset_id": "ive_a",
+        "source_in_ms": 3234,
+        "source_out_ms": 10840,
+        "timeline_start_ms": 89336,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "ive commentary 1"
+      },
+      {
+        "clip_id": "c10_ive_b",
+        "asset_id": "ive_b",
+        "source_in_ms": 10840,
+        "source_out_ms": 18446,
+        "timeline_start_ms": 96942,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "ive commentary 2"
+      },
+      {
+        "clip_id": "c11_ive_a",
+        "asset_id": "ive_a",
+        "source_in_ms": 18446,
+        "source_out_ms": 76446,
+        "timeline_start_ms": 104548,
+        "track": "video_main",
+        "purpose": "climax",
+        "mute": false,
+        "volume": 0.92,
+        "effects": [],
+        "note": "ive PURE LIVE STAGE (58.0s)",
+        "fade_in_ms": 200,
+        "fade_out_ms": 400
+      },
+      {
+        "clip_id": "c12_lsf_a",
+        "asset_id": "lsf_a",
+        "source_in_ms": 3234,
+        "source_out_ms": 10972,
+        "timeline_start_ms": 162548,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "lsf commentary 1"
+      },
+      {
+        "clip_id": "c13_lsf_b",
+        "asset_id": "lsf_b",
+        "source_in_ms": 10972,
+        "source_out_ms": 18710,
+        "timeline_start_ms": 170286,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "lsf commentary 2"
+      },
+      {
+        "clip_id": "c14_lsf_a",
+        "asset_id": "lsf_a",
+        "source_in_ms": 18710,
+        "source_out_ms": 78710,
+        "timeline_start_ms": 178024,
+        "track": "video_main",
+        "purpose": "climax",
+        "mute": false,
+        "volume": 0.92,
+        "effects": [],
+        "note": "lsf PURE LIVE STAGE (60.0s)",
+        "fade_in_ms": 200,
+        "fade_out_ms": 400
+      },
+      {
+        "clip_id": "c15_illit_a",
+        "asset_id": "illit_a",
+        "source_in_ms": 3236,
+        "source_out_ms": 10686,
+        "timeline_start_ms": 238024,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "illit commentary 1"
+      },
+      {
+        "clip_id": "c16_illit_b",
+        "asset_id": "illit_b",
+        "source_in_ms": 10686,
+        "source_out_ms": 18136,
+        "timeline_start_ms": 245474,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "illit commentary 2"
+      },
+      {
+        "clip_id": "c17_illit_a",
+        "asset_id": "illit_a",
+        "source_in_ms": 18136,
+        "source_out_ms": 78136,
+        "timeline_start_ms": 252924,
+        "track": "video_main",
+        "purpose": "climax",
+        "mute": false,
+        "volume": 0.92,
+        "effects": [],
+        "note": "illit PURE LIVE STAGE (60.0s)",
+        "fade_in_ms": 200,
+        "fade_out_ms": 400
+      },
+      {
+        "clip_id": "c18_bb_a",
+        "asset_id": "bb_a",
+        "source_in_ms": 3234,
+        "source_out_ms": 12088,
+        "timeline_start_ms": 312924,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "bb commentary 1"
+      },
+      {
+        "clip_id": "c19_bb_b",
+        "asset_id": "bb_b",
+        "source_in_ms": 12088,
+        "source_out_ms": 20942,
+        "timeline_start_ms": 321778,
+        "track": "video_main",
+        "purpose": "main",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "bb commentary 2"
+      },
+      {
+        "clip_id": "c20_bb_a",
+        "asset_id": "bb_a",
+        "source_in_ms": 20942,
+        "source_out_ms": 82942,
+        "timeline_start_ms": 330632,
+        "track": "video_main",
+        "purpose": "climax",
+        "mute": false,
+        "volume": 0.94,
+        "effects": [],
+        "note": "bb PURE LIVE STAGE (62.0s)",
+        "fade_in_ms": 200,
+        "fade_out_ms": 400
+      },
+      {
+        "clip_id": "c21_bm_b",
+        "asset_id": "bm_b",
+        "source_in_ms": 76398,
+        "source_out_ms": 78198,
+        "timeline_start_ms": 392632,
+        "track": "video_main",
+        "purpose": "cta",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Outro recap bm"
+      },
+      {
+        "clip_id": "c22_ive_b",
+        "asset_id": "ive_b",
+        "source_in_ms": 76446,
+        "source_out_ms": 78246,
+        "timeline_start_ms": 394432,
+        "track": "video_main",
+        "purpose": "cta",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Outro recap ive"
+      },
+      {
+        "clip_id": "c23_lsf_b",
+        "asset_id": "lsf_b",
+        "source_in_ms": 78710,
+        "source_out_ms": 81910,
+        "timeline_start_ms": 396232,
+        "track": "video_main",
+        "purpose": "cta",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Outro recap lsf"
+      },
+      {
+        "clip_id": "c24_illit_b",
+        "asset_id": "illit_b",
+        "source_in_ms": 78136,
+        "source_out_ms": 81336,
+        "timeline_start_ms": 399432,
+        "track": "video_main",
+        "purpose": "cta",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Outro recap illit"
+      },
+      {
+        "clip_id": "c25_bb_b",
+        "asset_id": "bb_b",
+        "source_in_ms": 82942,
+        "source_out_ms": 88998,
+        "timeline_start_ms": 402632,
+        "track": "video_main",
+        "purpose": "cta",
+        "mute": true,
+        "volume": 0.0,
+        "effects": [],
+        "note": "Outro recap bb",
+        "fade_out_ms": 350
+      },
+      {
+        "clip_id": "c26_bear_outro",
+        "asset_id": "bear_outro",
+        "source_in_ms": 0,
+        "source_out_ms": 8000,
+        "timeline_start_ms": 408688,
+        "track": "video_main",
+        "purpose": "outro",
+        "mute": false,
+        "volume": 0.9,
+        "effects": [],
+        "note": "Official Bear Doctor 16:9 Long-Form Outro",
+        "fade_in_ms": 250,
+        "fade_out_ms": 400
+      }
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "v2_00_intro",
+        "text": "intro",
+        "timeline_start_ms": 150,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/2647a8748f1465a62eecd2d2.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "v2_01_bm",
+        "text": "bm",
+        "timeline_start_ms": 16322,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/4367b9e12a2d6c6a7a17733b.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "v2_02_ive",
+        "text": "ive",
+        "timeline_start_ms": 89486,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/df44de1c35c52668e38b47aa.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "v2_03_lsf",
+        "text": "lsf",
+        "timeline_start_ms": 162698,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/1692322cf70eb5ed69aa4520.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "v2_04_illit",
+        "text": "illit",
+        "timeline_start_ms": 238174,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/3b96ff2613190395948981ca.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "v2_05_bigbang",
+        "text": "bb",
+        "timeline_start_ms": 313074,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/e8800c5187773cf3085772fa.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "v2_06_outro",
+        "text": "outro",
+        "timeline_start_ms": 392782,
+        "volume": 1.25,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/e4e383e3ed3f1277c043769a.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 22,
+      "entries": [
+        {
+          "index": 1,
+          "start_ms": 150,
+          "end_ms": 2598,
+          "text": "哈囉大家好，歡迎回到熊博士！"
+        },
+        {
+          "index": 2,
+          "start_ms": 2658,
+          "end_ms": 7195,
+          "text": "2026 MAMA 大獎剛在大阪京瓷巨蛋圓滿落幕，"
+        },
+        {
+          "index": 3,
+          "start_ms": 7255,
+          "end_ms": 10956,
+          "text": "今天精選網路討論度最高的 5 組封神舞台，"
+        },
+        {
+          "index": 4,
+          "start_ms": 11016,
+          "end_ms": 15762,
+          "text": "每團完整保留近一分鐘現場原音精華，帶你一次看過癮！"
+        },
+        {
+          "index": 5,
+          "start_ms": 16322,
+          "end_ms": 19928,
+          "text": "NO.1｜怪物新人 BABYMONSTER！"
+        },
+        {
+          "index": 6,
+          "start_ms": 19988,
+          "end_ms": 23594,
+          "text": "首日就以超狂全開麥舞台徹底引爆大阪巨蛋，"
+        },
+        {
+          "index": 7,
+          "start_ms": 23654,
+          "end_ms": 27453,
+          "text": "穩定唱功搭配俐落嘻哈編舞，氣場完全不輸前輩，"
+        },
+        {
+          "index": 8,
+          "start_ms": 27513,
+          "end_ms": 30926,
+          "text": "馬上來欣賞這段將近一分鐘的全開麥現場！"
+        },
+        {
+          "index": 9,
+          "start_ms": 31736,
+          "end_ms": 37736,
+          "text": "[LIVE 現場原音] BABYMONSTER — 2026 MAMA 全開麥舞台"
+        },
+        {
+          "index": 10,
+          "start_ms": 89486,
+          "end_ms": 92949,
+          "text": "NO.2｜剛奪下最佳女團大獎的 IVE！"
+        },
+        {
+          "index": 11,
+          "start_ms": 93009,
+          "end_ms": 97300,
+          "text": "第二天帶來多首人氣神曲串燒，華麗氣場直接拉滿，"
+        },
+        {
+          "index": 12,
+          "start_ms": 97360,
+          "end_ms": 100823,
+          "text": "副歌更引發全場數萬名觀眾整齊大合唱，"
+        },
+        {
+          "index": 13,
+          "start_ms": 100883,
+          "end_ms": 104138,
+          "text": "一起來感受這段萬人應援的震撼現場！"
+        },
+        {
+          "index": 14,
+          "start_ms": 104948,
+          "end_ms": 110948,
+          "text": "[LIVE 現場原音] IVE — 2026 MAMA 最佳女團現場"
+        },
+        {
+          "index": 15,
+          "start_ms": 162698,
+          "end_ms": 167111,
+          "text": "NO.3｜強勢重返 MAMA 的 LE SSERAFIM！"
+        },
+        {
+          "index": 16,
+          "start_ms": 167171,
+          "end_ms": 170806,
+          "text": "特別為第二天表演主場打造搖滾改編刀群舞，"
+        },
+        {
+          "index": 17,
+          "start_ms": 170866,
+          "end_ms": 174696,
+          "text": "每個重拍走位都精準到位，展現頂級舞台掌控力，"
+        },
+        {
+          "index": 18,
+          "start_ms": 174756,
+          "end_ms": 177614,
+          "text": "立刻來看這段一分鐘高燃現場演出！"
+        },
+        {
+          "index": 19,
+          "start_ms": 178424,
+          "end_ms": 184424,
+          "text": "[LIVE 現場原音] LE SSERAFIM — MAMA 特別改編舞台"
+        },
+        {
+          "index": 20,
+          "start_ms": 238174,
+          "end_ms": 241765,
+          "text": "NO.4｜在短影音徹底洗版的 ILLIT！"
+        },
+        {
+          "index": 21,
+          "start_ms": 241825,
+          "end_ms": 244807,
+          "text": "這次在 MAMA 化身帥氣特務少女，"
+        },
+        {
+          "index": 22,
+          "start_ms": 244867,
+          "end_ms": 248863,
+          "text": "結合情境式轉場與酷帥舞步，反差魅力瞬間圈粉，"
+        },
+        {
+          "index": 23,
+          "start_ms": 248923,
+          "end_ms": 252514,
+          "text": "一起來看看這段視覺張力滿分的完整精華！"
+        },
+        {
+          "index": 24,
+          "start_ms": 253324,
+          "end_ms": 259324,
+          "text": "[LIVE 現場原音] ILLIT — 2026 MAMA 特務少女舞台"
+        },
+        {
+          "index": 25,
+          "start_ms": 313074,
+          "end_ms": 317521,
+          "text": "NO.5｜最後壓軸登場的時代王者 BIGBANG！"
+        },
+        {
+          "index": 26,
+          "start_ms": 317581,
+          "end_ms": 322233,
+          "text": "適逢出道二十週年重返 MAMA，四首經典與新曲連發，"
+        },
+        {
+          "index": 27,
+          "start_ms": 322293,
+          "end_ms": 326535,
+          "text": "一出場瞬間點燃全場起立歡呼，連後輩藝人都嗨翻，"
+        },
+        {
+          "index": 28,
+          "start_ms": 326595,
+          "end_ms": 330222,
+          "text": "這段歷史級的一分鐘壓軸現場，千萬別錯過！"
+        },
+        {
+          "index": 29,
+          "start_ms": 331032,
+          "end_ms": 337032,
+          "text": "[LIVE 現場原音] BIGBANG — 20 週年傳奇壓軸舞台"
+        },
+        {
+          "index": 30,
+          "start_ms": 392782,
+          "end_ms": 396476,
+          "text": "看完這五組 2026 MAMA 封神現場，"
+        },
+        {
+          "index": 31,
+          "start_ms": 396536,
+          "end_ms": 399788,
+          "text": "哪一組是你心目中的年度第一名呢？"
+        },
+        {
+          "index": 32,
+          "start_ms": 399848,
+          "end_ms": 403542,
+          "text": "歡迎在留言區寫下你的排名告訴熊博士！"
+        },
+        {
+          "index": 33,
+          "start_ms": 403602,
+          "end_ms": 408178,
+          "text": "喜歡這類高能盤點，記得按讚訂閱，我們下部影片見！"
+        }
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bed_00_intro",
+        "asset_id": "bgm_calm",
+        "source_in_ms": 0,
+        "source_out_ms": 16172,
+        "timeline_start_ms": 0,
+        "volume": 0.08,
+        "fade_in_ms": 250,
+        "fade_out_ms": 450,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_01_bm",
+        "asset_id": "bgm_calm",
+        "source_in_ms": 16172,
+        "source_out_ms": 31336,
+        "timeline_start_ms": 16172,
+        "volume": 0.08,
+        "fade_in_ms": 250,
+        "fade_out_ms": 450,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_02_ive",
+        "asset_id": "bgm_calm",
+        "source_in_ms": 31336,
+        "source_out_ms": 46548,
+        "timeline_start_ms": 89336,
+        "volume": 0.08,
+        "fade_in_ms": 250,
+        "fade_out_ms": 450,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_03_lsf",
+        "asset_id": "bgm_calm",
+        "source_in_ms": 46548,
+        "source_out_ms": 62024,
+        "timeline_start_ms": 162548,
+        "volume": 0.08,
+        "fade_in_ms": 250,
+        "fade_out_ms": 450,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_04_illit",
+        "asset_id": "bgm_calm",
+        "source_in_ms": 62024,
+        "source_out_ms": 76924,
+        "timeline_start_ms": 238024,
+        "volume": 0.08,
+        "fade_in_ms": 250,
+        "fade_out_ms": 450,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_05_bb",
+        "asset_id": "bgm_calm",
+        "source_in_ms": 76924,
+        "source_out_ms": 94632,
+        "timeline_start_ms": 312924,
+        "volume": 0.08,
+        "fade_in_ms": 250,
+        "fade_out_ms": 450,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_06_outro",
+        "asset_id": "bgm_calm",
+        "source_in_ms": 94632,
+        "source_out_ms": 110688,
+        "timeline_start_ms": 392632,
+        "volume": 0.08,
+        "fade_in_ms": 250,
+        "fade_out_ms": 900,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {
+        "from_clip_id": "c05_illit_a",
+        "to_clip_id": "c06_bm_a",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c07_bm_b",
+        "to_clip_id": "c08_bm_a",
+        "type": "flash",
+        "duration_ms": 200
+      },
+      {
+        "from_clip_id": "c08_bm_a",
+        "to_clip_id": "c09_ive_a",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c10_ive_b",
+        "to_clip_id": "c11_ive_a",
+        "type": "flash",
+        "duration_ms": 200
+      },
+      {
+        "from_clip_id": "c11_ive_a",
+        "to_clip_id": "c12_lsf_a",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c13_lsf_b",
+        "to_clip_id": "c14_lsf_a",
+        "type": "flash",
+        "duration_ms": 200
+      },
+      {
+        "from_clip_id": "c14_lsf_a",
+        "to_clip_id": "c15_illit_a",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c16_illit_b",
+        "to_clip_id": "c17_illit_a",
+        "type": "flash",
+        "duration_ms": 200
+      },
+      {
+        "from_clip_id": "c17_illit_a",
+        "to_clip_id": "c18_bb_a",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c19_bb_b",
+        "to_clip_id": "c20_bb_a",
+        "type": "flash",
+        "duration_ms": 200
+      },
+      {
+        "from_clip_id": "c20_bb_a",
+        "to_clip_id": "c21_bm_b",
+        "type": "fade",
+        "duration_ms": 220
+      },
+      {
+        "from_clip_id": "c25_bb_b",
+        "to_clip_id": "c26_bear_outro",
+        "type": "fade",
+        "duration_ms": 250
+      }
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261124_mama2026_top5_long_v2/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261124_mama2026_top5_long_v2/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "crf": 19,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

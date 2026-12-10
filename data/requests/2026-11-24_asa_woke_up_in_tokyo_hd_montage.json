@@ -1,0 +1,109 @@
+{
+  "project_id": "proj_20261124_asa_wokeup_montage",
+  "job_id": "job_20261124_asa_wokeup_hd_52s_v2",
+  "title": "01_ASA_Woke_Up_In_Tokyo_高清現場混剪",
+  "category": "entertainment",
+  "platform": "youtube_long",
+  "aspect_ratio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "target_duration_ms": 52000,
+  "style": "kpop_live_montage",
+  "language": "zh-TW",
+  "audience": "BABYMONSTER 與 K-Pop 粉絲",
+  "assets": [
+    {"asset_id": "official_audio", "path": "data/cache/asa_wokeup/01_official_live.mp4"},
+    {"asset_id": "kanagawa_pro", "path": "data/cache/asa_wokeup/02_kanagawa_pro.mp4"},
+    {"asset_id": "seoul_fancam", "path": "data/cache/asa_wokeup/03_seoul_asa_fancam.mp4"},
+    {"asset_id": "japan_solo", "path": "data/cache/asa_wokeup/04_japan_asa_solo.mp4"},
+    {"asset_id": "oakland_4k", "path": "data/cache/asa_wokeup/05_oakland_4k.mp4"}
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261124_asa_wokeup_montage",
+      "job_id": "job_20261124_asa_wokeup_hd_52s_v2",
+      "title": "01_ASA_Woke_Up_In_Tokyo_高清現場混剪",
+      "platform": "youtube_long",
+      "aspect_ratio": "16:9",
+      "language": "zh-TW",
+      "target_duration_ms": 52000,
+      "style": "kpop_live_montage",
+      "audience": "BABYMONSTER 與 K-Pop 粉絲"
+    },
+    "assets": [
+      {"asset_id": "official_audio", "path": "data/cache/asa_wokeup/01_official_live.mp4", "media_type": "video", "credit": "BABYMONSTER Official Live"},
+      {"asset_id": "kanagawa_pro", "path": "data/cache/asa_wokeup/02_kanagawa_pro.mp4", "media_type": "video", "credit": "Yakisoba Studio (Kanagawa)"},
+      {"asset_id": "seoul_fancam", "path": "data/cache/asa_wokeup/03_seoul_asa_fancam.mp4", "media_type": "video", "credit": "Even (Seoul 4K Asa Fancam)"},
+      {"asset_id": "japan_solo", "path": "data/cache/asa_wokeup/04_japan_asa_solo.mp4", "media_type": "video", "credit": "CrushMixes (Japan 4K Asa Solo)"},
+      {"asset_id": "oakland_4k", "path": "data/cache/asa_wokeup/05_oakland_4k.mp4", "media_type": "video", "credit": "fermat the kat (Oakland 4K)"}
+    ],
+    "timeline": {
+      "duration_ms": 52000,
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "tracks": ["video_main", "audio_main", "audio_bgm", "subtitle_main"]
+    },
+    "clips": [
+      {"clip_id": "c01_ichi_ni", "asset_id": "seoul_fancam", "source_in_ms": 40000, "source_out_ms": 44200, "timeline_start_ms": 0, "track": "video_main", "purpose": "hook", "mute": true, "effects": ["none"], "note": "Seoul PLAYER ASA LED spotlight"},
+      {"clip_id": "c02_my_name_asa", "asset_id": "japan_solo", "source_in_ms": 41000, "source_out_ms": 45300, "timeline_start_ms": 4200, "track": "video_main", "purpose": "intro", "mute": true, "effects": ["none"], "note": "Japan solo close-up hair flip"},
+      {"clip_id": "c03_chorus_drop", "asset_id": "oakland_4k", "source_in_ms": 40000, "source_out_ms": 44000, "timeline_start_ms": 8500, "track": "video_main", "purpose": "climax", "mute": true, "effects": ["none"], "note": "Oakland hot-pink outfit crouch drop"},
+      {"clip_id": "c04_tokyo_walk", "asset_id": "seoul_fancam", "source_in_ms": 52000, "source_out_ms": 56000, "timeline_start_ms": 12500, "track": "video_main", "purpose": "main", "mute": true, "effects": ["none"], "note": "Seoul purple light beaming smile"},
+      {"clip_id": "c05_kanagawa_stairs", "asset_id": "kanagawa_pro", "source_in_ms": 66000, "source_out_ms": 70000, "timeline_start_ms": 16500, "track": "video_main", "purpose": "b_roll", "mute": true, "effects": ["none"], "note": "Kanagawa pro-shot red stairs"},
+      {"clip_id": "c06_japan_closeup", "asset_id": "japan_solo", "source_in_ms": 66000, "source_out_ms": 70000, "timeline_start_ms": 20500, "track": "video_main", "purpose": "main", "mute": true, "effects": ["none"], "note": "Japan solo close-up singing"},
+      {"clip_id": "c07_oakland_rap", "asset_id": "oakland_4k", "source_in_ms": 53000, "source_out_ms": 57000, "timeline_start_ms": 24500, "track": "video_main", "purpose": "b_roll", "mute": true, "effects": ["none"], "note": "Oakland side profile energy"},
+      {"clip_id": "c08_seoul_dance", "asset_id": "seoul_fancam", "source_in_ms": 64000, "source_out_ms": 67500, "timeline_start_ms": 28500, "track": "video_main", "purpose": "main", "mute": true, "effects": ["none"], "note": "Seoul stage center groove"},
+      {"clip_id": "c09_kanagawa_duo", "asset_id": "kanagawa_pro", "source_in_ms": 91000, "source_out_ms": 94500, "timeline_start_ms": 32000, "track": "video_main", "purpose": "b_roll", "mute": true, "effects": ["none"], "note": "Kanagawa runway strut"},
+      {"clip_id": "c10_asa_rap_start", "asset_id": "japan_solo", "source_in_ms": 90000, "source_out_ms": 93500, "timeline_start_ms": 35500, "track": "video_main", "purpose": "climax", "mute": true, "effects": ["none"], "note": "ASA shoutout fierce center gaze"},
+      {"clip_id": "c11_seoul_fierce", "asset_id": "seoul_fancam", "source_in_ms": 76000, "source_out_ms": 79500, "timeline_start_ms": 39000, "track": "video_main", "purpose": "climax", "mute": true, "effects": ["none"], "note": "Seoul fierce rapid-fire rap"},
+      {"clip_id": "c12_oakland_power", "asset_id": "oakland_4k", "source_in_ms": 65000, "source_out_ms": 68500, "timeline_start_ms": 42500, "track": "video_main", "purpose": "main", "mute": true, "effects": ["none"], "note": "Oakland center power rap"},
+      {"clip_id": "c13_japan_smile", "asset_id": "japan_solo", "source_in_ms": 102000, "source_out_ms": 105500, "timeline_start_ms": 46000, "track": "video_main", "purpose": "climax", "mute": true, "effects": ["none"], "note": "Japan solo beaming hype"},
+      {"clip_id": "c14_finale_pose", "asset_id": "kanagawa_pro", "source_in_ms": 116000, "source_out_ms": 118500, "timeline_start_ms": 49500, "track": "video_main", "purpose": "cta", "mute": true, "effects": ["none"], "note": "Kanagawa iconic close-up smile finale"}
+    ],
+    "captions": {
+      "enabled": false,
+      "format": "srt",
+      "burn_in": false,
+      "entries": []
+    },
+    "audio_beds": [
+      {
+        "bed_id": "master_official_live_audio",
+        "asset_id": "official_audio",
+        "source_in_ms": 43000,
+        "source_out_ms": 95000,
+        "timeline_start_ms": 0,
+        "volume": 1.0,
+        "fade_in_ms": 120,
+        "fade_out_ms": 500,
+        "loop": false
+      }
+    ],
+    "transitions": [
+      {"from_clip_id": "c02_my_name_asa", "to_clip_id": "c03_chorus_drop", "type": "flash", "duration_ms": 150},
+      {"from_clip_id": "c09_kanagawa_duo", "to_clip_id": "c10_asa_rap_start", "type": "flash", "duration_ms": 150}
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261124_asa_wokeup_hd_52s_v2/final.mp4",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "crf": 18,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

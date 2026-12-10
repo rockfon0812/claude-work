@@ -1,0 +1,1659 @@
+[
+ {
+  "aspect": "16:9",
+  "max_seconds": 600,
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "classic",
+  "layout": "zoom",
+  "zoom": 1.0,
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "+0%",
+  "orig_volume": 1.0,
+  "bgm": "upbeat/Carefree",
+  "bgm_volume": 0.3,
+  "auto_sfx": false,
+  "sub_font": "wenkai",
+  "sub_size": 72,
+  "id": "youtube:P6XNKpeJQvs@2806.0",
+  "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+  "credit": "LCK 官方 YouTube（LoLLy night 節目）",
+  "title": "黃仁勳請吃炸雞|竟輸給漢江？",
+  "yt_title": "黃仁勳請吃炸雞都輸給漢江？T1 上LCK 節目互相吐槽：Doran 光速叛變、Faker 遲到理由多到像開聽證會",
+  "description": "LCK 官方節目《롤리나잇》T1 兩集爆笑名場面精剪！從黃仁勳吃炸雞 vs 女團漢江三選一、隊內競技場互相甩鍋，到 Faker 遲到理由聽證會，原聲＋繁中字幕一次看完。\n※ 第 2、3 段出自 2025 年 8 月播出的 Ep.59，當時 Gumayusi、Doran 仍是 T1 選手。",
+  "hashtags": [
+   "T1",
+   "Faker",
+   "Oner",
+   "Keria",
+   "Doran",
+   "Peyz",
+   "LCK",
+   "롤리나잇",
+   "英雄聯盟"
+  ],
+  "emphasis": [
+   "黃仁勳",
+   "漢江",
+   "炸雞",
+   "聽證會",
+   "指導棋",
+   "電梯",
+   "火鍋",
+   "海底撈",
+   "16 種",
+   "是我的錯"
+  ],
+  "design": "classic 長片：原聲 9 成＋霞鶩文楷繁中字幕；預錄段霧化下緣 28% 蓋掉燒錄韓文字卡；人名條青色、吐槽跳字紅、正解綠，全部放在胸口高度（y 0.62–0.70）不壓臉；旁白只有開場／兩次換章／收尾 4 句；配樂 Carefree → Sneaky Snitch → Fluffing a Duck → Life of Riley，bgm_volume 0.3 讓原聲說話時配樂壓低。",
+  "facts": [
+   "[official] Ep.71 選項、Keria／Faker 選會長炸雞組、Oner／Peyz 選漢江、Doran 先選五排後叛變：https://www.youtube.com/watch?v=P6XNKpeJQvs （2806–3049 秒，本機 whisper＋peek 確認說話者）",
+   "[official] Ep.59（2025-08 上傳）Doran 要避開 Faker、Faker 猜指導棋、Oner 答怪隊友、Gumayusi 指導棋、Keria 爆 Oner、Faker 認錯：https://www.youtube.com/watch?v=ECnI3TT9jYA （2530–2647 秒）",
+   "[official] Ep.59 遲到黑板、Gumayusi 毫無顧忌、Oner 猜中火鍋並說大約 16 種、Keria 海底撈、Gumayusi 罰金聚餐、Faker 腸胃變強壯、Oner 群組公告與電梯、Faker 聽證會與不再遲到：https://www.youtube.com/watch?v=ECnI3TT9jYA （2842–3274 秒）",
+   "C2-6（2687–2705 秒 Oner『고점/저점』）：兩次本機辨識都聽成『고점은 낮고 저점은 낮아서』，與領導者懷疑的『저점은 높아서』無法用人耳確認 → 依指示整段刪除。"
+  ],
+  "segments": [
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2841.0,
+    "end": 2846.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "預錄 Faker 正面特寫（淺綠背景，左下現場子母畫面）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2841.1,
+      2843.2,
+      "（Faker）總覺得我現在肚子好餓"
+     ],
+     [
+      2843.2,
+      2846.3,
+      "感覺會請我吃炸雞配飯，應該會吃得很香"
+     ]
+    ],
+    "cover_subs": 0.28,
+    "volume": 2.4,
+    "chapter": "三句原聲：T1 選手到底說了什麼？",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.0
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 3024.0,
+    "end": 3029.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "現場全景：左 Doran 舉麥、右女主持笑到趴桌",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3024.2,
+      3027.3,
+      "（Doran）那人數剛好，我也……"
+     ],
+     [
+      3028.1,
+      3029.5,
+      "（主持）人數哪裡剛好啦！"
+     ]
+    ],
+    "zoom": 1.3,
+    "focus_y": 0.45,
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3230.6,
+    "end": 3233.5,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "Ep.59 現場：雙人鏡頭切 Faker 單人特寫苦笑",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3230.7,
+      3232.5,
+      "（Faker）今天感覺像在開聽證會"
+     ],
+     [
+      3232.5,
+      3233.4,
+      "（主持）聽證會？"
+     ]
+    ],
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3255.6,
+    "end": 3265.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "flash",
+    "note": "Ep.59 尾聲觀眾席大全景（靜音，旁白 #1）",
+    "source_text": "靜音（旁白）",
+    "callout": {
+     "text": "兩集名場面",
+     "at": 0.4,
+     "dur": 2.6,
+     "color": null,
+     "y": 0.2
+    },
+    "mute": true,
+    "fx": "zoomin",
+    "say": "黃仁勳請吃炸雞，居然輸給漢江？T1兩集節目的爆笑名場面，一次看完。",
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 6.6
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2806.0,
+    "end": 2811.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "flash",
+    "note": "三分割（Keria／Oner／Faker）→ Keria 唸選項①（右下四位女團成員頭像）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2806.1,
+      2809.6,
+      "（Keria）去漢江玩、叫外送來吃的"
+     ],
+     [
+      2809.6,
+      2811.6,
+      "張員瑛、Karina、薛侖、Yuna"
+     ]
+    ],
+    "callout": {
+     "text": "Keria",
+     "at": 2.8,
+     "dur": 2.4,
+     "color": "7FDBFF",
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "volume": 1.2,
+    "chapter": "黃仁勳炸雞 vs 漢江外送，T1 怎麼選？"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2811.6,
+    "end": 2816.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "預錄 Oner 唸選項②（右下四位選手頭像）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2811.6,
+      2814.1,
+      "（Oner）一起衝全世界組隊排位第一的"
+     ],
+     [
+      2814.1,
+      2816.6,
+      "Faker、Caps、Knight、APA"
+     ]
+    ],
+    "callout": {
+     "text": "Oner",
+     "at": 0.3,
+     "dur": 2.2,
+     "color": "7FDBFF",
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "volume": 1.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2816.6,
+    "end": 2824.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "預錄 Faker 唸選項③（右下四位會長頭像）→ PD 提問字卡",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2816.6,
+      2819.1,
+      "（Faker）說有好消息、晚上一起吃炸雞的"
+     ],
+     [
+      2819.1,
+      2822.4,
+      "（四位會長：李在鎔、鄭義宣、崔泰源、黃仁勳）"
+     ],
+     [
+      2822.4,
+      2824.6,
+      "（PD）三組裡你選了哪一組？"
+     ]
+    ],
+    "callout": {
+     "text": "Faker",
+     "at": 0.3,
+     "dur": 2.2,
+     "color": "7FDBFF",
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "volume": 1.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2824.6,
+    "end": 2837.2,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "預錄 Keria 認真回答（2833 起右下四會長頭像）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2824.9,
+      2827.4,
+      "（Keria）我要去「有好消息、吃炸雞」那組"
+     ],
+     [
+      2827.4,
+      2830.1,
+      "我的人生價值觀是以成長為目標"
+     ],
+     [
+      2830.1,
+      2833.6,
+      "會長們都是很成功的人"
+     ],
+     [
+      2833.6,
+      2837.1,
+      "跟他們聊天，應該能學到一些東西"
+     ]
+    ],
+    "callout": {
+     "text": "Keria：選會長組",
+     "at": 0.6,
+     "dur": 2.2,
+     "color": null,
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "volume": 1.3
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2837.2,
+    "end": 2847.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "預錄 Faker 選炸雞組、一臉正經喊餓（留 0.8 秒）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2837.2,
+      2841.1,
+      "（Faker）我選「有好消息、晚上吃炸雞」"
+     ],
+     [
+      2841.1,
+      2843.2,
+      "總覺得我現在肚子好餓"
+     ],
+     [
+      2843.2,
+      2846.2,
+      "感覺會請我吃炸雞配飯，應該會吃得很香"
+     ]
+    ],
+    "callout": {
+     "text": "理由：肚子餓",
+     "at": 6.2,
+     "dur": 2.2,
+     "color": "FF6B6B",
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "volume": 2.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2879.9,
+    "end": 2883.1,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "現場：左 Doran 拿麥回答、右 Peyz",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2880.1,
+      2883.1,
+      "（Doran）Oner 應該會想去漢江"
+     ]
+    ],
+    "callout": {
+     "text": "Doran（當時 T1 上路）",
+     "at": 0.2,
+     "dur": 2.8,
+     "color": "7FDBFF",
+     "y": 0.64
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2883.1,
+    "end": 2888.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "現場 Doran 笑 → 切兩位主持",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2883.1,
+      2886.1,
+      "（主持）去漢江玩、叫外送的"
+     ],
+     [
+      2886.1,
+      2888.3,
+      "「張卡薛瑜」這組？"
+     ]
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2913.3,
+    "end": 2916.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "兩位主持喊正解、大笑",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2913.6,
+      2915.6,
+      "（主持）正解！"
+     ]
+    ],
+    "callout": {
+     "text": "正解",
+     "at": 0.3,
+     "dur": 1.6,
+     "color": "official",
+     "y": 0.64
+    },
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2921.2,
+    "end": 2946.2,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "flash",
+    "note": "預錄 Oner 亮答案卡「A. 장카설유」→ 被問理由笑場 → 硬拗喜歡漢江 → 笑答外送（留 0.9 秒）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2921.5,
+      2923.5,
+      "（Oner）我選……第一個"
+     ],
+     [
+      2924.0,
+      2925.6,
+      "（PD 字卡：有什麼特別的理由嗎？）"
+     ],
+     [
+      2925.6,
+      2926.6,
+      "（Oner）特別的理由？哈哈"
+     ],
+     [
+      2926.6,
+      2927.6,
+      "（Oner）這什麼啦"
+     ],
+     [
+      2927.6,
+      2929.9,
+      "（Oner）不過我是喜歡漢江啦"
+     ],
+     [
+      2929.9,
+      2932.2,
+      "也更喜歡漢江"
+     ],
+     [
+      2932.2,
+      2936.2,
+      "氣氛很好，壓力好像都會飛走"
+     ],
+     [
+      2936.2,
+      2939.2,
+      "絕對只有加分，所以選漢江"
+     ],
+     [
+      2939.2,
+      2941.2,
+      "（PD）去漢江要叫什麼外送？"
+     ],
+     [
+      2941.2,
+      2945.3,
+      "（Oner）就……那幾位想吃的"
+     ]
+    ],
+    "callout": {
+     "text": "理由：喜歡漢江",
+     "at": 7.6,
+     "dur": 2.4,
+     "color": "FF6B6B",
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "volume": 2.0,
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 2970.8,
+    "end": 2982.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "現場：左 Doran 拿麥選世界五排、右 Peyz 低頭笑",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2971.2,
+      2973.2,
+      "（Doran）彈性積分第一好像也不錯"
+     ],
+     [
+      2973.2,
+      2976.6,
+      "Faker、Caps、Knight、APA"
+     ],
+     [
+      2977.2,
+      2981.4,
+      "還能學一點中路，應該會很好玩"
+     ]
+    ],
+    "callout": {
+     "text": "記住這句話",
+     "at": 6.6,
+     "dur": 2.2,
+     "color": "FF6B6B",
+     "y": 0.66
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 3001.2,
+    "end": 3014.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "現場：雙人 → Peyz 單人特寫、面無表情",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3001.2,
+      3002.2,
+      "（主持）Peyz 呢？"
+     ],
+     [
+      3002.2,
+      3005.2,
+      "（Peyz）我應該會去漢江"
+     ],
+     [
+      3006.2,
+      3007.2,
+      "（主持）Peyz 也喜歡漢江嗎？"
+     ],
+     [
+      3007.2,
+      3009.6,
+      "（Peyz）對，我喜歡漢江"
+     ],
+     [
+      3011.2,
+      3013.4,
+      "（主持）去漢江要吃什麼外送？"
+     ]
+    ],
+    "callout": {
+     "text": "Peyz",
+     "at": 2.6,
+     "dur": 2.2,
+     "color": "7FDBFF",
+     "y": 0.64
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 3014.0,
+    "end": 3021.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "Peyz 特寫：停頓、複讀 Oner 的答案、偷笑（留 0.9 秒）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3016.8,
+      3019.4,
+      "（Peyz）那幾位想吃的吧……"
+     ]
+    ],
+    "callout": {
+     "text": "跟 Oner 同一個答案",
+     "at": 3.0,
+     "dur": 2.4,
+     "color": "FF6B6B",
+     "y": 0.66
+    }
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 3021.0,
+    "end": 3034.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "現場全景：Doran 舉麥叛變 → 女主持笑趴桌 → 男主持指他",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3021.2,
+      3022.2,
+      "（主持）跟 Oner 一起去就好啦"
+     ],
+     [
+      3024.2,
+      3027.3,
+      "（Doran）那人數剛好，我也……"
+     ],
+     [
+      3028.1,
+      3029.3,
+      "（主持）人數哪裡剛好！"
+     ],
+     [
+      3029.3,
+      3030.3,
+      "還少一個人！"
+     ],
+     [
+      3031.2,
+      3034.0,
+      "還要再一個，要帶誰去？"
+     ]
+    ],
+    "callout": {
+     "text": "剛剛還說要學中路",
+     "at": 3.4,
+     "dur": 2.4,
+     "color": "FF6B6B",
+     "y": 0.7
+    },
+    "zoom": 1.3,
+    "focus_y": 0.45,
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 3034.0,
+    "end": 3049.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "cut",
+    "note": "現場全景：Doran 拉 Faker、全場大笑 → 切兩位主持（留 1.0 秒）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3034.2,
+      3036.2,
+      "（Doran）相赫哥……我們有交情嘛"
+     ],
+     [
+      3036.2,
+      3038.2,
+      "（主持）連 Faker 都拉進來！"
+     ],
+     [
+      3038.2,
+      3040.2,
+      "Faker、Oner，然後把 Keria 留下"
+     ],
+     [
+      3042.2,
+      3046.2,
+      "Keria 說要去吃炸雞嘛，叫他去那邊"
+     ],
+     [
+      3047.2,
+      3048.6,
+      "太好了！"
+     ]
+    ],
+    "callout": {
+     "text": "Keria：一個人去吃炸雞",
+     "at": 4.4,
+     "dur": 2.6,
+     "color": "FF6B6B",
+     "y": 0.7
+    },
+    "zoom": 1.3,
+    "focus_y": 0.45
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2618.6,
+    "end": 2627.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "flash",
+    "note": "Ep.59 現場大全景（靜音，旁白 #2）",
+    "source_text": "靜音（旁白）",
+    "callout": {
+     "text": "2025 年 8 月的節目",
+     "at": 2.0,
+     "dur": 2.8,
+     "color": null,
+     "y": 0.18
+    },
+    "mute": true,
+    "zoom": 1.3,
+    "focus_y": 0.45,
+    "fx": "zoomin",
+    "bgm": "funny/Sneaky Snitch",
+    "chapter": "為什麼隊友不想跟 Faker 打競技場？",
+    "say": "時間倒回2025年8月。Doran說，打競技場誰都可以，就是要避開Faker。",
+    "cover_subs": 0.32,
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 0.0
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2530.2,
+    "end": 2541.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "預錄 Doran（藍色電競房，左下現場子母畫面）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2530.4,
+      2532.4,
+      "（PD）競技場想跟哪位隊友一起打？"
+     ],
+     [
+      2532.4,
+      2536.9,
+      "（Doran）大家都可以，但相赫哥要避開一下"
+     ],
+     [
+      2536.9,
+      2540.9,
+      "（現場）咦？為什麼？"
+     ]
+    ],
+    "callout": {
+     "text": "Doran（當時 T1 上路）",
+     "at": 2.4,
+     "dur": 2.8,
+     "color": "7FDBFF",
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2541.0,
+    "end": 2545.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場全景：右側兩位主持出題、左 Oner 與 Faker",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2541.0,
+      2545.4,
+      "（主持）Doran 不想跟 Faker 打競技場的理由是？"
+     ]
+    ],
+    "zoom": 1.3,
+    "focus_y": 0.45
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2555.6,
+    "end": 2565.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場全景 → Faker 單人特寫拿麥搶答",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2555.9,
+      2558.9,
+      "（主持）Faker，你自己說！"
+     ],
+     [
+      2558.9,
+      2561.9,
+      "（Faker）因為我愛下指導棋！"
+     ],
+     [
+      2562.9,
+      2564.9,
+      "（主持）不對，但很接近！"
+     ]
+    ],
+    "callout": {
+     "text": "本人自爆：愛下指導棋",
+     "at": 3.6,
+     "dur": 2.4,
+     "color": "FF6B6B",
+     "y": 0.66
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2568.4,
+    "end": 2577.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場 Oner 單人特寫笑著搶答 → Faker 特寫",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2568.9,
+      2570.9,
+      "（主持）Oner，答案是？"
+     ],
+     [
+      2570.9,
+      2574.0,
+      "（Oner）一直怪隊友！"
+     ],
+     [
+      2574.9,
+      2576.9,
+      "（主持）正解！"
+     ]
+    ],
+    "callout": {
+     "text": "正解",
+     "at": 6.6,
+     "dur": 1.6,
+     "color": "official",
+     "y": 0.66
+    },
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 6.6
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2581.0,
+    "end": 2592.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "預錄 Doran 揭曉（原片下緣韓文字卡已霧化）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2581.2,
+      2586.5,
+      "（Doran）相赫哥老是怪別人，怪同隊的"
+     ],
+     [
+      2586.5,
+      2588.5,
+      "（PD）他是怎麼怪別人的？"
+     ],
+     [
+      2588.5,
+      2591.6,
+      "（Doran）明明是一起打爛，卻一直只怪我"
+     ]
+    ],
+    "cover_subs": 0.28,
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2594.4,
+    "end": 2604.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "預錄 Gumayusi（藍色電競房）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2594.5,
+      2596.5,
+      "（Gumayusi）相赫哥很愛下指導棋"
+     ],
+     [
+      2597.5,
+      2600.5,
+      "「這隻英雄就該選這個增幅」"
+     ],
+     [
+      2600.5,
+      2602.5,
+      "「這件裝備就該出」"
+     ],
+     [
+      2602.5,
+      2604.4,
+      "很常這樣指導"
+     ]
+    ],
+    "callout": {
+     "text": "Gumayusi（當時 T1 下路）",
+     "at": 0.3,
+     "dur": 2.8,
+     "color": "7FDBFF",
+     "y": 0.62
+    },
+    "cover_subs": 0.28
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2604.4,
+    "end": 2616.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "預錄 Keria → 2614 插入 Oner 拍臉的參考畫面",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2604.5,
+      2608.5,
+      "（Keria）Oner 雙排競技場時也很雙標"
+     ],
+     [
+      2608.5,
+      2611.5,
+      "覺得自己沒打好，就先放大音量"
+     ],
+     [
+      2611.5,
+      2614.4,
+      "覺得大聲的人比較有利"
+     ],
+     [
+      2614.4,
+      2616.3,
+      "馬上開始搞政治"
+     ]
+    ],
+    "callout": {
+     "text": "Keria",
+     "at": 0.3,
+     "dur": 2.0,
+     "color": "7FDBFF",
+     "y": 0.62
+    },
+    "cover_subs": 0.28
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2627.4,
+    "end": 2648.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場雙人：左 Oner、右 Faker 拿麥 → 全景（留 1.0 秒）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2627.5,
+      2631.5,
+      "（主持）Faker 以後還想跟 Doran 一起打嗎？"
+     ],
+     [
+      2631.5,
+      2634.5,
+      "（Faker）我不想跟 Doran 打"
+     ],
+     [
+      2634.5,
+      2637.5,
+      "跟 Doran 一起打，勝率太差了"
+     ],
+     [
+      2637.5,
+      2639.5,
+      "結果也不好"
+     ],
+     [
+      2639.5,
+      2642.5,
+      "（主持）還以為 Faker 不會怪別人"
+     ],
+     [
+      2642.5,
+      2644.5,
+      "結果也在怪別人！"
+     ],
+     [
+      2644.5,
+      2646.4,
+      "（Faker）是我的錯"
+     ]
+    ],
+    "callout": {
+     "text": "秒認錯",
+     "at": 17.3,
+     "dur": 1.8,
+     "color": "official",
+     "y": 0.7
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2923.8,
+    "end": 2931.5,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "flash",
+    "note": "Ep.59 現場大全景（靜音，旁白 #3）",
+    "source_text": "靜音（旁白）",
+    "callout": {
+     "text": "Faker 遲到聽證會",
+     "at": 0.4,
+     "dur": 2.8,
+     "color": null,
+     "y": 0.18
+    },
+    "mute": true,
+    "zoom": 1.3,
+    "focus_y": 0.45,
+    "fx": "zoomin",
+    "bgm": "funny/Fluffing a Duck",
+    "chapter": "Faker 遲到的理由，到底有多扯？",
+    "say": "嫌完隊友還沒完。壓軸是Faker的遲到紀錄，Oner說，理由大概有十六種。",
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 0.0
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2842.3,
+    "end": 2846.5,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "預錄 Doran（藍色電競房）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2842.5,
+      2846.5,
+      "（Doran）我們只要遲到，黑板上就會記次數"
+     ]
+    ],
+    "callout": {
+     "text": "Doran（當時 T1 上路）",
+     "at": 0.3,
+     "dur": 2.8,
+     "color": "7FDBFF",
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2846.5,
+    "end": 2859.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "2848 官方黑板圖卡：紅色箭頭往上、Faker 頭像（매일 고점을 갱신하는 Faker의 지각 횟수）→ Doran",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2846.5,
+      2850.5,
+      "相赫哥的遲到圖表超誇張"
+     ],
+     [
+      2850.5,
+      2853.0,
+      "（PD）相赫哥會說自己為什麼遲到嗎？"
+     ],
+     [
+      2853.0,
+      2855.5,
+      "（Doran）好像就……單純遲到！"
+     ],
+     [
+      2855.5,
+      2859.5,
+      "可能個性太從容，悠哉悠哉就遲到了"
+     ]
+    ],
+    "callout": {
+     "text": "遲到次數：天天創新高",
+     "at": 1.6,
+     "dur": 2.6,
+     "color": "FF6B6B",
+     "y": 0.62
+    },
+    "cover_subs": 0.28
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2866.4,
+    "end": 2877.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "預錄 Gumayusi（藍色電競房）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2866.5,
+      2870.5,
+      "（Gumayusi）抓剛好的時間出門，完全不考慮變數"
+     ],
+     [
+      2870.5,
+      2874.0,
+      "給人一種「晚到也無所謂」的感覺"
+     ],
+     [
+      2874.0,
+      2877.5,
+      "讓我覺得，這個人對遲到毫無顧忌"
+     ]
+    ],
+    "callout": {
+     "text": "Gumayusi（當時 T1 下路）",
+     "at": 0.3,
+     "dur": 2.8,
+     "color": "7FDBFF",
+     "y": 0.48
+    },
+    "cover_subs": 0.28
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2900.3,
+    "end": 2908.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場 Oner 單人特寫拿麥作答（題目：Keria 聽過最扯的 Faker 遲到理由）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2900.5,
+      2904.5,
+      "（Oner）前一天吃了火鍋"
+     ],
+     [
+      2904.5,
+      2908.4,
+      "很多人都拿「火鍋問題」當理由遲到"
+     ]
+    ],
+    "callout": {
+     "text": "題目：最扯的遲到理由？",
+     "at": 0.2,
+     "dur": 2.6,
+     "color": null,
+     "y": 0.66
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2908.4,
+    "end": 2917.2,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "Oner 特寫 → 男主持驚呼 → 全景",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2908.5,
+      2911.5,
+      "「因為火鍋遲到」"
+     ],
+     [
+      2911.5,
+      2913.5,
+      "（主持）正解！"
+     ],
+     [
+      2913.5,
+      2917.2,
+      "這你怎麼猜到的？"
+     ]
+    ],
+    "callout": {
+     "text": "正解",
+     "at": 3.1,
+     "dur": 1.6,
+     "color": "official",
+     "y": 0.7
+    },
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 3.1
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2917.2,
+    "end": 2923.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場全景：Oner 淡定補刀",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2917.4,
+      2919.9,
+      "（Oner）其實除了這個，還有大概 16 種"
+     ],
+     [
+      2919.9,
+      2922.4,
+      "大概能講 30 分鐘……"
+     ]
+    ],
+    "callout": {
+     "text": "還有大約 16 種",
+     "at": 2.4,
+     "dur": 2.4,
+     "color": "FF6B6B",
+     "y": 0.7
+    },
+    "zoom": 1.3,
+    "focus_y": 0.45
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2935.8,
+    "end": 2949.3,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "預錄 Keria 揭曉（答案卡 A. 어제 훠궈 먹어서）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2936.1,
+      2938.1,
+      "（Keria）「昨晚吃了海底撈」"
+     ],
+     [
+      2938.1,
+      2940.1,
+      "「昨晚吃海底撈，肚子痛」"
+     ],
+     [
+      2940.1,
+      2943.1,
+      "前一天吃海底撈的狀況好像蠻多的"
+     ],
+     [
+      2943.1,
+      2947.1,
+      "我是就算肚子痛，也會到公司再解決"
+     ],
+     [
+      2947.1,
+      2949.1,
+      "所以會盡量忍著出門"
+     ]
+    ],
+    "callout": {
+     "text": "答案：前一天吃火鍋",
+     "at": 0.6,
+     "dur": 2.4,
+     "color": null,
+     "y": 0.62
+    },
+    "cover_subs": 0.28,
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 2955.0,
+    "end": 2967.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "預錄 Gumayusi 賊笑 → 2965 現場全景",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      2955.1,
+      2958.1,
+      "（Gumayusi）人真的不會輕易改變"
+     ],
+     [
+      2958.1,
+      2962.1,
+      "我也沒什麼好說的，倒不如多遲到一點"
+     ],
+     [
+      2962.1,
+      2965.1,
+      "讓我們去吃點好吃的吧"
+     ],
+     [
+      2965.1,
+      2967.1,
+      "（主持）啊，因為有遲到罰金！"
+     ]
+    ],
+    "callout": {
+     "text": "罰金拿來聚餐",
+     "at": 7.2,
+     "dur": 2.2,
+     "color": "FF6B6B",
+     "y": 0.62
+    },
+    "cover_subs": 0.28
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3006.0,
+    "end": 3024.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場全景 → Faker 單人特寫一本正經（留 0.5 秒）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3006.0,
+      3009.6,
+      "（主持）Faker 說吃火鍋才遲到"
+     ],
+     [
+      3009.6,
+      3013.2,
+      "是因為前一天吃太辣嗎？"
+     ],
+     [
+      3013.4,
+      3018.0,
+      "（Faker）以前是有那樣遲到過"
+     ],
+     [
+      3018.0,
+      3019.7,
+      "最近腸胃比較強壯了"
+     ],
+     [
+      3020.1,
+      3023.9,
+      "不太會那樣了"
+     ]
+    ],
+    "callout": {
+     "text": "腸胃變強壯了",
+     "at": 12.2,
+     "dur": 2.2,
+     "color": null,
+     "y": 0.68
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3036.7,
+    "end": 3046.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場 Oner 單人特寫、抓耳朵（主持剛問：16 種裡挑最印象深刻的一個）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3036.9,
+      3041.5,
+      "（Oner）我們群組公告會寫"
+     ],
+     [
+      3041.5,
+      3046.4,
+      "「幾點前集合」"
+     ]
+    ],
+    "callout": {
+     "text": "16 種裡挑 1 種",
+     "at": 0.3,
+     "dur": 2.4,
+     "color": null,
+     "y": 0.66
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3046.4,
+    "end": 3051.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "Oner 特寫",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3046.5,
+      3049.0,
+      "結果說「沒看到」"
+     ],
+     [
+      3049.0,
+      3051.0,
+      "「沒看到？」這種也有"
+     ]
+    ],
+    "callout": {
+     "text": "理由①：沒看到公告",
+     "at": 0.2,
+     "dur": 2.4,
+     "color": "FF6B6B",
+     "y": 0.64
+    }
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3051.0,
+    "end": 3060.0,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "Oner 特寫 → 3058 笑",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3051.1,
+      3054.5,
+      "不然就是，我們總部只有一台電梯"
+     ],
+     [
+      3054.5,
+      3057.9,
+      "說電梯太慢，所以遲到"
+     ],
+     [
+      3057.9,
+      3060.0,
+      "「電梯一直停」……"
+     ]
+    ],
+    "callout": {
+     "text": "理由②：總部只有一台電梯",
+     "at": 0.3,
+     "dur": 2.6,
+     "color": "FF6B6B",
+     "y": 0.64
+    }
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3060.0,
+    "end": 3070.4,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場雙人：左 Oner 大笑、右 Faker 轉頭看他（留 1.0 秒）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3060.0,
+      3062.5,
+      "原來有這種變數"
+     ],
+     [
+      3062.5,
+      3067.4,
+      "大概是這些……全講出來好像會有點麻煩"
+     ],
+     [
+      3067.4,
+      3069.4,
+      "（主持）我們也就聽到這裡！"
+     ]
+    ],
+    "callout": {
+     "text": "Faker 就坐在旁邊",
+     "at": 2.0,
+     "dur": 2.4,
+     "color": null,
+     "y": 0.7
+    }
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3228.0,
+    "end": 3237.2,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "現場雙人 → Faker 單人特寫苦笑",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3228.0,
+      3230.8,
+      "（主持）Faker 選手覺得今天怎麼樣？"
+     ],
+     [
+      3230.8,
+      3232.5,
+      "（Faker）今天感覺像在開聽證會"
+     ],
+     [
+      3232.5,
+      3233.5,
+      "（主持）聽證會？"
+     ],
+     [
+      3233.5,
+      3237.0,
+      "因為最後的電梯、遲到這些話題"
+     ]
+    ],
+    "callout": {
+     "text": "聽證會",
+     "at": 3.0,
+     "dur": 2.0,
+     "color": "FF6B6B",
+     "y": 0.68
+    },
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": -0.2
+     }
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3265.6,
+    "end": 3274.8,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "Faker 單人特寫向粉絲保證 → 低頭 → 微笑（留 0.8 秒）",
+    "source_text": "見 subs",
+    "subs": [
+     [
+      3266.0,
+      3269.5,
+      "（Faker）以後不會再遲到了"
+     ],
+     [
+      3269.5,
+      3273.0,
+      "會認真努力的"
+     ],
+     [
+      3273.0,
+      3274.0,
+      "謝謝大家"
+     ]
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=P6XNKpeJQvs",
+    "start": 3026.0,
+    "end": 3030.6,
+    "credit": "LCK 官方節目 LoLLy night Ep.71（2026-05 播出）",
+    "transition": "flash",
+    "note": "Ep.71 現場全景：女主持笑趴桌（靜音，旁白 #4）",
+    "source_text": "靜音（旁白）",
+    "callout": {
+     "text": "A 炸雞｜B 漢江｜C 聽證會",
+     "at": 0.3,
+     "dur": 4.2,
+     "color": null,
+     "y": 0.18
+    },
+    "mute": true,
+    "zoom": 1.3,
+    "focus_y": 0.45,
+    "bgm": "upbeat/Life of Riley",
+    "chapter": "你最愛哪一段？留言投票",
+    "say": "三段裡你最愛哪一段？留言告訴我：A炸雞、B漢江、C聽證會。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ECnI3TT9jYA",
+    "start": 3064.0,
+    "end": 3068.8,
+    "credit": "LCK 官方節目 LoLLy night Ep.59（2025-08 播出）",
+    "transition": "cut",
+    "note": "Ep.59 現場雙人：Oner 大笑、Faker 轉頭（靜音，旁白續）",
+    "source_text": "靜音（旁白）",
+    "callout": {
+     "text": "留言投一票",
+     "at": 0.3,
+     "dur": 4.2,
+     "color": null,
+     "y": 0.18
+    },
+    "mute": true
+   },
+   {
+    "url": "assets/outro/bear_outro_16x9.mp4",
+    "start": 0,
+    "end": 8.0,
+    "transition": "cut",
+    "mute": false,
+    "volume": 0.6,
+    "bgm": "none",
+    "credit": "",
+    "note": "固定 8 秒熊熊片尾（Studio 片尾畫面放 2 支影片＋訂閱）",
+    "source_text": "片尾自帶音效"
+   }
+  ]
+ }
+]

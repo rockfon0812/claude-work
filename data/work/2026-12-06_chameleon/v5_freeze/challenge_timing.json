@@ -1,0 +1,67 @@
+{
+  "fz03": {
+    "file": "data/work/2026-12-06_chameleon/v5_freeze/fz03_farm_cow.mp4",
+    "dur": 9.61,
+    "timing": {
+      "t3": 3.028791,
+      "t2": 3.672708,
+      "t1": 4.203041000000001,
+      "one_end": 4.354541000000001,
+      "ans_start": 5.263625,
+      "say_end": 7.195457,
+      "reveal": 4.809
+    }
+  },
+  "fz02": {
+    "file": "data/work/2026-12-06_chameleon/v5_freeze/fz02_curtain.mp4",
+    "dur": 10.8,
+    "timing": {
+      "t3": 4.237500000000001,
+      "t2": 4.875,
+      "t1": 5.4,
+      "one_end": 5.550000000000001,
+      "ans_start": 6.45,
+      "say_end": 7.9375,
+      "reveal": 6.0
+    }
+  },
+  "fz01": {
+    "file": "data/work/2026-12-06_chameleon/v5_freeze/fz01_steak.mp4",
+    "dur": 10.79,
+    "timing": {
+      "t3": 4.2250000000000005,
+      "t2": 4.862500000000001,
+      "t1": 5.3875,
+      "one_end": 5.5375000000000005,
+      "ans_start": 6.4375,
+      "say_end": 8.0625,
+      "reveal": 5.988
+    }
+  },
+  "fz04": {
+    "file": "data/work/2026-12-06_chameleon/v5_freeze/fz04_robot.mp4",
+    "dur": 10.21,
+    "timing": {
+      "t3": 3.65,
+      "t2": 4.2875000000000005,
+      "t1": 4.8125,
+      "one_end": 4.9625,
+      "ans_start": 5.862500000000001,
+      "say_end": 7.562500000000001,
+      "reveal": 5.413
+    }
+  },
+  "fz05": {
+    "file": "data/work/2026-12-06_chameleon/v5_freeze/fz05_cat.mp4",
+    "dur": 10.43,
+    "timing": {
+      "t3": 3.8625,
+      "t2": 4.5,
+      "t1": 5.025,
+      "one_end": 5.175000000000001,
+      "ans_start": 6.075,
+      "say_end": 7.65,
+      "reveal": 5.625
+    }
+  }
+}

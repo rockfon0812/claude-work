@@ -1,0 +1,284 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+10%",
+    "loop": true,
+    "title": "LPL轉會大地震|四大豪門全洗牌",
+    "title_anim": false,
+    "url": "data/cache/lpl2027_offseason/blg_final_teaser.mp4",
+    "id": "local:lpl2027_offseason_97k_v1",
+    "credit": "LoL Esports／Liquipedia／DPM.LOL／直播吧／新浪電競",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.92,
+    "auto_sfx": false,
+    "emphasis": [
+      "出大事了",
+      "LPL",
+      "競拍",
+      "奢侈稅",
+      "BLG",
+      "世界冠軍",
+      "Viper",
+      "TES",
+      "JackeyLove",
+      "AL",
+      "JDG",
+      "iG",
+      "仁川雙核",
+      "Tarzan",
+      "Creme",
+      "戰國時代",
+      "官方",
+      "報導"
+    ],
+    "yt_title": "LPL轉會大地震！取消競拍廢除奢侈稅，BLG、TES、iG、JDG四大豪門誰最賺？ #Shorts #LOL #LPL",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LPL",
+      "LPL轉會期",
+      "BLG",
+      "TES",
+      "JackeyLove",
+      "iG",
+      "TheShy",
+      "Rookie",
+      "JDG"
+    ],
+    "description": "【LPL 2027 轉會期規則大地震】出大事了！2026年11月底 LPL 冬季轉會期先爆重大規則改革，四大豪門陣容全面洗牌！\n1. 【報導】規則大改：多家陸媒爆料 LPL 取消競拍機制與奢侈稅，改推選手最高最低薪資區間，並增設成績排名掛鉤獎金池！\n2. 【官方／報導】BLG：剛奪下 S16 世界冠軍終結五年荒，核心中野 Xun 與 Knight 合約鎖到 2027，但冠軍 AD Viper 傳出返韓，新下路成最大懸念！\n3. 【報導／爆料】TES：效力六年的王牌 JackeyLove 罕見成為自由身，傳出 AL 與 JDG 都在積極搶人，阿水本人表態打或休仍在考慮！\n4. 【官方／報導／爆料】iG 與 JDG：靠仁川雙核殺進四強的 iG 只差下路拼圖；JDG 則傳出砸重金鎖定 Tarzan 與 Creme 重組新銀河艦！\nBLG、TES、iG、JDG 四大豪門正面交鋒，2027 年你最看好誰稱霸 LPL？趕快在留言區投票，訂閱熊博士第一時間追最新官宣！\n\n【事實出處】\n- LPL 規則改革報導（直播吧 / 新浪電競 2026-11-25）：https://news.zhibo8.com/\n- BLG 2026 世界冠軍與合約追蹤（Liquipedia / DPM.LOL）：https://liquipedia.net/leagueoflegends/World_Championship/2026\n- JackeyLove 動向報導（新浪電競 / 巴哈姆特）：https://sports.sina.cn/\n- iG / JDG 2027 陣容追蹤（Hotspawn / DPM.LOL）：https://www.hotspawn.com/\n（旁白為 AI 語音；所有未官宣消息均清楚標註【報導】或【爆料】。）",
+    "design": "完整套用本頻道歷史第 1 名 97,424 觀看爆款（dCya-bvE0co）技術公式於全新未重複的 2026-11-26 LPL 轉會期規則與四大豪門洗牌題材：classic 全程雙行白黃懸念頂標＋zh-CN-YunyangNeural(+10%) 權威快報聲線＋0.0s boom 重擊開場＋Crossing the Chasm 推進配樂＋10 段快切『綠黃紅分級資訊卡 ↔ 官方2026世界賽實拍選手特寫』＋全程硬切零閃頻＋中段訂閱微跳字引導＋片尾四選一投票無縫循環。",
+    "facts": [
+      {
+        "level": "report",
+        "text": "2026-11-25 多家陸媒報導 LPL 2027 冬季轉會期取消競拍機制與奢侈稅，改推選手最高最低薪資區間與成績掛鉤獎金池",
+        "url": "https://news.zhibo8.com/"
+      },
+      {
+        "level": "official",
+        "text": "BLG 擊敗 GEN 奪得 2026 世界賽冠軍，核心 Xun 與 Knight 合約簽至 2027；報導指 Viper 返韓使下路成懸念",
+        "url": "https://liquipedia.net/leagueoflegends/World_Championship/2026"
+      },
+      {
+        "level": "report",
+        "text": "TES AD JackeyLove 合約到期進入自由市場，傳出 AL 與 JDG 積極接觸，本人表態打或休仍在考慮",
+        "url": "https://sports.sina.cn/"
+      },
+      {
+        "level": "rumor",
+        "text": "iG 憑藉 TheShy 與 Rookie 殺入 2026 世界賽四強，下路拼圖待定；JDG 傳出鎖定 Tarzan 與 Creme 重組",
+        "url": "https://www.hotspawn.com/"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/cache/lpl2027_offseason/blg_final_teaser.mp4",
+        "start": 0.0,
+        "end": 6.0,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube @LoL Esports（官方）",
+        "mute": true,
+        "fx": "zoomin",
+        "say": "出大事了！LPL轉會期規則突然大地震，四大豪門名單全要洗牌！",
+        "callout": {
+          "text": "LPL規則先炸鍋",
+          "at": 0.2,
+          "dur": 1.8,
+          "color": "report",
+          "y": 0.8
+        },
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.0
+          }
+        ],
+        "note": "2026世界賽獎盃與BLG選手特寫開場",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-29_lpl/c1_lpl_rules.png",
+        "seconds": 7.2,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "多家媒體報導，LPL直接取消競拍與奢侈稅，改推選手薪資區間和成績獎金池。",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
+        "note": "自製直式數據卡：LPL 規則大地震",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "image": "data/cards/2026-11-29_lpl/c2_blg_champ.png",
+        "seconds": 5.5,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "先看第一隊，剛奪世界冠軍的BLG，核心中野合約鎖到2027，但冠軍下路Viper傳出返回韓國，新搭檔成最大懸念。",
+        "callout": {
+          "text": "冠軍班底拆夥?",
+          "at": 0.2,
+          "dur": 1.8,
+          "color": "report",
+          "y": 0.8
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "note": "自製直式數據卡：第一隊 BLG 衛冕軍",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "data/cache/lpl2027_offseason/knockout_teaser.mp4",
+        "start": 163.5,
+        "end": 168.3,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube @LoL Esports（官方）",
+        "mute": true,
+        "note": "BLG 世界賽主場大螢幕與選手實拍（承接 BLG 旁白）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-29_lpl/c3_tes_jkl.png",
+        "seconds": 5.2,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "第二隊看TES，效力六年的王牌JackeyLove罕見進入自由市場，傳出AL跟JDG都在搶人，阿水則表態還在考慮。",
+        "callout": {
+          "text": "阿水真要離隊?",
+          "at": 0.2,
+          "dur": 1.8,
+          "color": "rumor",
+          "y": 0.8
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "note": "自製直式數據卡：第二隊 TES 阿水去留",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "data/cache/lpl2027_offseason/knockout_teaser.mp4",
+        "start": 89.0,
+        "end": 94.0,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube @LoL Esports（官方）",
+        "mute": true,
+        "note": "JackeyLove 背影登場特寫（承接 TES 旁白）",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-29_lpl/c4_ig_jdg.png",
+        "seconds": 5.5,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "第三第四隊更刺激，靠仁川雙核殺進四強的iG只差下路拼圖；JDG也傳出鎖定Tarzan跟Creme重組新陣。",
+        "callout": {
+          "text": "訂閱追LPL官宣",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.8
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "note": "自製直式數據卡：第三四隊 iG 與 JDG（含中段訂閱微引導）",
+        "source_text": "無（自製卡）"
+      },
+      {
+        "url": "data/cache/lpl2027_offseason/semis_teaser.mp4",
+        "start": 157.5,
+        "end": 162.5,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube @LoL Esports（官方）",
+        "mute": true,
+        "note": "iG 選手舞台擁抱慶祝特寫（承接 iG/JDG 旁白）",
+        "source_text": "原音靜音"
+      },
+      {
+        "url": "data/cache/lpl2027_offseason/knockout_teaser.mp4",
+        "start": 209.5,
+        "end": 214.7,
+        "transition": "cut",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "credit": "YouTube @LoL Esports（官方）",
+        "mute": true,
+        "fx": "zoomin",
+        "say": "規則大改加上大牌洗牌，明年LPL直接進入戰國時代。",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          }
+        ],
+        "note": "世界賽冠軍獎盃旋轉特寫",
+        "source_text": "原音靜音"
+      },
+      {
+        "image": "data/cards/2026-11-29_lpl/c5_lpl_vote.png",
+        "seconds": 7.6,
+        "transition": "cut",
+        "fx": "zoomin",
+        "say": "BLG、TES、iG、JDG，明年誰最強？留言告訴我，難怪全網都在喊，",
+        "callout": {
+          "text": "留言投出你看好誰",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.8
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          },
+          {
+            "name": "ding",
+            "at": 0.25
+          }
+        ],
+        "note": "片尾 4 選 1 投票卡 + 無縫循環收尾",
+        "source_text": "無（自製卡）"
+      }
+    ]
+  }
+]

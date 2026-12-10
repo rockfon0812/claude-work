@@ -1,0 +1,403 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "rounded",
+    "sub_size": 68,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "鬼臉突襲當場抱頭|Keria恐怖遊戲尖叫",
+    "title_anim": false,
+    "id": "youtube:DAX2vJ15Fps@1520.6_v3a",
+    "url": "data/work/keria_pacify/stack/a_pack.mkv",
+    "credit": "2026-11-30 Keria 直播（SOOP）｜YouTube 轉載",
+    "layout": "fit",
+    "zoom": 1.0,
+    "focus": 0.5,
+    "cover_subs": 0.0,
+    "bgm": "funny/Fluffing a Duck",
+    "bgm_volume": 0.95,
+    "orig_volume": 1.0,
+    "auto_sfx": false,
+    "yt_title": "鬼臉直接貼臉！Keria 拉隊友玩《Pacify》當場抱頭尖叫，通關後狂喊全身汗想洗澡 #Shorts",
+    "description": "2026 年 11 月 30 日 Keria 開直播（SOOP），在 3 人房間與隊友一起挑戰合作恐怖遊戲《Pacify》（直播中他多次喊 Wooje 與 Suhwan）。\n\n一開場門打不開、四處喊 Wooje 找人，結果先被抱著娃娃衝出來的隊友嚇到大尖叫；接著白衣鬼撲進臥室、他才剛說完「這遊戲也太簡單了吧？」，幾秒後鬼就抓走隊友變成娃娃；逃跑途中自己也兩度遭遇鬼臉滿版跳臉，當場雙手抱頭、摀耳後仰笑出來。最後終於打倒鬼通關，他雙臂遮臉喊「頭超痛」，問「是不是可以不用再玩了？」，直呼全身流汗、滑鼠都是汗，真的好想洗澡。\n\n原出處：2026-11-30 Keria 直播（SOOP）｜YouTube 새벽 오브 轉載\nhttps://www.youtube.com/watch?v=DAX2vJ15Fps\n開頭與結尾各 1 句旁白為 AI 語音，中段保留直播原聲並依韓文原話翻譯繁中字幕。版權風險：中。資訊截至 2026-12-02。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "Keria",
+      "Zeus",
+      "Peyz",
+      "Pacify",
+      "恐怖遊戲"
+    ],
+    "design": "A 組風格設計：look classic（霧化背景＋上方白／黃描邊常駐大標，title_anim false 保護無縫循環）＋源泉圓體粗 rounded 68px 白字黑框無黑底字幕（與同批 g01 的 meme＋huninn＋開頭句型三項全換）。配樂採 funny/Fluffing a Duck（CC BY 4.0，bgm_volume 0.95，原聲段 sidechain 自動壓低，linear loudnorm -14 LUFS）。素材全部來自 data/work/keria_pacify/stack/ 直式上下分割檔（上遊戲無燒錄英文字幕、下放大 Keria 視訊框）；為避開 tools/make_short.py L1237–1243 多檔同區間 subs 只對應首段之限制且不修改工具程式，將所選 stack 檔以每段 15 秒整秒槽無損串接為 a_pack.mkv。開頭（≤3s）與結尾各 1 句 Yunxi 短旁白，中段 19 個原聲段皆以 clipsheet.json 聲音時間戳對齊韓文原話與繁中字幕；跳字置於 y=0.35 避開紅條與人臉；白閃 3 次（首次見鬼、立 Flag 後鬼抓隊友、二度鬼臉貼臉），結尾奔向房門無縫循環接回首格鬼臉跳出。",
+    "cover": {
+      "image": "data/cards/2026-12-02_keria_v3a/cover_src.png",
+      "focus": 0.5,
+      "focus_y": 0.5,
+      "lift": 0.0,
+      "cover_subs": 0.0,
+      "text": "鬼臉貼臉！|Keria抱頭",
+      "tag": "T1 直播",
+      "tag_color": "report"
+    },
+    "emphasis": [
+      "Keria",
+      "Wooje",
+      "Suhwan",
+      "打不開",
+      "尖叫",
+      "手汗",
+      "超可怕",
+      "冒汗",
+      "太簡單",
+      "娃娃",
+      "膚色娃娃",
+      "鬼死了",
+      "頭超痛",
+      "不用再玩",
+      "流汗",
+      "洗澡"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "report",
+        "text": "2026-11-30 Keria 於 SOOP 直播合作恐怖遊戲《Pacify》（遊戲大廳顯示 3/3 名玩家），直播中喊出 우제야（Wooje＝Zeus 本名）與 수환아（Suhwan＝Peyz 本名）；YouTube 頻道 새벽 오브 轉載完整版（2872 秒），Discord 語音頻道另可見 Oner Stream（狀態為 PUBG），聽不出說話者之隊友語音一律標「隊友」",
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "所有台詞與事件均依原片韓文語音聽寫（listen.py + faster-whisper medium + 能量曲線 + 0.125s 嘴型核對）定位，見 data/work/keria_pacify/clipsheet.json：1520.6s 首次鬼臉跳出→0.3s 內 Keria 雙手抱頭摀耳後仰笑；587.3s 第一次尖叫係隊友抱娃娃衝出；629.0s 白衣鬼撲進臥室；1383.25s 說這遊戲也太簡單→5.6s 後 1391.0s 鬼抓走隊友變娃娃；1468.0s 聽說給鬼膚色娃娃；2577.3s 第二次鬼臉跳出抱頭；2653.3s 鬼死了；2723.6–2728.45s 贏了／頭超痛；2757.25s 是不是可以不用再玩了；2768.4–2775.45s 全身流汗滑鼠都是汗／真的好想洗澡",
+        "url": "https://www.youtube.com/watch?v=DAX2vJ15Fps"
+      }
+    ],
+    "segments": [
+      {
+        "start": 1.00,
+        "end": 3.60,
+        "mute": true,
+        "fx": "zoomin",
+        "transition": "cut",
+        "say": "鬼臉突襲，Keria當場抱頭！",
+        "note": "m14 (orig 1520.65–1523.15s)：首格即鬼臉滿版貼臉，0.3s 內 Keria 雙手抱頭、摀耳張嘴再後仰笑出來（開頭旁白靜音）",
+        "source_text": "（無台詞：1520.6s 鬼臉跳臉＋Keria 抱頭摀耳反應）",
+        "sfx": [
+          { "name": "pop", "at": 0.0 },
+          { "name": "boom", "at": 0.05 }
+        ]
+      },
+      {
+        "start": 15.70,
+        "end": 18.00,
+        "mute": false,
+        "volume": 0.90,
+        "transition": "cut",
+        "note": "m01 (orig 574.50–576.80s)：暗走廊正對木門，Keria 急喊門怎麼打不開",
+        "source_text": "야 왜 안 열려 이거? 야 왜 안 열려?",
+        "callout": {
+          "text": "《Pacify》三人開局",
+          "at": 0.15,
+          "dur": 1.9,
+          "color": "official",
+          "y": 0.35
+        },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.15 }
+        ]
+      },
+      {
+        "start": 30.75,
+        "end": 34.10,
+        "mute": false,
+        "volume": 1.05,
+        "transition": "cut",
+        "note": "m02 (orig 581.55–584.90s)：暗走廊與樓梯找人，Keria 喊 Wooje，戴帽隊友走下樓梯",
+        "source_text": "어? 야, 우제야! … 어? 어딨어? … 어, 여기 있다"
+      },
+      {
+        "start": 45.75,
+        "end": 50.55,
+        "mute": false,
+        "volume": 0.68,
+        "transition": "cut",
+        "note": "m03 (orig 585.35–590.15s)：戴帽隊友抱著娃娃從暗門衝出來（不是鬼），Keria 張大嘴狂叫轉身跑",
+        "source_text": "뭐야?! 뭐야?! 뭐야?! 왜, 왜, 왜 — (비명)",
+        "callout": {
+          "text": "是隊友衝出來！",
+          "at": 1.80,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.35
+        },
+        "sfx": [
+          { "name": "ding", "at": 1.80 }
+        ]
+      },
+      {
+        "start": 60.70,
+        "end": 62.55,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "cut",
+        "note": "m04 (orig 610.20–612.05s)：閣樓轉下樓，Keria 表情緊繃說手汗好多",
+        "source_text": "아, 손에 땀이 너무 나"
+      },
+      {
+        "start": 75.70,
+        "end": 77.65,
+        "mute": false,
+        "volume": 1.20,
+        "transition": "cut",
+        "note": "m05 (orig 623.00–624.95s)：臥室床邊娃娃，Keria 皺眉喊 Suhwan 怎麼辦",
+        "source_text": "야 어떡해… 수환아 어떡해?"
+      },
+      {
+        "start": 90.75,
+        "end": 94.85,
+        "mute": false,
+        "volume": 0.68,
+        "fx": "zoomin",
+        "transition": "flash",
+        "note": "m06 (orig 627.85–631.95s)：白閃 #1；629.0s 長髮白衣鬼從左撲進臥室，Keria 整個人往右後方一彈張大嘴尖叫",
+        "source_text": "야 옆에… 문이… — 으아아아! (비명)",
+        "callout": {
+          "text": "白衣鬼撲進來！",
+          "at": 1.15,
+          "dur": 2.2,
+          "color": "rumor",
+          "y": 0.35
+        },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "boom", "at": 1.15 }
+        ]
+      },
+      {
+        "start": 105.80,
+        "end": 108.00,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "note": "m07 (orig 1052.80–1055.00s)：黑白格地板房間，Keria 睜大眼說真的超可怕、找 Suhwan",
+        "source_text": "와 진짜 개무서워… 수환아 어디야?"
+      },
+      {
+        "start": 120.70,
+        "end": 123.35,
+        "mute": false,
+        "volume": 1.20,
+        "transition": "cut",
+        "note": "m08 (orig 1149.50–1152.15s)：樓梯上 Keria 扯衣領喊全身冒汗，隨即摘下耳機起身離開鏡頭",
+        "source_text": "와, 나 진짜 온몸에 땀이 나",
+        "callout": {
+          "text": "直接起身離開",
+          "at": 1.65,
+          "dur": 0.95,
+          "color": "report",
+          "y": 0.35
+        }
+      },
+      {
+        "start": 135.80,
+        "end": 138.15,
+        "mute": false,
+        "volume": 1.20,
+        "transition": "cut",
+        "note": "m09 (orig 1383.10–1385.45s)：地下室焚化爐前，Keria 輕鬆笑說這遊戲也太簡單了吧",
+        "source_text": "와… 근데 이거 너무 쉬운데, 게임이?",
+        "callout": {
+          "text": "話不能說太滿",
+          "at": 0.20,
+          "dur": 1.9,
+          "color": "report",
+          "y": 0.35
+        },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.20 }
+        ]
+      },
+      {
+        "start": 150.95,
+        "end": 155.35,
+        "mute": false,
+        "volume": 0.68,
+        "fx": "zoomin",
+        "transition": "flash",
+        "note": "m10 (orig 1390.75–1395.15s)：白閃 #2；5.6 秒後鬼從左側撲抓隊友，Keria 睜大眼張最大嘴狂叫往樓梯逃",
+        "source_text": "야야야야—! (비명)",
+        "callout": {
+          "text": "話才剛說完…",
+          "at": 0.20,
+          "dur": 2.2,
+          "color": "rumor",
+          "y": 0.35
+        },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "boom", "at": 0.15 }
+        ]
+      },
+      {
+        "start": 165.70,
+        "end": 167.20,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "note": "m11 (orig 1407.10–1408.60s)：一樓走廊黑白格地板小娃娃，Keria 閉嘴看螢幕，不確定身分的隊友喊變成娃娃了",
+        "source_text": "나 인형 됐어, 아—"
+      },
+      {
+        "start": 180.55,
+        "end": 182.65,
+        "mute": false,
+        "volume": 1.20,
+        "transition": "cut",
+        "note": "m12 (orig 1467.85–1469.95s)：二樓走廊，Keria 轉述聽說把膚色娃娃給鬼就能救人",
+        "source_text": "살구색 인형을 귀신한테 주면 된다는데?"
+      },
+      {
+        "start": 195.65,
+        "end": 199.25,
+        "mute": false,
+        "volume": 0.78,
+        "fx": "zoomin",
+        "transition": "flash",
+        "note": "m15 (orig 2575.35–2578.95s)：白閃 #3；樓梯口喊超快，2577.3s 第二次鬼臉滿版跳出，Keria 雙手抱頭皺眉",
+        "source_text": "와, 개 빨라（接 2577.3s 第二次鬼臉跳臉）",
+        "callout": {
+          "text": "二度鬼臉貼臉！",
+          "at": 1.95,
+          "dur": 1.5,
+          "color": "rumor",
+          "y": 0.35
+        },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "boom", "at": 1.95 }
+        ]
+      },
+      {
+        "start": 210.60,
+        "end": 212.15,
+        "mute": false,
+        "volume": 1.10,
+        "transition": "cut",
+        "note": "m16 (orig 2653.20–2654.75s)：白衣鬼倒地趴著掙扎，Keria 睜大眼喊鬼死了這裡",
+        "source_text": "귀신 죽었다, 귀신 죽었다, 여기",
+        "callout": {
+          "text": "終於打倒鬼！",
+          "at": 0.15,
+          "dur": 1.3,
+          "color": "official",
+          "y": 0.35
+        },
+        "sfx": [
+          { "name": "ding", "at": 0.15 }
+        ]
+      },
+      {
+        "start": 225.75,
+        "end": 226.85,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "cut",
+        "note": "m17a (orig 2723.45–2724.55s)：通關瞬間手抓頭髮喊贏了（跳過中段不確定的 싫어）",
+        "source_text": "이겼다."
+      },
+      {
+        "start": 229.60,
+        "end": 230.95,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "cut",
+        "note": "m17b (orig 2727.30–2728.65s)：結局過場 Room 101，Keria 雙臂遮臉往後靠喊現在頭超痛",
+        "source_text": "머리 너무 아파 지금"
+      },
+      {
+        "start": 240.80,
+        "end": 242.20,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "cut",
+        "note": "m18 (orig 2757.10–2758.50s)：Keria 單手撐臉表情疲憊，問是不是可以不用再玩了",
+        "source_text": "그럼 그만해도 되는 거 아닌가?"
+      },
+      {
+        "start": 255.75,
+        "end": 258.65,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "cut",
+        "note": "m19 (orig 2768.25–2771.15s)：PACIFY 大廳選單，Keria 前傾拉衣服喊全身流汗、滑鼠整個都是汗",
+        "source_text": "아, 나 근데 온몸에 땀이 너무 나 지금. 마우스 땀범벅 됐어"
+      },
+      {
+        "start": 270.75,
+        "end": 271.95,
+        "mute": false,
+        "volume": 1.25,
+        "transition": "cut",
+        "note": "m20 (orig 2774.35–2775.55s)：PACIFY 大廳選單，Keria 喊真的好想洗澡",
+        "source_text": "샤워하고 싶다 진짜"
+      },
+      {
+        "start": 271.95,
+        "end": 273.15,
+        "mute": true,
+        "transition": "cut",
+        "say": "通關喊頭痛又想洗澡，你敢玩嗎？",
+        "note": "m20 尾段無聲畫面 (orig 2775.55–2776.75s)：Keria 兩手張開伸向鏡頭靠回椅背（結尾旁白前半句）",
+        "source_text": "（原片無聲段，結尾旁白）",
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 }
+        ]
+      },
+      {
+        "start": 287.40,
+        "end": 289.50,
+        "mute": true,
+        "fx": "zoomin",
+        "transition": "cut",
+        "note": "cover_1518 (orig 1518.40–1520.50s)：走廊狂奔衝到大門前（結尾旁白後半句），結束於 1520.50s 無縫循環接回首格 1520.65s 鬼臉跳出",
+        "source_text": "（走廊奔跑至房門前，承接結尾旁白並無縫循環回首格鬼臉）"
+      }
+    ],
+    "subs": [
+      [15.85, 17.85, "欸，這怎麼打不開？怎麼打不開？"],
+      [30.90, 32.35, "欸？喂，Wooje！"],
+      [32.35, 33.95, "欸你在哪？……喔，在這。"],
+      [45.90, 48.00, "什麼？！什麼？！什麼？！"],
+      [48.00, 50.45, "怎樣怎樣——（尖叫）"],
+      [60.85, 62.45, "啊，我手汗好多"],
+      [75.85, 77.55, "欸怎麼辦……Suhwan怎麼辦？"],
+      [90.90, 91.95, "欸，旁邊……門……"],
+      [91.95, 94.75, "——啊啊啊！（尖叫）"],
+      [105.95, 107.90, "哇真的超可怕……Suhwan你在哪？"],
+      [120.85, 122.25, "哇，我真的全身都在冒汗"],
+      [135.95, 138.05, "哇……可是這遊戲也太簡單了吧？"],
+      [151.10, 155.25, "欸欸欸欸——！（尖叫）"],
+      [165.85, 167.10, "隊友：我變成娃娃了啦，啊——"],
+      [180.70, 182.55, "聽說把膚色娃娃拿給鬼就可以？"],
+      [195.80, 197.35, "哇，超快的！"],
+      [210.70, 212.05, "鬼死了！鬼死了！這裡！"],
+      [225.85, 226.75, "贏了！"],
+      [229.75, 230.85, "我現在頭超痛"],
+      [240.95, 242.05, "那……是不是可以不用再玩了？"],
+      [255.90, 257.25, "啊，我現在全身都在流汗"],
+      [257.25, 258.55, "滑鼠上整個都是汗"],
+      [270.90, 271.90, "真的好想洗澡"]
+    ]
+  }
+]

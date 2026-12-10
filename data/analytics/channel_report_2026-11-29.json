@@ -1,0 +1,1737 @@
+{
+  "channel_id": "UCzOBTTTM4AdVt3Qvih3AijQ",
+  "channel_name": "熊博士",
+  "channel_url": "https://www.youtube.com/channel/UCzOBTTTM4AdVt3Qvih3AijQ",
+  "subscribers": 45,
+  "checked_at": "2026-11-29",
+  "summary": {
+    "total_videos": 57,
+    "total_views": 275147,
+    "mean_views": 4827.1,
+    "median_views": 1000,
+    "max_views": 97804
+  },
+  "tab_stats": [
+    {
+      "name": "Shorts 短片",
+      "count": 50,
+      "total_views": 274358,
+      "avg_views": 5487.2,
+      "median_views": 1350.0,
+      "max_views": 97804,
+      "lift_vs_median": 1.35
+    },
+    {
+      "name": "橫式長片",
+      "count": 7,
+      "total_views": 789,
+      "avg_views": 112.7,
+      "median_views": 55,
+      "max_views": 477,
+      "lift_vs_median": 0.06
+    }
+  ],
+  "topic_stats": [
+    {
+      "name": "LoL / LCK / T1",
+      "count": 44,
+      "total_views": 265210,
+      "avg_views": 6027.5,
+      "median_views": 1500.0,
+      "max_views": 97804,
+      "lift_vs_median": 1.5
+    },
+    {
+      "name": "韓團 / K-pop",
+      "count": 2,
+      "total_views": 2085,
+      "avg_views": 1042.5,
+      "median_views": 1042.5,
+      "max_views": 1300,
+      "lift_vs_median": 1.04
+    },
+    {
+      "name": "其他題材",
+      "count": 4,
+      "total_views": 6068,
+      "avg_views": 1517,
+      "median_views": 795.5,
+      "max_views": 4004,
+      "lift_vs_median": 0.8
+    },
+    {
+      "name": "Toyz / 華語實況",
+      "count": 2,
+      "total_views": 1428,
+      "avg_views": 714,
+      "median_views": 714.0,
+      "max_views": 1400,
+      "lift_vs_median": 0.71
+    },
+    {
+      "name": "GTA 6 / 遊戲大作",
+      "count": 4,
+      "total_views": 340,
+      "avg_views": 85,
+      "median_views": 92.0,
+      "max_views": 112,
+      "lift_vs_median": 0.09
+    },
+    {
+      "name": "寵物 / 萌寵紓壓",
+      "count": 1,
+      "total_views": 16,
+      "avg_views": 16,
+      "median_views": 16,
+      "max_views": 16,
+      "lift_vs_median": 0.02
+    }
+  ],
+  "bucket_stats": [
+    {
+      "name": "Shorts ≤30秒",
+      "count": 1,
+      "total_views": 12695,
+      "avg_views": 12695,
+      "median_views": 12695,
+      "max_views": 12695,
+      "lift_vs_median": 12.7
+    },
+    {
+      "name": "Shorts 46-62秒",
+      "count": 9,
+      "total_views": 213985,
+      "avg_views": 23776.1,
+      "median_views": 12528,
+      "max_views": 97804,
+      "lift_vs_median": 12.53
+    },
+    {
+      "name": "Shorts 31-45秒",
+      "count": 2,
+      "total_views": 10452,
+      "avg_views": 5226,
+      "median_views": 5226.0,
+      "max_views": 6448,
+      "lift_vs_median": 5.23
+    },
+    {
+      "name": "Shorts（時長未知）",
+      "count": 38,
+      "total_views": 37226,
+      "avg_views": 979.6,
+      "median_views": 817.5,
+      "max_views": 3300,
+      "lift_vs_median": 0.82
+    },
+    {
+      "name": "長片 3-6分",
+      "count": 6,
+      "total_views": 789,
+      "avg_views": 131.5,
+      "median_views": 59.5,
+      "max_views": 477,
+      "lift_vs_median": 0.06
+    },
+    {
+      "name": "長片 6分以上",
+      "count": 1,
+      "total_views": 0,
+      "avg_views": 0,
+      "median_views": 0,
+      "max_views": 0,
+      "lift_vs_median": 0.0
+    }
+  ],
+  "feature_stats": [
+    {
+      "name": "情緒驚嘆（含驚嘆號）",
+      "count": 40,
+      "total_views": 258735,
+      "avg_views": 6468.4,
+      "median_views": 1600.0,
+      "max_views": 97804,
+      "lift_vs_median": 1.6
+    },
+    {
+      "name": "疑問懸念（含問號）",
+      "count": 24,
+      "total_views": 120256,
+      "avg_views": 5010.7,
+      "median_views": 1500.0,
+      "max_views": 30293,
+      "lift_vs_median": 1.5
+    },
+    {
+      "name": "標題含 Hashtag",
+      "count": 49,
+      "total_views": 274303,
+      "avg_views": 5598.0,
+      "median_views": 1400,
+      "max_views": 97804,
+      "lift_vs_median": 1.4
+    },
+    {
+      "name": "具體數字（數據/年份/排名）",
+      "count": 48,
+      "total_views": 265246,
+      "avg_views": 5526.0,
+      "median_views": 1000.0,
+      "max_views": 97804,
+      "lift_vs_median": 1.0
+    },
+    {
+      "name": "完整資訊標題（>28字）",
+      "count": 55,
+      "total_views": 274674,
+      "avg_views": 4994.1,
+      "median_views": 1000,
+      "max_views": 97804,
+      "lift_vs_median": 1.0
+    },
+    {
+      "name": "結構分段（冒號/括號/豎線）",
+      "count": 22,
+      "total_views": 125611,
+      "avg_views": 5709.6,
+      "median_views": 470.0,
+      "max_views": 97804,
+      "lift_vs_median": 0.47
+    },
+    {
+      "name": "精簡標題（≤28字）",
+      "count": 2,
+      "total_views": 473,
+      "avg_views": 236.5,
+      "median_views": 236.5,
+      "max_views": 473,
+      "lift_vs_median": 0.24
+    }
+  ],
+  "top_videos": [
+    {
+      "id": "dCya-bvE0co",
+      "title": "出大事了！LCK 四大上路大風吹：Doran 官宣去 DK，T1 粉絲都在等 Zeus 官宣！ #shorts  #lol #t1",
+      "views": 97804,
+      "duration": 48,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=dCya-bvE0co",
+      "likes": 487,
+      "comments": 35,
+      "upload_date": "20261121",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 8,
+      "views_per_day": 12225.5,
+      "engagement_pct": 0.53,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 97.8
+    },
+    {
+      "id": "6MFQVIqc4Wo",
+      "title": "出大事了！HLE竟直接高空跳傘官宣Kiin！打包Gen.G冠軍上野組超級戰艦硬剛T1，2027誰能奪冠？ #shorts #lol #lck #hle #t1",
+      "views": 30293,
+      "duration": 53,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=6MFQVIqc4Wo",
+      "likes": 255,
+      "comments": 32,
+      "upload_date": "20261127",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 2,
+      "views_per_day": 15146.5,
+      "engagement_pct": 0.95,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 30.29
+    },
+    {
+      "id": "iTkIoAb7FQk",
+      "title": "faker就愛欺負隊友？！帶小學弟Peyz聯手霸凌Oner和Keria，老李秒殺自家打野竟然笑開花！ #shorts #lol #t1 #faker",
+      "views": 27662,
+      "duration": 57,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=iTkIoAb7FQk",
+      "likes": 160,
+      "comments": 1,
+      "upload_date": "20261122",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 7,
+      "views_per_day": 3951.7,
+      "engagement_pct": 0.58,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 27.66
+    },
+    {
+      "id": "T83tCg5Qolw",
+      "title": "GEN全面大洗牌！引進T1二軍MVP輔助Cloud、放行Duro，對比T1鎖死到2029誰更穩？  #lol #t1 #highlights",
+      "views": 15870,
+      "duration": 52,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=T83tCg5Qolw",
+      "likes": 62,
+      "comments": 19,
+      "upload_date": "20261121",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 8,
+      "views_per_day": 1983.8,
+      "engagement_pct": 0.51,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 15.87
+    },
+    {
+      "id": "m2ivexeDpdc",
+      "title": "熟悉的上野最對味！Oner跟Zeus竟在旁邊玩這遊戲笑瘋！T1實況超爆笑名場面#shorts #lol #t1 #faker",
+      "views": 12695,
+      "duration": 29,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=m2ivexeDpdc",
+      "likes": 82,
+      "comments": 0,
+      "upload_date": "20261122",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 7,
+      "views_per_day": 1813.6,
+      "engagement_pct": 0.65,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts ≤30秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 12.7
+    },
+    {
+      "id": "KuG36Ib2yYs",
+      "title": "T1有多愛海底撈？！從2016吃到變官方聯名，Faker竟說想吃健康點就選海底撈？揭秘T1御用食堂十年淵源！ #shorts #t1 #faker #lol #海底撈",
+      "views": 12528,
+      "duration": 56,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=KuG36Ib2yYs",
+      "likes": 74,
+      "comments": 0,
+      "upload_date": "20261128",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 1,
+      "views_per_day": 12528.0,
+      "engagement_pct": 0.59,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 12.53
+    },
+    {
+      "id": "RzybQZCmW4s",
+      "title": "T1紅牛盃少了兩個人！Zeus、Keria因行程缺席，Untara打上路、Rekkles回歸聯手Faker迎戰G2！ #shorts  #lol #redbull #t1",
+      "views": 10294,
+      "duration": 51,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=RzybQZCmW4s",
+      "likes": 47,
+      "comments": 1,
+      "upload_date": "20261128",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 1,
+      "views_per_day": 10294.0,
+      "engagement_pct": 0.47,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 10.29
+    },
+    {
+      "id": "bRqJIm3AeZ0",
+      "title": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！65% 超扯減免公式全解析 #lol #t1 #highlights #薪資 #lck",
+      "views": 7444,
+      "duration": 48,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=bRqJIm3AeZ0",
+      "likes": 26,
+      "comments": 1,
+      "upload_date": "20261122",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 7,
+      "views_per_day": 1063.4,
+      "engagement_pct": 0.36,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 7.44
+    },
+    {
+      "id": "X2zOQMSQvRk",
+      "title": "HLE 送走 Zeus 了，他回 T1 了嗎？ #lol #highlights #t1 #tiktok",
+      "views": 7044,
+      "duration": 47,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=X2zOQMSQvRk",
+      "likes": 10,
+      "comments": 0,
+      "upload_date": "20261119",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 10,
+      "views_per_day": 704.4,
+      "engagement_pct": 0.14,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 7.04
+    },
+    {
+      "id": "Rir1Ob-0q7k",
+      "title": "2026lol世界賽決賽開場（下）：True Damage 7 年後回歸，Soyeon魅力無法擋! #shorts  #lol #遊戲 #world",
+      "views": 6448,
+      "duration": 38,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=Rir1Ob-0q7k",
+      "likes": 106,
+      "comments": 1,
+      "upload_date": "20261127",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 2,
+      "views_per_day": 3224.0,
+      "engagement_pct": 1.66,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 31-45秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 6.45
+    }
+  ],
+  "bottom_videos": [
+    {
+      "id": "0XhNyahSaI0",
+      "title": "T1 Keria 不愧是操作怪! 主播直接看傻 #Shorts #lol #keria #t1 #hightlight",
+      "views": 27,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=0XhNyahSaI0",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.03
+    },
+    {
+      "id": "ZUnj1axo4es",
+      "title": "小時候去超市的你 🛒🐟 #貓咪 #Shorts #寵物 #小紅書 #tiktok #可愛い",
+      "views": 16,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=ZUnj1axo4es",
+      "topic": "寵物 / 萌寵紓壓",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.02
+    },
+    {
+      "id": "f6IOyW-OdvM",
+      "title": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！",
+      "views": 8,
+      "duration": 218,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=f6IOyW-OdvM",
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 3-6分",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.01
+    },
+    {
+      "id": "iT2MUCtwsiw",
+      "title": "T1 Keria 魅力無法擋! 實況聊亞運趣事：Zeka 要跟我對到眼才肯起床去運動 #Shorts #lol #keria #t1 #hightlight",
+      "views": 5,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=iT2MUCtwsiw",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.01
+    },
+    {
+      "id": "Vsz2fNrdR58",
+      "title": "T1 Zeus鎩羽而歸，明年誓言為LCK討回顏面!",
+      "views": 0,
+      "duration": 558,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=Vsz2fNrdR58",
+      "likes": 0,
+      "comments": 0,
+      "upload_date": "20261129",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 1,
+      "views_per_day": 0.0,
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 6分以上",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "精簡標題（≤28字）"
+      ],
+      "lift_vs_median": 0.0
+    }
+  ],
+  "learned_rules": {
+    "updated_at": "2026-11-29",
+    "channel_id": "UCzOBTTTM4AdVt3Qvih3AijQ",
+    "baseline_median_views": 1000,
+    "winning_topics": [
+      "LoL / LCK / T1"
+    ],
+    "weak_topics": [
+      "GTA 6 / 遊戲大作"
+    ],
+    "winning_buckets": [
+      "Shorts ≤30秒",
+      "Shorts 46-62秒"
+    ],
+    "winning_title_features": [
+      "情緒驚嘆（含驚嘆號）",
+      "疑問懸念（含問號）",
+      "標題含 Hashtag"
+    ],
+    "recommendations": [
+      "主力加碼賽道：LoL / LCK / T1（中位數觀看顯著高於頻道基準 1000 次，建議佔每週排程 60% 以上）",
+      "最佳片長區間：Shorts ≤30秒, Shorts 46-62秒（完播與推流表現最佳，新片優先對齊此長度）",
+      "高點擊標題基因：情緒驚嘆（含驚嘆號）, 疑問懸念（含問號）, 標題含 Hashtag（新片上架包標題優先套用這些結構）",
+      "降頻或改切角賽道：GTA 6 / 遊戲大作（中位數低於頻道基準 70%，若要續做須更換前 3 秒鉤子或縮圖風格）",
+      "爆款母體延伸：針對前 3 名爆款〈出大事了！LCK 四大上路大風吹：Doran 官宣去 D〉等延伸『續集／反轉／同人物不同角度』，複製已驗證受眾池"
+    ]
+  },
+  "all_videos": [
+    {
+      "id": "dCya-bvE0co",
+      "title": "出大事了！LCK 四大上路大風吹：Doran 官宣去 DK，T1 粉絲都在等 Zeus 官宣！ #shorts  #lol #t1",
+      "views": 97804,
+      "duration": 48,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=dCya-bvE0co",
+      "likes": 487,
+      "comments": 35,
+      "upload_date": "20261121",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 8,
+      "views_per_day": 12225.5,
+      "engagement_pct": 0.53,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 97.8
+    },
+    {
+      "id": "6MFQVIqc4Wo",
+      "title": "出大事了！HLE竟直接高空跳傘官宣Kiin！打包Gen.G冠軍上野組超級戰艦硬剛T1，2027誰能奪冠？ #shorts #lol #lck #hle #t1",
+      "views": 30293,
+      "duration": 53,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=6MFQVIqc4Wo",
+      "likes": 255,
+      "comments": 32,
+      "upload_date": "20261127",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 2,
+      "views_per_day": 15146.5,
+      "engagement_pct": 0.95,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 30.29
+    },
+    {
+      "id": "iTkIoAb7FQk",
+      "title": "faker就愛欺負隊友？！帶小學弟Peyz聯手霸凌Oner和Keria，老李秒殺自家打野竟然笑開花！ #shorts #lol #t1 #faker",
+      "views": 27662,
+      "duration": 57,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=iTkIoAb7FQk",
+      "likes": 160,
+      "comments": 1,
+      "upload_date": "20261122",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 7,
+      "views_per_day": 3951.7,
+      "engagement_pct": 0.58,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 27.66
+    },
+    {
+      "id": "T83tCg5Qolw",
+      "title": "GEN全面大洗牌！引進T1二軍MVP輔助Cloud、放行Duro，對比T1鎖死到2029誰更穩？  #lol #t1 #highlights",
+      "views": 15870,
+      "duration": 52,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=T83tCg5Qolw",
+      "likes": 62,
+      "comments": 19,
+      "upload_date": "20261121",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 8,
+      "views_per_day": 1983.8,
+      "engagement_pct": 0.51,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 15.87
+    },
+    {
+      "id": "m2ivexeDpdc",
+      "title": "熟悉的上野最對味！Oner跟Zeus竟在旁邊玩這遊戲笑瘋！T1實況超爆笑名場面#shorts #lol #t1 #faker",
+      "views": 12695,
+      "duration": 29,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=m2ivexeDpdc",
+      "likes": 82,
+      "comments": 0,
+      "upload_date": "20261122",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 7,
+      "views_per_day": 1813.6,
+      "engagement_pct": 0.65,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts ≤30秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 12.7
+    },
+    {
+      "id": "KuG36Ib2yYs",
+      "title": "T1有多愛海底撈？！從2016吃到變官方聯名，Faker竟說想吃健康點就選海底撈？揭秘T1御用食堂十年淵源！ #shorts #t1 #faker #lol #海底撈",
+      "views": 12528,
+      "duration": 56,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=KuG36Ib2yYs",
+      "likes": 74,
+      "comments": 0,
+      "upload_date": "20261128",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 1,
+      "views_per_day": 12528.0,
+      "engagement_pct": 0.59,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 12.53
+    },
+    {
+      "id": "RzybQZCmW4s",
+      "title": "T1紅牛盃少了兩個人！Zeus、Keria因行程缺席，Untara打上路、Rekkles回歸聯手Faker迎戰G2！ #shorts  #lol #redbull #t1",
+      "views": 10294,
+      "duration": 51,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=RzybQZCmW4s",
+      "likes": 47,
+      "comments": 1,
+      "upload_date": "20261128",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 1,
+      "views_per_day": 10294.0,
+      "engagement_pct": 0.47,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 10.29
+    },
+    {
+      "id": "bRqJIm3AeZ0",
+      "title": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！65% 超扯減免公式全解析 #lol #t1 #highlights #薪資 #lck",
+      "views": 7444,
+      "duration": 48,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=bRqJIm3AeZ0",
+      "likes": 26,
+      "comments": 1,
+      "upload_date": "20261122",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 7,
+      "views_per_day": 1063.4,
+      "engagement_pct": 0.36,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 7.44
+    },
+    {
+      "id": "X2zOQMSQvRk",
+      "title": "HLE 送走 Zeus 了，他回 T1 了嗎？ #lol #highlights #t1 #tiktok",
+      "views": 7044,
+      "duration": 47,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=X2zOQMSQvRk",
+      "likes": 10,
+      "comments": 0,
+      "upload_date": "20261119",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 10,
+      "views_per_day": 704.4,
+      "engagement_pct": 0.14,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 7.04
+    },
+    {
+      "id": "Rir1Ob-0q7k",
+      "title": "2026lol世界賽決賽開場（下）：True Damage 7 年後回歸，Soyeon魅力無法擋! #shorts  #lol #遊戲 #world",
+      "views": 6448,
+      "duration": 38,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=Rir1Ob-0q7k",
+      "likes": 106,
+      "comments": 1,
+      "upload_date": "20261127",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 2,
+      "views_per_day": 3224.0,
+      "engagement_pct": 1.66,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 31-45秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 6.45
+    },
+    {
+      "id": "JzosZWeIUm8",
+      "title": "2027 LCK 陣容塵埃落定，各隊磨刀霍霍！GEN、HLE、T1、DK、KT、NS 六大豪門最新陣容總覽🔥 #LCK #英雄聯盟 #T1  #lol",
+      "views": 5046,
+      "duration": 69,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=JzosZWeIUm8",
+      "likes": 29,
+      "comments": 4,
+      "upload_date": "20261124",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 5,
+      "views_per_day": 1009.2,
+      "engagement_pct": 0.65,
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts 46-62秒",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 5.05
+    },
+    {
+      "id": "INn0vNxj5vA",
+      "title": "董事長剛說死絕不復職，為何3天後全票大翻盤？川普＋馬斯克＋18萬連署逼宮內幕！點左下角看長片！ #shorts #黃仁勳 #川普 #馬斯克",
+      "views": 4004,
+      "duration": 32,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=INn0vNxj5vA",
+      "likes": 52,
+      "comments": 1,
+      "upload_date": "20261124",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 5,
+      "views_per_day": 800.8,
+      "engagement_pct": 1.32,
+      "topic": "其他題材",
+      "bucket": "Shorts 31-45秒",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 4.0
+    },
+    {
+      "id": "yHz008XCgGE",
+      "title": "HLE 和 GEN 互換上野？Kiin、Canyon 報導簽 HLE #shorts #lol #gengaming #hle #轉會",
+      "views": 3300,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=yHz008XCgGE",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 3.3
+    },
+    {
+      "id": "qlbJifd8SUM",
+      "title": "2026lol世界賽決賽開場（上）：阿卡莉 Soyeon、阿璃 Miyeon  solo 迷翻全場! #shorts  #lol #遊戲 #world #gidle",
+      "views": 2900,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=qlbJifd8SUM",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 2.9
+    },
+    {
+      "id": "KI6fmOoNqno",
+      "title": "閃電彩蛋成真！Zeus 重返 T1 聯手 Faker、Peyz、Oner、Keria 鎖到 2029 #T1 #Zeus #Faker #LCK #英雄聯盟 #電競 #熊博士 #shorts",
+      "views": 2400,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=KI6fmOoNqno",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 2.4
+    },
+    {
+      "id": "RV0D5eJ-l14",
+      "title": "敢把派克放給Keria等於投降？難怪打T1前3個Ban位全給他！點左下角看怪物輔助全解析！ #shorts #lol #keria #t1",
+      "views": 2300,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=RV0D5eJ-l14",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 2.3
+    },
+    {
+      "id": "6zERrTVsvfI",
+      "title": "BLG奪冠慶功宴大事故！播放「DORAN OUT」卡車全體選手瞬間臉垮，現場脫口攻擊性太強！ #shorts #lol #blg #viper #doran",
+      "views": 2200,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=6zERrTVsvfI",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 2.2
+    },
+    {
+      "id": "fPgPCYIjAS8",
+      "title": "T1Zeus 首秀倒數8天！12/5 西班牙巴塞隆納紅牛盃表演，強碰G2、KC、KOI歐洲三雄，曾經T1王朝是否得以重現？ #shorts #t1 #lol #zeus #faker",
+      "views": 2000,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=fPgPCYIjAS8",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 2.0
+    },
+    {
+      "id": "pGiNgO1Kg4o",
+      "title": "BLG慶功宴變散夥飯？才剛因Doran卡車全員臉垮，Viper感性致詞逼到主持毛毛急打斷！ #shorts #lol #blg #viper",
+      "views": 1900,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=pGiNgO1Kg4o",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.9
+    },
+    {
+      "id": "pCUefon9uX4",
+      "title": "神王回家了！Zeus 西裝現身 T1 記者會＋隱藏 Faker 簽名彩蛋＋Oner、Peyz、Keria 聚餐花絮 #shorts #lol #t1 #zeus",
+      "views": 1800,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=pCUefon9uX4",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.8
+    },
+    {
+      "id": "O1S_1wFYge8",
+      "title": "外網吵翻！Faker賽前冷回「可惜BLG遇到T1」與Reddit反毒奶迷因，結果13年魔咒破了？ #shorts #lol #faker #t1 #blg",
+      "views": 1700,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=O1S_1wFYge8",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.7
+    },
+    {
+      "id": "nTKK37X3Crg",
+      "title": "再見了，冠軍！T1 送走 kkOma、Tom、Mata！Roach 回鍋接總教練，今晚 6 點舉行 2027 發表會 #shorts #t1 #lol #faker #zeus",
+      "views": 1600,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=nTKK37X3Crg",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.6
+    },
+    {
+      "id": "wzfGwvIqROU",
+      "title": "LCK 合約只剩最後一晚！明早 8 點自由市場開門：Zeus、Doran、Kiin、Canyon、ShowMaker 到期 #lol#t1 #hle",
+      "views": 1600,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=wzfGwvIqROU",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.6
+    },
+    {
+      "id": "qRU_WpovgSM",
+      "title": "Toyz 在裡面靠一句 Sup bro，被外國室友請菸一兩週，還拜師學 Moonwalk #Shorts #toyz #精華 #highlights",
+      "views": 1400,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=qRU_WpovgSM",
+      "topic": "Toyz / 華語實況",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.4
+    },
+    {
+      "id": "-HHABoj6-Bs",
+      "title": "Bin哥世一上!! 被 DK 上野兩人越塔，塔下先帶走打野一換一｜2026 世界賽八強 BLG vs DK #Shorts #blg #lol #highlights #dk",
+      "views": 1400,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=-HHABoj6-Bs",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.4
+    },
+    {
+      "id": "d5WVrylQfFw",
+      "title": "2026 MAMA 五大封神舞台一次看！BIGBANG 20週年回歸炸翻大阪，你最愛哪一場？🔥 #2026MAMA #KPOP #BIGBANG",
+      "views": 1300,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=d5WVrylQfFw",
+      "topic": "韓團 / K-pop",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.3
+    },
+    {
+      "id": "XgH1hiUgQRo",
+      "title": "Xun 夜曲搶下 GEN.G 的巴龍，BLG 一波打穿主堡奪下世界冠軍｜2026 世界賽決賽第四局 #shorts #blg #geng #lol #highlights #champion",
+      "views": 1300,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=XgH1hiUgQRo",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.3
+    },
+    {
+      "id": "46ryJunJDd4",
+      "title": "黃仁勳才剛復職又要丟飯碗?股價回吐、12/3 要上參議院聽證，川普還說願意特赦 #shorts #黃仁勳 #輝達",
+      "views": 1000,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=46ryJunJDd4",
+      "topic": "其他題材",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.0
+    },
+    {
+      "id": "mmuS3mW8XeA",
+      "title": "帶你回顧2024世界賽第五局生死團戰！T1語音冷靜到起雞皮疙瘩。 #shorts #lol #t1 #faker #zeus",
+      "views": 1000,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=mmuS3mW8XeA",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.0
+    },
+    {
+      "id": "0YmxVXayybw",
+      "title": "Chovy 世界賽決賽輸給 BLG 後在記者會說自己打得太急，但自信沒有消失｜2026 世界賽決賽 GEN.G #lol #worldseries #geng",
+      "views": 1000,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=0YmxVXayybw",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 1.0
+    },
+    {
+      "id": "qRzGE8MhVxQ",
+      "title": "太感人了! 電競孝子Viper令人鼻酸的一刻  #lol #遊戲#感人 #lck",
+      "views": 850,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=qRzGE8MhVxQ",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.85
+    },
+    {
+      "id": "7C1E7mNmhM4",
+      "title": "2026 MAMA 全網吵翻！為什麼 IVE 擊敗 LE SSERAFIM、BLACKPINK 逆轉登頂？#2026MAMA #IVE #BLACKPINK #aespa #kpop",
+      "views": 785,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=7C1E7mNmhM4",
+      "topic": "韓團 / K-pop",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.79
+    },
+    {
+      "id": "FVpatZqV3Vk",
+      "title": "台指期衝破4萬點漲停！黃仁勳閃辭11天奇蹟回歸，背後竟藏3道白宮緊箍咒！點左下角看完整長片！ #shorts #黃仁勳 #輝達 #台股",
+      "views": 591,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=FVpatZqV3Vk",
+      "topic": "其他題材",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.59
+    },
+    {
+      "id": "AkxHfA3ZnsY",
+      "title": "T1 Zeus is BACK! 冠軍上路神操作精華 #T1 #Zeus #lol  #遊戲 #highlights",
+      "views": 522,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=AkxHfA3ZnsY",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.52
+    },
+    {
+      "id": "6rvRN-XDuSE",
+      "title": "Zeus 回 T1 了嗎？2027 LCK 轉會期開市整理：官方、報導、傳聞一次分清楚 #t1 #zeus #轉會 #lol",
+      "views": 477,
+      "duration": 323,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=6rvRN-XDuSE",
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 3-6分",
+      "features": [
+        "疑問懸念（含問號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.48
+    },
+    {
+      "id": "lK79p3mHus0",
+      "title": "T1管理層低頭認輸承認當初放走ZEUS是錯誤的!",
+      "views": 473,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=lK79p3mHus0",
+      "topic": "其他題材",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "精簡標題（≤28字）"
+      ],
+      "lift_vs_median": 0.47
+    },
+    {
+      "id": "fFNqsxqX1LE",
+      "title": "逆風 5.8K！Faker 阿卡莉進場，T1 一波 2 換 5 團滅 BLG｜2026 世界賽四強 #faker #t1 #lol #hightlight  #逆風翻盤",
+      "views": 463,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=fFNqsxqX1LE",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.46
+    },
+    {
+      "id": "mkDKcLWmRBk",
+      "title": "Deft 加入 NS！11/19 這一天 LCK 官方消息一則接一則 #Shorts #lol #世界冠軍",
+      "views": 336,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=mkDKcLWmRBk",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.34
+    },
+    {
+      "id": "z7w-f7viHOo",
+      "title": "T1 2027 陣容只差一則公告：Zeus 回鍋是報導，Doran 已送別 #Shorts #t1 #lol",
+      "views": 237,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=z7w-f7viHOo",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.24
+    },
+    {
+      "id": "aLd3TJFl8DY",
+      "title": "Knight 拿下世界賽決賽 FMVP，在台上說很多人不看好他能打過 Chovy｜2026 世界賽決賽 BLG vs GEN.G #knight #lol #highlights #blg",
+      "views": 227,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=aLd3TJFl8DY",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.23
+    },
+    {
+      "id": "x3cyx2HiMeg",
+      "title": "BLG 奪冠慶功宴大翻車？現場驚見「DORAN OUT」卡車全體臉垮，Viper 感性致詞更被網喊像散夥飯！",
+      "views": 143,
+      "duration": 204,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=x3cyx2HiMeg",
+      "likes": 0,
+      "comments": 0,
+      "upload_date": "20261123",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 6,
+      "views_per_day": 23.8,
+      "engagement_pct": 0.0,
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 3-6分",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "結構分段（冒號/括號/豎線）",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.14
+    },
+    {
+      "id": "RcdqGvul3Xs",
+      "title": "T1 分手 Doran！傳聞將引進神王宙斯zeus？ #shorts #lol #t1 #tiktok #highlights",
+      "views": 122,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=RcdqGvul3Xs",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.12
+    },
+    {
+      "id": "aI1L4b6fgUg",
+      "title": "GTA6 拿 99 分，卻只有 30 幀？Digital Foundry 這樣說 #shorts #gta6 #實測",
+      "views": 112,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=aI1L4b6fgUg",
+      "topic": "GTA 6 / 遊戲大作",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.11
+    },
+    {
+      "id": "oTl739yyPB4",
+      "title": "太扯!!GTA6 連提款機防窺膜都做了？10 個誇張細節 #Shorts #gta6 #new",
+      "views": 103,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=oTl739yyPB4",
+      "topic": "GTA 6 / 遊戲大作",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.1
+    },
+    {
+      "id": "VCpX-07wChY",
+      "title": "GTA6 新手必知：這代警察會記住你的臉 #shorts #gta6 #新手",
+      "views": 81,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=VCpX-07wChY",
+      "topic": "GTA 6 / 遊戲大作",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.08
+    },
+    {
+      "id": "9tdQOEO11Vg",
+      "title": "為什麼 Keria 被公認是史上最強怪物輔助？從派克、巴德到黑科技選角，一口氣看懂他的統治力！",
+      "views": 64,
+      "duration": 219,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=9tdQOEO11Vg",
+      "likes": 1,
+      "comments": 0,
+      "upload_date": "20261124",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 5,
+      "views_per_day": 12.8,
+      "engagement_pct": 1.56,
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 3-6分",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.06
+    },
+    {
+      "id": "3NqV4XS5p9U",
+      "title": "GEN.G 拿下遠古龍，BLG 還是贏下來把比數扳成 1–1｜2026 世界賽決賽game2",
+      "views": 59,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=3NqV4XS5p9U",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.06
+    },
+    {
+      "id": "1DsmJmlKfG8",
+      "title": "敢在神面前囂張？盤點 Faker 生涯最恐怖的 5 大絕境逆轉名場面，連對手賽後都直接破防！",
+      "views": 55,
+      "duration": 236,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=1DsmJmlKfG8",
+      "likes": 0,
+      "comments": 0,
+      "upload_date": "20261123",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 6,
+      "views_per_day": 9.2,
+      "engagement_pct": 0.0,
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 3-6分",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.06
+    },
+    {
+      "id": "lgh_Fymbj_g",
+      "title": "Faker：BLG 在四強遇到我們很可惜…結果 #shorts #lol #t1 #blg #faker",
+      "views": 45,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=lgh_Fymbj_g",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.04
+    },
+    {
+      "id": "kA74jjcsmPw",
+      "title": "GTA6 裡沒辦法當個守法好市民@@ #shorts #gta6 #live #streamer",
+      "views": 44,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=kA74jjcsmPw",
+      "topic": "GTA 6 / 遊戲大作",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.04
+    },
+    {
+      "id": "1AXm7_ubuRU",
+      "title": "2027 LCK 五大豪門戰力總體檢：T1、HLE、DK、GEN、KT 全面大洗牌。明年誰看起來最強?",
+      "views": 42,
+      "duration": 217,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=1AXm7_ubuRU",
+      "likes": 0,
+      "comments": 0,
+      "upload_date": "20261122",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 7,
+      "views_per_day": 6.0,
+      "engagement_pct": 0.0,
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 3-6分",
+      "features": [
+        "疑問懸念（含問號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.04
+    },
+    {
+      "id": "9Q0CgDReePw",
+      "title": "前世界冠軍 Toyz 在裡面摺紙袋：我連當社會底層都能比人家優秀 #shorts #toyz #底層 #世界冠軍 #精華 #highlights",
+      "views": 28,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=9Q0CgDReePw",
+      "topic": "Toyz / 華語實況",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.03
+    },
+    {
+      "id": "0XhNyahSaI0",
+      "title": "T1 Keria 不愧是操作怪! 主播直接看傻 #Shorts #lol #keria #t1 #hightlight",
+      "views": 27,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=0XhNyahSaI0",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.03
+    },
+    {
+      "id": "ZUnj1axo4es",
+      "title": "小時候去超市的你 🛒🐟 #貓咪 #Shorts #寵物 #小紅書 #tiktok #可愛い",
+      "views": 16,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=ZUnj1axo4es",
+      "topic": "寵物 / 萌寵紓壓",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.02
+    },
+    {
+      "id": "f6IOyW-OdvM",
+      "title": "80億年薪只算28億？一集算透 LCK 奢侈稅與「Faker 條款」規則！",
+      "views": 8,
+      "duration": 218,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=f6IOyW-OdvM",
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 3-6分",
+      "features": [
+        "疑問懸念（含問號）",
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.01
+    },
+    {
+      "id": "iT2MUCtwsiw",
+      "title": "T1 Keria 魅力無法擋! 實況聊亞運趣事：Zeka 要跟我對到眼才肯起床去運動 #Shorts #lol #keria #t1 #hightlight",
+      "views": 5,
+      "duration": 0,
+      "tab": "shorts",
+      "url": "https://www.youtube.com/watch?v=iT2MUCtwsiw",
+      "topic": "LoL / LCK / T1",
+      "bucket": "Shorts（時長未知）",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "結構分段（冒號/括號/豎線）",
+        "標題含 Hashtag",
+        "完整資訊標題（>28字）"
+      ],
+      "lift_vs_median": 0.01
+    },
+    {
+      "id": "Vsz2fNrdR58",
+      "title": "T1 Zeus鎩羽而歸，明年誓言為LCK討回顏面!",
+      "views": 0,
+      "duration": 558,
+      "tab": "videos",
+      "url": "https://www.youtube.com/watch?v=Vsz2fNrdR58",
+      "likes": 0,
+      "comments": 0,
+      "upload_date": "20261129",
+      "tags": [],
+      "channel_name": "熊博士",
+      "subscribers": 45,
+      "age_days": 1,
+      "views_per_day": 0.0,
+      "topic": "LoL / LCK / T1",
+      "bucket": "長片 6分以上",
+      "features": [
+        "情緒驚嘆（含驚嘆號）",
+        "具體數字（數據/年份/排名）",
+        "精簡標題（≤28字）"
+      ],
+      "lift_vs_median": 0.0
+    }
+  ]
+}

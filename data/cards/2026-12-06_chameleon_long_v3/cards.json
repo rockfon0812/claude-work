@@ -1,0 +1,215 @@
+[
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v3/c01_cast_rules.png",
+    "title": "《Meccha Chameleon》塗色偽裝規則＆7人陣容",
+    "rows": [
+      [
+        "玩法",
+        "躲藏者吸取周圍顏色花紋塗在身上，融入地圖求生",
+        "official"
+      ],
+      [
+        "陣營",
+        "鬼負責搜場抓人，躲藏者越靠近鬼分數飆越快",
+        "report"
+      ],
+      [
+        "T1隊",
+        "Zeus、Oner、Faker、Keria＋金教練 Roach",
+        "official"
+      ],
+      [
+        "來賓",
+        "老朋友 Peanut（旺乎）＆ Untara（義真／提摩）",
+        "3B82F6"
+      ]
+    ],
+    "note": "資料來源：T1 官方 YouTube 2026-12-06《Faker 的繪畫教室》",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 148.5
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 18,
+    "scale": 0.88
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v3/c02_rank5_candy.png",
+    "title": "第 5 名｜糖果屋：退伍軍人潛伏＆當鬼自白",
+    "rows": [
+      [
+        "地圖",
+        "糖果屋——全員配合主題偽裝成餅乾與糖果",
+        "official"
+      ],
+      [
+        "看點",
+        "Untara 標準潛伏姿勢，卻意外瘋狂送 Oner 分數",
+        "report"
+      ],
+      [
+        "吐槽",
+        "隊友忍不住笑稱：這把鬼實質上根本只有一個人",
+        "rumor"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 1054.0
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 18,
+    "scale": 0.9
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v3/c03_rank4_farm.png",
+    "title": "第 4 名｜農場地圖：乳牛神偽裝＆怒喊看台",
+    "rows": [
+      [
+        "名場面",
+        "乳牛立牌與草堆小精靈讓鬼貼臉看傻喊騙人的吧",
+        "official"
+      ],
+      [
+        "心理戰",
+        "Oner 自信宣稱玩心理戰，趴在土堆等穩贏",
+        "report"
+      ],
+      [
+        "大反轉",
+        "不到兩秒被 Peanut 精準抓包，當場怒喊偷看實況",
+        "rumor"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 911.0
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 18,
+    "scale": 0.9
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v3/c04_rank3_kitchen.png",
+    "title": "第 3 名｜廚房大廳：三連反轉名場面",
+    "rows": [
+      [
+        "第一轉",
+        "Keria 偽裝餐桌水果貼臉刷破 1,000 分，立旗秒被抓",
+        "official"
+      ],
+      [
+        "第二轉",
+        "抬頭驚見 Oner 變身天花板黃藍窗簾，Zeus 躲旁邊",
+        "report"
+      ],
+      [
+        "第三轉",
+        "Untara 找無人崩潰，Faker 竟然變生牛肉就在腳前",
+        "rumor"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 578.5
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 18,
+    "scale": 0.88
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v3/c05_rank2_toy.png",
+    "title": "第 2 名｜玩具屋：金教練機器人＆分數大逆轉",
+    "rows": [
+      [
+        "笑翻點",
+        "金教練 Roach 塗成藍白機器人並排坐沙發，笑瘋全隊",
+        "official"
+      ],
+      [
+        "狂刷分",
+        "Faker 躲棋盤格狂飆 2,319 分，隊友直呼自動複製",
+        "report"
+      ],
+      [
+        "大逆轉",
+        "壓哨階段 Untara 衝上第一名完成驚天反超",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 958.5
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 18,
+    "scale": 0.88
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v3/c06_rank1_izakaya.png",
+    "title": "第 1 名｜居酒屋封神：肉牌貓咪竟因掉漆破功",
+    "rows": [
+      [
+        "封神作",
+        "Faker 完美融入「肉 居酒屋」貓咪海報，全員看傻",
+        "official"
+      ],
+      [
+        "評價",
+        "隊友狂讚「玩成精了」「這把絕對找不到」",
+        "report"
+      ],
+      [
+        "神破綻",
+        "頭頂油漆突然脫落露出破綻，Faker 只能笑著認栽",
+        "rumor"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 1119.5
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 18,
+    "scale": 0.88
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v3/c07_vote_summary.png",
+    "title": "T1 繪畫教室 5 大偽裝排行｜你投誰第一？",
+    "rows": [
+      [
+        "選項 A",
+        "金教練 Roach｜藍白機器人並排坐沙發",
+        "official"
+      ],
+      [
+        "選項 B",
+        "Faker｜居酒屋「肉」牌貓咪＆暗架生牛肉",
+        "rumor"
+      ],
+      [
+        "選項 C",
+        "農場乳牛立牌＆Oner 天花板黃藍窗簾",
+        "report"
+      ],
+      [
+        "選項 D",
+        "Untara｜退伍軍人潛伏＆0 分藝術送頭",
+        "3B82F6"
+      ]
+    ],
+    "note": "留言告訴熊博士你的第一名！訂閱追更多 2027 LCK 精華",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 937.0
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 20,
+    "scale": 0.9
+  }
+]

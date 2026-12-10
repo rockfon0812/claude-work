@@ -1,0 +1,167 @@
+{
+ "note": "reel_b.mp4 內秒數＝reel_start＋(原片秒數−orig_start)。v2：一般片段照 stack 原版面；m15 為鉤子版面（框上、遊戲 550–1056）。",
+ "total": 105.4,
+ "clips": {
+  "m01": {
+   "reel_start": 0.0,
+   "dur": 4.2,
+   "orig_start": 573.8,
+   "orig_end": 578.0,
+   "file": "data/work/keria_pacify/stack_big/m01.mp4"
+  },
+  "m02": {
+   "reel_start": 4.2,
+   "dur": 4.9,
+   "orig_start": 580.8,
+   "orig_end": 585.7,
+   "file": "data/work/keria_pacify/stack_big/m02.mp4"
+  },
+  "m03": {
+   "reel_start": 9.1,
+   "dur": 6.7,
+   "orig_start": 584.6,
+   "orig_end": 591.3,
+   "file": "data/work/keria_pacify/stack_big/m03.mp4"
+  },
+  "m04": {
+   "reel_start": 15.8,
+   "dur": 3.1,
+   "orig_start": 609.5,
+   "orig_end": 612.6,
+   "file": "data/work/keria_pacify/stack_big/m04.mp4"
+  },
+  "m05": {
+   "reel_start": 18.9,
+   "dur": 3.3,
+   "orig_start": 622.3,
+   "orig_end": 625.6,
+   "file": "data/work/keria_pacify/stack_big/m05.mp4"
+  },
+  "m06": {
+   "reel_start": 22.2,
+   "dur": 5.8,
+   "orig_start": 627.1,
+   "orig_end": 632.9,
+   "file": "data/work/keria_pacify/stack_big/m06.mp4"
+  },
+  "m07": {
+   "reel_start": 28.0,
+   "dur": 3.8,
+   "orig_start": 1052.0,
+   "orig_end": 1055.8,
+   "file": "data/work/keria_pacify/stack_big/m07.mp4"
+  },
+  "m08": {
+   "reel_start": 31.8,
+   "dur": 10.4,
+   "orig_start": 1148.8,
+   "orig_end": 1159.2,
+   "file": "data/work/keria_pacify/stack_big/m08.mp4"
+  },
+  "m09": {
+   "reel_start": 42.2,
+   "dur": 3.9,
+   "orig_start": 1382.3,
+   "orig_end": 1386.2,
+   "file": "data/work/keria_pacify/stack_big/m09.mp4"
+  },
+  "m10": {
+   "reel_start": 46.1,
+   "dur": 6.6,
+   "orig_start": 1389.8,
+   "orig_end": 1396.4,
+   "file": "data/work/keria_pacify/stack_big/m10.mp4"
+  },
+  "m11": {
+   "reel_start": 52.7,
+   "dur": 2.9,
+   "orig_start": 1406.4,
+   "orig_end": 1409.3,
+   "file": "data/work/keria_pacify/stack_big/m11.mp4"
+  },
+  "m12": {
+   "reel_start": 55.6,
+   "dur": 3.2,
+   "orig_start": 1467.3,
+   "orig_end": 1470.5,
+   "file": "data/work/keria_pacify/stack_big/m12.mp4"
+  },
+  "m13": {
+   "reel_start": 58.8,
+   "dur": 4.1,
+   "orig_start": 1515.5,
+   "orig_end": 1519.6,
+   "file": "data/work/keria_pacify/stack_big/m13.mp4"
+  },
+  "m14": {
+   "reel_start": 62.9,
+   "dur": 3.6,
+   "orig_start": 1519.6,
+   "orig_end": 1523.2,
+   "file": "data/work/keria_pacify/stack_big/m14.mp4"
+  },
+  "m15": {
+   "reel_start": 66.5,
+   "dur": 4.9,
+   "orig_start": 2574.7,
+   "orig_end": 2579.6,
+   "file": "data/work/keria_pacify/stack_big/m15.mp4"
+  },
+  "m16": {
+   "reel_start": 71.4,
+   "dur": 2.8,
+   "orig_start": 2652.6,
+   "orig_end": 2655.4,
+   "file": "data/work/keria_pacify/stack_big/m16.mp4"
+  },
+  "m17": {
+   "reel_start": 74.2,
+   "dur": 6.7,
+   "orig_start": 2722.7,
+   "orig_end": 2729.4,
+   "file": "data/work/keria_pacify/stack_big/m17.mp4"
+  },
+  "m18": {
+   "reel_start": 80.9,
+   "dur": 2.9,
+   "orig_start": 2756.3,
+   "orig_end": 2759.2,
+   "file": "data/work/keria_pacify/stack_big/m18.mp4"
+  },
+  "m19": {
+   "reel_start": 83.8,
+   "dur": 4.4,
+   "orig_start": 2767.5,
+   "orig_end": 2771.9,
+   "file": "data/work/keria_pacify/stack_big/m19.mp4"
+  },
+  "m20": {
+   "reel_start": 88.2,
+   "dur": 3.2,
+   "orig_start": 2773.6,
+   "orig_end": 2776.8,
+   "file": "data/work/keria_pacify/stack_big/m20.mp4"
+  },
+  "cover_1393": {
+   "reel_start": 91.4,
+   "dur": 4.2,
+   "orig_start": 1390.8,
+   "orig_end": 1395.0,
+   "file": "data/work/keria_pacify/stack_big/cover_1393.mp4"
+  },
+  "cover_1518": {
+   "reel_start": 95.6,
+   "dur": 6.8,
+   "orig_start": 1516.0,
+   "orig_end": 1522.8,
+   "file": "data/work/keria_pacify/stack_big/cover_1518.mp4"
+  },
+  "ghost2_2577": {
+   "reel_start": 102.4,
+   "dur": 3.0,
+   "orig_start": 2576.6,
+   "orig_end": 2579.6,
+   "file": "data/work/keria_pacify/stack_big/ghost2_2577.mp4"
+  }
+ }
+}

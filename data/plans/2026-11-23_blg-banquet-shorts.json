@@ -1,0 +1,165 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+10%",
+    "id": "bilibili:BV17SygzREaj@short1_doran_truck",
+    "url": "data/cache/blg_banquet/official_doran_exact.mp4",
+    "credit": "Bilibili @BLG电子竞技俱乐部",
+    "title": "BLG慶功宴大事故|播Doran卡車全員瞬間臉垮",
+    "design": "短片 #1（37秒高衝突速報）：全程 layout=fit 完整露出「左側巨大 DORAN OUT 卡車＋右上 Viper 笑容瞬間凍結＋右下全體選手臉垮」三格同框，中段 10 秒完全無旁白純原聲爆發（『這卡車攻擊性太強了！』），結尾引導去看主頁完整長片。",
+    "layout": "fit",
+    "orig_volume": 1.0,
+    "bgm": "epic/Volatile Reaction",
+    "bgm_volume": 0.14,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "data/cache/blg_banquet/official_doran_exact.mp4",
+        "start": 32.0,
+        "end": 38.6,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部",
+        "mute": false,
+        "volume": 0.06,
+        "say": "BLG奪冠慶功宴本來笑翻天，誰也沒有想到AI影片竟開出一台Doran抗議卡車！",
+        "callout": {"text": "前一秒全場還在笑", "at": 0.3, "dur": 2.4, "color": "official", "y": 0.68},
+        "sfx": [{"name": "pop", "at": 0.0}],
+        "note": "0–6.6s：鋪陳卡車出現前全場還在笑"
+      },
+      {
+        "url": "data/cache/blg_banquet/official_doran_exact.mp4",
+        "start": 38.6,
+        "end": 49.0,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部",
+        "mute": false,
+        "volume": 1.15,
+        "say": "",
+        "callout": {"text": "卡車突襲！全員瞬間臉垮！", "at": 0.4, "dur": 3.8, "color": "rumor", "y": 0.66},
+        "sfx": [{"name": "boom", "at": 0.2}],
+        "note": "6.6–17.0s：10.4s 純原聲爆發！完整露出 DORAN OUT 卡車＋Viper 表情結冰＋全員臉垮＋現場喊『這卡車攻擊性太強了』"
+      },
+      {
+        "url": "data/cache/blg_banquet/official_doran_exact.mp4",
+        "start": 62.0,
+        "end": 73.5,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部",
+        "mute": false,
+        "volume": 0.06,
+        "say": "最窒息的是Viper曾和Doran當過多年隊友交情超好，主持人硬問感想時他臉垮到只能乾笑回做得還行！",
+        "callout": {"text": "Viper 尷尬回：做得還行…", "at": 0.4, "dur": 2.8, "color": "report", "y": 0.61},
+        "note": "17.0–28.5s：Viper 臉色緊繃乾回感想"
+      },
+      {
+        "url": "data/cache/blg_banquet/official_doran_exact.mp4",
+        "start": 49.5,
+        "end": 60.0,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部",
+        "mute": false,
+        "volume": 0.06,
+        "say": "畫面曝光立刻引爆韓網跟PTT炎上！你覺得這波太超過嗎？點主頁看完整慶功宴長片，記得訂閱熊博士！",
+        "sfx": [{"name": "ding", "at": 0.3}],
+        "note": "28.5–39.0s：互動問句＋引導主頁長片＋訂閱鉤子（10.5s）"
+      }
+    ],
+    "emphasis": ["BLG", "Doran", "DORAN OUT", "卡車", "Viper", "臉垮", "訂閱熊博士"],
+    "facts": [
+      "畫面來源：2026-11-21 Bilibili《BLG慶功飯堂夜》官方直播全程回放（BV17SygzREaj）。"
+    ],
+    "yt_title": "BLG奪冠慶功宴大事故！播放「DORAN OUT」卡車全體選手瞬間臉垮，現場脫口攻擊性太強！ #shorts #lol #blg #viper #doran",
+    "description": "BLG 奪冠慶功飯堂夜竟出現大型社死現場！前一秒大家還在笑看 AI 二創，下一秒螢幕竟開出巨大的「DORAN OUT」抗議卡車，連線中的 Viper（Doran 前隊友）與全體選手笑容瞬間凍結、現場更脫口喊出「這卡車攻擊性太強了！」\n\n👉 完整事件前因後果與兩派論戰，點擊下方相關影片看熊博士完整長片！\n🔔 記得訂閱熊博士，掌握 LCK 與 LPL 最新爆點！\n（旁白為 AI 語音；畫面來源：Bilibili @BLG电子竞技俱乐部《BLG慶功飯堂夜》官方回放。）",
+    "hashtags": ["英雄聯盟", "LOL", "BLG", "Viper", "Doran", "LPL", "Shorts"]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+10%",
+    "id": "bilibili:BV17SygzREaj@short2_viper_farewell",
+    "url": "data/cache/blg_banquet/BV1yqyYzAEzt.mp4",
+    "credit": "Bilibili @BLG电子竞技俱乐部",
+    "title": "BLG慶功宴變散夥飯？|Viper致詞溫情到主持急打斷",
+    "design": "短片 #2（41秒大反差敘事，與短片#1零重複切角）：開場 6 秒快切同場「卡車突襲全員臉垮」引出超戲劇反差 → 轉場到後半場 Viper 全中文溫情感謝 Daeny 與 ON（保留原聲）→ 毛毛察覺太像告別詞急笑打斷（保留原聲）→ 結尾引導去看主頁長片。",
+    "layout": "fit",
+    "orig_volume": 1.0,
+    "bgm": "calm/Deliberate Thought",
+    "bgm_volume": 0.16,
+    "auto_sfx": false,
+    "segments": [
+      {
+        "url": "data/cache/blg_banquet/official_doran_exact.mp4",
+        "start": 36.8,
+        "end": 44.8,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部",
+        "mute": false,
+        "volume": 0.06,
+        "say": "BLG這場慶功宴也太戲劇化！才剛因Doran卡車全員臉垮，後半場竟突然變散夥飯！",
+        "callout": {"text": "才剛因卡車全員臉垮", "at": 0.3, "dur": 2.4, "color": "rumor", "y": 0.68},
+        "sfx": [{"name": "boom", "at": 0.1}],
+        "note": "0–8.0s：快切 DORAN OUT 卡車全員臉垮做極致反差開場"
+      },
+      {
+        "url": "data/cache/blg_banquet/BV1yqyYzAEzt.mp4",
+        "start": 182.0,
+        "end": 191.5,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部（切片 @联盟日常事_）",
+        "mute": false,
+        "volume": 0.06,
+        "say": "真心話環節，在韓國連線的Viper用全中文感謝Daeny教練和ON，結果越講越像告別詞！",
+        "callout": {"text": "Viper 全中文真情流露", "at": 0.3, "dur": 2.4, "color": "official", "y": 0.68},
+        "note": "6.0–15.5s：鋪陳 Viper 溫情致詞"
+      },
+      {
+        "url": "data/cache/blg_banquet/BV1yqyYzAEzt.mp4",
+        "start": 204.0,
+        "end": 215.5,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部（切片 @联盟日常事_）",
+        "mute": false,
+        "volume": 1.15,
+        "say": "",
+        "callout": {"text": "純原聲：感謝教練跟 ON…", "at": 0.4, "dur": 3.2, "color": "official", "y": 0.70},
+        "note": "15.5–27.0s：11.5s 純原聲 Viper 感性致詞"
+      },
+      {
+        "url": "data/cache/blg_banquet/BV1yqyYzAEzt.mp4",
+        "start": 228.5,
+        "end": 236.0,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部（切片 @联盟日常事_）",
+        "mute": false,
+        "volume": 1.15,
+        "say": "",
+        "callout": {"text": "毛毛急救場：怎麼太溫情了！", "at": 0.3, "dur": 3.0, "color": "report", "y": 0.64},
+        "note": "27.0–34.5s：7.5s 純原聲毛毛察覺氣氛不對急忙圓場打斷"
+      },
+      {
+        "url": "data/cache/blg_banquet/BV1VyyezjEFr.mp4",
+        "start": 18.0,
+        "end": 27.0,
+        "transition": "cut",
+        "credit": "Bilibili @BLG电子竞技俱乐部（切片 @品鉴联盟）",
+        "mute": false,
+        "volume": 0.06,
+        "say": "彈幕瞬間刷爆別走！你覺得Viper明年會留BLG嗎？訂閱熊博士看完整長片解析！",
+        "sfx": [{"name": "ding", "at": 0.3}],
+        "note": "36.0–45.0s：聖槍哥＋Viper EDG 經典合體收尾＋互動提問＋訂閱鉤子（9.0s）"
+      }
+    ],
+    "emphasis": ["BLG", "Doran", "卡車", "臉垮", "散夥飯", "Viper", "Daeny", "ON", "訂閱熊博士"],
+    "facts": [
+      "畫面來源：2026-11-21 Bilibili《BLG慶功飯堂夜》官方直播回放（BV17SygzREaj）、@联盟日常事_、@品鉴联盟。"
+    ],
+    "yt_title": "BLG慶功宴變散夥飯？才剛因Doran卡車全員臉垮，Viper感性致詞逼到主持毛毛急打斷！ #shorts #lol #blg #viper",
+    "description": "這場 BLG 慶功飯堂夜的氣氛反差太猛了！才剛因為播放「DORAN OUT」卡車讓全體選手瞬間臉垮，後半場 Viper 在韓國連線用全中文感性致謝 Daeny 與 ON，講到越聽越像告別詞，逼得主持人毛毛急忙跳出來笑著救場，直播間彈幕更是刷爆「淚目」「別走」！\n\n👉 點擊下方相關影片看熊博士完整慶功宴長片解析！\n🔔 記得訂閱熊博士，追蹤轉會期最新動態！\n（旁白為 AI 語音；畫面來源：Bilibili @BLG电子竞技俱乐部《BLG慶功飯堂夜》官方回放。）",
+    "hashtags": ["英雄聯盟", "LOL", "BLG", "Viper", "ON", "LPL", "Shorts"]
+  }
+]

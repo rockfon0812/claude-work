@@ -1,0 +1,463 @@
+{
+  "project_id": "proj_20261127_viper_emotional_lck_return",
+  "job_id": "job_20261127_viper_emotional_lck_return",
+  "title": "02_剛奪世界冠軍卻放棄衛冕_Viper忍淚告白媽媽抗癌_為了陪她回家重返LCK",
+  "category": "gaming",
+  "platform": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "target_duration_ms": 58828,
+  "style": "esports_emotional_documentary_short",
+  "language": "zh-TW",
+  "audience": "台灣英雄聯盟與 LCK 電競觀眾",
+  "bgm_path": "assets/bgm/calm/Deliberate Thought.mp3",
+  "bgm_volume": 0.16,
+  "assets": [
+    {
+      "asset_id": "vp_cover",
+      "path": "data/cards/2026-11-27/vp_cover.jpg"
+    },
+    {
+      "asset_id": "vp_stage_a",
+      "path": "data/cache/viper_2026/viper_stage_intro.mp4"
+    },
+    {
+      "asset_id": "vp_stage_b",
+      "path": "data/cache/viper_2026/viper_stage_intro.mp4"
+    },
+    {
+      "asset_id": "vp_raw_a",
+      "path": "data/cache/viper_2026/viper_mom_confession.mp4"
+    },
+    {
+      "asset_id": "vp_raw_b",
+      "path": "data/cache/viper_2026/viper_mom_confession.mp4"
+    },
+    {
+      "asset_id": "vp_raw_c",
+      "path": "data/cache/viper_2026/viper_mom_confession.mp4"
+    },
+    {
+      "asset_id": "vp_ret_a",
+      "path": "data/cards/2026-11-27/vp_return.jpg"
+    },
+    {
+      "asset_id": "vp_ret_b",
+      "path": "data/cards/2026-11-27/vp_return.jpg"
+    },
+    {
+      "asset_id": "vp_cta_a",
+      "path": "data/cards/2026-11-27/vp_cta.jpg"
+    },
+    {
+      "asset_id": "vp_cta_b",
+      "path": "data/cards/2026-11-27/vp_cta.jpg"
+    }
+  ],
+  "initial_edl": {
+    "schema_version": "video-production-edl/1.1",
+    "project": {
+      "project_id": "proj_20261127_viper_emotional_lck_return",
+      "job_id": "job_20261127_viper_emotional_lck_return",
+      "title": "02_剛奪世界冠軍卻放棄衛冕_Viper忍淚告白媽媽抗癌_為了陪她回家重返LCK",
+      "platform": "youtube_shorts",
+      "aspect_ratio": "9:16",
+      "language": "zh-TW",
+      "target_duration_ms": 58828,
+      "style": "esports_emotional_documentary_short",
+      "audience": "台灣英雄聯盟與 LCK 電競觀眾"
+    },
+    "assets": [
+      {
+        "asset_id": "vp_cover",
+        "path": "data/cards/2026-11-27/vp_cover.jpg",
+        "media_type": "image",
+        "credit": "LCK Official Worlds 2026 Interview"
+      },
+      {
+        "asset_id": "vp_stage_a",
+        "path": "data/cache/viper_2026/viper_stage_intro.mp4",
+        "media_type": "video",
+        "credit": "LCK Official YouTube: BLG Viper Interview"
+      },
+      {
+        "asset_id": "vp_stage_b",
+        "path": "data/cache/viper_2026/viper_stage_intro.mp4",
+        "media_type": "video",
+        "credit": "LCK Official YouTube: BLG Viper Interview"
+      },
+      {
+        "asset_id": "vp_raw_a",
+        "path": "data/cache/viper_2026/viper_mom_confession.mp4",
+        "media_type": "video",
+        "credit": "LCK Official YouTube: BLG Viper Interview"
+      },
+      {
+        "asset_id": "vp_raw_b",
+        "path": "data/cache/viper_2026/viper_mom_confession.mp4",
+        "media_type": "video",
+        "credit": "LCK Official YouTube: BLG Viper Interview"
+      },
+      {
+        "asset_id": "vp_raw_c",
+        "path": "data/cache/viper_2026/viper_mom_confession.mp4",
+        "media_type": "video",
+        "credit": "LCK Official YouTube: BLG Viper Interview"
+      },
+      {
+        "asset_id": "vp_ret_a",
+        "path": "data/cards/2026-11-27/vp_return.jpg",
+        "media_type": "image",
+        "credit": "Kookmin Ilbo / LCK 2027 Offseason"
+      },
+      {
+        "asset_id": "vp_ret_b",
+        "path": "data/cards/2026-11-27/vp_return.jpg",
+        "media_type": "image",
+        "credit": "Kookmin Ilbo / LCK 2027 Offseason"
+      },
+      {
+        "asset_id": "vp_cta_a",
+        "path": "data/cards/2026-11-27/vp_cta.jpg",
+        "media_type": "image",
+        "credit": "LCK Official Worlds 2026 Interview"
+      },
+      {
+        "asset_id": "vp_cta_b",
+        "path": "data/cards/2026-11-27/vp_cta.jpg",
+        "media_type": "image",
+        "credit": "LCK Official Worlds 2026 Interview"
+      },
+      {
+        "asset_id": "bgm_piano",
+        "path": "assets/bgm/calm/Deliberate Thought.mp3",
+        "media_type": "audio",
+        "credit": "Kevin MacLeod (CC BY 4.0)"
+      }
+    ],
+    "timeline": {
+      "duration_ms": 58828,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "tracks": [
+        "video_main",
+        "audio_main",
+        "audio_bgm",
+        "subtitle_main"
+      ]
+    },
+    "clips": [
+      {
+        "clip_id": "c01_vp_cover",
+        "asset_id": "vp_cover",
+        "source_in_ms": 0,
+        "source_out_ms": 3400,
+        "timeline_start_ms": 0,
+        "track": "video_main",
+        "purpose": "hook",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "Emotional cover hook"
+      },
+      {
+        "clip_id": "c02_vp_stage_a",
+        "asset_id": "vp_stage_a",
+        "source_in_ms": 500,
+        "source_out_ms": 7704,
+        "timeline_start_ms": 3400,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Viper on Worlds 2026 stage pt1"
+      },
+      {
+        "clip_id": "c03_vp_stage_b",
+        "asset_id": "vp_stage_b",
+        "source_in_ms": 7704,
+        "source_out_ms": 14908,
+        "timeline_start_ms": 10604,
+        "track": "video_main",
+        "purpose": "intro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Viper on Worlds 2026 stage pt2"
+      },
+      {
+        "clip_id": "c04_vp_raw_a",
+        "asset_id": "vp_raw_a",
+        "source_in_ms": 8500,
+        "source_out_ms": 15500,
+        "timeline_start_ms": 17808,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 1.0,
+        "mute": false,
+        "effects": [],
+        "note": "RAW: Viper emotional pause + crowd cheers"
+      },
+      {
+        "clip_id": "c05_vp_raw_b",
+        "asset_id": "vp_raw_b",
+        "source_in_ms": 15500,
+        "source_out_ms": 23000,
+        "timeline_start_ms": 24808,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 1.0,
+        "mute": false,
+        "effects": [],
+        "note": "RAW: Viper talking about his mother battling cancer"
+      },
+      {
+        "clip_id": "c06_vp_raw_c",
+        "asset_id": "vp_raw_c",
+        "source_in_ms": 23000,
+        "source_out_ms": 29000,
+        "timeline_start_ms": 32308,
+        "track": "video_main",
+        "purpose": "climax",
+        "volume": 1.0,
+        "mute": false,
+        "effects": [],
+        "note": "RAW: Thank you + warm stadium applause"
+      },
+      {
+        "clip_id": "c07_vp_ret_a",
+        "asset_id": "vp_ret_a",
+        "source_in_ms": 0,
+        "source_out_ms": 5130,
+        "timeline_start_ms": 38308,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "Return to LCK card pt1"
+      },
+      {
+        "clip_id": "c08_vp_ret_b",
+        "asset_id": "vp_ret_b",
+        "source_in_ms": 0,
+        "source_out_ms": 5130,
+        "timeline_start_ms": 43438,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Return to LCK card pt2"
+      },
+      {
+        "clip_id": "c09_vp_cta_a",
+        "asset_id": "vp_cta_a",
+        "source_in_ms": 0,
+        "source_out_ms": 5130,
+        "timeline_start_ms": 48568,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [
+          "zoomin"
+        ],
+        "note": "Blessing CTA card pt1"
+      },
+      {
+        "clip_id": "c10_vp_cta_b",
+        "asset_id": "vp_cta_b",
+        "source_in_ms": 0,
+        "source_out_ms": 5130,
+        "timeline_start_ms": 53698,
+        "track": "video_main",
+        "purpose": "outro",
+        "volume": 0.0,
+        "mute": true,
+        "effects": [],
+        "note": "Blessing CTA card pt2"
+      }
+    ],
+    "audio_tts_tracks": [
+      {
+        "tts_id": "vp_00_intro",
+        "text": "vp_00_intro",
+        "timeline_start_ms": 100,
+        "volume": 1.22,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/15f04033e582a8ffcdf10551.mp3",
+        "auto_caption": false
+      },
+      {
+        "tts_id": "vp_01_outro",
+        "text": "vp_01_outro",
+        "timeline_start_ms": 38528,
+        "volume": 1.22,
+        "duck_source_volume": 0.05,
+        "audio_path": "data/cache/tts/284f622af4d604af02e89811.mp3",
+        "auto_caption": false
+      }
+    ],
+    "captions": {
+      "enabled": true,
+      "format": "srt",
+      "burn_in": true,
+      "font_name": "Microsoft JhengHei",
+      "font_size": 15,
+      "entries": [
+        {
+          "index": 1,
+          "start_ms": 100,
+          "end_ms": 3629,
+          "text": "剛隨 BLG 舉起 S16 世界冠軍獎盃，"
+        },
+        {
+          "index": 2,
+          "start_ms": 3679,
+          "end_ms": 9669,
+          "text": "Viper 卻在生涯最巔峰時，\n傳出選擇離開 LPL 回到 LCK。"
+        },
+        {
+          "index": 3,
+          "start_ms": 9719,
+          "end_ms": 14814,
+          "text": "很多人不解為何放棄衛冕，\n其實答案早在世界賽舞台上，"
+        },
+        {
+          "index": 4,
+          "start_ms": 14864,
+          "end_ms": 17498,
+          "text": "他就已經紅著眼眶說出來了。"
+        },
+        {
+          "index": 5,
+          "start_ms": 18058,
+          "end_ms": 22408,
+          "text": "[2026 世界賽原音]\nViper 哽咽停頓，全場掌聲為他打氣"
+        },
+        {
+          "index": 6,
+          "start_ms": 22608,
+          "end_ms": 27208,
+          "text": "Viper：「其實，我的媽媽\n現在正在與癌症抗爭……」"
+        },
+        {
+          "index": 7,
+          "start_ms": 27408,
+          "end_ms": 33008,
+          "text": "Viper：「希望她看著我比賽的樣子，\n能快點恢復健康。」"
+        },
+        {
+          "index": 8,
+          "start_ms": 33208,
+          "end_ms": 38008,
+          "text": "Viper：「真的非常感謝大家。」\n（強忍淚水仰頭致意）"
+        },
+        {
+          "index": 9,
+          "start_ms": 38528,
+          "end_ms": 41509,
+          "text": "對 Viper 來說，再多冠軍獎盃，"
+        },
+        {
+          "index": 10,
+          "start_ms": 41559,
+          "end_ms": 45839,
+          "text": "都比不上留在媽媽身邊，\n陪她走過這段抗癌之路。"
+        },
+        {
+          "index": 11,
+          "start_ms": 45889,
+          "end_ms": 52768,
+          "text": "據韓媒報導，他新賽季傳出\n將攜手老戰友 Scout 重返 LCK 加盟 DRX。"
+        },
+        {
+          "index": 12,
+          "start_ms": 52818,
+          "end_ms": 58398,
+          "text": "讓我們一起在留言區，\n為 Viper 與媽媽送上最真心的祝福。"
+        }
+      ]
+    },
+    "audio_beds": [
+      {
+        "bed_id": "bed_intro_piano",
+        "asset_id": "bgm_piano",
+        "source_in_ms": 0,
+        "source_out_ms": 17808,
+        "timeline_start_ms": 0,
+        "volume": 0.16,
+        "fade_in_ms": 350,
+        "fade_out_ms": 650,
+        "loop": true
+      },
+      {
+        "bed_id": "bed_outro_piano",
+        "asset_id": "bgm_piano",
+        "source_in_ms": 17808,
+        "source_out_ms": 38328,
+        "timeline_start_ms": 38308,
+        "volume": 0.16,
+        "fade_in_ms": 550,
+        "fade_out_ms": 950,
+        "loop": true
+      }
+    ],
+    "transitions": [
+      {
+        "from_clip_id": "c01_vp_cover",
+        "to_clip_id": "c02_vp_stage_a",
+        "type": "fade",
+        "duration_ms": 320
+      },
+      {
+        "from_clip_id": "c03_vp_stage_b",
+        "to_clip_id": "c04_vp_raw_a",
+        "type": "fade",
+        "duration_ms": 360
+      },
+      {
+        "from_clip_id": "c06_vp_raw_c",
+        "to_clip_id": "c07_vp_ret_a",
+        "type": "fade",
+        "duration_ms": 400
+      },
+      {
+        "from_clip_id": "c08_vp_ret_b",
+        "to_clip_id": "c09_vp_cta_a",
+        "type": "fade",
+        "duration_ms": 360
+      }
+    ],
+    "output": {
+      "output_path": "data/pipeline_runs/job_20261127_viper_emotional_lck_return/final.mp4",
+      "export_srt_path": "data/pipeline_runs/job_20261127_viper_emotional_lck_return/final.srt",
+      "container": "mp4",
+      "video_codec": "libx264",
+      "audio_codec": "aac",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "crf": 19,
+      "preset": "veryfast",
+      "audio_bitrate": "192k",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "validation": {
+      "validated": false,
+      "validator_version": "1.1.0",
+      "errors": [],
+      "warnings": []
+    }
+  }
+}

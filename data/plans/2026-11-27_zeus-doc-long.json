@@ -1,0 +1,1550 @@
+[
+ {
+  "aspect": "16:9",
+  "max_seconds": 600,
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "classic",
+  "zoom": 1.0,
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-5%",
+  "orig_volume": 1.0,
+  "bgm": "epic/Killers",
+  "bgm_volume": 0.9,
+  "auto_sfx": false,
+  "sub_font": "wenkai",
+  "id": "youtube:8Cvj3EjwJbA@436.9",
+  "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+  "credit": "LoL Esports／LCK Global／T1 官方／Kukinews／Sheep Esports",
+  "title": "離開 T1 的兩年|Zeus 回家了",
+  "yt_title": "離開 T1，他反而拿到生涯第一座 MSI｜Zeus 回家前的兩年",
+  "emphasis": [
+   "Zeus",
+   "T1",
+   "HLE",
+   "DRX",
+   "BLG",
+   "MSI",
+   "MVP",
+   "2029",
+   "杰西",
+   "蒙多醫生",
+   "斯溫"
+  ],
+  "hashtags": [
+   "Zeus",
+   "T1",
+   "英雄聯盟",
+   "LCK",
+   "紀錄片"
+  ],
+  "design": "classic 底＋等級跳字分色（official 綠／report 黃）；霞鶩文楷字幕；冷開場＝本人原聲第一格；數據卡＋熊博士串場佔一半以上畫面；比賽原聲只留解說金句 ≤10 秒；記者會鏡頭全片 3 次（0:00、7:2x 連續段、8:2x）。",
+  "description": "Zeus（崔祐齊）2026 年 11 月 25 日回到 T1，合約到 2029 年。從 2021 年 17 歲出道講起：2022 世界賽決賽輸 DRX、2023 世界賽決賽 MVP、2024 二連霸，2024 年 11 月離開 T1 加入 HLE，2026 年拿下 MSI 冠軍與決賽 MVP，再回到 T1。12 月 5 日紅牛盃 T1 名單沒有他（Red Bull Gaming 官方：加入前已排定的個人行程）。\n比賽畫面：LoL Esports、LCK Global；記者會：Kukinews（쿠키뉴스）；訪問：Sheep Esports、Caedrel Clips；T1 官方 YouTube。",
+  "segments": [
+   {
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "start": 436.9,
+    "credit": "YouTube Kukinews（T1 回歸記者會 2026-11-25）",
+    "note": "記者會中間座位、手持麥克風的是 Zeus（同場：左＝總教練、右＝團長；題目框「和 Joe Marsh 代表的摩擦是否成為阻礙」）",
+    "source_text": "兩年前那些事，其實我和我的粉絲，都吃了很多苦。",
+    "volume": 1.6,
+    "transition": "cut",
+    "zoom": 1.6,
+    "focus": 0.47,
+    "focus_y": 0.42,
+    "chapter": "他回來了",
+    "callout": {
+     "text": "Zeus 本人｜2026-11-25 回歸記者會",
+     "at": 0.3,
+     "dur": 3.2,
+     "y": 0.12,
+     "color": "report"
+    },
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 5.6
+     }
+    ],
+    "end": 444.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+    "start": 57.6,
+    "credit": "T1 官方 YouTube",
+    "note": "T1 官方宣傳片：Zeus 穿白色 T1 隊服雙手抱胸，背後紅色 T1 標誌",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "flash",
+    "mute": true,
+    "fx": "zoomin",
+    "end": 59.85,
+    "say": "二零二四年，他帶著兩座世界冠軍離開T1。兩年後，T1把他簽回來，一簽，簽到二零二九。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+    "start": 62.5,
+    "credit": "T1 官方 YouTube",
+    "note": "宣傳片：Zeus 比 T1 手勢",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "end": 64.75
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+    "start": 65.6,
+    "credit": "T1 官方 YouTube",
+    "note": "宣傳片：霓虹紅字 2027 → 2028 → 2029",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "fx": "zoomin",
+    "callout": {
+     "text": "到 2029",
+     "at": 5.2,
+     "dur": 2.2,
+     "color": "official",
+     "y": 0.2
+    },
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 5.2
+     }
+    ],
+    "end": 71.44
+   },
+   {
+    "url": "data/anim/zeus_doc_intro_16x9.mp4",
+    "start": 0,
+    "volume": 1.0,
+    "credit": "熊博士（頻道原創動畫）",
+    "note": "熊博士串場動畫 data/anim/zeus_doc_intro.json（算圖後檔長以實際為準）",
+    "source_text": "我是熊博士。今天只問三件事：他為什麼走？走了之後拿到什麼？為什麼又回來？",
+    "transition": "cut",
+    "end": 10.53
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c01_trophy.png",
+    "note": "數據卡（card.py）：生涯大獎三列（世界賽 2023、2024／MSI 2026／兩次決賽 MVP）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.3
+     }
+    ],
+    "seconds": 8.53,
+    "say": "他的成績單：兩座世界冠軍、一座MSI，世界賽和MSI的決賽MVP都拿過。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/ch1.png",
+    "note": "數據卡（card.py）：章名卡「第 1 章　17 歲的完美賽季」",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "dip",
+    "bgm": "upbeat/Carefree",
+    "chapter": "17 歲的完美賽季",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": 0.0
+     }
+    ],
+    "seconds": 2.6
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c02_debut.png",
+    "note": "數據卡（card.py）：17 歲出道四列（本名／一軍／首戰／2021 世界賽）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "callout": {
+     "text": "17 歲出道",
+     "at": 9.0,
+     "dur": 2.0,
+     "color": "report",
+     "y": 0.18
+    },
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 9.0
+     }
+    ],
+    "seconds": 15.4,
+    "say": "故事要從二零二一年說起。Zeus本名崔祐齊，舊ID叫Wooje；二零二零年十一月，從T1青訓升上一軍，隔年二月三日LCK首戰擊敗NS，那時他剛滿十七歲。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c02b_2021.png",
+    "note": "數據卡（card.py）：2021 世界賽 T1 的上路（先發 Canna／Zeus 沒有上場）",
+    "source_text": "無對白",
+    "fx": "zoomout",
+    "transition": "cut",
+    "seconds": 10.09,
+    "say": "不過那一年的世界賽，T1先發上路是Canna，Zeus沒有上場。真正屬於他的第一個賽季，是二零二二年。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c03_18-0.png",
+    "note": "數據卡（card.py）：2022 LCK 春季三列（18 勝 0 敗／決賽 3–1 GEN／第一座冠軍）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "callout": {
+     "text": "18–0",
+     "at": 1.6,
+     "dur": 2.0,
+     "color": "report",
+     "y": 0.71
+    },
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 1.6
+     }
+    ],
+    "seconds": 5.83,
+    "say": "二零二二年春季，T1例行賽十八場全勝，十八勝零敗。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fZlupZFIEIw",
+    "start": 2133.6,
+    "credit": "LCK Global 官方 YouTube",
+    "note": "2022 LCK 春季決賽：VICTORY 畫面（T1 主舞台）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "fx": "zoomin",
+    "end": 2138.44,
+    "say": "四月二日決賽，T1三比一擊敗GEN拿下冠軍。十八歲，第一個完整的先發賽季，Zeus就拿到生涯第一座冠軍。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fZlupZFIEIw",
+    "start": 2139.6,
+    "credit": "LCK Global 官方 YouTube",
+    "note": "煙火＋「2022 LCK SPRING SPLIT CHAMPION」→ T1 選手擁抱、字幕條「CHAMPION T1」",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "end": 2146.37
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c04a_runnerup.png",
+    "note": "數據卡（card.py）：三個決賽卡（第 1 列：MSI 亞軍）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 1.9
+     }
+    ],
+    "seconds": 4.63,
+    "say": "但同一年，他連輸了三個決賽：MSI輸給RNG，夏季決賽輸給GEN，世界賽決賽，二比三輸給DRX。這一年他拿下LCK年度最佳上路，離世界冠軍，只差一局。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c04b_runnerup.png",
+    "note": "數據卡（card.py）：三個決賽卡（第 2 列：夏季亞軍）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.6
+     }
+    ],
+    "seconds": 2.57
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c04c_runnerup.png",
+    "note": "數據卡（card.py）：三個決賽卡（第 3 列：世界賽 2–3 DRX）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.8
+     }
+    ],
+    "callout": {
+     "text": "只差一局",
+     "at": 8.8,
+     "dur": 2.2,
+     "color": "report",
+     "y": 0.71
+    },
+    "seconds": 11.31
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=b56apBhNYkM",
+    "start": 2086.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "2022 世界賽決賽 G5 中段：T1 與 DRX 在河道交戰（下方選手鏡頭 ONER、FAKER）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "fx": "zoomin",
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 0.5
+     }
+    ],
+    "end": 2089.09,
+    "say": "那一局，到底發生了什麼？"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/ch2.png",
+    "note": "數據卡（card.py）：章名卡「第 2 章　最痛的一夜到二連霸」",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "dip",
+    "bgm": "calm/Deliberate Thought",
+    "chapter": "最痛的一夜到二連霸",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": 0.0
+     }
+    ],
+    "seconds": 2.6
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=b56apBhNYkM",
+    "start": 2111.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "2022 世界賽決賽 G5：DRX Deft 推掉 T1 兵營、連殺，一路推向主堡",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "fx": "zoomin",
+    "end": 2122.07,
+    "say": "二零二二年世界賽決賽，T1和DRX打滿五局。第五局Zeus選了關，DRX一路推進T1的主堡。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=b56apBhNYkM",
+    "start": 2124.8,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "DRX 主堡爆、DRX 選手擁抱、字條「22 DRX 2022 WORLD CHAMPIONS」；最後一格一位 T1 選手（黑隊服）手摀著臉",
+    "source_text": "（解說）……世界冠軍！",
+    "volume": 1.0,
+    "transition": "cut",
+    "bgm": "none",
+    "end": 2134.0
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c05_g5.png",
+    "note": "數據卡（card.py）：2022 決賽 G5 卡（關／4/4/3／T1 2–3 DRX）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "bgm": "calm/Deliberate Thought",
+    "seconds": 6.39,
+    "say": "第五局，他的關四殺、四死、三助攻，系列賽二比三。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=sClE_FbT4X8",
+    "start": 509.6,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "2023 八強 G3：Zeus 杰西 衝進戰場，畫面出現「T1 Zeus is unstoppable!」",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "flash",
+    "fx": "zoomin",
+    "bgm": "epic/Heroic Age",
+    "end": 520.04,
+    "say": "一年後，二零二三年世界賽八強對LNG第三局，Zeus拿出了杰西。官方解說是這樣形容他的："
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=sClE_FbT4X8",
+    "start": 532.2,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "杰西 那波之後 T1 推進 LNG 基地（地圖全景）",
+    "source_text": "雷神來了！他最愛雷電系的英雄，杰西 一直是他最經典的招牌。",
+    "volume": 1.0,
+    "transition": "cut",
+    "callout": {
+     "text": "官方解說",
+     "at": 0.3,
+     "dur": 1.8,
+     "color": "official",
+     "y": 0.12
+    },
+    "end": 539.9
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4",
+    "start": 637.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "2023 決賽 G3：T1 在下路團戰收割（DOUBLE KILL）→ 推進",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "end": 642.43,
+    "say": "兩週後的決賽，T1對WBG三比零。解說說，T1上一次拿世界冠軍，已經是七年前。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4",
+    "start": 645.6,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "T1 推進 WBG 主堡，下方五人選手鏡頭（ZEUS 名牌在最左）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "end": 649.95
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4",
+    "start": 651.4,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "WBG 主堡爆 → Faker 特寫（ZEUS 不在這幾格）",
+    "source_text": "傳奇再次被點燃——T1，就是 2023 世界冠軍！",
+    "volume": 1.0,
+    "transition": "cut",
+    "end": 661.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4",
+    "start": 683.6,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "舉盃：Faker 與背號 ZEUS 的選手一起舉起召喚師獎盃（691 秒起有配樂，剪在 688.6）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "callout": {
+     "text": "決賽 MVP",
+     "at": 0.6,
+     "dur": 2.2,
+     "color": "report",
+     "y": 0.19
+    },
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.6
+     }
+    ],
+    "end": 688.6,
+    "say": "Zeus拿下決賽MVP，三局用的是犽凝、關、厄薩斯。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c06_2023.png",
+    "note": "數據卡（card.py）：2023 決賽三局英雄＋MVP 卡",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "seconds": 2.25
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c07a_2024.png",
+    "note": "數據卡（card.py）：2024 決賽卡（前三局 1 勝 2 敗）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "bgm": "epic/Crossing the Chasm",
+    "callout": {
+     "text": "1–2 落後",
+     "at": 8.5,
+     "dur": 2.2,
+     "color": "official",
+     "y": 0.58
+    },
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 4.0
+     }
+    ],
+    "seconds": 13.17,
+    "say": "同年十一月他和T1續約；二零二四年七月，T1拿下電競世界盃。到了世界賽決賽對BLG，T1前三局一勝兩敗，落後了。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rZHrffKAc6k",
+    "start": 1303.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "2024 決賽 G5：T1 在 BLG 野區團戰（DOUBLE KILL、Oner unstoppable）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "end": 1306.23,
+    "say": "第四局Zeus拿藍寶扳平，第五局換古拉格斯，T1把BLG的主堡推倒。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rZHrffKAc6k",
+    "start": 1321.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "2024 決賽 G5：T1 推掉 BLG 兵營、主堡；下方選手鏡頭 ZEUS 舉手歡呼",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "fx": "zoomin",
+    "end": 1325.03
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rZHrffKAc6k",
+    "start": 1336.4,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "T1 選手在舞台上擁抱（GUMAYUSI 背號）→ WORLD CHAMPIONS 舞台五人圍著獎盃",
+    "source_text": "新時代、同一個王朝——T1，2024 世界冠軍！",
+    "volume": 1.0,
+    "transition": "cut",
+    "end": 1346.0
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c07b_2024.png",
+    "note": "數據卡（card.py）：2024 決賽卡（G4 扳平、G5 3–2 衛冕）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.3
+     }
+    ],
+    "seconds": 3.79,
+    "say": "三比二，衛冕。舉起獎盃的那一刻，T1完成世界賽二連霸。連續三屆打進世界賽決賽，Zeus成為第一位世界賽二連霸的上路，LCK年度最佳上路也拿了三次。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jWjrdz-lLdU",
+    "start": 23289.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "2024 頒獎台：T1 五人舉起召喚師獎盃，右邊背號 ZEUS（敲頭瞬間 1 秒一格看不出，不用）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "end": 23292.47
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c08_records.png",
+    "note": "數據卡（card.py）：上路的紀錄卡（連 3 屆決賽／第一位二連霸上路／年度最佳上路 3 次）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "seconds": 8.83
+   },
+   {
+    "url": "data/anim/zeus_doc_bridge_16x9.mp4",
+    "start": 0,
+    "volume": 1.0,
+    "credit": "熊博士（頻道原創動畫）",
+    "note": "熊博士串場動畫 data/anim/zeus_doc_bridge.json（算圖後檔長以實際為準）",
+    "source_text": "拿下二連霸之後，還不到三個禮拜。二零二四年十一月十九日。",
+    "transition": "dip",
+    "bgm": "calm/Deliberate Thought",
+    "chapter": "帶著兩座冠軍離開",
+    "end": 7.86
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c09_timeline.png",
+    "note": "數據卡（card.py）：2024 年 11 月時間線（19 日 T1 公告／20 日 HLE 公告）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.3
+     }
+    ],
+    "callout": {
+     "text": "隔天就加入 HLE",
+     "at": 4.5,
+     "dur": 2.4,
+     "color": "official",
+     "y": 0.64
+    },
+    "seconds": 10.73,
+    "say": "T1官方宣布，和Zeus的合約結束；隔天，HLE官方宣布，他以上路身分加入。官方公告，都沒有寫原因。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c09q_why.png",
+    "note": "數據卡（card.py）：問題卡「第 1 個問題：他為什麼走？／只看 T1 和 Zeus 自己公開說的話」（回收熊博士三問）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.3
+     }
+    ],
+    "seconds": 7.38,
+    "say": "為什麼走？當時外界吵了很久，我們只看兩邊自己說的話。八個月後，二零二五年七月，T1營運長安雄基拍了一支道歉影片，對象是Zeus、他的家人和經紀公司。他承認，當時給的第一份提案，"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4",
+    "start": 0.0,
+    "credit": "T1 官方 YouTube",
+    "note": "T1 營運長正面，手拿講稿（片頭）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "end": 3.0
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c09s_sorry.png",
+    "note": "數據卡（card.py）：道歉影片資訊卡（2025-07-23／營運長安雄基／對象 Zeus、家人、經紀公司）",
+    "source_text": "無對白",
+    "fx": "zoomout",
+    "transition": "cut",
+    "seconds": 8.86
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4",
+    "start": 84.2,
+    "credit": "T1 官方 YouTube",
+    "note": "營運長正面念稿，右上 T1 台標",
+    "source_text": "……會讓選手覺得不受尊重，這點我們充分理解。",
+    "volume": 1.6,
+    "transition": "cut",
+    "callout": {
+     "text": "T1 營運長｜2025-07-23 官方道歉",
+     "at": 0.3,
+     "dur": 3.0,
+     "color": "official",
+     "y": 0.09
+    },
+    "end": 90.7
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4",
+    "start": 90.8,
+    "credit": "T1 官方 YouTube",
+    "note": "營運長正面念稿（90.7–103.6 秒，正講到錯誤資訊與優先考慮原隊）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "fx": "zoomin",
+    "end": 95.95,
+    "say": "他也為說過錯誤資訊道歉，並確認Zeus在協商時，是優先考慮原隊的；T1也從來沒有懷疑過不當接觸。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c10_apology.png",
+    "note": "數據卡（card.py）：T1 道歉要點四列（全部 official）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "seconds": 5.15
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4",
+    "start": 255.6,
+    "credit": "T1 官方 YouTube",
+    "note": "營運長念稿（講到「過去 5 年付出的優秀選手」）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "end": 262.33,
+    "say": "他也說，Zeus是過去五年為T1付出的優秀選手。影片最後他說：這是不足、又太晚的道歉，懇請大家停止對Zeus無端的指責。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c10b_last.png",
+    "note": "數據卡（card.py）：道歉影片最後一段引文卡（不足又太晚的道歉／停止對 Zeus 無端的指責）",
+    "source_text": "無對白",
+    "fx": "zoomout",
+    "transition": "cut",
+    "seconds": 6.73
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c11_quote.png",
+    "note": "數據卡（card.py）：本人引文卡（2025-12 Inven Global）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "seconds": 8.99,
+    "say": "那Zeus自己呢？二零二五年十二月，他受訪時說：轉會之後，確實經歷了一段難熬的時期。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/ch4.png",
+    "note": "數據卡（card.py）：章名卡「第 4 章　在 HLE 拿下 MSI」",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "dip",
+    "bgm": "epic/Five Armies",
+    "chapter": "在 HLE 拿下 MSI",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": 0.0
+     }
+    ],
+    "seconds": 2.6
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c12_hle.png",
+    "note": "數據卡（card.py）：HLE 第一年三列（LCK Cup＋決賽 MVP／First Stand／第 1,000 殺）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.3
+     },
+     {
+      "name": "ding",
+      "at": 11.0
+     }
+    ],
+    "callout": {
+     "text": "第 1,000 殺",
+     "at": 11.0,
+     "dur": 2.2,
+     "color": "report",
+     "y": 0.71
+    },
+    "seconds": 15.47,
+    "say": "到了另一邊，第一年開局很順：二月拿下LCK Cup冠軍，Zeus是決賽MVP；三月再拿First Stand國際賽冠軍；四月，他還拿下LCK生涯第一千殺。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c13_2025.png",
+    "note": "數據卡（card.py）：2025 年底對照（HLE 季後賽亞軍、世界賽 5–8／T1 世界冠軍）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.2
+     }
+    ],
+    "seconds": 9.32,
+    "say": "可是到了下半年，HLE季後賽拿亞軍，世界賽停在八強；同一年，T1又拿了世界冠軍。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c14_oneyear.png",
+    "note": "數據卡（card.py）：續約一年卡（One year felt too short／目標 MSI 或世界賽）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "callout": {
+     "text": "目標：MSI",
+     "at": 8.0,
+     "dur": 2.2,
+     "color": "report",
+     "y": 0.71
+    },
+    "seconds": 14.99,
+    "say": "二零二五年十一月，他選擇在HLE多留一年，理由是：一年太短了。十二月受訪，他把新賽季的目標講得很直接：想贏MSI，或世界賽這種大賽。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c15a_msi.png",
+    "note": "數據卡（card.py）：MSI 決賽卡（前三局 1 勝 2 敗）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "bgm": "epic/Volatile Reaction",
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 3.0
+     }
+    ],
+    "seconds": 11.5,
+    "say": "半年後，二零二六年MSI決賽在韓國大田，HLE對BLG，前三局一勝兩敗，再輸一局就結束了。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+    "start": 947.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "MSI 回顧片：BLG 與 HLE 小龍坑團戰（電影黑邊）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "end": 949.58,
+    "say": "第四局，Zeus拿斯溫，把系列賽拖進第五局。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+    "start": 959.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "團戰→ 斯溫 站在 HLE 隊友旁（965 秒）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "fx": "zoomin",
+    "end": 961.58
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c15b_msi.png",
+    "note": "數據卡（card.py）：MSI 決賽卡（G4 斯溫 扳平、G5 蒙多醫生 3–2）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "seconds": 4.2,
+    "say": "決勝局，他選了蒙多醫生。訪問者提到，他拖到最後三秒左右才鎖下。Zeus自己說，他在犽凝、關、蒙多醫生之間猶豫，最後選了對線辛苦一點、但後期影響力更大的英雄。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c16_pick.png",
+    "note": "數據卡（card.py）：決勝局選角卡（猶豫三選一／理由／猶豫 300 次）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "callout": {
+     "text": "猶豫三選一",
+     "at": 2.0,
+     "dur": 2.0,
+     "color": "report",
+     "y": 0.71
+    },
+    "seconds": 12.59
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+    "start": 974.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "決勝局團戰（地圖視角）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "fx": "zoomin",
+    "end": 978.53,
+    "say": "有一波團戰，他說自己真的猶豫了大概三百次，最後決定相信隊友。HLE三比二逆轉，拿下隊史第一座MSI，決賽MVP是——"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+    "start": 983.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "HLE 粉絲尖叫",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "end": 985.26
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+    "start": 989.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "彩帶中 HLE 選手擁抱（背號 ZEKA）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.2
+     }
+    ],
+    "end": 991.72
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7vOfscfR9WE",
+    "start": 996.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "舉盃：背號 ZEUS 的選手和隊友一起舉起 MSI 獎盃",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "mute": true,
+    "end": 999.62
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug",
+    "start": 24987.6,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "舞台上穿白色 HLE 球衣的 Zeus 舉起 MVP 牌（後面 25029 秒的數據條寫 ZEUS HLE）",
+    "source_text": "（主持人）決賽 MVP 是——Zeus！恭喜！",
+    "volume": 1.0,
+    "transition": "cut",
+    "end": 24995.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug",
+    "start": 25023.3,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "Zeus 拿麥克風、抱著 MVP 牌站在獎盃旁（近景）",
+    "source_text": "（口譯）這屆 MSI 真的很難，有些時候，我真的很想放棄。",
+    "volume": 1.1,
+    "transition": "cut",
+    "callout": {
+     "text": "賽後感言｜官方口譯",
+     "at": 0.3,
+     "dur": 2.4,
+     "color": "official",
+     "y": 0.12
+    },
+    "end": 25031.0
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug",
+    "start": 25033.0,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "Zeus 近景，抱著 MVP 牌（左下數據條 ZEUS HLE）",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "fx": "zoomin",
+    "end": 25038.62,
+    "say": "他也說，去年加入HLE之後，有過不相信自己的時候。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug",
+    "start": 25042.9,
+    "credit": "LoL Esports 官方 YouTube",
+    "note": "全景：主持人與 Zeus 站在獎盃兩側",
+    "source_text": "（口譯）我一直聽著粉絲的支持，因為粉絲始終相信我。",
+    "volume": 1.1,
+    "transition": "cut",
+    "end": 25050.6
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c17_intl.png",
+    "note": "數據卡（card.py）：國際賽版圖卡（拿遍 Riot 國際賽／兩屆亞運金牌）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.3
+     }
+    ],
+    "callout": {
+     "text": "亞運金牌 ×2",
+     "at": 9.5,
+     "dur": 2.2,
+     "color": "report",
+     "y": 0.71
+    },
+    "seconds": 16.03,
+    "say": "這座MSI，讓Zeus和Zeka成為第一批拿遍Riot所有國際賽的選手。十月亞運決賽，韓國三比零擊敗中華台北奪金，這是他繼杭州亞運之後，第二面亞運金牌。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/ch5.png",
+    "note": "數據卡（card.py）：章名卡「第 5 章　兩年後的答案」",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "dip",
+    "bgm": "epic/Killers",
+    "chapter": "兩年後的答案",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": 0.0
+     }
+    ],
+    "seconds": 2.6
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c18_worlds26.png",
+    "note": "數據卡（card.py）：2026 世界賽卡（瑞士輪 0–2 BLG 出局／9–11 名）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.2
+     }
+    ],
+    "seconds": 8.04,
+    "say": "但同一年的世界賽，HLE在瑞士輪零比二輸給BLG，提早出局。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw",
+    "start": 19.5,
+    "credit": "YouTube Sheep Esports",
+    "note": "Sheep Esports 訪問：Zeus 穿白色 HLE 外套、手拿麥克風正面受訪（贊助背板）",
+    "source_text": "到現在，我還是無法接受被淘汰這件事。",
+    "volume": 2.5,
+    "transition": "cut",
+    "zoom": 1.6,
+    "focus": 0.5,
+    "focus_y": 0.08,
+    "callout": {
+     "text": "Zeus｜2026 世界賽出局後受訪",
+     "at": 0.3,
+     "dur": 3.0,
+     "color": "report",
+     "y": 0.78
+    },
+    "end": 27.5
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c19_thanks.png",
+    "note": "數據卡（card.py）：HLE 送別卡（2026-11-19 官方 X）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "seconds": 8.71,
+    "say": "十一月十九日，HLE官方發文：THANK YOU, ZEUS。合約結束，沒有寫原因。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "start": 96.0,
+    "credit": "YouTube Kukinews（T1 回歸記者會 2026-11-25）",
+    "note": "記者會全景：左邊紅衣主持人、兩座召喚師獎盃，中間座位 Zeus 持麥回答「回歸 T1 的契機」",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "bgm": "calm/Inspired",
+    "fx": "zoomin",
+    "zoom": 1.4,
+    "focus": 0.48,
+    "focus_y": 0.4,
+    "end": 102.39,
+    "say": "六天後，他坐在T1的回歸記者會上。他說，成為自由球員後想了很多，T1給了他更好的價值和願景；在HLE兩年也有滿意的賽季，但成績不如預期的時候，他覺得是該做出改變的時候了。"
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c19r_reason.png",
+    "note": "數據卡（card.py）：回歸理由卡（本人記者會：想了很多／T1 給了更好的價值和願景／成績不如預期該改變）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "seconds": 11.49
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "start": 452.3,
+    "credit": "YouTube Kukinews（T1 回歸記者會 2026-11-25）",
+    "note": "記者會三人中景，中間 Zeus 持麥（題目框：與 Joe Marsh 代表的摩擦是否成為阻礙）",
+    "source_text": "Joe Marsh 代表也認知到這點，向我道歉了很多次。",
+    "volume": 1.6,
+    "transition": "cut",
+    "zoom": 1.48,
+    "focus": 0.45,
+    "focus_y": 0.35,
+    "end": 461.2
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "start": 467.7,
+    "credit": "YouTube Kukinews（T1 回歸記者會 2026-11-25）",
+    "note": "推近 Zeus 半身",
+    "source_text": "我從小就嚮往 T1，當職業選手的起點，某種意義上就是 T1。",
+    "volume": 1.6,
+    "transition": "cut",
+    "fx": "zoomin",
+    "zoom": 1.6,
+    "focus": 0.47,
+    "focus_y": 0.42,
+    "end": 476.4
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "start": 493.3,
+    "credit": "YouTube Kukinews（T1 回歸記者會 2026-11-25）",
+    "note": "右座 T1 團長持麥回答「簽 3 年的理由」，中間 Zeus 低頭笑",
+    "source_text": "（T1 團長）簽 3 年，是因為 Zeus 太強了，想跟他一起走很久。",
+    "volume": 1.6,
+    "transition": "cut",
+    "zoom": 1.6,
+    "focus": 0.66,
+    "focus_y": 0.45,
+    "callout": {
+     "text": "T1 團長",
+     "at": 0.3,
+     "dur": 2.0,
+     "color": "official",
+     "y": 0.12
+    },
+    "end": 500.4
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c20_2029.png",
+    "note": "數據卡（card.py）：回到 T1 到 2029 卡（T1 官方 X＋團長記者會）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.3
+     }
+    ],
+    "callout": {
+     "text": "2029",
+     "at": 2.0,
+     "dur": 2.0,
+     "color": "official",
+     "y": 0.64
+    },
+    "seconds": 9.28,
+    "say": "合約三年，到二零二九。T1官方貼文也寫得很清楚：Zeus回到T1，一直到二零二九年。"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "start": 662.0,
+    "credit": "YouTube Kukinews（T1 回歸記者會 2026-11-25）",
+    "note": "記者會：Zeus 持麥回答「和其他隊友的默契」",
+    "source_text": "旁白蓋過（原片音量 0.12）",
+    "volume": 0.12,
+    "transition": "cut",
+    "zoom": 1.6,
+    "focus": 0.47,
+    "focus_y": 0.42,
+    "end": 668.16,
+    "say": "被問到和老隊友的默契，他說打法磨合不擔心，反而擔心的是——"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA",
+    "start": 670.9,
+    "credit": "YouTube Kukinews（T1 回歸記者會 2026-11-25）",
+    "note": "Zeus 笑著說完，放下麥克風",
+    "source_text": "見面的時候，好像會有點尷尬，這是我比較擔心的。",
+    "volume": 1.6,
+    "transition": "cut",
+    "fx": "zoomin",
+    "zoom": 1.8,
+    "focus": 0.47,
+    "focus_y": 0.4,
+    "end": 677.7
+   },
+   {
+    "image": "data/cards/2026-11-27_zeus-doc/c21_redbull.png",
+    "note": "數據卡（card.py）：紅牛盃 T1 名單卡（Red Bull Gaming 官方 X 2026-11-27）",
+    "source_text": "無對白",
+    "fx": "zoomin",
+    "transition": "flash",
+    "chapter": "下一場，還要再等",
+    "sfx": [
+     {
+      "name": "ding",
+      "at": 0.3
+     },
+     {
+      "name": "boom",
+      "at": 4.2
+     }
+    ],
+    "callout": {
+     "text": "名單上沒有他",
+     "at": 4.2,
+     "dur": 2.4,
+     "color": "official",
+     "y": 0.64
+    },
+    "seconds": 12.09,
+    "say": "不過，十二月五日T1到巴塞隆納打紅牛盃，名單上沒有他。紅牛官方說，Zeus有加入T1前就排定的個人行程。"
+   },
+   {
+    "url": "data/anim/zeus_doc_cta_16x9.mp4",
+    "start": 0,
+    "volume": 1.0,
+    "credit": "熊博士（頻道原創動畫）",
+    "note": "熊博士串場動畫 data/anim/zeus_doc_cta.json（算圖後檔長以實際為準）",
+    "source_text": "所以，他穿回T1戰袍上場的第一場，還要再等。兩年前他離開的時候，你站在哪一邊？他回來的第一場，你最想看他對上誰？留言告訴熊博士。",
+    "transition": "cut",
+    "end": 16.41
+   },
+   {
+    "url": "assets/outro/bear_outro_16x9.mp4",
+    "start": 0,
+    "end": 8.0,
+    "transition": "cut",
+    "chapter": "片尾",
+    "mute": false,
+    "bgm": "none",
+    "note": "熊博士動動熊熊片尾（assets/outro/bear_outro_16x9.mp4，與 11-22～11-24 長片相同）；Studio 片尾畫面放 2 支影片＋訂閱",
+    "source_text": "片尾自帶音效"
+   }
+  ],
+  "subs": [
+   [
+    436.9,
+    440.6,
+    "兩年前那些事，其實……"
+   ],
+   [
+    440.6,
+    444.9,
+    "我和我的粉絲，都吃了很多苦。"
+   ],
+   [
+    2129.5,
+    2134.0,
+    "（解說）……世界冠軍！"
+   ],
+   [
+    532.2,
+    536.2,
+    "雷神來了！他最愛雷電系的英雄，"
+   ],
+   [
+    536.2,
+    539.9,
+    "杰西 一直是他最經典的招牌。"
+   ],
+   [
+    651.4,
+    655.0,
+    "（解說）傳奇，再次被點燃——"
+   ],
+   [
+    655.0,
+    661.0,
+    "T1，就是 2023 世界冠軍！"
+   ],
+   [
+    1336.4,
+    1340.7,
+    "（解說）新時代，同一個王朝——"
+   ],
+   [
+    1340.7,
+    1346.0,
+    "T1，2024 世界冠軍！"
+   ],
+   [
+    84.2,
+    90.7,
+    "（第一份提案）會讓選手覺得不受尊重，這點我們充分理解。"
+   ],
+   [
+    24988.5,
+    24995.0,
+    "（主持人）決賽 MVP 是——Zeus！恭喜！"
+   ],
+   [
+    25023.3,
+    25027.9,
+    "（口譯）這屆 MSI 真的很難，"
+   ],
+   [
+    25027.9,
+    25031.0,
+    "有些時候，我真的很想放棄。"
+   ],
+   [
+    25042.9,
+    25050.6,
+    "（口譯）我一直聽著粉絲的支持，因為粉絲始終相信我。"
+   ],
+   [
+    19.5,
+    27.5,
+    "到現在，我還是無法接受被淘汰這件事。"
+   ],
+   [
+    452.3,
+    457.6,
+    "Joe Marsh 代表也認知到這一點，"
+   ],
+   [
+    457.6,
+    461.2,
+    "向我道歉了很多次。"
+   ],
+   [
+    467.7,
+    472.5,
+    "我從小就嚮往 T1，"
+   ],
+   [
+    472.5,
+    476.4,
+    "當職業選手的起點，某種意義上就是 T1。"
+   ],
+   [
+    493.3,
+    498.0,
+    "（T1 團長）簽 3 年的原因是，Zeus 選手太強了，"
+   ],
+   [
+    498.0,
+    500.4,
+    "想跟他一起走很久很久。"
+   ],
+   [
+    670.9,
+    673.7,
+    "就是……見面的時候，"
+   ],
+   [
+    673.7,
+    677.7,
+    "好像會有點尷尬，這是我比較擔心的。"
+   ]
+  ],
+  "facts": [
+   {
+    "id": "F01",
+    "level": "report",
+    "text": "Zeus 本名崔祐齊（최우제），2004 年 1 月 31 日生，舊 ID「Wooje」",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F02",
+    "level": "report",
+    "text": "2020 年 11 月 26 日從 T1 青訓升上一軍",
+    "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"
+   },
+   {
+    "id": "F03",
+    "level": "report",
+    "text": "2021 年 2 月 3 日 LCK 出道，對 NS 獲勝，剛滿 17 歲",
+    "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"
+   },
+   {
+    "id": "F04",
+    "level": "report",
+    "text": "2021 年世界賽 T1 先發上路是 Canna，Zeus 沒有上場（不可把 2021 世界賽四強算成 Zeus 的成績）",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F05",
+    "level": "report",
+    "text": "2022 LCK 春季 T1 例行賽 18 勝 0 敗，4 月 2 日決賽 3–1 勝 GEN 奪冠，是 Zeus 第一座冠軍",
+    "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"
+   },
+   {
+    "id": "F06",
+    "level": "report",
+    "text": "2022 MSI 決賽輸 RNG 拿亞軍；2022 LCK 夏季決賽輸 GEN 拿亞軍",
+    "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"
+   },
+   {
+    "id": "F07",
+    "level": "report",
+    "text": "2022 世界賽決賽 T1 2–3 輸 DRX，Zeus 第 5 局用 Gwen",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F08",
+    "level": "report",
+    "text": "Zeus 拿過 3 次 LCK 年度最佳上路（2022、2023、2024）",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F09",
+    "level": "official",
+    "text": "2023 世界賽決賽 T1 3–0 WBG 奪冠（LoL Esports 官方精華 653.8–661 秒解說：「T1 will be your 2023 world champion」）",
+    "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4"
+   },
+   {
+    "id": "F10",
+    "level": "report",
+    "text": "Zeus 是 2023 世界賽決賽 MVP，三局用 Yone、Gwen、Aatrox",
+    "url": "https://www.invenglobal.com/datalab/articles/18655/zeus-is-your-worlds-2023-finals-mvp"
+   },
+   {
+    "id": "F11",
+    "level": "report",
+    "text": "2023 年 11 月與 T1 續約",
+    "url": "https://en.wikipedia.org/wiki/Zeus_(gamer)"
+   },
+   {
+    "id": "F12",
+    "level": "report",
+    "text": "2024 年 7 月 T1 拿下 Esports World Cup 冠軍",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F13",
+    "level": "official",
+    "text": "2024 世界賽決賽 T1 3–2 BLG 衛冕（LoL Esports 官方精華 1340.7–1345.7 秒：「2024 World Champions」）；T1 在 1–2 落後時連贏兩局",
+    "url": "https://www.youtube.com/watch?v=rZHrffKAc6k"
+   },
+   {
+    "id": "F14",
+    "level": "report",
+    "text": "Zeus 是第一位世界賽二連霸的上路，也是唯一連續 3 屆打進世界賽決賽的上路；2024 舉盃時被獎盃敲到頭",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F15",
+    "level": "official",
+    "text": "2024 年 11 月 19 日 T1 官方 X 宣布 Zeus 離隊",
+    "url": "https://x.com/T1LoL/status/1858878534296760535"
+   },
+   {
+    "id": "F16",
+    "level": "official",
+    "text": "2024 年 11 月 20 日 HLE 官方 X：Zeus 以上路身分加入",
+    "url": "https://x.com/HLEofficial/status/1859220209690980645"
+   },
+   {
+    "id": "F17",
+    "level": "official",
+    "text": "2025 年 7 月 23 日 T1 營運長安雄基（Josh Ahn）在 T1 官方頻道向 Zeus、家人與經紀公司 ThePlay 道歉，承認首份提案讓選手覺得不受尊重、說過錯誤資訊",
+    "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4"
+   },
+   {
+    "id": "F18",
+    "level": "official",
+    "text": "同一支道歉影片：T1 確認 Zeus 協商時優先考慮原隊，T1 從未懷疑過不當接觸（95.2–103.6、164.5–177.6 秒）",
+    "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4"
+   },
+   {
+    "id": "F19",
+    "level": "report",
+    "text": "2025 年 2 月 HLE 拿下 LCK Cup 冠軍，Zeus 是決賽 MVP",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F20",
+    "level": "report",
+    "text": "2025 年 3 月 16 日 HLE 在 First Stand 決賽 3–1 勝 KC 奪冠",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F21",
+    "level": "report",
+    "text": "2025 年 HLE LCK 季後賽亞軍、世界賽 5–8 名；同年 T1 拿世界賽冠軍",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F22",
+    "level": "report",
+    "text": "2025 年 11 月 Zeus 啟動 1+1 合約的第 2 年留在 HLE；他說「One year felt too short」",
+    "url": "https://esportsinsider.com/2025/11/hanwha-life-esports-zeus-zeka-2026"
+   },
+   {
+    "id": "F23",
+    "level": "report",
+    "text": "Zeus 2025-12 受訪：「It's true that I went through a tough period after the transfer.」、2026 目標「I want to win bigger events like MSI or Worlds.」",
+    "url": "https://www.invenglobal.com/articles/19984/zeus-reflects-on-a-turbulent-2025-transfer-drama-geng-losses-and-building-hanwha-lifes-2026-superteam"
+   },
+   {
+    "id": "F24",
+    "level": "official",
+    "text": "2026 MSI 決賽 HLE 擊敗 BLG 奪冠，Zeus 獲選決賽 MVP（LoL Esports 官方轉播 24965.8–24996.7 秒宣布）",
+    "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug"
+   },
+   {
+    "id": "F25",
+    "level": "official",
+    "text": "Zeus MSI FMVP 感言（官方轉播口譯，25023.4–25060.3 秒）：這屆 MSI 很難，有想放棄的時候；去年加入 HLE 後有不相信自己的時刻；粉絲一直相信他，他才能繼續努力",
+    "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug"
+   },
+   {
+    "id": "F26",
+    "level": "report",
+    "text": "2026 MSI 決賽在大田舉行，HLE 3–2 BLG，是 HLE 隊史第一座 MSI；HLE 曾 1–2 落後，第 4 局 Zeus Swain、第 5 局 Mundo",
+    "url": "https://www.koreaherald.com/article/10806995"
+   },
+   {
+    "id": "F27",
+    "level": "official",
+    "text": "Zeus 與 Zeka 成為第一批拿遍 Riot 全部國際賽的選手（官方轉播主持人 25006.6–25015.3 秒）",
+    "url": "https://www.youtube.com/watch?v=IW6UT0NY_ug"
+   },
+   {
+    "id": "F28",
+    "level": "report",
+    "text": "2026 年 10 月 2 日愛知・名古屋亞運決賽，韓國 3–0 中華台北全勝奪金；Zeus 第 2 面亞運金牌",
+    "url": "https://www.koreajoongangdaily.com/sports/korea-claims-second-straight-lol-gold-at-asian-games/12902823"
+   },
+   {
+    "id": "F30",
+    "level": "report",
+    "text": "2026 世界賽 HLE 在瑞士輪 0–2 輸 BLG 出局（9–11 名）",
+    "url": "https://www.invenglobal.com/articles/28809/zeus-parts-ways-with-hanwha-life-esports-after-two-seasons"
+   },
+   {
+    "id": "F31",
+    "level": "report",
+    "text": "Zeus 世界賽出局後受訪：「到現在還無法接受出局」「這麼早結束真的很抱歉」（Sheep Esports 人工字幕 19.5–52.5、527.0–533.5 秒）",
+    "url": "https://www.youtube.com/watch?v=hs1rAgeB-kw"
+   },
+   {
+    "id": "F33",
+    "level": "official",
+    "text": "2026 年 11 月 19 日（台灣時間 08:21）HLE 官方 X 發文「THANK YOU, ZEUS」宣布合約結束，沒寫原因",
+    "url": "https://x.com/HLEofficial/status/2123210041985761285"
+   },
+   {
+    "id": "F34",
+    "level": "official",
+    "text": "2026 年 11 月 25 日 T1 官方 YouTube 發布《Welcome Back Home, Zeus》，Zeus 回歸 T1",
+    "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+   },
+   {
+    "id": "F35",
+    "level": "official",
+    "text": "回 T1 合約 3 年、到 2029 年（T1 官方 X 2026-11-25「'Zeus' is back with T1 through 2029」；官方影片 65.6–74 秒霓虹 2027→2029；團長記者會 487.5–500.4 秒）",
+    "url": "https://x.com/T1LoL/status/2125533615476150694"
+   },
+   {
+    "id": "F36",
+    "level": "report",
+    "text": "回歸記者會 Zeus：「兩年前那些事，我和我的粉絲都吃了很多苦」（436.9–444.9）「Joe Marsh 代表也認知到，向我道歉很多次」（452.3–461.2）「我從小嚮往 T1」（467.7–476.4）。說話者 11-27 剪輯部門抽格確認：持麥者是中間座位，題目框是「和 Joe Marsh 代表的摩擦是否成為阻礙」；同場左座回答「身為總教練」題、右座回答「簽 3 年理由」題 → 中間＝Zeus（依座位、持麥與題目判斷，未做人臉辨識）",
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA"
+   },
+   {
+    "id": "F37",
+    "level": "report",
+    "text": "回歸記者會 Zeus：心態上當成新隊伍，比較擔心見面時會尷尬（644.4–677.7 秒）；T1 新總教練是退伍歸隊的 Roach（김강희）",
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA"
+   },
+   {
+    "id": "F38",
+    "level": "official",
+    "text": "Red Bull League of Its Own 2026 於 12 月 5 日在西班牙巴塞隆納 Olímpic Arena Badalona 舉行，T1 對 G2、KC、KOI",
+    "url": "https://www.redbull.com/int-en/events/red-bull-league-of-its-own"
+   },
+   {
+    "id": "F40",
+    "level": "report",
+    "text": "2025 年 4 月 4 日 Zeus 拿下 LCK 生涯第 1,000 殺（Jax，對 KT PerfecT），LCK 史上第 31 人、上路第 5 人",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "F41",
+    "level": "official",
+    "text": "2023 世界賽八強對 LNG 第 3 局 Zeus 用 Jayce，官方解說：「It's the God of Thunder… Jayce was always his most iconic」（508.8–543.2 秒）",
+    "url": "https://www.youtube.com/watch?v=sClE_FbT4X8"
+   },
+   {
+    "id": "F42",
+    "level": "report",
+    "text": "MSI 決賽後 Caedrel 訪問：『最後 3 秒左右才鎖 蒙多醫生』是訪問者提問時的描述（139.7–143.8 秒）；Zeus 本人說在 犽凝、關、蒙多醫生 之間猶豫、選對線辛苦但後期影響力大的 蒙多醫生（149.8–171.5）、某波團戰『真的猶豫了大概 300 次』（245.2–247.1）（自動字幕）",
+    "url": "https://www.youtube.com/watch?v=juWt7MO2zMc"
+   },
+   {
+    "id": "N1",
+    "level": "official",
+    "text": "Red Bull Gaming 官方 X 2026-11-27 18:10（台灣）：紅牛盃 T1 名單 Untara、Oner、Faker、Peyz、Rekkles；Zeus 因加入 T1 前已排定的個人行程不出賽（Keria 另有原因：活動日期確定前已排定的行程）",
+    "url": "https://x.com/redbullgaming/status/2126257247974039763"
+   },
+   {
+    "id": "R1c",
+    "level": "report",
+    "text": "Leaguepedia 賽果資料庫：2022 世界賽決賽 G5 Zeus 關 4/4/3；2024 世界賽決賽 G4 藍寶、G5 古拉格斯（research.md 1c）",
+    "url": "https://lol.fandom.com/wiki/Zeus"
+   },
+   {
+    "id": "R7",
+    "level": "report",
+    "text": "2022 杭州亞運（2023 年舉辦）英雄聯盟南韓金牌名單有 Choi Woo-je（Zeus）（research.md 第 7 節，主對話 Chrome 查）",
+    "url": "https://en.wikipedia.org/wiki/Esports_at_the_2022_Asian_Games_%E2%80%93_League_of_Legends"
+   },
+   {
+    "id": "V1",
+    "level": "official",
+    "text": "2023 決賽官方精華 643.5–651 秒解說：「it was 7 years since their last」（T1 上一次世界冠軍是 7 年前）",
+    "url": "https://www.youtube.com/watch?v=g3NcF5Uv-w4"
+   },
+   {
+    "id": "V2",
+    "level": "official",
+    "text": "T1 道歉影片 255.6–263.3 秒：Zeus 是過去 5 年為隊伍付出的優秀選手；277.2–294.3 秒：不足又很遲的道歉，懇請停止無端指責（人工 ko 字幕）",
+    "url": "https://www.youtube.com/watch?v=ZbceyjZpwT4"
+   },
+   {
+    "id": "V3",
+    "level": "report",
+    "text": "回歸記者會 96.2–148.9 秒（題目框：回歸 T1 的契機）：成為 FA 後想了很多、T1 給了更好的價值與願景、在 HLE 兩年有滿意的賽季但成績有不如所願的時候、該做出改變（自動字幕；中間座位持麥）",
+    "url": "https://www.youtube.com/watch?v=8Cvj3EjwJbA"
+   }
+  ]
+ }
+]

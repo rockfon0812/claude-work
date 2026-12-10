@@ -1,0 +1,31 @@
+{
+  "title": "Zeus 紀錄片：熊博士 CTA（長片 8:38–8:50）",
+  "_note": "make_short 長片 plan 倒數第 2 段用 data/anim/zeus_doc_cta_16x9.mp4（volume 1.0）。不寫任何未公告的日期；最後一句接回開頭「兩年前」。配樂由 make_short 放，這裡 bgm=false。",
+  "character": "plush",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-5%",
+  "bgm": false,
+  "loudness": -14,
+  "sub_max_chars": 18,
+  "transition_sfx": false,
+  "scenes": [
+    {
+      "id": "cta",
+      "background": "study",
+      "transition": "cut",
+      "say": "所以，他穿回T1戰袍上場的第一場，還要再等。兩年前他離開的時候，你站在哪一邊？他回來的第一場，你最想看他對上誰？留言告訴熊博士。",
+      "say_delay": 0.2,
+      "tail": 0.6,
+      "camera": {"zoom": [1.04, 1.0], "center": [[0.5, 0.5], [0.45, 0.5]]},
+      "bear": {
+        "x": 0.2, "y": 0.86, "height": 0.78, "enter": "none",
+        "poses": [{"t": 0, "pose": "explain"}, {"t": 4.0, "pose": "think"}, {"t": 9.0, "pose": "wave"}],
+        "plush": {"x": 0.22, "y": 0.8, "height": 0.76}
+      },
+      "elements": [
+        {"type": "title", "start": 0.2, "box": "board", "text": "還要再等", "sub": "穿回 T1 戰袍的第一場", "size": 0.08, "style": "chalk", "end": 4.0},
+        {"type": "quote", "start": 4.0, "box": "board", "style": "chalk", "text": "他回來的第一場，\n你最想看他對上誰？", "author": "留言告訴熊博士", "sfx": "ding"}
+      ]
+    }
+  ]
+}

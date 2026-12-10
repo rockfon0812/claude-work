@@ -1,0 +1,84 @@
+{
+  "updated_at": "2026-11-22",
+  "total_videos_scanned": 32,
+  "measured_benchmarks": 4,
+  "title_pattern_rates": {
+    "question_hook": {
+      "count": 6,
+      "pct": 18.8
+    },
+    "exclamation_emotion": {
+      "count": 17,
+      "pct": 53.1
+    },
+    "number_or_rank": {
+      "count": 27,
+      "pct": 84.4
+    },
+    "superlative_or_contrast": {
+      "count": 5,
+      "pct": 15.6
+    },
+    "player_or_team_anchor": {
+      "count": 32,
+      "pct": 100.0
+    }
+  },
+  "pacing_benchmarks": {
+    "avg_shot_seconds_first_30s": 4.98,
+    "avg_cuts_per_minute": 44.2,
+    "per_video": [
+      {
+        "bucket": "中文深度說書長片",
+        "id": "WOFs2Jn9nV4",
+        "channel": "呆梦demo官方频道",
+        "views": 609587,
+        "title": "四冠王Faker十大绝境神操作，李哥拯救T1的开团有多离谱？解说看完都尖叫出声",
+        "avg_shot_sec": 1.77,
+        "cuts_per_min": 25.4,
+        "first_3s_cuts": 0,
+        "sheet": "D:\\Projects\\lol-shorts-agent\\data\\analytics\\competitor_sheets\\WOFs2Jn9nV4_hook_sheet.jpg"
+      },
+      {
+        "bucket": "爆款 LoL Shorts",
+        "id": "2Jk26leBaEc",
+        "channel": "EpicSkillshot - LoL VOD Library",
+        "views": 1224872,
+        "title": "Faker with some godlike Barrel Roll mechanics entering the stage!  SKT vs KOO Finals S5 Worlds!",
+        "avg_shot_sec": 0.38,
+        "cuts_per_min": 142.9,
+        "first_3s_cuts": 1,
+        "sheet": "D:\\Projects\\lol-shorts-agent\\data\\analytics\\competitor_sheets\\2Jk26leBaEc_hook_sheet.jpg"
+      },
+      {
+        "bucket": "中文 LoL 短片爆款",
+        "id": "LH6lXYwV1L0",
+        "channel": "小小大英雄",
+        "views": 1189931,
+        "title": "FAKER回歸後，四個隊友的表情變化(前後差異)!!",
+        "avg_shot_sec": 3.54,
+        "cuts_per_min": 8.5,
+        "first_3s_cuts": 1,
+        "sheet": "D:\\Projects\\lol-shorts-agent\\data\\analytics\\competitor_sheets\\LH6lXYwV1L0_hook_sheet.jpg"
+      },
+      {
+        "bucket": "LCK 轉會與賽評分析",
+        "id": "KNy9L4Fogas",
+        "channel": "lolhighlights",
+        "views": 1087985,
+        "title": "[Worlds] Ex-pro cracks up at T1 picking Dr. Mundo! Wadid: Faker is the same as he was 10 years ag...",
+        "avg_shot_sec": 14.23,
+        "cuts_per_min": 0.0,
+        "first_3s_cuts": 0,
+        "sheet": "D:\\Projects\\lol-shorts-agent\\data\\analytics\\competitor_sheets\\KNy9L4Fogas_hook_sheet.jpg"
+      }
+    ]
+  },
+  "actionable_editing_upgrades": [
+    "前 3 秒必須出現至少 1 次明確視覺切換或動態強調（推近/大字/反差畫面），嚴禁靜態待機。",
+    "數據卡停留時間縮短至 8–12 秒內，中間穿插 3–5 秒選手特寫或實戰高光（取經呆夢 demo 1.77s/鏡節奏），避免單張卡片連停 25 秒以上。",
+    "新增「前後反差對比」短片結構（取經小小大英雄 118.9 萬觀看）：單句白話情境字幕＋選手表情前後反轉。",
+    "實況／比賽隊內語音短片改採「3 秒鉤子開場＋保留選手原聲＋精準繁中角色對話字幕」（取經 lolhighlights 108.7 萬觀看）。",
+    "Shorts 導流長片：在 YouTube Studio 將破萬觀看 LoL Shorts 的「相關影片」綁定 16:9 長片。"
+  ]
+}

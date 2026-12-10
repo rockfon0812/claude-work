@@ -1,0 +1,259 @@
+[
+ {
+  "id": "youtube:AeXICD73EWQ@491",
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "elegant",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "+8%",
+  "orig_volume": 1.0,
+  "layout": "zoom",
+  "bgm": "calm/Inspired",
+  "bgm_volume": 1.0,
+  "url": "https://www.youtube.com/watch?v=AeXICD73EWQ",
+  "credit": "T1 官方 YouTube〈Thank You, kkOma & Tom & Mata〉",
+  "title": "T1 送走三位冠軍教練|今晚6點2027發表",
+  "emphasis": [
+   "世界冠軍",
+   "kkOma",
+   "Tom",
+   "Mata",
+   "Roach",
+   "UmTi",
+   "Easyhoon",
+   "Zeus",
+   "今晚六點"
+  ],
+  "design": "v2（使用者 11-25：結尾不順、整體平淡）：奪冠畫面冷開場 → 官方 THANK YOU 字卡 → 每位教練「奪冠 B-roll＋一句旁白 → 原聲」三拍節奏 → kkOma 原聲為情緒高點 → 配樂轉 epic、白閃進新教練團卡 → 陣容懸念卡 → 收在三人彩帶合照＋『答案就在今晚六點』，接回開頭奪冠畫面循環。",
+  "facts": [
+   {
+    "level": "official",
+    "text": "T1 官方 2026-11-21 上傳〈Thank You, kkOma & Tom & Mata〉送別影片；Mata 在片中說明年不會在隊上",
+    "url": "https://www.youtube.com/watch?v=AeXICD73EWQ"
+   },
+   {
+    "level": "official",
+    "text": "T1 11/24 公告 Roach 任總教練（1 年）、UmTi 加入教練（1 年）、Easyhoon 續約（1 年）（Gamebeacon 轉述 T1 官方 X 公告圖）",
+    "url": "https://gamebeacon.co/t1-roach-head-coach-umti-easyhoon-lck-2027/"
+   },
+   {
+    "level": "report",
+    "text": "Sheep Esports 11/18 報導 Zeus 與 T1 達成 3 年協議；截至 11/24 T1 尚未官宣",
+    "url": "https://www.sheepesports.com/en/articles/roach-reportedly-set-to-rejoin-t1-as-head-coach-ahead-of-2027-lck-season"
+   },
+   {
+    "level": "report",
+    "text": "T1 11/25 韓國時間 19:00（台灣 18:00）舉行「2027 T1 Announcement」；同篇寫 2027 選手陣容尚未公布（Gamebeacon 11/24）",
+    "url": "https://gamebeacon.co/t1-roach-head-coach-umti-easyhoon-lck-2027/"
+   },
+   {
+    "level": "official",
+    "text": "Mata 在片中提到去年（2025）以教練身分奪得世界賽冠軍；今年 T1 未衛冕",
+    "url": "https://www.youtube.com/watch?v=AeXICD73EWQ"
+   },
+   {
+    "level": "official",
+    "text": "三位都以 T1／SKT 教練身分拿過世界冠軍：kkOma（SKT 時期，片中獎盃畫面）、Tom（2023 起任總教練，片中說 T1 讓他實現世界冠軍夢）、Mata（片中說去年以教練身分奪冠）",
+    "url": "https://www.youtube.com/watch?v=AeXICD73EWQ"
+   }
+  ],
+  "segments": [
+   {
+    "start": 450.9,
+    "end": 452.9,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "kkOma 舉 Worlds 獎盃（451、452 秒格）",
+    "say": "三位帶 T1 拿過世界冠軍的教練，一起走了。",
+    "focus": 0.72
+   },
+   {
+    "start": 204.0,
+    "end": 207.5,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "2025 世界賽奪冠席位擁抱（204–207 秒格）",
+    "focus": 0.6
+   },
+   {
+    "start": 522.0,
+    "end": 526.8,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "官方 THANK YOU Mata kkOma Tom 字卡（522–526 秒格）",
+    "say": "kkOma、Tom、Mata，T1 二十一號發影片正式送別。",
+    "layout": "zoom",
+    "zoom": 1.3,
+    "focus": 0.5
+   },
+   {
+    "start": 194.0,
+    "end": 196.9,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "Tom 西裝戴耳機站在選手旁（194–196 秒格）",
+    "say": "帶隊奪冠過的 Tom 說：",
+    "focus": 0.62
+   },
+   {
+    "start": 253.0,
+    "end": 259.0,
+    "volume": 1.2,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "Tom 遠景轉近景（252、258 秒格）",
+    "source_text": "Wherever I go and whatever I do, I'll always be rooting for T1.",
+    "focus": 0.6,
+    "layout": "zoom",
+    "zoom": 2.2,
+    "focus_y": 0.45
+   },
+   {
+    "start": 323.0,
+    "end": 326.0,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "Mata 在練習室指導選手（323–326 秒格）",
+    "say": "去年才一起捧盃的 Mata 說：",
+    "focus": 0.68
+   },
+   {
+    "start": 379.3,
+    "end": 384.6,
+    "volume": 1.2,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "Mata 近景",
+    "source_text": "I won't be here next year, but I'll always be watching T1's matches",
+    "focus": 0.62
+   },
+   {
+    "start": 468.6,
+    "end": 472.8,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "kkOma 戴 SKT 帽舉獎盃（469–472 秒格）",
+    "say": "SKT 時代就奪冠的 kkOma，只說了一句：",
+    "focus": 0.62
+   },
+   {
+    "start": 491.2,
+    "end": 497.8,
+    "volume": 1.2,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "kkOma 中景（493 秒格）",
+    "source_text": "nothing but gratitude, so to me, T1 is the very definition of gratitude.",
+    "focus": 0.5,
+    "fx": "zoomin",
+    "sfx": [
+     {
+      "name": "riser",
+      "at": 4.6
+     }
+    ]
+   },
+   {
+    "image": "data/cards/2026-11-25/t1_c_roach.png",
+    "seconds": 3.6,
+    "fx": "zoomin",
+    "transition": "flash",
+    "bgm": "epic/Heroic Age",
+    "sfx": "boom",
+    "say": "但 T1 沒時間難過：Roach 回鍋當總教練，"
+   },
+   {
+    "image": "data/cards/2026-11-25/t1_c_umti.png",
+    "seconds": 2.0,
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": "pop",
+    "say": "UmTi 加入，"
+   },
+   {
+    "image": "data/cards/2026-11-25/t1_c_easyhoon.png",
+    "seconds": 3.0,
+    "fx": "zoomin",
+    "transition": "cut",
+    "sfx": "pop",
+    "say": "Easyhoon 續約，三人都是一年約。"
+   },
+   {
+    "image": "data/cards/2026-11-25/t1_tonight.png",
+    "seconds": 4.2,
+    "transition": "cut",
+    "say": "最後一塊拼圖是選手，Zeus 回歸還只是媒體報導。"
+   },
+   {
+    "start": 313.9,
+    "end": 316.9,
+    "volume": 0.05,
+    "transition": "flash",
+    "credit": "T1 官方 YouTube",
+    "note": "三位教練圍巾合照、彩帶（314–316 秒格）",
+    "say": "今晚六點見分曉。新的 T1，還能再捧盃嗎？",
+    "callout": {
+     "text": "今晚 18:00",
+     "at": 0.1,
+     "dur": 2.0,
+     "y": 0.87
+    }
+   },
+   {
+    "start": 466.0,
+    "end": 468.4,
+    "volume": 0.05,
+    "transition": "cut",
+    "credit": "T1 官方 YouTube",
+    "note": "SKT 時期頒獎台、彩帶遠景（466–468 秒格）"
+   }
+  ],
+  "subs": [
+   [
+    253.0,
+    259.0,
+    "Tom：不管我去哪裡、做什麼，都會為 T1 加油"
+   ],
+   [
+    379.3,
+    382.0,
+    "Mata：明年我不會在這裡了"
+   ],
+   [
+    382.0,
+    384.6,
+    "但我會一直看 T1 的比賽"
+   ],
+   [
+    491.2,
+    494.6,
+    "kkOma：回頭看，只有美好的回憶和感謝"
+   ],
+   [
+    494.6,
+    497.8,
+    "對我來說，T1 就是「感謝」的代名詞"
+   ]
+  ],
+  "yt_title": "T1 送走 kkOma、Tom、Mata！Roach 回鍋接總教練，今晚 6 點舉行 2027 發表會 #shorts #t1 #lol #faker #zeus",
+  "description": "T1 11/21 發布官方送別影片，正式告別 kkOma、Tom、Mata 三位教練；11/24 公告 Roach 回鍋擔任總教練、UmTi 加入、Easyhoon 續約（皆 1 年約）。選手部分，Zeus 回歸目前仍是 Sheep Esports 的報導，T1 今晚（台灣時間 18:00）舉行 2027 發表會。你最想看到誰的名字？\n\n資料來源：\n- T1 官方影片：https://www.youtube.com/watch?v=AeXICD73EWQ\n- Gamebeacon 11/24：https://gamebeacon.co/t1-roach-head-coach-umti-easyhoon-lck-2027/\n（旁白為 AI 語音。）",
+  "hashtags": [
+   "T1",
+   "LCK",
+   "kkOma",
+   "Roach",
+   "Zeus",
+   "英雄聯盟",
+   "Shorts"
+  ],
+  "sfx": [],
+  "zoom": 1.55,
+  "loop": true
+ }
+]

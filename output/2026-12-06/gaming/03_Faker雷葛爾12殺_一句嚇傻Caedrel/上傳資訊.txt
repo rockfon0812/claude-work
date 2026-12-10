@@ -1,0 +1,43 @@
+【YouTube Shorts】
+標題：Faker 打野雷葛爾 12 殺！賽後聊巴塞隆納氣氛一句「比世界賽還棒」嚇傻 Caedrel？ #Shorts
+說明：
+2026 巴塞隆納紅牛盃（2026-12-05）壓軸戰 T1 對決地主 Movistar KOI：Untara 戴著超大提摩帽選上路提摩，Faker 更拿出打野雷葛爾，開局草叢連跳收頭，終場狂砍 12 殺帶隊 31–25 拿下勝利！
+
+賽後舞台訪問時，主持人特別問 Faker 對西班牙現場觀眾與整體氣氛的感受；Faker 致謝後透過翻譯回應「我覺得這裡（現場氣氛）比世界賽還棒」，翻譯一出口直接讓台下的 Caedrel 嚇到大喊「WHAT THE HELL?!」！
+
+註：僅開頭 1 句前提為 AI 語音（zh-TW-HsiaoChenNeural），主體全程保留現場轉播、賽後訪談與 Caedrel 原聲並配忠實繁中字幕；完整保留主持人提問「現場觀眾與氣氛」之前後文。
+素材來源：
+・Caedrel Clips 官方精華：https://www.youtube.com/watch?v=Glj5DQ5jNOY
+・Red Bull Esports 官方 Match 6 VOD：https://www.youtube.com/watch?v=lS6eMWs72NM
+
+延伸看：W49 巴塞隆納紅牛盃 T1 爆笑全紀錄長片（預計 12-07 19:00 上架，上架後補綁）
+訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！
+原出處：Caedrel Clips / Red Bull Esports
+https://www.youtube.com/watch?v=Glj5DQ5jNOY
+音樂：Five Armies — Kevin MacLeod (incompetech.com)，CC BY 4.0 授權 https://creativecommons.org/licenses/by/4.0/
+本片為二次創作剪輯，原始畫面版權屬原作者、賽事主辦單位與 Riot Games 所有；如權利人希望下架請留言告知。
+#Shorts #英雄聯盟 #LOL #LCK #T1 #Faker #Untara #雷葛爾 #Caedrel #紅牛盃 #T1實況 #電競
+
+【TikTok】
+文案：
+Faker 打野雷葛爾 12 殺！賽後聊巴塞隆納氣氛一句「比世界賽還棒」嚇傻 Caedrel？ #Shorts #英雄聯盟 #LOL #LCK #T1 #Faker #Untara #雷葛爾 #Caedrel #紅牛盃 #T1實況 #電競
+（來源：Caedrel Clips / Red Bull Esports｜音樂：Five Armies — Kevin MacLeod, CC BY 4.0）
+
+【檢查】
+長度：51 秒｜片段數：4｜模式：narrated
+旁白是 AI 語音合成、講稿為自行撰寫；YouTube 上傳時「變造或合成內容」一項請依實際情況勾選。
+配樂採 CC BY 授權，說明欄的「音樂：…」那一行必須保留。
+上傳前請自己看過、聽過一次；剪輯他人頻道的內容有被檢舉下架的風險，職業賽事轉播畫面風險更高。
+
+【自查】（fix1 重算，依 fix_redbull_1.md 刪除 0:37–0:40 非原話字幕）
+- 修改內容：刪除第 4 段（c4_rb03.mp4）原 `0.5–3.8s` 非原話字幕「（翻譯轉述Faker）關於這裡的氣氛…」，改自 `3.7–6.2s` 隨翻譯員原音精準切入「（翻譯）我覺得這裡比世界賽還棒！」，前後文已由第 3 段主持人提問完整交代。
+- 技術指標：51.2s（t1_live E2=B 46–56s；4 段：11.5s／14.2s／11.0s／14.5s）、gap_check=0、audio_check 0 死寂段／片尾 2s -14.8 dB、ebur128 I=-14.3 LUFS／LRA=7.5 LU／Peak=-1.3 dBFS、無進度條、無片尾、白閃 3 次（11.5s／25.7s／36.7s）。
+- 計分板截圖佐證：同資料夾附 `scoreboard_proof_252s.jpg`（Glj5DQ5jNOY 252.0s 終局計分板，T1 31:25 勝 MKOI、Faker 雷葛爾 12 殺）。
+- 語音與原聲對照（listen.py --file short.mp4，small zh 0–3.5s＋en 2.5–51.2s 與 36.7–51.2s）：
+  1. 0.0–3.0s（TTS HsiaoChen +10%）：實聽「菲格雷格爾12殺 嚇傻可以捉」（Faker/Caedrel 建議人耳確認）↔ 字幕「Faker雷葛爾12殺，嚇傻Caedrel」✅
+  2. 2.5–11.5s（Glj5DQ5jNOY 0.0–11.5s）：Untara 戴提摩帽鎖角、Caedrel「Rengar!」與主播提到狂練雷葛爾 ↔ 字幕吻合 ✅
+  3. 11.5–25.7s（Glj5DQ5jNOY 19.0–33.2s）：Faker 雷葛爾草叢跳殺 Elyoya ↔ 字幕吻合 ✅
+  4. 25.7–36.7s（Glj5DQ5jNOY 263.5–274.5s）：實聽「Want to ask you about the crowd? How do you feel here in this country and what is your general vibe... environment for you here」↔ 字幕吻合 ✅
+  5. 36.7–51.2s（Glj5DQ5jNOY 298.0–312.5s）：實聽「I feel like this is better than Worlds / Hey, what the hell? / Faker's saying this is better than Worlds / What the? / Oh my god」↔ 0:37–0:39 無非原話字幕，0:40 起精準對齊翻譯員與 Caedrel 原音 ✅
+- 畫面與轉換元素：已從新版 short.mp4 重抽 52 格 sheet.jpg＋check.jpg＋cover.jpg（T1實況 #22C55E、「雷葛爾狂砍12殺｜一句嚇傻Caedrel」）逐格目視確認 0:37–0:39 已完全清空非原話字幕、全片無疊字無貼邊無裁臉；E1=A 72% 處 9 字鉤子「看長片｜訂閱熊博士」＋說明欄延伸看／訂閱兩行＋CC BY 授權＋原片網址均齊全；未動🔒鎖定念法。
+- 版權風險：高（含 Red Bull 賽事轉播與舞台訪談＋Caedrel 實況，≤58s，未做鏡像／變調／改速／遮浮水印）。

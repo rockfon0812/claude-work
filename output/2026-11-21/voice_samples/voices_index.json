@@ -1,0 +1,102 @@
+[
+  {
+    "voice": "zh-HK-HiuGaaiNeural",
+    "locale": "zh-HK",
+    "gender": "Female",
+    "status": "ERR: ClientConnectorError"
+  },
+  {
+    "voice": "zh-HK-HiuMaanNeural",
+    "locale": "zh-HK",
+    "gender": "Female",
+    "status": "ERR: ClientConnectorError"
+  },
+  {
+    "voice": "zh-HK-WanLungNeural",
+    "locale": "zh-HK",
+    "gender": "Male",
+    "status": "ERR: ClientConnectorError"
+  },
+  {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "locale": "zh-CN",
+    "gender": "Female",
+    "status": "OK",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\voice_samples\\zh-CN-XiaoxiaoNeural.mp3",
+    "size": 53280
+  },
+  {
+    "voice": "zh-CN-XiaoyiNeural",
+    "locale": "zh-CN",
+    "gender": "Female",
+    "status": "OK",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\voice_samples\\zh-CN-XiaoyiNeural.mp3",
+    "size": 54576
+  },
+  {
+    "voice": "zh-CN-YunjianNeural",
+    "locale": "zh-CN",
+    "gender": "Male",
+    "status": "OK",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\voice_samples\\zh-CN-YunjianNeural.mp3",
+    "size": 54720
+  },
+  {
+    "voice": "zh-CN-YunxiNeural",
+    "locale": "zh-CN",
+    "gender": "Male",
+    "status": "OK",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\voice_samples\\zh-CN-YunxiNeural.mp3",
+    "size": 52704
+  },
+  {
+    "voice": "zh-CN-YunxiaNeural",
+    "locale": "zh-CN",
+    "gender": "Male",
+    "status": "ERR: ClientConnectorError"
+  },
+  {
+    "voice": "zh-CN-YunyangNeural",
+    "locale": "zh-CN",
+    "gender": "Male",
+    "status": "ERR: ClientConnectorError"
+  },
+  {
+    "voice": "zh-CN-liaoning-XiaobeiNeural",
+    "locale": "zh-CN-liaoning",
+    "gender": "Female",
+    "status": "ERR: ClientConnectorError"
+  },
+  {
+    "voice": "zh-TW-HsiaoChenNeural",
+    "locale": "zh-TW",
+    "gender": "Female",
+    "status": "OK",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\voice_samples\\zh-TW-HsiaoChenNeural.mp3",
+    "size": 58752
+  },
+  {
+    "voice": "zh-TW-YunJheNeural",
+    "locale": "zh-TW",
+    "gender": "Male",
+    "status": "OK",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\voice_samples\\zh-TW-YunJheNeural.mp3",
+    "size": 54000
+  },
+  {
+    "voice": "zh-TW-HsiaoYuNeural",
+    "locale": "zh-TW",
+    "gender": "Female",
+    "status": "OK",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\voice_samples\\zh-TW-HsiaoYuNeural.mp3",
+    "size": 70992
+  },
+  {
+    "voice": "zh-CN-shaanxi-XiaoniNeural",
+    "locale": "zh-CN-shaanxi",
+    "gender": "Female",
+    "status": "OK",
+    "file": "d:\\Projects\\lol-shorts-agent\\output\\2026-11-21\\voice_samples\\zh-CN-shaanxi-XiaoniNeural.mp3",
+    "size": 57168
+  }
+]

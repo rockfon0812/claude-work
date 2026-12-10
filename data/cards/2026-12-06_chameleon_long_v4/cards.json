@@ -1,0 +1,210 @@
+[
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v4/c01_cast_rules.png",
+    "title": "塗色躲貓貓規則＆評分標準",
+    "rows": [
+      [
+        "玩法",
+        "吸取場景顏色花紋塗滿全身，融入地圖躲避搜查",
+        "official"
+      ],
+      [
+        "標準",
+        "本片依「偽裝難度 × 隊友反應」選出 5 大名場面",
+        "report"
+      ],
+      [
+        "T1隊",
+        "Zeus、Oner、Faker、Keria＋教練 Roach",
+        "official"
+      ],
+      [
+        "來賓",
+        "老朋友 Peanut ＆ Untara（共 7 人同樂）",
+        "3B82F6"
+      ]
+    ],
+    "note": "資料來源：T1 官方 YouTube 2026-12-06《Faker 的繪畫教室》",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 148.5
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 18,
+    "scale": 0.84
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v4/c02_rank5_candy.png",
+    "title": "第 5 名｜糖果屋：當鬼反而狂送分？",
+    "rows": [
+      [
+        "地圖",
+        "糖果屋——全員配合主題偽裝成餅乾與糖果",
+        "official"
+      ],
+      [
+        "看點",
+        "當鬼的 Untara 擺出標準姿勢，為何被全場狂虧？",
+        "report"
+      ],
+      [
+        "懸念",
+        "這一局結束後，他竟講出一段超誠實的自白？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 1054.0
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v4/c03_rank4_farm.png",
+    "title": "第 4 名｜農場：貼臉都抓不到人？",
+    "rows": [
+      [
+        "地圖",
+        "農場地圖——道具密集，偽裝難度瞬間拉高",
+        "official"
+      ],
+      [
+        "挑戰",
+        "下一秒進入 3 秒找人考驗，你能找出幾個人？",
+        "report"
+      ],
+      [
+        "懸念",
+        "上一局喊玩心理戰的選手，下一局會遇上什麼轉折？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 911.0
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v4/c04_rank3_kitchen.png",
+    "title": "第 3 名｜廚房：破千分後還有兩大驚喜？",
+    "rows": [
+      [
+        "地圖",
+        "廚房大廳——高低落差大，暗處與上方全是死角",
+        "official"
+      ],
+      [
+        "起點",
+        "才剛開局就有人分數飆破 1,000 分，全場看傻",
+        "report"
+      ],
+      [
+        "懸念",
+        "破千分只是序幕，這張圖還藏著哪兩個離譜藏點？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 578.5
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v4/c05_rank2_toy.png",
+    "title": "第 2 名｜玩具屋：誰笑翻全隊又誰逆轉？",
+    "rows": [
+      [
+        "地圖",
+        "玩具屋——色彩繽紛、玩偶密集，考驗創意與膽量",
+        "official"
+      ],
+      [
+        "懸念",
+        "誰的偽裝讓 Faker 和 Oner 當場笑到停不下來？",
+        "report"
+      ],
+      [
+        "變數",
+        "分數衝上兩千三百多分的人，最後真能穩守第一嗎？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 958.5
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v4/c06_rank1_izakaya.png",
+    "title": "第 1 名壓軸｜居酒屋：公認最強為何破功？",
+    "rows": [
+      [
+        "地圖",
+        "居酒屋街道——招牌、海報與柱子交錯的壓軸戰場",
+        "official"
+      ],
+      [
+        "挑戰",
+        "最終題 3 秒找人！連隊友都說「絕對找不到」",
+        "report"
+      ],
+      [
+        "懸念",
+        "被全員公認最強的偽裝，為何突然在最後一刻破功？",
+        "3B82F6"
+      ]
+    ],
+    "note": "熊博士 5 大名場面拆解｜資料來源：T1 官方 YouTube（2026-12-06）",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 1119.5
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 18,
+    "scale": 0.86
+  },
+  {
+    "out": "data/cards/2026-12-06_chameleon_long_v4/c07_vote_summary.png",
+    "title": "5 大偽裝排行總結｜你投誰第一？",
+    "rows": [
+      [
+        "觀點",
+        "熊博士觀點：金教練綜藝第一、Faker 技術第一！",
+        "rumor"
+      ],
+      [
+        "A／B",
+        "A 金教練藍白機器人 ｜ B Faker 貓咪招牌＆生牛肉",
+        "official"
+      ],
+      [
+        "C／D",
+        "C 農場乳牛＆Oner 窗簾 ｜ D Untara 退伍軍人＆逆轉",
+        "3B82F6"
+      ]
+    ],
+    "note": "留言投你的第一名！訂閱熊博士追更多 T1／LCK 拆解",
+    "bg_frame": {
+      "video": "data/work/idea5zqo020.mp4",
+      "t": 937.0
+    },
+    "bg_dim": 0.36,
+    "bg_blur": 20,
+    "scale": 0.86
+  }
+]

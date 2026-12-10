@@ -1,0 +1,706 @@
+[
+  {
+    "id": "youtube:YHHzLYWUFTA@44.0",
+    "series": "t1_live",
+    "length_class": "B",
+    "ab": {
+      "E1": "B",
+      "E2": "B",
+      "E3": "A"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "meme",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "huninn",
+    "sub_size": 70,
+    "sub_margin": 420,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "買兩台車？學弟超淡定",
+    "title_anim": false,
+    "title_y": 0.02,
+    "credit_y": 0.865,
+    "url": "data/work/2026-12-04_kr01/stack/s01_intro.mp4",
+    "source_url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
+    "credit": "T1 官方 YouTube（2026-12-03）",
+    "layout": "fit",
+    "bgm": "funny/Sneaky Snitch",
+    "bgm_volume": 0.95,
+    "orig_volume": 1.0,
+    "auto_sfx": false,
+    "yt_title": "為什麼買兩台車？T1 Oner 聽完 Peyz 回答直接當機，排位撞車還狂嘴他笑翻！ #Shorts",
+    "description": "T1 官方 2026 年 12 月 3 日釋出最新實況精華《수환아 괜찮아? 형은 괜찮아?》（原實況為 10 月 11 日），打野 Oner 叫下路 Peyz（金秀煥）進台刷星氣球，沒想到學弟笑說錢都拿去買車了——Oner 一問竟買了兩台，Peyz 還雙手抱頭超淡定回「一台放家裡、一台放宿舍啊」，Oner 聽完直接當機！\n\n更爆笑的是兩人後來單排直接撞成敵對陣營（Oner 姬亞娜 vs Peyz 克黎思妲），Oner 開語音整場連環追問「你還好嗎？」「你憑什麼沒事？」把學弟煩到喊「吼不要啦」；接著 Oner 蹲草被識破一臉震驚喊「你怎麼知道的？」，最後衝敵方高地慘遭秒殺送出終結賞金，自己笑到合不攏嘴。\n\n開頭、轉場與結尾旁白為 AI 語音，主體保留 T1 官方影片韓文原聲，繁中字幕依韓文原音與官方英文字幕翻譯。資訊截至 2026-12-04。\n\n延伸看：T1 Zeus回家了，明年誓言為LCK討回顏面!（https://www.youtube.com/watch?v=Vsz2fNrdR58）\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "Oner",
+      "Peyz",
+      "T1實況",
+      "電競"
+    ],
+    "design": "t1_live 系列（E2 B 組 46–56 秒多段串聯、E1=B 零頻道名與訂閱提示）：meme 頂部白底黑字常駐大標（title_y=0.02、title_anim=false 無縫循環）＋粉圓體 huninn 70px 白字黑框無黑底字幕（sub_margin=420 置於放大視訊框下方安全帶，不壓臉、不蓋原片），搭輕快搞笑 funny/Sneaky Snitch 配樂（bgm_volume 0.95，原聲段自動 sidechain 壓低）。實況遊戲段全採 tools/stream_stack.py 上下分割直式構圖（上遊戲去底字幕、下視訊框放大保留 T1 紅條標誌），全螢幕表情段居中放大並裁除底字幕且保留 T1 官方浮水印。嚴守 leader_fact_gate：旁白講「T1官方最新實況精華」（不講昨天／剛剛直播）、不提合約到期年、所有原聲段字幕嚴格依 listen.py 韓文語音時間軸對齊，白閃 3 次，結尾問句循環回開場。",
+    "cover": {
+      "image": "data/cards/2026-12-04_kr01/cover_src.png",
+      "text": "為何買兩台車？|T1學弟超淡定",
+      "tag": "T1實況",
+      "tag_color": "22C55E"
+    },
+    "emphasis": [
+      "Oner",
+      "Peyz",
+      "買兩台車",
+      "家裡",
+      "宿舍",
+      "你還好嗎",
+      "不要啦",
+      "怎麼知道的"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 於 2026-12-03 上傳《수환아 괜찮아? 형은 괜찮아?》（英文標題：Peyz, You Good? ...Are YOU Good, Hyung?😅，長 8:54），為 T1 STREAM HIGHLIGHTS 2026 官方剪輯（桌面日期顯示原實況為 2026-10-11），主角為打野 Oner（文炫竣）與下路 Peyz（金秀煥）。",
+        "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "片中 44.0–64.15s 原聲互動（已用 listen.py --lang ko 與逐格檢視確認）：Oner 叫 Peyz 刷星氣球，Peyz 喊沒錢，Oner 問「你幹嘛買兩台車啊秀煥？」，Peyz 淡定回「一台放家裡、一台放宿舍啊」，Oner 傻眼回「喔原來是這樣？」。",
+        "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "片中 384–431s 與 491–496.65s 原聲互動（已用 listen.py --lang ko 驗證）：兩人單排分屬敵對陣營（Oner 姬亞娜、Peyz 克黎思妲）開語音互虧；Oner 連環追問「你還好嗎」「你憑什麼沒事」，Peyz 喊「吼不要啦」；429.6s Oner 蹲草被識破驚問「你怎麼知道的？」；491–496.65s Oner 衝高地被秒殺爆笑喊「哇哈哈等等」，510s 記分板顯示擊殺數 34:14。",
+        "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s01_intro.mp4",
+        "start": 0.0,
+        "end": 3.5,
+        "mute": true,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "say": "Peyz買了兩台車，Oner直接聽傻！",
+        "note": "[原片 44.00–47.50s 雙鏡頭上下分割] 上 Oner、下 Peyz 同框開場，靜音配開場鉤子旁白",
+        "source_text": "（開場雙鏡頭同框，靜音配旁白）",
+        "sfx": [
+          { "name": "pop", "at": 0.0 },
+          { "name": "boom", "at": 0.05 }
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s02_star.mp4",
+        "start": 0.0,
+        "end": 2.85,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 48.00–50.85s stream_stack] 上遊戲畫面＋下 Peyz 視訊框放大，保留韓文原聲",
+        "source_text": "[Oner] 별풍선 쏴 줘 나도. [Peyz] 나 돈이 없어 근데..",
+        "subs": [
+          [0.0, 1.15, "（Oner）也刷星氣球給我啦"],
+          [1.15, 2.85, "（Peyz）但我沒錢了"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s03_carpoor.mp4",
+        "start": 0.0,
+        "end": 3.6,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 50.90–54.50s 全螢幕臉居中] Peyz 微笑抓頭，Oner 調侃卡奴買車花光，保留右上 T1 標",
+        "source_text": "[Oner] 수환이 카푸어여서 / 차에 다 써 가지고? [Peyz] 예? ㅋㅋㅋ",
+        "subs": [
+          [0.0, 1.5, "（Oner）因為秀煥是車奴啦"],
+          [1.5, 3.6, "（Oner）都花在買車上？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s04_twocars.mp4",
+        "start": 0.0,
+        "end": 4.95,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 54.55–59.50s 全螢幕臉居中] Oner 皺眉前傾震驚拷問為何買兩台車，保留右上 T1 標",
+        "source_text": "[Oner] 너는 왜 차를 두 대나 샀어 근데 수환아? 아 말하면 안 되나? 두 대 산 거?",
+        "callout": { "text": "買兩台車？！", "at": 0.4, "dur": 2.2, "color": "FFE000", "y": 0.62 },
+        "sfx": [{ "name": "ding", "at": 0.4 }],
+        "subs": [
+          [0.0, 2.55, "（Oner）秀煥啊，你幹嘛買兩台車？"],
+          [2.55, 4.95, "（Oner）喔不能講嗎？買兩台這件事？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s05_homedorm.mp4",
+        "start": 0.0,
+        "end": 4.55,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 59.60–64.15s 全螢幕臉居中] Peyz 雙手抱頭淡定回「家裡一台、宿舍一台」→ Oner 嘟嘴當機",
+        "source_text": "[Peyz] 집에 하나, 숙소에 하나 둬야지. [Oner] 아 그런가?",
+        "callout": { "text": "學弟超淡定", "at": 1.2, "dur": 1.8, "color": "22C55E", "y": 0.62 },
+        "sfx": [{ "name": "pop", "at": 1.2 }],
+        "subs": [
+          [0.0, 1.5, "（Peyz）一台放家裡"],
+          [1.5, 2.95, "（Peyz）一台放宿舍啊"],
+          [2.95, 4.55, "（Oner）喔…原來是這樣？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s06_bridge.mp4",
+        "start": 0.0,
+        "end": 2.4,
+        "mute": true,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "say": "後來單排，兩人直接撞成對手！",
+        "note": "[原片 384.20–386.60s stream_stack] 轉場交代兩人單排撞車敵對陣營（Oner 姬亞娜），靜音配旁白",
+        "source_text": "（過場旁白段靜音）",
+        "sfx": [{ "name": "whoosh", "at": -0.2 }]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s07_slowfast.mp4",
+        "start": 0.0,
+        "end": 2.8,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 387.70–390.50s 全螢幕臉居中] Peyz 笑問怎麼這麼慢 → Oner 嚴肅回不能讓你們太快",
+        "source_text": "[Peyz] 왜 이렇게 느리냐 근데? [Oner] 너네 빠르면 안 되지.",
+        "subs": [
+          [0.0, 1.15, "（Peyz）怎麼這麼慢啊"],
+          [1.15, 2.8, "（Oner）不能讓你們太快啊"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s08_ugood1.mp4",
+        "start": 0.0,
+        "end": 2.0,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 390.60–392.60s stream_stack] Oner 姬亞娜收頭後開始問「你還好嗎？」",
+        "source_text": "[Oner] 괜찮아 너?",
+        "subs": [
+          [0.0, 2.0, "（Oner）你還好嗎？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s09_urfine.mp4",
+        "start": 0.0,
+        "end": 1.6,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 401.50–403.10s stream_stack] Oner 看 Peyz 活下來忍不住問「你倒沒事耶？」",
+        "source_text": "[Oner] 넌 괜찮네?",
+        "sfx": [{ "name": "whoosh", "at": -0.2 }],
+        "subs": [
+          [0.0, 1.6, "（Oner）你倒沒事耶？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s10_peyzbanter.mp4",
+        "start": 0.0,
+        "end": 8.6,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 403.20–411.80s stream_stack] 上 Peyz 克黎思妲對線＋下 Peyz 視訊框放大，Oner 連環追問把學弟煩到喊不要啦",
+        "source_text": "[Peyz] 괜찮지. [Oner] 너는 왜 괜찮냐? … 괜찮아? [Peyz] 아 하지 마. [Oner] 진짜 너 왜 괜찮아?",
+        "callout": { "text": "學弟快崩潰", "at": 5.8, "dur": 2.0, "color": "FFE000", "y": 0.14 },
+        "sfx": [{ "name": "ding", "at": 5.8 }],
+        "subs": [
+          [0.0, 1.0, "（Peyz）沒事啊"],
+          [1.0, 3.2, "（Oner）你憑什麼沒事？"],
+          [4.8, 6.0, "（Oner）你還好嗎？"],
+          [6.0, 7.05, "（Peyz）吼不要啦！"],
+          [7.05, 8.6, "（Oner）不是，你真的沒事嗎？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s11_imhere.mp4",
+        "start": 0.0,
+        "end": 1.5,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 421.80–423.30s stream_stack] Oner 蹲草自言自語「欸我就在這耶？」",
+        "source_text": "[Oner] 아 나 여기 있는데?",
+        "subs": [
+          [0.0, 1.5, "（Oner）欸我就在這耶？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s12_bush.mp4",
+        "start": 0.0,
+        "end": 6.1,
+        "mute": false,
+        "volume": 1.15,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 423.40–429.50s stream_stack] Peyz 視角淡定回城躲過蹲草",
+        "source_text": "[Oner] 너 괜찮아 근데 거기 있는 거? … [Peyz] 아무것도 없잖아",
+        "subs": [
+          [0.0, 2.5, "（Oner）你在那裡回城沒事嗎？"],
+          [2.5, 3.6, "（Oner）蛤，不OK喔？"],
+          [3.6, 5.2, "（Oner）你待那邊沒事嗎？"],
+          [5.2, 6.1, "（Peyz）什麼都沒有啊"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s13_howuknow.mp4",
+        "start": 0.0,
+        "end": 1.0,
+        "mute": false,
+        "volume": 1.35,
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 429.55–430.55s 全螢幕臉居中] Oner 滿臉震驚問「你怎麼知道的？」",
+        "source_text": "[Oner] 어떻게 알았냐?",
+        "subs": [
+          [0.0, 1.0, "（Oner）你怎麼知道的？"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s14_dive.mp4",
+        "start": 0.0,
+        "end": 5.35,
+        "mute": false,
+        "volume": 1.1,
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "note": "[原片 491.30–496.65s stream_stack] Oner 衝高地秒殺送 700 賞金爆笑喊等等（該局 Oner 方 34:14 勝）",
+        "source_text": "[Oner] 어! 진짜로? 와하하ㅋㅋㅋ 잠깐만!",
+        "callout": { "text": "衝高地秒蒸發", "at": 3.2, "dur": 2.0, "color": "FF4D4D", "y": 0.14 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "pop", "at": 3.2 }
+        ],
+        "subs": [
+          [0.0, 1.4, "（Oner）呃！"],
+          [1.4, 3.3, "（Oner）真的假的？"],
+          [3.5, 5.35, "（Oner）哇哈哈哈哈等等！"]
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr01/stack/s15_outro.mp4",
+        "start": 0.0,
+        "end": 2.8,
+        "mute": true,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2026-12-03）",
+        "say": "這對T1兄弟，哪段最好笑？",
+        "note": "[原片 44.40–47.20s 雙鏡頭上下分割] 回到 Oner＋Peyz 同框收尾（E1=B 零頻道名、零訂閱提示），循環接回開場",
+        "source_text": "（結尾問句旁白段靜音）"
+      }
+    ]
+  },
+  {
+    "id": "youtube:gfVF1LRvluY@42.8",
+    "series": "esports_lore",
+    "length_class": "std",
+    "ab": {
+      "E1": "A",
+      "E3": "A"
+    },
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "rounded",
+    "title_seconds": 3.0,
+    "word_y": 0.78,
+    "credit_y": 0.88,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "Bo5剛好7比7！|誰是LCK第一上路",
+    "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+    "source_url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
+    "credit": "T1 官方 YouTube（2023–2024 世界賽）",
+    "layout": "fill",
+    "focus": 0.5,
+    "bgm": "epic/Crossing the Chasm",
+    "bgm_volume": 0.95,
+    "orig_volume": 0.0,
+    "auto_sfx": false,
+    "yt_title": "生涯 Bo5 剛好 7 比 7 平手！Zeus 回 T1、Kiin 接管 HLE，2027 誰才是 LCK 第一上路？ #Shorts",
+    "description": "Zeus 和 Kiin 誰才是 LCK 第一上路？翻開 Leaguepedia 官方賽事資料庫全生涯交手紀錄，結果比想像更戲劇化！\n\n・總交手紀錄：兩人共打 120 局（Zeus 51 勝 vs Kiin 69 勝）、39 個系列賽，整體其實是 Kiin 以 24 勝 15 敗領先。\n・五戰三勝 Bo5：14 次對決竟然剛好 7 比 7 完全平手！2022 至 2025 年初 Zeus 先拉出 7 勝 1 敗，但從 2025 年中開始，Kiin 靠著 2025 LCK 決賽、2025 世界賽八強與 2026 LCK 季後賽等戰役，一口氣打出 Bo5 六連勝追平。\n・榮譽對比：22 歲的 Zeus 手握兩座世界賽冠軍（2023、2024 T1）；27 歲的 Kiin 統治國內賽場，卻至今獨缺一座世界賽獎盃。\n・2027 宿命互換：T1 官宣 Zeus 回家重返老東家，HLE 則以高空跳傘官宣 Kiin 空降接管他在 HLE 的上路位置！\n\n資料來源：Leaguepedia 官方賽事資料庫（ScoreboardPlayers）、T1 官方《Welcome Back Home, Zeus》（https://www.youtube.com/watch?v=gfVF1LRvluY）、Gen.G 官方《Thank You, Kiin》（https://www.youtube.com/watch?v=PbUKlL4CmVc）、LoL Esports 2025 世界賽宣傳片（https://www.youtube.com/watch?v=yZKi0i1aA7U）、HLE 官方《HLE OFFICIAL #2》（https://www.youtube.com/watch?v=HC1UHGlhjt0）、韓媒 Inven（news=323842、323897）。旁白為 AI 語音，資訊截至 2026-12-04。\n\n延伸看：T1 Zeus回家了，明年誓言為LCK討回顏面!（https://www.youtube.com/watch?v=Vsz2fNrdR58）\n訂閱熊博士，每天 1 分鐘追 LCK／T1 最新實況與轉會！",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "HLE",
+      "Zeus",
+      "Kiin",
+      "電競科普"
+    ],
+    "design": "esports_lore 系列（std 48–55 秒、E1=A 片內角落鉤子）：impact 黃底黑字 3 秒大標＋源泉圓體 rounded 逐詞白字黑框無黑底字幕（word_y=0.78），搭史詩張力 epic/Crossing the Chasm 配樂（bgm_volume 0.95、全片原音靜音）。與同批 kr01（meme／huninn／funny）及 12-03 批（classic、news）風格全換。交錯 2 張直式 1080x1920 inline 數據卡（title 留空、scale 0.9、bg_frame 電影感背景、無底部出處），所有舊畫面標年份（2023–2024 世界賽／2024–2026 GEN／2025 世界賽）。嚴守 leader_fact_gate：旁白明確講整體系列賽 Kiin 24:15 領先、第一次出現講清楚「五戰三勝的 Bo5」、獎盃只提兩項不堆疊；於 72% 高潮轉折卡上緣安全區（y=0.23，不壓臉不擋字）放 E1=A 鉤子「看Zeus故事，訂閱熊博士」（11 字），白閃 3 次，結尾問句循環回開場舉盃。",
+    "cover": {
+      "image": "data/cards/2026-12-04_kr02/cover_src.png",
+      "text": "Bo5剛好7比7|誰是第一上路？",
+      "tag": "電競科普",
+      "tag_color": "3B82F6"
+    },
+    "emphasis": [
+      "Zeus",
+      "Kiin",
+      "24比15",
+      "五戰三勝",
+      "BO5",
+      "7比7",
+      "7比1",
+      "六連勝",
+      "兩座世界冠軍",
+      "還沒拿過",
+      "互換隊伍",
+      "T1",
+      "HLE",
+      "第8勝"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "report",
+        "text": "Leaguepedia ScoreboardPlayers 官方賽事資料庫實查：Zeus 與 Kiin 生涯共交手 120 局（Zeus 51 勝 vs Kiin 69 勝）、39 個系列賽（Zeus 15 勝 vs Kiin 24 勝）；其中 14 次 Bo5 剛好 7 勝 7 敗平手（前半段 2022–2025 初 Zeus 7:1，2025 年中起 Kiin 拉出 Bo5 六連勝追平，含 2025 LCK 決賽 GEN 3:1 HLE、2025 世界賽八強 GEN 3:1 HLE、2026 LCK 季後賽等）。",
+        "url": "https://lol.fandom.com/api.php?action=cargoquery&format=json&tables=ScoreboardPlayers%3DSP1%2CScoreboardPlayers%3DSP2%2CScoreboardGames%3DSG&fields=SG.DateTime_UTC%3DDT%2CSG.Tournament%3DTourney%2CSG.MatchId%3DMatchId%2CSP1.Team%3DZeusTeam%2CSP1.PlayerWin%3DZeusWin%2CSP2.Team%3DKiinTeam%2CSP2.PlayerWin%3DKiinWin&where=SP1.Link%3D%27Zeus%27+AND+SP2.Link%3D%27Kiin%27+AND+SP1.Team%21%3DSP2.Team&limit=500&join_on=SP1.GameId%3DSP2.GameId%2CSP1.GameId%3DSG.GameId&order_by=SG.DateTime_UTC+ASC"
+      },
+      {
+        "id": "F2",
+        "level": "report",
+        "text": "Leaguepedia Zeus 條目實查：Zeus（22 歲）生涯手握 2 座世界賽冠軍（2023、2024 T1）等榮譽。",
+        "url": "https://lol.fandom.com/wiki/Zeus/Tournament_Results"
+      },
+      {
+        "id": "F3",
+        "level": "report",
+        "text": "Leaguepedia Kiin 條目實查：Kiin（27 歲）統治國內賽場並拿過 MSI 冠軍，世界賽最佳成績為 2026 亞軍（GEN 1:3 BLG），至今尚未拿過世界賽冠軍。",
+        "url": "https://lol.fandom.com/wiki/Kiin/Tournament_Results"
+      },
+      {
+        "id": "F4",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-11-25《Welcome Back Home, Zeus》與韓媒 Inven（news=323842）官宣 Zeus 重返 T1。",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      },
+      {
+        "id": "F5",
+        "level": "official",
+        "text": "HLE 官方 YouTube 2026-11-26《HLE OFFICIAL #2》（高空跳傘展開 KIIN WELCOME 2027 橘色布條）與韓媒 Inven（news=323897）官宣 Kiin 加盟 HLE 接替上路。",
+        "url": "https://www.youtube.com/watch?v=HC1UHGlhjt0"
+      },
+      {
+        "id": "F6",
+        "level": "official",
+        "text": "Gen.G 官方 YouTube 2026-11-20《Thank You, Kiin》正式告別效力三年的上路 Kiin。",
+        "url": "https://www.youtube.com/watch?v=PbUKlL4CmVc"
+      }
+    ],
+    "segments": [
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 42.3,
+        "end": 43.9,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.38,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2023–2024 世界賽）",
+        "say": "Zeus和Kiin誰是LCK第一上路？答案超意外！",
+        "note": "Zeus 微笑高舉世界賽獎盃特寫（2023–2024 世界賽畫面，避開 44s 剪影）",
+        "source_text": "（官方回顧配樂，靜音配旁白）",
+        "sfx": [
+          { "name": "pop", "at": 0.0 },
+          { "name": "boom", "at": 0.05 }
+        ]
+      },
+      {
+        "url": "data/cache/kr_20261127/geng_kiin.mp4",
+        "start": 16.7,
+        "end": 18.3,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.44,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Gen.G 官方 YouTube（2024–2026 GEN）",
+        "note": "Kiin 戴耳機穿 GEN 隊服專注凝視螢幕特寫（避開 18.5s 遊戲跳切，承接第一句旁白）",
+        "source_text": "（官方告別片，靜音配旁白）"
+      },
+      {
+        "url": "data/cache/kr_20261127/geng_kiin.mp4",
+        "start": 14.3,
+        "end": 15.9,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.42,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Gen.G 官方 YouTube（2024–2026 GEN）",
+        "note": "Kiin 微笑近景特寫（無韓文字幕，承接第一句旁白）",
+        "source_text": "（官方告別片，靜音配旁白）"
+      },
+      {
+        "image": "data/cards/2026-12-04_kr02/c1_h2h_stats.png",
+        "seconds": 4.8,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "資料來源：Leaguepedia 賽事資料庫",
+        "say": "交手120局，系列賽其實Kiin以24比15領先，",
+        "note": "直式數據卡 1：120 局、系列賽 Kiin 24:15、Bo5 14 場 7:7、Kiin 6 連勝",
+        "source_text": "Leaguepedia 實查數據整理卡",
+        "callout": { "text": "官方賽事數據", "at": 0.3, "dur": 2.4, "color": "report", "y": 0.23 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.3 }
+        ]
+      },
+      {
+        "url": "data/cache/kr_20261127/geng_kiin.mp4",
+        "start": 26.2,
+        "end": 29.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Gen.G 官方 YouTube（2024–2026 GEN）",
+        "say": "但在五戰三勝的BO5，14次對決竟剛好7比7平手！",
+        "note": "Kiin 賽場選手席微笑鏡頭（保留右上 GEN 標，無韓文字幕）",
+        "source_text": "（官方告別片，靜音配旁白）",
+        "callout": { "text": "Bo5 剛好 7：7", "at": 0.5, "dur": 2.3, "color": "FFE000", "y": 0.23 },
+        "sfx": [{ "name": "boom", "at": 0.5 }]
+      },
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 36.8,
+        "end": 39.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.32,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2023–2024 世界賽）",
+        "note": "Zeus 背影望向巨幕上的 2023/2024 奪冠畫面（承接 Bo5 7:7 旁白）",
+        "source_text": "（官方回歸片，靜音配旁白）"
+      },
+      {
+        "url": "data/work/2026-12-04_kr02/src/yZKi0i1aA7U.mp4",
+        "start": 218.0,
+        "end": 222.0,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.52,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "LoL Esports 官方（2025 世界賽宣傳片）",
+        "say": "到2025年初，Zeus一度打出7比1領先，",
+        "note": "Zeus 穿 HLE 黑隊服站上海夜景前仰望特寫（2025 Worlds）",
+        "source_text": "（2025 世界賽宣傳片，靜音配旁白）"
+      },
+      {
+        "url": "data/work/2026-12-04_kr02/src/yZKi0i1aA7U.mp4",
+        "start": 247.6,
+        "end": 252.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.36,
+        "focus": 0.48,
+        "fx": "zoomout",
+        "transition": "flash",
+        "credit": "LoL Esports 官方（2025 世界賽宣傳片）",
+        "say": "但2025年中起，Kiin拉出BO5六連勝追平！",
+        "note": "Kiin 與 GEN 隊友穿白外套站上海高樓天台鏡頭拉遠（2025 Worlds）",
+        "source_text": "（2025 世界賽宣傳片，靜音配旁白）",
+        "callout": { "text": "Bo5 六連勝反殺", "at": 0.3, "dur": 2.4, "color": "FFE000", "y": 0.23 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "boom", "at": 0.3 }
+        ]
+      },
+      {
+        "url": "data/work/2026-12-04_kr02/src/yZKi0i1aA7U.mp4",
+        "start": 252.0,
+        "end": 255.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.32,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "LoL Esports 官方（2025 世界賽宣傳片）",
+        "say": "連贏LCK決賽、世界賽八強到今年！",
+        "note": "GEN 五人天台全景對峙感鏡頭（2025 Worlds）",
+        "source_text": "（2025 世界賽宣傳片，靜音配旁白）"
+      },
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 44.5,
+        "end": 46.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2023–2024 世界賽）",
+        "say": "榮譽對比更扯：Zeus手握兩座世界冠軍，",
+        "note": "T1 全員穿白衣高舉世界賽獎盃（WORLD CHAMPIONS 背景）",
+        "source_text": "（官方回歸片，靜音配旁白）"
+      },
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 40.0,
+        "end": 41.9,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.32,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2023–2024 世界賽）",
+        "note": "Zeus 背號與 T1 隊友相擁慶祝（承接 Zeus 兩座世界冠軍旁白）",
+        "source_text": "（官方回歸片，靜音配旁白）"
+      },
+      {
+        "url": "data/cache/kr_20261127/geng_kiin.mp4",
+        "start": 70.0,
+        "end": 74.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.25,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Gen.G 官方 YouTube（2024–2026 GEN）",
+        "say": "Kiin統治國內，卻至今還沒拿過世界冠軍。",
+        "note": "THANK YOU KIIN 官方視覺（Kiin 與國內／MSI 獎盃合影，無韓文字幕）",
+        "source_text": "（官方告別片，靜音配旁白）"
+      },
+      {
+        "image": "data/cards/2026-12-04_kr02/c2_2027_swap.png",
+        "seconds": 4.3,
+        "mute": true,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "資料來源：T1／HLE 官方公告",
+        "say": "最扯的是2027年，兩人同一年官宣換隊！",
+        "note": "直式數據卡 2：2027 宿命互換舞台（高潮後 72% 處上緣安全區放 E1=A 訂閱鉤子，零壓臉零撞字零貼邊）",
+        "source_text": "官方公告整理卡",
+        "callout": { "text": "看長片，訂閱熊博士", "at": 0.35, "dur": 3.1, "color": "38BDF8", "y": 0.23 },
+        "sfx": [
+          { "name": "whoosh", "at": -0.2 },
+          { "name": "ding", "at": 0.35 }
+        ]
+      },
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 62.2,
+        "end": 64.8,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Welcome Back Home, Zeus）",
+        "say": "Zeus官宣回家回到T1，",
+        "note": "Zeus 穿 T1 白球衣在紅色 T1 標誌前比出 T1 手勢",
+        "source_text": "（T1 官宣片，靜音配旁白）",
+        "callout": { "text": "T1 官方官宣", "at": 0.7, "dur": 1.7, "color": "official", "y": 0.23 }
+      },
+      {
+        "url": "data/cache/kr_20261127/hle_kiin.mp4",
+        "start": 81.4,
+        "end": 84.2,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "HLE 官方 YouTube（HLE OFFICIAL #2）",
+        "say": "Kiin則跳傘官宣，接下他在HLE的上路位子！",
+        "note": "HLE 官宣片夕陽高空跳傘一躍而下",
+        "source_text": "（HLE 官宣片，靜音配旁白）"
+      },
+      {
+        "url": "data/cache/kr_20261127/hle_kiin.mp4",
+        "start": 110.5,
+        "end": 113.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.32,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "HLE 官方 YouTube（HLE OFFICIAL #2）",
+        "note": "地面巨幅橘色布條 KIIN WELCOME 2027（承接 HLE 接管上路旁白）",
+        "source_text": "（HLE 官宣片，靜音配旁白）",
+        "callout": { "text": "HLE 官方官宣", "at": 0.3, "dur": 2.0, "color": "official", "y": 0.23 },
+        "sfx": [{ "name": "pop", "at": 0.3 }]
+      },
+      {
+        "url": "data/work/2026-12-04_kr02/src/yZKi0i1aA7U.mp4",
+        "start": 259.6,
+        "end": 262.1,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.52,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "LoL Esports 官方（2025 世界賽宣傳片）",
+        "say": "明年7比7宿命對決，你看好誰拿第8勝？",
+        "note": "Zeus 正面眼神特寫（2025 Worlds，避開 262.4s 跳切），結尾問句",
+        "source_text": "（2025 世界賽宣傳片，靜音配旁白）"
+      },
+      {
+        "url": "data/cache/kr_20261127/t1_zeus_home.mp4",
+        "start": 42.3,
+        "end": 43.9,
+        "mute": true,
+        "layout": "fill",
+        "focus": 0.38,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（2023–2024 世界賽）",
+        "note": "回到 Zeus 舉起世界賽獎盃畫面（避開 44s 剪影），無縫循環接回開場",
+        "source_text": "（官方回歸片，靜音配旁白）"
+      }
+    ]
+  }
+]

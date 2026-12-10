@@ -1,0 +1,280 @@
+{
+ "note": "本機直式素材（stream_stack.py 產生）。plan 的 url 填 file、start/end 用「檔內秒數」＝原片秒數 − orig_start。speech_in_file 是台詞在檔內的起訖。",
+ "clips": {
+  "m01": {
+   "file": "data/work/keria_pacify/stack/m01.mp4",
+   "orig_start": 573.8,
+   "orig_end": 578.0,
+   "speech_in_file": [
+    0.9,
+    3.45
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    3.6
+   ]
+  },
+  "m02": {
+   "file": "data/work/keria_pacify/stack/m02.mp4",
+   "orig_start": 580.8,
+   "orig_end": 585.7,
+   "speech_in_file": [
+    0.9,
+    3.9
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    4.3
+   ]
+  },
+  "m03": {
+   "file": "data/work/keria_pacify/stack/m03.mp4",
+   "orig_start": 584.6,
+   "orig_end": 591.3,
+   "speech_in_file": [
+    0.9,
+    5.95
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    6.1
+   ]
+  },
+  "m04": {
+   "file": "data/work/keria_pacify/stack/m04.mp4",
+   "orig_start": 609.5,
+   "orig_end": 612.6,
+   "speech_in_file": [
+    0.85,
+    2.4
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    2.5
+   ]
+  },
+  "m05": {
+   "file": "data/work/keria_pacify/stack/m05.mp4",
+   "orig_start": 622.3,
+   "orig_end": 625.6,
+   "speech_in_file": [
+    0.85,
+    2.5
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    2.7
+   ]
+  },
+  "m06": {
+   "file": "data/work/keria_pacify/stack/m06.mp4",
+   "orig_start": 627.1,
+   "orig_end": 632.9,
+   "speech_in_file": [
+    0.9,
+    4.7
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    5.2
+   ]
+  },
+  "m07": {
+   "file": "data/work/keria_pacify/stack/m07.mp4",
+   "orig_start": 1052.0,
+   "orig_end": 1055.8,
+   "speech_in_file": [
+    0.95,
+    2.85
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    3.2
+   ]
+  },
+  "m08": {
+   "file": "data/work/keria_pacify/stack/m08.mp4",
+   "orig_start": 1148.8,
+   "orig_end": 1159.2,
+   "speech_in_file": [
+    0.85,
+    2.2
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    9.8
+   ]
+  },
+  "m09": {
+   "file": "data/work/keria_pacify/stack/m09.mp4",
+   "orig_start": 1382.3,
+   "orig_end": 1386.2,
+   "speech_in_file": [
+    0.95,
+    3.0
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    3.3
+   ]
+  },
+  "m10": {
+   "file": "data/work/keria_pacify/stack/m10.mp4",
+   "orig_start": 1389.8,
+   "orig_end": 1396.4,
+   "speech_in_file": [
+    1.1,
+    5.85
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    6.0
+   ]
+  },
+  "m11": {
+   "file": "data/work/keria_pacify/stack/m11.mp4",
+   "orig_start": 1406.4,
+   "orig_end": 1409.3,
+   "speech_in_file": [
+    0.85,
+    2.05
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    2.3
+   ]
+  },
+  "m12": {
+   "file": "data/work/keria_pacify/stack/m12.mp4",
+   "orig_start": 1467.3,
+   "orig_end": 1470.5,
+   "speech_in_file": [
+    0.7,
+    2.5
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    2.6
+   ]
+  },
+  "m13": {
+   "file": "data/work/keria_pacify/stack/m13.mp4",
+   "orig_start": 1515.5,
+   "orig_end": 1519.6,
+   "speech_in_file": [
+    0.9,
+    3.35
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    3.5
+   ]
+  },
+  "m14": {
+   "file": "data/work/keria_pacify/stack/m14.mp4",
+   "orig_start": 1519.6,
+   "orig_end": 1523.2,
+   "speech_in_file": [
+    1.0,
+    1.8
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    3.0
+   ]
+  },
+  "m15": {
+   "file": "data/work/keria_pacify/stack/m15.mp4",
+   "orig_start": 2574.7,
+   "orig_end": 2579.6,
+   "speech_in_file": [
+    0.8,
+    2.3
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    4.3
+   ]
+  },
+  "m16": {
+   "file": "data/work/keria_pacify/stack/m16.mp4",
+   "orig_start": 2652.6,
+   "orig_end": 2655.4,
+   "speech_in_file": [
+    0.7,
+    2.0
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    2.2
+   ]
+  },
+  "m17": {
+   "file": "data/work/keria_pacify/stack/m17.mp4",
+   "orig_start": 2722.7,
+   "orig_end": 2729.4,
+   "speech_in_file": [
+    0.9,
+    5.75
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    6.1
+   ]
+  },
+  "m18": {
+   "file": "data/work/keria_pacify/stack/m18.mp4",
+   "orig_start": 2756.3,
+   "orig_end": 2759.2,
+   "speech_in_file": [
+    0.95,
+    2.0
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    2.3
+   ]
+  },
+  "m19": {
+   "file": "data/work/keria_pacify/stack/m19.mp4",
+   "orig_start": 2767.5,
+   "orig_end": 2771.9,
+   "speech_in_file": [
+    0.9,
+    3.5
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    3.8
+   ]
+  },
+  "m20": {
+   "file": "data/work/keria_pacify/stack/m20.mp4",
+   "orig_start": 2773.6,
+   "orig_end": 2776.8,
+   "speech_in_file": [
+    0.9,
+    1.85
+   ],
+   "clip_suggest_in_file": [
+    0.6,
+    2.6
+   ]
+  },
+  "cover_1393": {
+   "file": "data/work/keria_pacify/stack/cover_1393.mp4",
+   "orig_start": 1390.8,
+   "orig_end": 1395.0
+  },
+  "cover_1518": {
+   "file": "data/work/keria_pacify/stack/cover_1518.mp4",
+   "orig_start": 1516.0,
+   "orig_end": 1522.8
+  },
+  "ghost2_2577": {
+   "file": "data/work/keria_pacify/stack/ghost2_2577.mp4",
+   "orig_start": 2576.6,
+   "orig_end": 2579.6
+  }
+ }
+}

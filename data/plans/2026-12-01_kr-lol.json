@@ -1,0 +1,952 @@
+[
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "classic",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "huninn",
+    "sub_size": 76,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "Zeus穿回T1西裝首播|自嘲我是新人",
+    "title_anim": false,
+    "id": "youtube:8aZLkgHa61M@24",
+    "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+    "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+    "layout": "zoom",
+    "zoom": 1.4,
+    "focus": 0.45,
+    "cover_subs": 0.18,
+    "bgm": "upbeat/Carefree",
+    "bgm_volume": 0.78,
+    "orig_volume": 1.0,
+    "auto_sfx": false,
+    "yt_title": "Zeus 穿回兩年前 T1 西裝回歸首播！舊斗內梗重現、自嘲「我是新人叫我去哪就去哪」 #Shorts",
+    "description": "離開兩年後，Zeus 正式回歸 T1（合約 2027–2029 三年）並在 2026 年 11 月 30 日迎來 T1 官方首次直播精華《우스가 왔스》！\n\n一開場 Peyz 讓出座位，Zeus 穿著當年待在 T1 時發的黑色西裝、胸前別著「宙斯之花」康乃馨隆重登場。不料粉絲馬上刷出他以前的舊斗內表情，讓 Zeus 當場害羞喊「那個其實可以刪掉啦」；聊到新隊友大讚 Peyz 超級豪爽，更自信表示「感覺很好，我很有信心」，最後被問要去吃什麼還自嘲「叫我去哪就去哪，我是新人嘛」，直到 Oner 跟 Peyz 探頭進房催吃飯才揮手道別。\n\n資料來源：T1 官方 YouTube《우스가 왔스》（2026-11-30）、T1 官方回歸官宣片（2026-11-25）。\n開頭與結尾旁白為 AI 語音，中段保留 T1 官方直播原聲與繁中翻譯字幕。資訊截至 2026-12-01。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "Zeus",
+      "Peyz",
+      "Oner",
+      "T1回歸"
+    ],
+    "design": "風格設計：classic 視覺（霧化背景＋上方白黃雙色描邊常駐大標＋粉圓體 huninn 76px 白字黑框無黑底字幕），搭 upbeat/Carefree 輕快配樂（原聲段 sidechain 自動壓低，orig_volume 1.0、片段 volume 1.2，linear loudnorm -14 LUFS）。開頭與結尾各 1 句 Yunxi 短旁白，中段完整保留 T1 官方直播韓文原聲＋忠實台灣口語繁中字幕，cover_subs 0.18 霧化原片下緣韓英字幕，zoom 1.32–1.60 保留 T1 官方浮水印；跳字置於 y=0.31 或 y=0.78 避開頂標與臉部；白閃 3 次，結尾接回開頭無縫循環。",
+    "cover": {
+      "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+      "t": 327.5,
+      "focus": 0.35,
+      "lift": 0.18,
+      "cover_subs": 0.18,
+      "text": "我是新人|叫我去哪都行",
+      "tag": "T1首播",
+      "tag_color": "official"
+    },
+    "emphasis": [
+      "Zeus",
+      "T1",
+      "西裝",
+      "康乃馨",
+      "宙斯之花",
+      "斗內表情",
+      "Peyz",
+      "Oner",
+      "有信心",
+      "新人"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "official",
+        "text": "T1 官方 YouTube 2026-11-30《우스가 왔스》（T1 STREAM HIGHLIGHTS 2026，494 秒，畫面燒有官方韓英字幕）：Zeus 回歸後首次直播精華",
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "片中 Zeus 原話（官方韓英字幕）：Peyz 讓位打招呼／大讚 Peyz 豪爽（Big energy, that Peyz）／看到粉絲刷出舊斗內表情『형이야 67』喊可以刪掉／穿以前在 T1 發的西裝、胸前別被稱為『宙斯之花』的康乃馨、笑稱西裝比想像中舒服／表示感覺很好很有信心（Good vibes, and I'm confident）／被問吃什麼自嘲叫我去哪就去哪，我是新人（I go where they tell me. I'm the new guy）／看回歸片 Welcome back home／Oner 與 Peyz 進房催吃飯並向觀眾道別",
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "T1 2026-11-25 官宣 Zeus 回歸（Welcome Back Home, Zeus），合約 2027–2029 三年",
+        "url": "https://www.youtube.com/watch?v=gfVF1LRvluY"
+      }
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 24.0,
+        "end": 26.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.32,
+        "focus": 0.48,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "say": "兩年後回家！Zeus穿回T1西裝首播！",
+        "note": "Peyz 讓出座位，Zeus 穿黑西裝別紅花微笑走向 T1 電競椅（peek 24–25s 確認，26s 前切出不裁邊）",
+        "source_text": "수환이 들어가고 수환이 / Thanks, Peyz. I got it from here.（開頭旁白段靜音）",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 30.2,
+        "end": 32.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.4,
+        "focus": 0.45,
+        "cover_subs": 0.18,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 坐進 T1 電競椅微笑看螢幕（peek 30–32s 確認，承接前段開頭旁白後半句）",
+        "source_text": "아 이거 또 수환이가 또 잠깐（開頭旁白段靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 27.7,
+        "end": 29.8,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.6,
+        "focus": 0.84,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "彩帶飄落，Zeus 近景微笑鞠躬向聊天室打招呼（peek 28–29s 確認，focus 0.84 避開左側白底聊天室）",
+        "source_text": "아유 안녕하십니까 / Ayy, hello, chat!"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 233.0,
+        "end": 236.0,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.4,
+        "focus": 0.45,
+        "cover_subs": 0.18,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 坐 T1 椅說明今天場合正式所以穿得特別體面（peek 233–235s 確認）",
+        "source_text": "자리가 자리인 만큼 잘 차려 입고 왔습니다 / It's a big occasion, after all, so I came dressed up.",
+        "callout": {
+          "text": "穿西裝開播",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 236.0,
+        "end": 239.0,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.42,
+        "focus": 0.55,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "特寫西裝胸前紅色康乃馨胸花（peek 236–238s 確認）",
+        "source_text": "또 제우스의 꽃이라고 하더라고요 / Apparently, carnations are known as the flower of Zeus",
+        "callout": {
+          "text": "胸前別康乃馨",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.31
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 243.0,
+        "end": 246.7,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.4,
+        "focus": 0.45,
+        "cover_subs": 0.18,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 低頭看西裝說這好像是以前在 T1 發的但忘了什麼時候穿過（peek 243–246s 確認）",
+        "source_text": "이게 T1에 있었을 때 받았던 정장인 거 같은데 언제 입었던 건지는 모르겠어요 / I think this is the suit I got back when I was at T1, but I don't remember when I wore it."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 264.8,
+        "end": 266.8,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.45,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 笑說西裝比想像中舒服（peek 265–266s 確認）",
+        "source_text": "정장이 생각보다 편한 거 같은데 / The suit's actually comfier than I expected."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 182.5,
+        "end": 186.6,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "cover_subs": 0.18,
+        "fx": "zoomout",
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "畫面滿版跳出粉絲刷的 Zeus 舊斗內表情『형이야 67』（peek 183–186s 確認，182.5 起避開 182s 切鏡殘影）",
+        "source_text": "아니 옛날에 쓰던 이모티콘이 아직 그대로 있네 이게? / Wait, my old donation alerts are still here!",
+        "callout": {
+          "text": "舊斗內梗重現",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 186.7,
+        "end": 188.8,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.5,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 害羞近景喊那個其實可以刪掉啦（peek 187–188s 確認）",
+        "source_text": "그거는 삭제해 주셔도 됐을 거 같은데.. / You could've deleted those..."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 72.6,
+        "end": 75.8,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.45,
+        "cover_subs": 0.18,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 對鏡頭笑開懷稱讚新隊友 Peyz 非常豪爽（peek 73–75s 確認）",
+        "source_text": "호쾌하시네 음 호쾌하셔 수환이가 / He's got such big energy, hm. Big energy, that Peyz.",
+        "callout": {
+          "text": "大讚新隊友",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 312.8,
+        "end": 315.0,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.45,
+        "focus": 0.45,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 自信滿滿表示感覺很好、很有信心（peek 313–314s 確認）",
+        "source_text": "자신 있습니다 느낌도 좋고 자신 있습니다 / I'm confident. Good vibes, and I'm confident.",
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 322.4,
+        "end": 326.9,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.42,
+        "focus": 0.45,
+        "cover_subs": 0.18,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 被問去吃什麼，笑稱還不知道、叫我去哪就去哪我是新人嘛（peek 322–326s 確認）",
+        "source_text": "밥 뭐 먹으러 가냐고요? 모르겠어요 일단 가라는 대로 가야죠 제가 신참이니까 / Where are we eating? No idea yet. I go where they tell me. I'm the new guy.",
+        "callout": {
+          "text": "自嘲我是新人",
+          "at": 1.8,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.31
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 1.8
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 326.9,
+        "end": 329.8,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.5,
+        "focus": 0.48,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Zeus 靦腆笑說先配合大家，畢竟我是新人（peek 327–329s 確認，329s 鏡頭推近）",
+        "source_text": "일단 좀 맞춰 가야죠 신참이기 때문에 / For now— I'll just follow along, since I'm the new guy."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 452.6,
+        "end": 454.8,
+        "mute": false,
+        "volume": 1.15,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "cover_subs": 0.18,
+        "fx": "zoomout",
+        "transition": "flash",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "螢幕跳出 WELCOME BACK HOME ZEUS 紅字，右下角 Zeus 看著回歸片微笑（peek 453–454s 確認，避開 455s 瀏覽器畫面）",
+        "source_text": "웰컴 백 홈! / Welcome back home!",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 469.5,
+        "end": 474.5,
+        "mute": false,
+        "volume": 1.2,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.55,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "note": "Oner 與 Peyz 站到 Zeus 身後催吃飯，Zeus 叫他們打招呼後三人齊揮手道別（peek 470–474s 確認）",
+        "source_text": "인사해 인사 / 안녕하십니까 여러분들 / 밥 먹으러 가야 돼서 / 네 그럼 가보도록 하겠습니다",
+        "callout": {
+          "text": "隊友來催吃飯",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.79
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
+        "start": 475.5,
+        "end": 478.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.4,
+        "focus": 0.5,
+        "cover_subs": 0.18,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "T1 官方 YouTube（Zeus 回歸首播）",
+        "say": "害羞又有自信的新人回家了，看了嗎？",
+        "note": "Zeus 站起來雙手揮舞微笑道別（peek 476–478s 確認，避開 479s NEXT UP 片尾）；結尾問句循環回開頭進場",
+        "source_text": "안녕~ 감사합니다!（結尾旁白段靜音）"
+      }
+    ],
+    "subs": [
+      [
+        27.8,
+        29.7,
+        "Zeus：哎呀，大家好！"
+      ],
+      [
+        233.1,
+        235.9,
+        "這場合很正式，就穿得體面一點來"
+      ],
+      [
+        236.1,
+        238.9,
+        "聽說康乃馨是『宙斯之花』"
+      ],
+      [
+        243.1,
+        245.5,
+        "這套好像以前在T1發的西裝"
+      ],
+      [
+        245.55,
+        246.65,
+        "但忘了何時穿過"
+      ],
+      [
+        264.9,
+        266.7,
+        "這西裝比想像中舒服耶"
+      ],
+      [
+        182.6,
+        184.0,
+        "（粉絲刷出Zeus以前的斗內表情）"
+      ],
+      [
+        184.05,
+        186.5,
+        "欸？以前的表情居然還在！"
+      ],
+      [
+        186.8,
+        188.7,
+        "那個其實可以刪掉啦……"
+      ],
+      [
+        72.7,
+        75.7,
+        "Peyz這個人真是超級豪爽的"
+      ],
+      [
+        312.9,
+        314.9,
+        "感覺很好，我很有信心！"
+      ],
+      [
+        322.5,
+        324.4,
+        "問要去吃什麼？我還不知道"
+      ],
+      [
+        324.45,
+        326.85,
+        "叫我去哪就去哪，我是新人嘛"
+      ],
+      [
+        327.0,
+        329.7,
+        "先配合大家，畢竟我是新人"
+      ],
+      [
+        452.7,
+        454.7,
+        "Welcome back home！"
+      ],
+      [
+        469.6,
+        471.0,
+        "Zeus：快打招呼／Peyz：大家好！"
+      ],
+      [
+        471.05,
+        472.7,
+        "Peyz：我們要去吃飯了"
+      ],
+      [
+        472.75,
+        474.4,
+        "Zeus：那我們先走囉！"
+      ]
+    ]
+  },
+  {
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "news",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+16%",
+    "sub_font": "rounded",
+    "sub_size": 68,
+    "loop": true,
+    "progress_bar": false,
+    "loudness": -14,
+    "loudnorm": "linear",
+    "title": "T1紅牛盃三年戰績|連兩年輸老鼠隊",
+    "title_anim": false,
+    "id": "youtube:olS4OEviBLA@21.5",
+    "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+    "credit": "Red Bull Esports（2025 慕尼黑）",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "focus": 0.5,
+    "bgm": "epic/Heroic Age",
+    "bgm_volume": 0.95,
+    "orig_volume": 0.0,
+    "auto_sfx": false,
+    "yt_title": "紅牛盃倒數 3 天！世界冠軍 T1 竟然連兩年輸給「老鼠隊」Los Ratones，三年戰績一路下滑？ #Shorts",
+    "description": "Red Bull League of Its Own 2026 倒數 3 天（12 月 5 日巴塞隆納開打）！不少觀眾印象中世界冠軍 T1 在紅牛盃經常爆冷，但據 Leaguepedia 賽事紀錄，T1 並非每年都輸：\n\n・2023 柏林：4 勝 1 敗（勝 BIG、NNO、KC、Heretics，負 G2）\n・2024 巴黎：2 勝 3 敗（勝 G2、KC，負 NNO、Gentle Mates、Los Ratones）\n・2025 慕尼黑：1 勝 2 敗（勝 NNO，負 G2、Los Ratones）——連續兩年敗給「老鼠隊」Los Ratones！\n\n2026 巴塞隆納站，T1 將對決 KC、G2、KOI；Zeus 與 Keria 因個人行程缺席，名單為 Untara、Oner、Faker、Peyz、Rekkles。你覺得今年 T1 能拿下幾勝？\n\n資料來源：Leaguepedia（2025／2026 Red Bull League of Its Own）、Red Bull Esports 官方 YouTube。\n旁白為 AI 語音。資訊截至 2026-12-01。",
+    "hashtags": [
+      "Shorts",
+      "英雄聯盟",
+      "LOL",
+      "LCK",
+      "T1",
+      "Faker",
+      "紅牛盃",
+      "LosRatones",
+      "Rekkles",
+      "G2"
+    ],
+    "design": "風格設計：news 視覺（深色背景＋紅色新聞橫幅常駐大標＋源泉圓體 rounded 白字黑框無黑底字幕），搭 epic/Heroic Age 熱血賽事配樂與 zh-CN-YunxiNeural (+16%)，全片原片靜音避免第三方轉播音樂版權問題。前 3 秒以 2025 慕尼黑 T1 vs LR 對決圖與 T1 主堡爆破重擊開場，明確區分 2023 柏林 4 勝 1 敗（不說每年都輸）、2024 巴黎 2 勝 3 敗、2025 慕尼黑 1 勝 2 敗連兩年敗給老鼠隊 Los Ratones，所有舊畫面皆於出處與跳字標明年份（2024 巴黎／2025 慕尼黑），中段插入直式 1080x1920 inline 三年戰績整理卡，結尾帶出 12/5 巴塞隆納名單與問句無縫循環。",
+    "cover": {
+      "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+      "t": 22.2,
+      "fit": true,
+      "text": "T1連兩年|輸給老鼠隊？",
+      "tag": "紅牛盃倒數3天",
+      "tag_color": "rumor"
+    },
+    "emphasis": [
+      "倒數三天",
+      "T1",
+      "老鼠隊",
+      "Los Ratones",
+      "四勝一敗",
+      "兩勝三敗",
+      "一勝兩敗",
+      "12月5號",
+      "巴塞隆納",
+      "KC",
+      "G2",
+      "KOI",
+      "Untara",
+      "Rekkles",
+      "Faker",
+      "Peyz"
+    ],
+    "facts": [
+      {
+        "id": "F1",
+        "level": "report",
+        "text": "Leaguepedia（MatchSchedule，12-01 查）：2023 柏林 T1 4勝1敗（勝 BIG、NNO、KC、Heretics，負 G2）；2024 巴黎 T1 2勝3敗（負 NNO、Gentle Mates、Los Ratones，勝 G2、KC）；2025 慕尼黑 T1 1勝2敗（負 G2、Los Ratones，勝 NNO）",
+        "url": "https://lol.fandom.com/wiki/2025_Red_Bull_League_of_Its_Own"
+      },
+      {
+        "id": "F2",
+        "level": "official",
+        "text": "Red Bull Esports 官方 YouTube 2025-11-29《The Rats 🐀 vs The World Champions 🏆 | Los Ratones vs T1》、2025-11-30《Top 10 Moments from Red Bull League of Its Own 2025》",
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA"
+      },
+      {
+        "id": "F3",
+        "level": "official",
+        "text": "2026 紅牛盃 12-05 巴塞隆納：T1 對 KC、G2、KOI；T1 名單 Untara、Oner、Faker、Peyz、Rekkles（Zeus、Keria 個人行程缺席）",
+        "url": "https://lol.fandom.com/wiki/2026_Red_Bull_League_of_Its_Own"
+      }
+    ],
+    "segments": [
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 21.5,
+        "end": 23.6,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.25,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "say": "紅牛盃倒數三天，世界冠軍T1竟然連兩年輸給老鼠隊Los Ratones！",
+        "note": "2025 慕尼黑紅牛盃官方轉播 T1 VS LR 藍光對戰視覺圖（peek 22s 確認，23.6s 前切出不含淡出）",
+        "source_text": "轉播音效（靜音）",
+        "sfx": [
+          {
+            "name": "pop",
+            "at": 0.0
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 1635.0,
+        "end": 1639.4,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "note": "2025 慕尼黑 Los Ratones 攻破 T1 主堡爆破瞬間，比分 32 比 49（peek 1635–1638s 確認）",
+        "source_text": "英文賽評（靜音）",
+        "callout": {
+          "text": "2025 慕尼黑",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.35
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 1644.0,
+        "end": 1647.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "say": "不少人以為T1來紅牛盃每次都翻車，",
+        "note": "2025 慕尼黑 Los Ratones 選手獲勝走過舞台煙柱（peek 1644–1647s 確認）",
+        "source_text": "現場歡呼（靜音）",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 0.5,
+        "end": 5.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "say": "但據電競百科紀錄，2023年柏林首屆，T1可是打出了四勝一敗，只輸給G2！",
+        "note": "T1 五人站上紅牛盃主舞台的開場畫面（peek 1–4s 確認）",
+        "source_text": "開場音樂（靜音）",
+        "callout": {
+          "text": "2023 柏林 4勝1敗",
+          "at": 0.2,
+          "dur": 2.6,
+          "color": "official",
+          "y": 0.35
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 25991.0,
+        "end": 25994.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.45,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2024 巴黎）",
+        "note": "2024 巴黎紅牛盃：T1 選手（Rekkles 前景、Oner／Faker）坐上舞台（peek 25991–25994s）（12-01 審片修正：原用 2025 十大名場面卻標 2024）",
+        "source_text": "現場音效（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26018.0,
+        "end": 26022.3,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.45,
+        "fx": "zoomout",
+        "transition": "flash",
+        "credit": "Red Bull Esports（2024 巴黎）",
+        "say": "結果2024巴黎站畫風一轉，T1只拿到兩勝三敗，",
+        "note": "2024 巴黎紅牛盃官方 T1 出賽名單圖：Gumayusi、Doran、Oner、Rekkles、Faker（peek 26018–26030s）（12-01 審片修正：原用 2025 十大名場面卻標 2024）",
+        "source_text": "賽評音（靜音）",
+        "callout": {
+          "text": "2024 巴黎 2勝3敗",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.35
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26044.0,
+        "end": 26049.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.45,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2024 巴黎）",
+        "say": "雖然贏了G2和KC，卻首度栽在老鼠隊Los Ratones手裡。",
+        "note": "2024 巴黎紅牛盃：T1 比賽中，Rekkles 與隊友在電腦前（peek 26045–26057s）（12-01 審片修正：原用 2025 十大名場面卻標 2024）",
+        "source_text": "現場歡呼（靜音）",
+        "callout": {
+          "text": "2024 首度落敗",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "rumor",
+          "y": 0.35
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.3
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 1372.0,
+        "end": 1376.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "flash",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "say": "到了2025慕尼黑站，T1降到一勝兩敗，除了輸G2，還連兩年敗給老鼠隊！",
+        "note": "2025 慕尼黑 Los Ratones 團戰打穿 T1 跳出 ACE（peek 1373–1376s 確認）",
+        "source_text": "英文賽評（靜音）",
+        "callout": {
+          "text": "2025 慕尼黑 1勝2敗",
+          "at": 0.2,
+          "dur": 2.6,
+          "color": "rumor",
+          "y": 0.35
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 1649.5,
+        "end": 1653.0,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "note": "2025 慕尼黑場邊 Los Ratones 粉絲振臂歡呼（peek 1650s 確認）",
+        "source_text": "現場歡呼（靜音）"
+      },
+      {
+        "image": "data/cards/2026-12-01_kr02/c1_t1_redbull_record.png",
+        "seconds": 5.0,
+        "layout": "fill",
+        "fx": "zoomin",
+        "transition": "flash",
+        "credit": "Leaguepedia 賽事紀錄",
+        "say": "三年戰績一路從四勝一敗，掉到兩勝三敗，再到一勝兩敗。",
+        "note": "原創直式 inline 戰績卡：2023 柏林 4勝1敗／2024 巴黎 2勝3敗／2025 慕尼黑 1勝2敗／2026 對 KC・G2・KOI",
+        "source_text": "無對白",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          },
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 10.0,
+        "end": 15.5,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.4,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "say": "今年12月5號巴塞隆納，T1對戰KC、G2和KOI。",
+        "note": "2025 慕尼黑紅光舞台 T1 選手特寫與 Keria 揮手登場（peek 10–15s 確認）",
+        "source_text": "開場音樂（靜音）",
+        "callout": {
+          "text": "12/5 巴塞隆納",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.35
+        },
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=81lnMlAp_NM",
+        "start": 26035.0,
+        "end": 26039.2,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.3,
+        "focus": 0.45,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2024 巴黎）",
+        "say": "Zeus和Keria因個人行程缺席，改由Untara和Rekkles補位，搭檔Oner、Faker、Peyz。",
+        "note": "2024 巴黎紅牛盃現場：身穿 REKKLES 隊服的 Rekkles 坐在 T1 選手席（舊畫面標註 2024 巴黎）",
+        "source_text": "現場音（靜音）",
+        "callout": {
+          "text": "2024 巴黎舊畫面",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.35
+        },
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": -0.2
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 1654.0,
+        "end": 1657.8,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.35,
+        "focus": 0.5,
+        "fx": "zoomout",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "note": "2025 慕尼黑賽後 T1 與 Los Ratones 舞台碰拳致意（peek 1653–1656s 確認）",
+        "source_text": "現場歡呼（靜音）"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=olS4OEviBLA",
+        "start": 17.2,
+        "end": 20.7,
+        "mute": true,
+        "layout": "zoom",
+        "zoom": 1.4,
+        "focus": 0.5,
+        "fx": "zoomin",
+        "transition": "cut",
+        "credit": "Red Bull Esports（2025 慕尼黑）",
+        "say": "這套陣容在巴塞隆納，T1今年能拿幾勝？",
+        "note": "2025 慕尼黑紅光特寫 Faker 凝視鏡頭（peek 16–19s 確認）；結尾問句無縫接回 21.5s T1 VS LR 循環",
+        "source_text": "開場音樂（靜音）"
+      }
+    ]
+  }
+]

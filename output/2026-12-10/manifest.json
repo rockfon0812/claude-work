@@ -1,0 +1,186 @@
+[
+  {
+    "name": "01_Meta_AI_代理_台灣能用了",
+    "style": "knowledge",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\knowledge\\01_Meta_AI_代理_台灣能用了\\short.mp4",
+    "seconds": 53,
+    "segments": 17,
+    "mode": "narrated",
+    "bgm": "Wallpaper",
+    "aspect": "9:16",
+    "sources": [],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Meta AI 代理|台灣能用了",
+    "credit": "資料：Meta 官方新聞稿",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "id": "topic:muse-taiwan@2026-12-10",
+    "yt_title": "Meta 的 AI 代理 Muse，台灣能直接用了！三步驟開始",
+    "layout": "fill",
+    "zoom": 1.3,
+    "look": "pop",
+    "avg_seg": 3.1,
+    "callouts": 3,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "dip",
+    "narr_chars": 250,
+    "first_say": "Meta的AI代理 Muse，台灣現在能直接用了！"
+  },
+  {
+    "name": "01_Meta_AI_代理_新手_3_步驟",
+    "style": "knowledge",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\knowledge\\01_Meta_AI_代理_新手_3_步驟\\short.mp4",
+    "seconds": 53,
+    "segments": 17,
+    "mode": "narrated",
+    "bgm": "Wallpaper",
+    "aspect": "9:16",
+    "sources": [],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "Meta AI 代理|新手 3 步驟",
+    "credit": "資料：Meta 官方新聞稿",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "id": "topic:muse-taiwan@2026-12-10",
+    "yt_title": "Meta 的 AI 代理 Muse，台灣能直接用了！三步驟開始",
+    "layout": "fill",
+    "zoom": 1.3,
+    "look": "pop",
+    "avg_seg": 3.1,
+    "callouts": 3,
+    "fx": [
+      "none",
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [],
+    "transition": "dip",
+    "narr_chars": 250,
+    "first_say": "Meta的AI代理 Muse，台灣現在能直接用了！"
+  },
+  {
+    "name": "01_2027三件新裝備_雙生暗影回來了",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\gaming\\01_2027三件新裝備_雙生暗影回來了\\short.mp4",
+    "seconds": 56,
+    "segments": 13,
+    "mode": "narrated",
+    "bgm": "Volatile Reaction",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "英雄聯盟官方 YouTube《2027年第1賽季｜開發新訊》",
+        "https://www.youtube.com/watch?v=Iyq2s556zCw"
+      ]
+    ],
+    "chapters": [],
+    "start": 202,
+    "auto_window": false,
+    "title": "2027三件新裝備|雙生暗影回來了？",
+    "credit": "英雄聯盟官方 YouTube《2027年第1賽季｜開發新訊》",
+    "url": "https://www.youtube.com/watch?v=Iyq2s556zCw",
+    "id": "youtube:Iyq2s556zCw@164",
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.6,
+    "look": "news",
+    "avg_seg": 4.3,
+    "callouts": 4,
+    "fx": [
+      "zoomin",
+      "zoomout"
+    ],
+    "speeds": [
+      0.7
+    ],
+    "transition": "flash",
+    "narr_chars": 247,
+    "first_say": "雙生暗影的幽靈，2027回來了！"
+  },
+  {
+    "name": "01_T1全員到齊_後天大阪見粉絲",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\gaming\\01_T1全員到齊_後天大阪見粉絲\\short.mp4",
+    "seconds": 53,
+    "segments": 9,
+    "mode": "narrated",
+    "bgm": "Volatile Reaction",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @쿡깸 / 쿠키뉴스 게임《제우스 선수 T1 입단식》",
+        "https://www.youtube.com/watch?v=dW_FlNjUgf8"
+      ],
+      [
+        "YouTube @Golden Highlight T1",
+        "https://www.youtube.com/watch?v=FeHKt4WPRMg"
+      ]
+    ],
+    "chapters": [],
+    "start": 581,
+    "auto_window": false,
+    "title": "T1全員到齊|後天大阪見粉絲",
+    "credit": "YouTube @쿡깸 / 쿠키뉴스 게임《제우스 선수 T1 입단식》",
+    "url": "https://www.youtube.com/watch?v=dW_FlNjUgf8",
+    "id": "youtube:dW_FlNjUgf8@582",
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "impact",
+    "avg_seg": 5.9,
+    "callouts": 1,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 280,
+    "first_say": "Zeus 回到 T1 之後，五個人第一次一起去日本見粉絲！"
+  },
+  {
+    "name": "01_T1全員到齊_明天大阪見粉絲",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-10\\gaming\\01_T1全員到齊_明天大阪見粉絲\\short.mp4",
+    "seconds": 53,
+    "segments": 9,
+    "mode": "narrated",
+    "bgm": "Volatile Reaction",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @쿡깸 / 쿠키뉴스 게임《제우스 선수 T1 입단식》",
+        "https://www.youtube.com/watch?v=dW_FlNjUgf8"
+      ],
+      [
+        "YouTube @Golden Highlight T1",
+        "https://www.youtube.com/watch?v=FeHKt4WPRMg"
+      ]
+    ],
+    "chapters": [],
+    "start": 581,
+    "auto_window": false,
+    "title": "T1全員到齊|明天大阪見粉絲",
+    "credit": "YouTube @쿡깸 / 쿠키뉴스 게임《제우스 선수 T1 입단식》",
+    "url": "https://www.youtube.com/watch?v=dW_FlNjUgf8",
+    "id": "youtube:dW_FlNjUgf8@582",
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.35,
+    "look": "impact",
+    "avg_seg": 5.9,
+    "callouts": 1,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 280,
+    "first_say": "Zeus 回到 T1 之後，五個人第一次一起去日本見粉絲！"
+  }
+]

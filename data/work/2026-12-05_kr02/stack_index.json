@@ -1,0 +1,93 @@
+{
+  "s01_intro": {
+    "orig_start": 29.2,
+    "orig_end": 32.2,
+    "dur": 3.0,
+    "file": "data/work/2026-12-05_kr02/stack/s01_intro.mp4",
+    "kind": "face"
+  },
+  "s02_qa": {
+    "orig_start": 33.6,
+    "orig_end": 39.1,
+    "dur": 5.5,
+    "file": "data/work/2026-12-05_kr02/stack/s02_qa.mp4",
+    "kind": "face"
+  },
+  "s03_time": {
+    "orig_start": 41.6,
+    "orig_end": 44.6,
+    "dur": 3.0,
+    "file": "data/work/2026-12-05_kr02/stack/s03_time.mp4",
+    "kind": "face"
+  },
+  "s04_bridge1": {
+    "orig_start": 126.0,
+    "orig_end": 128.7,
+    "dur": 2.7,
+    "file": "data/work/2026-12-05_kr02/stack/s04_bridge1.mp4",
+    "kind": "face"
+  },
+  "s05_untara": {
+    "orig_start": 132.0,
+    "orig_end": 139.2,
+    "dur": 7.2,
+    "file": "data/work/2026-12-05_kr02/stack/s05_untara.mp4",
+    "kind": "face"
+  },
+  "s06_destroy": {
+    "orig_start": 150.8,
+    "orig_end": 157.6,
+    "dur": 6.8,
+    "file": "data/work/2026-12-05_kr02/stack/s06_destroy.mp4",
+    "kind": "face"
+  },
+  "s07_wolf_yoi": {
+    "orig_start": 413.5,
+    "orig_end": 421.8,
+    "dur": 8.3,
+    "file": "data/work/2026-12-05_kr02/stack/s07_wolf_yoi.mp4",
+    "kind": "dual"
+  },
+  "s08_wolf_mad": {
+    "orig_start": 422.2,
+    "orig_end": 425.8,
+    "dur": 3.6,
+    "file": "data/work/2026-12-05_kr02/stack/s08_wolf_mad.mp4",
+    "kind": "face"
+  },
+  "s09_bridge2": {
+    "orig_start": 446.2,
+    "orig_end": 448.4,
+    "dur": 2.2,
+    "file": "data/work/2026-12-05_kr02/stack/s09_bridge2.mp4",
+    "kind": "face"
+  },
+  "s10_excuse": {
+    "orig_start": 448.9,
+    "orig_end": 451.4,
+    "dur": 2.5,
+    "file": "data/work/2026-12-05_kr02/stack/s10_excuse.mp4",
+    "kind": "face"
+  },
+  "s11_antibeat": {
+    "orig_start": 458.5,
+    "orig_end": 463.4,
+    "dur": 4.9,
+    "file": "data/work/2026-12-05_kr02/stack/s11_antibeat.mp4",
+    "kind": "dual"
+  },
+  "s12_cheater": {
+    "orig_start": 485.0,
+    "orig_end": 488.4,
+    "dur": 3.4,
+    "file": "data/work/2026-12-05_kr02/stack/s12_cheater.mp4",
+    "kind": "dual"
+  },
+  "s13_outro": {
+    "orig_start": 26.5,
+    "orig_end": 29.2,
+    "dur": 2.7,
+    "file": "data/work/2026-12-05_kr02/stack/s13_outro.mp4",
+    "kind": "face"
+  }
+}
