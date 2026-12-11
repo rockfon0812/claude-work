@@ -1,0 +1,39 @@
+# 三猴拆炸彈 Short — 熊博士交接（2026-12-11）
+
+## 狀態
+
+- **v2 已完成並自審通過（16/16）**，45.0 秒、1080×1920、30fps，音量 -14.1 LUFS、真峰 -1.4 dBTP。
+- 成品在熊博士端：`videos/bombanana-2026-12-11-short-45s-v2.mp4`（未上傳，等使用者人耳確認配樂平衡與旁白發音後自行上傳）。
+- v1（48 秒）自審 13/16 但中段旁白與畫面錯位（A+ 字幕壓在爆炸畫面），**已作廢，不要上傳 v1**。
+- Plan 與審核報告同目錄：`2026-12-11-bombanana-plan-v2.json`、`2026-12-11-bombanana-review-v2.md`。
+
+## 題材與查證（逐格驗證）
+
+- T1 Keria／Peyz／Oner 2026-11-30 SOOP 直播玩 BOMBANANA!，素材為 Bilibili 粉絲中字切片 BV1CB1DzEER3（3:08、720p），非官方原片，上傳說明已如實標示。
+- 角色：Peyz 戴眼罩（看不見、動手）、Keria 戴耳罩（聽不見、看炸彈報信息）、Oner 戴嘴罩（說不了話、看說明書）。
+- 第一關 Peyz 蒙對剪線，1:05、0 失誤、A+；第二關滑桿混亂爆炸；隊內會議換角色，Keria 改戴眼罩，第四關滑桿全拉下去；賽後 Steam 顯示遊玩 16 分鐘、退款。
+
+## 上傳資訊
+
+- 標題：三隻猴子拆炸彈！Peyz 看不見、Keria 聽不見、Oner 說不了話 #Shorts
+- 備選：16 分鐘直接退款？T1 三人拆炸彈笑到頭抬不起來 #Shorts
+- 標籤：#Shorts #英雄聯盟 #LOL #T1 #Peyz #Oner #Keria
+- 置頂留言：換成你，你要當哪隻猴子？看不見、聽不見、還是說不了話？
+- 說明（含來源、遊戲連結、配樂 CC BY 授權）：見 plan v2 的 `upload.description`。
+
+## 請本機團隊協助：旁白音色
+
+- 技能包指定台灣女聲 `zh-TW-HsiaoChenNeural` +10%，但熊博士端連 edge-tts 服務被擋（SSL 連不上 speech.platform.bing.com），目前成品旁白是代用女聲 Aria。
+- `assets/tts_pronunciation.json` 念法字典熊博士已確認可用，之後旁白一律照這份念（Peyz→佩茲、Keria→Kerrya、Oner→歐納等）。
+- `assets/voices/` 的試聽 mp3 未進 repo（只在本機 `output/2026-11-21/voice_samples/`）。
+- 請本機團隊二選一協助，擇一即可：
+  1. 之後每支 Shorts 由本機生成 HsiaoChenNeural 旁白音檔，放進 `handoff/` 讓熊博士接著剪；或
+  2. 把 `voice_samples` 試聽檔上傳到 repo，熊博士先聽音色再決定。
+- 不要動什麼：念法字典與技能包鎖定念法不要改；不要重複上傳已上傳過的內容。
+
+## 回執（請本機 Claude 填寫）
+
+- [ ] 已 pull 並讀過本交接單、plan v2、審核報告
+- [ ] 確認 v1 不會被上傳、v2 與既有已上傳內容無重複
+- [ ] 旁白音色協助方式（1 或 2）：＿＿＿＿
+- 備註：＿＿＿＿
