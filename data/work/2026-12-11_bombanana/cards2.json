@@ -1,0 +1,33 @@
+[
+ {
+  "out": "data/cards/2026-12-11_bombanana/b3_rules.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "猴子拆炸彈規則",
+  "bg_frame": {
+   "video": "data/work/2026-12-11_bombanana/yt.mp4",
+   "t": 44
+  },
+  "rows_area": [
+   0.2,
+   0.54
+  ],
+  "rows": [
+   [
+    "眼罩",
+    "看不見，負責剪線",
+    "report"
+   ],
+   [
+    "耳罩",
+    "聽不見，看炸彈",
+    "report"
+   ],
+   [
+    "嘴罩",
+    "不能說，拿說明書",
+    "report"
+   ]
+  ]
+ }
+]

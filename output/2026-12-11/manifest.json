@@ -70,5 +70,45 @@
     "transition": "flash",
     "narr_chars": 234,
     "first_say": "三隻猴子拆炸彈：一個看不見、一個聽不見、一個說不了話！"
+  },
+  {
+    "name": "01_三隻猴子拆炸彈_誰聽不到",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-11\\gaming\\01_三隻猴子拆炸彈_誰聽不到\\short.mp4",
+    "seconds": 58,
+    "segments": 12,
+    "mode": "narrated",
+    "bgm": "Monkeys Spinning Monkeys",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "YouTube @多多多多睡覺《【中字】聽不到的人是誰?聽不到的人是我?! 歡樂踢萬團建ep3. bombanana》",
+        "data/work/2026-12-11_bombanana/yt.mp4"
+      ],
+      [
+        "Bilibili 粉絲中字切片",
+        "data/work/2026-12-11_bombanana/clean.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 2,
+    "auto_window": false,
+    "title": "三隻猴子拆炸彈|誰聽不到？",
+    "credit": "YouTube @多多多多睡覺《【中字】聽不到的人是誰?聽不到的人是我?! 歡樂踢萬團建ep3. bombanana》",
+    "url": "data/work/2026-12-11_bombanana/yt.mp4",
+    "id": "youtube:CY1_xLtPEAU@3",
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.3,
+    "look": "pop",
+    "avg_seg": 4.8,
+    "callouts": 0,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 139,
+    "first_say": "三隻猴子拆炸彈：一個看不見、一個聽不見、一個說不了話！"
   }
 ]

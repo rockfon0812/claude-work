@@ -5,53 +5,54 @@
     "look": "pop",
     "voice": "zh-TW-HsiaoChenNeural",
     "rate": "+10%",
-    "id": "bilibili:BV1CB1DzEER3",
-    "url": "data/work/2026-12-11_bombanana/clean.mp4",
-    "source_url": "https://www.bilibili.com/video/BV1CB1DzEER3/",
-    "credit": "Bilibili 粉絲中字切片《三人合作拆炸弹》（2026-11-30 T1 SOOP 直播）",
-    "title": "三隻猴子拆炸彈|16分鐘就退款",
-    "design": "接手 Muse v2：原片從縮在中間 1/6 改成放大 1.5 倍；旁白改 HsiaoChen 並套新念法（Oner 喔呢、A+ A加）；加 2 張資訊卡（遊戲前提、分工）；結尾問句接回標題卡。素材來源：B 站下載被 403 擋，改用 Muse v2 畫面中央乾淨的原片帶（裁切）。",
+    "id": "youtube:CY1_xLtPEAU@3",
+    "url": "data/work/2026-12-11_bombanana/yt.mp4",
+    "source_url": "https://www.youtube.com/watch?v=CY1_xLtPEAU",
+    "credit": "YouTube @多多多多睡覺《【中字】聽不到的人是誰?聽不到的人是我?! 歡樂踢萬團建ep3. bombanana》",
+    "title": "三隻猴子拆炸彈|誰聽不到？",
+    "design": "v4：使用者要放原片段 → 改用 YouTube 中字原片（1080p、韓語原聲）；三段原聲笑點不插旁白（Keria 問聽得到嗎、Keria 發現聽不到的人是自己、Oner 把 Keria 當 Peyz）；分割畫面那段用 fit 保住兩邊字幕；Steam 16 分鐘畫面沿用 Muse v2 中央原片帶。角色只寫第一關已逐格確認的（Peyz 眼罩、Oner 耳罩、Keria 嘴罩），因為之後有換角色。",
     "layout": "zoom",
-    "zoom": 1.5,
+    "zoom": 1.3,
     "bgm": "funny",
-    "bgm_volume": 0.9,
+    "bgm_volume": 0.7,
     "loop": true,
     "emphasis": [
       "看不見",
       "聽不見",
       "說不了話",
-      "蒙對了",
-      "A+",
-      "炸了",
-      "全給拉下去",
+      "聽不到",
+      "Peyz",
+      "F",
       "十六分鐘",
       "退款",
-      "哪隻猴子"
+      "哪一隻猴子"
     ],
     "cover": {
       "seg": 1,
-      "t": 1.5,
+      "t": 4.0,
       "fit": true,
-      "text": "三隻猴子|拆炸彈",
+      "text": "三隻猴子|誰聽不到？",
       "tag": "T1"
     },
     "facts": [
       "[report] BOMBANANA! 三人合作拆炸彈，一隻看不見、一隻聽不見、一隻說不了話：https://www.xbox.com/zh-TW/games/store/bombanana/9p80x661l0qt",
-      "[report] 2026-11-30 SOOP 直播，Keria、Peyz、Oner 三人遊玩（粉絲中字切片，非官方原片）：https://www.bilibili.com/video/BV1CB1DzEER3/",
-      "[report] 角色、第一關 1:05／0 失誤／A+、第二關爆炸、換角色 Keria 戴眼罩、第四關滑桿全拉下、Steam 遊玩 16 分鐘退款：皆為 Muse 逐格驗證（handoff/2026-12-11-bombanana-plan-v2.json facts），Claude 以裁切畫面複核結果卡、爆炸、會議、Steam 畫面；交叉驗證 https://www.threads.com/@omo_noaw_/post/DgXn7muFcDW"
+      "[report] 2026-11-30 SOOP 直播，Keria、Peyz、Oner 三人遊玩：https://www.bilibili.com/video/BV1CB1DzEER3/ ；中字原片 https://www.youtube.com/watch?v=CY1_xLtPEAU",
+      "[report] 第一關角色（Claude 逐格確認 CY1_xLtPEAU）：Keria 視角看得到眼罩猴與耳罩猴、手上是說明書，原片標『另外還有…沒辦法說話的人』（40–56 秒）；Oner 視角標『聽不到的人』；Peyz 視角標『看不到的人』。之後原片 155 秒出現換角色畫面。Muse 交接單寫 Keria 耳罩／Oner 嘴罩，與此不符，以原片為準。",
+      "[report] 原片字幕：Keria『什麼啊 聽得到我說話嗎』(50–54)、『現在聽不到的人不是我嗎』(105–107)；Oner『這小子竟然對哥比中指』並標註『(他以為那是修奐)』(181–190)；第二關結果 F、Peyz『不是三號啊 是誰說三號的』(250–254)",
+      "[report] Steam 遊玩時間 16 分鐘後退款：Bilibili 切片標題『玩了16分钟直接退款』與其 Steam 畫面（Muse 逐格驗證）：https://www.bilibili.com/video/BV1CB1DzEER3/"
     ],
     "original_value": [
-      "自寫解說旁白（全片）",
-      "2 張自製資訊卡（遊戲與直播、三人分工）",
-      "直式重構＋放大＋跳字"
+      "自寫解說旁白（開頭、規則、轉場、結尾）",
+      "規則資訊卡",
+      "三段原聲笑點的前情說明",
+      "直式重構"
     ],
     "segments": [
       {
-        "start": 0.3,
-        "end": 5.8,
+        "start": 2.2,
+        "end": 7.7,
         "fx": "zoomin",
         "transition": "cut",
-        "mute": true,
         "say": "三隻猴子拆炸彈：一個看不見、一個聽不見、一個說不了話！",
         "sfx": [
           {
@@ -59,145 +60,121 @@
             "at": 0.05
           }
         ],
-        "note": "原片標題卡：T1 三人合作拆炸弹、三隻猴子",
-        "source_text": "無對白（標題卡）"
+        "note": "原片雙視角：左『聽不到的人』(Oner)、右『看不到的人』(Peyz)",
+        "source_text": "Oner)看什麼 這小子在看什麼",
+        "volume": 0.4
       },
       {
-        "image": "data/cards/2026-12-11_bombanana/b1_game.png",
-        "seconds": 4.9,
+        "image": "data/cards/2026-12-11_bombanana/b3_rules.png",
+        "seconds": 5.4,
         "layout": "fill",
         "fx": "zoomin",
         "transition": "flash",
-        "say": "Keria、Peyz、Oner 十一月三十號直播，挑戰 BOMBANANA。",
-        "note": "資訊卡：遊戲、直播日期、玩家",
+        "say": "看不見的負責剪線，聽不見的看炸彈，不能說話的拿說明書。",
+        "note": "規則卡（不寫人名，因為之後換角色）",
         "source_text": "無對白"
       },
       {
-        "start": 6.0,
-        "end": 9.0,
+        "start": 41.6,
+        "end": 44.8,
         "transition": "slide",
-        "mute": true,
-        "say": "Peyz 負責剪線，卻看不見顏色。",
-        "note": "Peyz 盲視角：黑底白線、手指",
-        "source_text": "看不见？那就随便剪一根"
+        "say": "第一關，Keria 是不能說話的那隻。",
+        "note": "Keria 視角：桌上說明書，對面眼罩猴與耳罩猴",
+        "source_text": "Keria)這裡有說明書 看一下這個",
+        "volume": 0.4
       },
       {
-        "start": 9.0,
-        "end": 12.0,
-        "transition": "slide",
-        "mute": true,
-        "say": "Keria 看得見炸彈，卻聽不見。",
-        "note": "三視角分割畫面",
-        "source_text": "粉絲字幕彈幕"
-      },
-      {
-        "start": 12.0,
-        "end": 15.5,
-        "transition": "slide",
-        "mute": true,
-        "say": "說明書在 Oner 手上，他卻不能說。",
-        "note": "Oner 嘴罩視角、說明書",
-        "source_text": "Oner 说不了话"
-      },
-      {
-        "image": "data/cards/2026-12-11_bombanana/b2_roles.png",
-        "seconds": 3.6,
-        "layout": "fill",
-        "fx": "zoomin",
-        "transition": "flash",
-        "say": "三個人，各缺一樣。",
-        "note": "資訊卡：三人分工",
-        "source_text": "無對白"
-      },
-      {
-        "start": 15.5,
-        "end": 21.5,
-        "fx": "zoomin",
-        "transition": "flash",
-        "mute": true,
-        "say": "第一關 Peyz 亂剪一根，竟然蒙對：零失誤，A+！",
-        "note": "第一關結果卡 1:05、失誤 0、A+（Muse 跳字『蒙對了！』在 17.98–19.60）",
-        "source_text": "哇，赢了？A+?"
-      },
-      {
-        "start": 21.5,
-        "end": 24.5,
-        "transition": "slide",
-        "mute": true,
-        "say": "第二關滑桿，上下搞不清——",
-        "note": "第二關滑桿模組",
-        "source_text": "往下？"
-      },
-      {
-        "start": 24.5,
-        "end": 26.5,
+        "start": 49.6,
+        "end": 55.3,
         "transition": "cut",
-        "mute": true,
-        "say": "直接炸了。",
-        "sfx": [
-          {
-            "name": "boom",
-            "at": 0.6
-          }
-        ],
-        "note": "爆炸星形畫面（Muse 已 0.7 倍慢放、跳字『炸了！』）",
-        "source_text": "爆炸"
+        "volume": 3.3,
+        "note": "原聲：Keria 翻說明書、問大家聽不聽得到",
+        "source_text": "Keria)什麼啊 聽得到我說話嗎／聽不到我說話嗎"
       },
       {
-        "start": 26.5,
-        "end": 30.5,
+        "start": 88.6,
+        "end": 91.2,
         "transition": "slide",
-        "mute": true,
-        "say": "緊急開會換角色，Keria 自告奮勇戴眼罩。",
-        "note": "三人視訊會議：隊內會議：換角色！Keria 我来戴眼罩",
-        "source_text": "Keria 我来戴眼罩！"
+        "say": "結果他開始找誰聽不到——",
+        "note": "Keria 視角：炸彈倒數 01:23",
+        "source_text": "Keria)但是我剛剛沒有看到說明書",
+        "volume": 0.4
       },
       {
-        "start": 30.5,
-        "end": 33.5,
+        "start": 98.8,
+        "end": 107.6,
+        "transition": "cut",
+        "volume": 3.3,
+        "note": "原聲：Keria『呀 聽不到的人』『聽不到的人是誰 是他嗎』『現在聽不到的人不是我嗎』",
+        "source_text": "Keria)現在聽不到的人不是我嗎"
+      },
+      {
+        "start": 176.6,
+        "end": 179.6,
+        "transition": "slide",
+        "layout": "fit",
+        "say": "Oner 還把 Keria 當成 Peyz。",
+        "note": "雙視角：Oner 看著嘴罩猴（原片註『他以為那是修奐』）",
+        "source_text": "Peyz)炫竣哥",
+        "volume": 0.4
+      },
+      {
+        "start": 180.8,
+        "end": 190.4,
+        "transition": "cut",
+        "volume": 3.3,
+        "layout": "fit",
+        "note": "原聲：Oner『這小子竟然對哥比中指』『這個沒禮貌的小子』、Peyz『不是我啊』、Oner『修奐啊 聽得到我說話嗎』",
+        "source_text": "(他以為那是修奐)"
+      },
+      {
+        "start": 247.8,
+        "end": 250.4,
         "transition": "flash",
-        "mute": true,
-        "say": "結果滑桿全給拉下去了。",
-        "note": "第四關：滑桿全拉下（Muse 跳字『全拉下去了』）",
-        "source_text": "全给拉下去了"
+        "say": "第二關，直接拿 F。",
+        "note": "第二關結算畫面出現",
+        "source_text": "Keria)突然變成紅色的了",
+        "volume": 0.4
       },
       {
-        "start": 33.5,
-        "end": 35.5,
-        "transition": "slide",
-        "mute": true,
-        "say": "三人頭都抬不起來。",
-        "note": "賽後三人視訊，Peyz 埋頭",
-        "source_text": "笑聲"
+        "start": 250.6,
+        "end": 256.4,
+        "transition": "cut",
+        "volume": 3.3,
+        "note": "原聲：F 結算卡、Peyz『不是三號啊 是誰說三號的』、Oner『你們為什麼都這麼笨』",
+        "source_text": "Peyz)不是三號啊 是誰說三號的"
       },
       {
-        "start": 35.5,
-        "end": 37.6,
+        "url": "data/work/2026-12-11_bombanana/clean.mp4",
+        "credit": "Bilibili 粉絲中字切片",
+        "start": 35.3,
+        "end": 37.75,
         "fx": "zoomin",
         "transition": "flash",
         "mute": true,
-        "say": "玩十六分鐘就退款。",
-        "note": "Steam 遊玩時間 16 分鐘（Muse 跳字『十六分鐘退款』）",
+        "say": "只玩十六分鐘就退款。",
+        "note": "Steam：BOMBANANA! 遊玩時間 16 分鐘（Muse 跳字『十六分鐘退款』）",
         "source_text": "游戏时长：16分钟"
       },
       {
-        "start": 40.5,
-        "end": 44.0,
+        "start": 3.0,
+        "end": 6.2,
         "fx": "zoomin",
         "transition": "flash",
-        "mute": true,
         "say": "換成你，要當哪一隻猴子？",
         "sfx": [
           {
             "name": "ding",
-            "at": 2.4
+            "at": 2.2
           }
         ],
-        "note": "回到標題卡（循環）",
-        "source_text": "無對白"
+        "note": "回到開頭雙視角（循環）",
+        "source_text": "無對白",
+        "volume": 0.4
       }
     ],
-    "word_y": 0.785,
+    "orig_volume": 0.3,
+    "word_y": 0.79,
     "sub_margin": 380
   }
 ]
