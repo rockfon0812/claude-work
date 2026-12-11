@@ -1,0 +1,161 @@
+{
+  "do_not_use": [
+    "不要編造三人對話原文：旁白只用已逐格驗證的畫面事實與中字字幕（蒙對、A+、爆炸、換角色、全拉下去、退款、16 分鐘）",
+    "不要稱黃色滑桿：逐格只確認滑桿全被拉下與字幕「往下」，未確認顏色",
+    "不要用 Threads 錄屏當主畫面：Bilibili 3:08 切片為主來源，Threads 僅作交叉驗證",
+    "不要把粉絲中字切片說成官方原片：上傳說明須如實標示來源"
+  ],
+  "dup_check": "頻道內無 BOMBANANA／拆炸彈 Shorts；kr04 燉雞、Peyz 擊殺榜、大阪預告皆不同題材，無重複",
+  "facts": [
+    {
+      "content": "BOMBANANA! 三人合作拆炸彈：一隻猴子看不見、一隻聽不見、一隻說不了話",
+      "level": "report",
+      "url": "https://www.xbox.com/zh-TW/games/store/bombanana/9p80x661l0qt"
+    },
+    {
+      "content": "2026-11-30 SOOP 直播，Keria、Peyz、Oner 三人玩 BOMBANANA!",
+      "level": "report",
+      "url": "https://www.bilibili.com/video/BV1CB1DzEER3/"
+    },
+    {
+      "content": "角色分配：Peyz 戴眼罩（看不見、負責動手）、Keria 戴耳罩（聽不見、看炸彈報信息）、Oner 戴嘴罩（說不了話、看說明書）",
+      "level": "report",
+      "url": "逐格驗證：clip 內視角標籤 Peyz 视角 眼罩／Keria 耳罩／Oner 视角 嘴罩（f48、f80、f95）"
+    },
+    {
+      "content": "第一關：Peyz 看不見顏色隨便剪一根，蒙對，1:05、0 失誤、A+、+1500",
+      "level": "report",
+      "url": "逐格驗證：f56 結果報告（時間 1:05、失誤 0、A+）"
+    },
+    {
+      "content": "第二關：滑桿模組混亂，炸彈爆炸（Keria 視角爆炸畫面）",
+      "level": "report",
+      "url": "逐格驗證：f104 滑桿模組、f112 爆炸星形畫面；另見 Threads 錄屏 https://www.threads.com/@omo_noaw_/post/DgXn7muFcDW"
+    },
+    {
+      "content": "隊內會議換角色：Keria 自告奮勇「我来戴眼罩」",
+      "level": "report",
+      "url": "逐格驗證：f126 隊內會議：換角色！"
+    },
+    {
+      "content": "第四關：換 Keria 戴眼罩後，滑桿全給拉下去了，Oner「喂喂喂！干嘛呢！」",
+      "level": "report",
+      "url": "逐格驗證：f150「全给拉下去了」"
+    },
+    {
+      "content": "賽後三人頭抬不起來，決定退款；Oner 開 Steam，BOMBANANA! 遊玩時間 16 分鐘",
+      "level": "report",
+      "url": "逐格驗證：f168 賽後、f181 Steam 頁面（플레이 시간 16분）"
+    }
+  ],
+  "footage": {
+    "file": "videos/bombanana-t1-2026-11-30.mp4",
+    "segments": [
+      {
+        "out": "0-3s",
+        "shot": "標題卡：T1 三人合作拆炸弹，Keria·Peyz·Oner，11.30 SOOP 直播；開頭第一格",
+        "src": "10-13"
+      },
+      {
+        "out": "3-6s",
+        "shot": "第一關開場遊戲畫面：Oner 視角車內，猴子看說明書（接「一個看不見…」）",
+        "src": "24-27"
+      },
+      {
+        "out": "6-9s",
+        "shot": "Peyz 盲視角：黑底白線輪廓，剪刀與骰子（Peyz 負責動手，看不見顏色）",
+        "src": "44-47"
+      },
+      {
+        "out": "9-12s",
+        "shot": "三視角畫面：Keria 耳罩／Oner 嘴罩／Peyz 眼罩（Keria 看得見卻聽不見）",
+        "src": "93-96"
+      },
+      {
+        "out": "12-15.5s",
+        "shot": "Oner 嘴罩視角：啞巴猴子看說明書，只能點頭搖頭（說明書在 Oner 手上，說不了話）",
+        "src": "104-107.5"
+      },
+      {
+        "out": "15.5-21.5s",
+        "shot": "第一關結果報告卡：時間 1:05、失誤 0、+1500、A+ 紅圈，涵蓋整句「第一關…A+」（蒙對了！跳字 17.98-19.60）",
+        "src": "54-60"
+      },
+      {
+        "out": "21.5-24.5s",
+        "shot": "第二關滑桿模組：Peyz 盲視角四格滑桿，字幕「往下」（往上還是往下搞不清）",
+        "src": "100-103"
+      },
+      {
+        "out": "24.5-26.5s",
+        "shot": "第二關爆炸 0.7x 慢放：星形爆點 src 111.5 落在 25.21s，全屏爆發 112.0 落在 25.93s，正壓在「直接炸了」25.16-26.12 與跳字「炸了！」25.3-26.6 上",
+        "src": "111.0-112.4"
+      },
+      {
+        "out": "26.5-30.5s",
+        "shot": "隊內會議三人視訊：隊內會議：換角色！Keria 我来戴眼罩！（開隊內會議換角色；Keria 自告奮勇戴眼罩）",
+        "src": "123-127"
+      },
+      {
+        "out": "30.5-33.5s",
+        "shot": "第四關：Keria 改戴眼罩操作滑桿，大字「全给拉下去了」，Oner 喂喂喂（全拉下去了跳字 31.6-33.4）",
+        "src": "148-151"
+      },
+      {
+        "out": "33.5-35.5s",
+        "shot": "賽後三人視訊：Peyz 埋頭、Keria 大笑（賽後三個人頭都抬不起來）",
+        "src": "166-168"
+      },
+      {
+        "out": "35.5-37.5s",
+        "shot": "Oner 開 Steam：BOMBANANA! 遊玩時間 16 分鐘（十六分鐘，直接退款；跳字 35.6-37.6）",
+        "src": "181-183"
+      },
+      {
+        "out": "37.5-40.5s",
+        "shot": "循環回開頭標題卡，結尾問句「換成你，你要當哪隻猴子？」，無片尾",
+        "src": "10-13"
+      },
+      {
+        "out": "40.5-45s",
+        "shot": "標題卡＋純配樂尾巴 4.5 秒（比照 Peyz v7 的約 5 秒尾巴；旁白已於 40.06s 念完）",
+        "src": "10-14.5"
+      }
+    ],
+    "source_note": "Bilibili 粉絲中字切片（2026-11-30 SOOP 直播），非官方原片；3:08、1280x720、30fps。T1 SOOP VOD 多為訂閱限定無法取得，故用此切片為主來源，旁白＋資訊卡加值，上傳說明須如實標示。",
+    "source_title": "三人合作拆炸弹：一个看不见、一个听不见、一个说不了，玩了16分钟直接退款",
+    "source_url": "https://www.bilibili.com/video/BV1CB1DzEER3/"
+  },
+  "narration": "三隻猴子拆炸彈，一個看不見，一個聽不見，一個說不了話。Peyz 負責動手，但他看不見顏色，Keria 看得見卻聽不見，說明書在 Oner 手上，可是他說不了話。第一關，Peyz 隨便剪一根，竟然蒙對了，一分零五秒，零失誤，A+。第二關，滑桿往上還是往下搞不清，直接炸了。開隊內會議換角色，Keria 自告奮勇戴眼罩，結果滑桿全給拉下去了。賽後三個人頭都抬不起來，十六分鐘，直接退款。換成你，你要當哪隻猴子？",
+  "original_value": "旁白＋資訊卡＋觀點結尾；真實直播切片經直式重構、關鍵畫面定格字卡、慢放爆炸瞬間，非原片重傳",
+  "output": {
+    "bgm": "Volatile Reaction — Kevin MacLeod (incompetech.com), CC BY 4.0，音量 0.18 混音，從 0 秒起（沿用 Peyz／大阪預告同一配樂）",
+    "codec": "h264/aac",
+    "duration_sec": 45,
+    "file": "videos/bombanana-2026-12-11-short-45s-v2.mp4",
+    "fps": 30,
+    "narration_file": "videos/bombanana-2026-12-11-narration.mp3",
+    "narration_voice": "代用女聲 Aria（avocado_v2:MAI_01），速度 110（技能包 +10%）；技能包指定 zh-TW-HsiaoChenNeural 在本機 TTS 目錄無此音色",
+    "resolution": "1080x1920",
+    "vertical_note": "來源 1280x720 橫片，轉直式時以模糊背景填充＋居中銳利畫面；不得裁掉關鍵資訊（結果報告數字、視角標籤、大字字幕）"
+  },
+  "status": "v2 完成，待自審＋使用者人耳確認後上傳",
+  "subtitles": "白字＋黑外框＋柔和陰影，無黑底，重點詞黃字；與旁白逐字同步；原片內嵌中字為素材一部分，不得另加黑底遮擋",
+  "topic": "三猴拆炸彈：T1 Keria／Peyz／Oner 玩 BOMBANANA!",
+  "upload": {
+    "description": "2026-11-30 SOOP 直播：Keria、Peyz、Oner 玩 BOMBANANA! 三人合作拆炸彈。Peyz 看不見、Keria 聽不見、Oner 說不了話，第一關蒙對 A+，第二關直接炸了，十六分鐘退款。\n\n來源：https://www.bilibili.com/video/BV1CB1DzEER3/\n遊戲：BOMBANANA! https://www.xbox.com/zh-TW/games/store/bombanana/9p80x661l0qt\n交叉驗證：https://www.threads.com/@omo_noaw_/post/DgXn7muFcDW\n\n比賽／直播畫面：Bilibili 粉絲中字切片（2026-11-30 SOOP 直播），非官方原片\n配樂：Volatile Reaction — Kevin MacLeod (incompetech.com)，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "hashtags": "#Shorts #英雄聯盟 #LOL #T1 #Peyz #Oner #Keria",
+    "pinned_comment": "換成你，你要當哪隻猴子？看不見、聽不見、還是說不了話？",
+    "title": "三隻猴子拆炸彈！Peyz 看不見、Keria 聽不見、Oner 說不了話 #Shorts",
+    "title_alt": "16 分鐘直接退款？T1 三人拆炸彈笑到頭抬不起來 #Shorts"
+  },
+  "version": "v2",
+  "v2_changes": [
+    "重剪原因：v1 旁白與畫面中段錯位（A+ 字幕壓在第二關 F 卡／爆炸畫面；8 秒音樂尾巴過長），自審 13/16 壓線通過。",
+    "分鏡改為按旁白句切段（14 段），旁白文字、數字、旁白音檔、字幕檔（subs.ass 經腳本 assert 與 v1 逐字相同）一律未改、未重錄。",
+    "第一關結果卡段 15.5-21.5s 涵蓋整句「第一關…A+」，A+ 字幕 18.94-21.34 與跳字「蒙對了！」17.98-19.60 均壓在 A+ 結果卡上（19.5s 單格驗證）。",
+    "爆炸段取 src 111.0-112.4、0.7x 慢放 2.0s：星形爆點 111.5 落在 25.21s、全屏爆發 112.0 落在 25.93s，正壓在「直接炸了」25.16-26.12 與跳字「炸了！」25.3-26.6 上（25.5s 單格驗證）。",
+    "隊內會議段改為 src 123-127（任務原寫 124-128）：逐格驗證原片在約 127.3s 切到第三關 F 成績卡（1:29、失誤 3、F），124-128 會讓 F 卡在 30.0-30.5s 閃現；123-127 全程皆為三人視訊會議，且 29.5s 格內原片字幕正好是「Keria 我来戴眼罩！」，與旁白「Keria 自告奮勇戴眼罩」完全對上。",
+    "尾巴縮為 4.5s（40.5-45s 標題卡＋純配樂），比照 Peyz v7 的約 5 秒尾巴；音量實測 -14.1 LUFS、真峰 -1.4 dBTP（loudnorm 兩段式，沿用 v1 做法）。"
+  ]
+}
