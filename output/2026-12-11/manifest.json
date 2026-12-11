@@ -1,0 +1,74 @@
+[
+  {
+    "name": "01_三隻猴子拆炸彈_T1下路組合翻車",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-11\\gaming\\01_三隻猴子拆炸彈_T1下路組合翻車\\short.mp4",
+    "seconds": 49,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Monkeys Spinning Monkeys",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Bilibili 粉絲中字切片《三人合作拆炸弹》（2026-11-30 T1 SOOP 直播）",
+        "data/work/2026-12-11_bombanana/clean.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "三隻猴子拆炸彈|T1下路組合翻車",
+    "credit": "Bilibili 粉絲中字切片《三人合作拆炸弹》（2026-11-30 T1 SOOP 直播）",
+    "url": "data/work/2026-12-11_bombanana/clean.mp4",
+    "id": "bilibili:BV1CB1DzEER3",
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "pop",
+    "avg_seg": 3.5,
+    "callouts": 0,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 234,
+    "first_say": "三隻猴子拆炸彈：一個看不見、一個聽不見、一個說不了話！"
+  },
+  {
+    "name": "01_三隻猴子拆炸彈_16分鐘就退款",
+    "style": "gaming",
+    "file": "D:\\Projects\\lol-shorts-agent\\output\\2026-12-11\\gaming\\01_三隻猴子拆炸彈_16分鐘就退款\\short.mp4",
+    "seconds": 49,
+    "segments": 14,
+    "mode": "narrated",
+    "bgm": "Sneaky Snitch",
+    "aspect": "9:16",
+    "sources": [
+      [
+        "Bilibili 粉絲中字切片《三人合作拆炸弹》（2026-11-30 T1 SOOP 直播）",
+        "data/work/2026-12-11_bombanana/clean.mp4"
+      ]
+    ],
+    "chapters": [],
+    "start": 0,
+    "auto_window": false,
+    "title": "三隻猴子拆炸彈|16分鐘就退款",
+    "credit": "Bilibili 粉絲中字切片《三人合作拆炸弹》（2026-11-30 T1 SOOP 直播）",
+    "url": "data/work/2026-12-11_bombanana/clean.mp4",
+    "id": "bilibili:BV1CB1DzEER3",
+    "yt_title": null,
+    "layout": "zoom",
+    "zoom": 1.5,
+    "look": "pop",
+    "avg_seg": 3.5,
+    "callouts": 0,
+    "fx": [
+      "zoomin"
+    ],
+    "speeds": [],
+    "transition": "flash",
+    "narr_chars": 234,
+    "first_say": "三隻猴子拆炸彈：一個看不見、一個聽不見、一個說不了話！"
+  }
+]

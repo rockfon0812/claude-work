@@ -195,6 +195,7 @@
 | 名稱 | 配音寫法 | 說明 |
 |---|---|---|
 | T1 | 踢萬 | 2026-12-09 指定 |
+| Oner | 喔呢（念「喔ㄋㄜˇ」，不是喔那／歐納） | 2026-12-11 指定 |
 | Kiin | King | 念ㄎㄧㄥˋ |
 | Canyon | Canyon | 英文 canyon |
 | Zeka | 賊卡 | ㄗㄟˊ卡 |
@@ -207,7 +208,7 @@
 | KRX | KRX | 三字母連著念，不加空格 |
 
 ### 選手
-Siwoo 西烏｜Zeus 宙斯｜Keria Kerrya｜Peyz 佩茲｜Oner 歐納｜Chovy 喬維｜Doran 多蘭｜Kanavi 卡納維｜Pyosik 標西克｜Kingen 金根｜Bdd B D D｜cvMax 西維麥克斯｜BeryL 貝瑞爾｜Lehends 雷亨茲｜Umti／UmTi 恩提｜Kellin 凱林｜Cuzz 卡茲｜Aiming 艾明｜Moham 莫漢｜Caedrel K卓｜Daeny 丹尼｜Xun 勳｜Flandre 聖槍哥｜kkOma 扣馬｜Mata 媽塔｜Sharvel 夏維爾｜Taeyoon 泰潤｜Xiaohu 小虎｜JunJia 俊嘉｜HongQ 宏Q｜JiaQi 佳琪｜GALA Gala｜ZUIAN 醉安｜Diable 迪亞布｜Hans Sama Hans 薩瑪｜Rekkles Reckless｜HaeTae 海泰
+Siwoo 西烏｜Zeus 宙斯｜Keria Kerrya｜Peyz 佩茲｜Oner 喔呢（🔒 念「喔ㄋㄜˇ」，不是喔那／歐納）｜Chovy 喬維｜Doran 多蘭｜Kanavi 卡納維｜Pyosik 標西克｜Kingen 金根｜Bdd B D D｜cvMax 西維麥克斯｜BeryL 貝瑞爾｜Lehends 雷亨茲｜Umti／UmTi 恩提｜Kellin 凱林｜Cuzz 卡茲｜Aiming 艾明｜Moham 莫漢｜Caedrel K卓｜Daeny 丹尼｜Xun 勳｜Flandre 聖槍哥｜kkOma 扣馬｜Mata 媽塔｜Sharvel 夏維爾｜Taeyoon 泰潤｜Xiaohu 小虎｜JunJia 俊嘉｜HongQ 宏Q｜JiaQi 佳琪｜GALA Gala｜ZUIAN 醉安｜Diable 迪亞布｜Hans Sama Hans 薩瑪｜Rekkles Reckless｜HaeTae 海泰
 **保留英文直接念**：Faker、Deft、Ruler、ShowMaker、Knight、Cloud、Smash、Delight、Raptor、Viper、Bin、Elk。
 
 ### 隊伍與術語

@@ -1,0 +1,64 @@
+[
+ {
+  "out": "data/cards/2026-12-11_bombanana/b1_game.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "BOMBANANA!",
+  "bg_frame": {
+   "video": "data/work/2026-12-11_bombanana/clean.mp4",
+   "t": 1.5
+  },
+  "rows_area": [
+   0.2,
+   0.54
+  ],
+  "rows": [
+   [
+    "玩法",
+    "三人合作拆炸彈",
+    "report"
+   ],
+   [
+    "直播",
+    "2026-11-30 SOOP",
+    "report"
+   ],
+   [
+    "玩家",
+    "Keria・Peyz・Oner",
+    "report"
+   ]
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-11_bombanana/b2_roles.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "誰負責什麼",
+  "bg_frame": {
+   "video": "data/work/2026-12-11_bombanana/clean.mp4",
+   "t": 10
+  },
+  "rows_area": [
+   0.2,
+   0.54
+  ],
+  "rows": [
+   [
+    "Peyz",
+    "眼罩：看不見，動手剪",
+    "report"
+   ],
+   [
+    "Keria",
+    "耳罩：聽不見，看炸彈",
+    "report"
+   ],
+   [
+    "Oner",
+    "嘴罩：不能說，拿說明書",
+    "report"
+   ]
+  ]
+ }
+]
