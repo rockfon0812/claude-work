@@ -1,0 +1,261 @@
+[
+ {
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "classic",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "+10%",
+  "id": "youtube:0xiKLUQTJlM@110",
+  "url": "data/work/2026-12-12_tom/farewell.mp4",
+  "source_url": "https://www.youtube.com/watch?v=AeXICD73EWQ",
+  "credit": "Tom SOOP 直播（經 YouTube 整理片）＋T1 官方 YouTube《教練團送別影片》＋LoL Esports 世界賽精華",
+  "title": "Faker大賽變強|Tom說原因",
+  "design": "12-12 重做 Muse v2：Muse 版幾乎整支用整理片作者自製的 Faker 去背卡與章節畫面（重複使用內容風險高）→ 全部換掉。改用 Tom 本人直播 facecam＋Tom 韓文原聲（110–122s，親耳確認是 Tom 本人聲音）作證據段、T1 官方送別片 Faker 鏡頭、Worlds 25 精華；2 張自製卡；HsiaoChen；look classic；結尾問句接回開頭 Faker 特寫。",
+  "layout": "zoom",
+  "zoom": 1.3,
+  "bgm": "epic/Volatile Reaction",
+  "bgm_volume": 0.6,
+  "orig_volume": 0.2,
+  "loop": true,
+  "emphasis": [
+   "大賽",
+   "三連冠",
+   "練習量",
+   "太滿",
+   "102 天",
+   "三分之一",
+   "兩倍",
+   "不可或缺"
+  ],
+  "cover": {
+   "seg": 1,
+   "t": 197.8,
+   "text": "Faker大賽變強|Tom說原因",
+   "tag": "教練揭密",
+   "lift": 0.15
+  },
+  "facts": [
+   "[report] Tom 2026-12-06 SOOP 直播（整理片 0xiKLUQTJlM 110–122s，本機語音辨識韓文）：『큰 대회 때마다 잘하는 것도 상혁이는 연습량도 많이 늘어나니까… 외부 행사들이 많지… 광고나 그런거… 일정이 빡빡해 너무 빡빡해』＝每次大賽打得好，是因為相赫練習量會增加很多；外部活動多、廣告那些；行程很滿、真的太滿：https://www.youtube.com/watch?v=0xiKLUQTJlM",
+   "[report] 同直播 Tom 畫面上的韓文筆記：『페이커… 롤판에서 없어서는 안될 사람이지 게임이해도 되게 좋고… 담력이 좋아… 하면 안될거 같은데? 라고 생각할 때 가 있는데 그거를 그냥 실행을 해버려』（整理片 118s 截圖親眼確認）；虎撲中譯：https://bbs.hupu.com/644459737.html",
+   "[report] Sports Seoul（PTT 轉載）：T1 選手 2025 年官方行程中有 102 天投入贊助拍攝與商業活動，約占全年官方行程三分之一；主要贊助商 16 家，Gen.G 約 8 家：https://www.ptt.cc/bbs/LoL/M.1784810786.A.012.html （原文 https://m.sports.naver.com/esports/article/468/0001255529 ）",
+   "[report] T1 世界賽三連冠（2023–2025）：https://www.sheepesports.com/en/articles/tom-reflects-on-his-time-at-t1-i-m-left-with-a-lot-of-regrets-interview/en",
+   "[excluded] 62 天比賽／13 天外部活動：只見整理片自製卡，無獨立出處，不用"
+  ],
+  "original_value": [
+   "自寫解說旁白",
+   "Tom 韓文原聲段配中文旁白翻譯",
+   "2 張自製資訊卡（102 天／Tom 眼中的 Faker）",
+   "結尾觀點提問"
+  ],
+  "segments": [
+   {
+    "start": 197.27,
+    "end": 198.33,
+    "speed": 0.5,
+    "fx": "zoomin",
+    "transition": "cut",
+    "say": "Faker 大賽為何變強？",
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.05
+     }
+    ],
+    "note": "Faker 側臉特寫（後台電競椅，T1 官方送別片）",
+    "source_text": "無對白",
+    "volume": 0.6
+   },
+   {
+    "url": "data/work/2026-12-12_tom/guma.mp4",
+    "source_url": "https://www.youtube.com/watch?v=QQTZ3gsUOgs",
+    "start": 134.7,
+    "end": 136.9,
+    "transition": "flash",
+    "volume": 1.5,
+    "say": "T1 世界賽三連冠，",
+    "note": "Worlds 25 T1 教練團後台握拳歡呼",
+    "source_text": "歡呼聲"
+   },
+   {
+    "url": "data/work/2026-12-12_tom/guma.mp4",
+    "source_url": "https://www.youtube.com/watch?v=QQTZ3gsUOgs",
+    "start": 145.4,
+    "end": 150.2,
+    "transition": "cut",
+    "say": "前 T1 教練 Tom，最近直播講出了答案。",
+    "callout": {
+     "text": "Faker 擊殺",
+     "at": 0.6,
+     "dur": 1.2
+    },
+    "note": "Worlds 25 T1 vs AL，擊殺訊息『T1 Faker has slain AL Tarzan』",
+    "source_text": "英文解說（壓低）",
+    "volume": 0.6
+   },
+   {
+    "url": "data/work/2026-12-12_tom/tom_cam.mp4",
+    "source_url": "https://www.youtube.com/watch?v=0xiKLUQTJlM",
+    "layout": "zoom",
+    "start": 9.8,
+    "end": 12.6,
+    "zoom": 1.0,
+    "fx": "zoomin",
+    "transition": "slide",
+    "volume": 2.0,
+    "say": "他說，Faker 每次大賽都打得好，",
+    "note": "Tom 本人 SOOP 直播 facecam",
+    "source_text": "Tom：큰 대회 때마다 잘하는 것도"
+   },
+   {
+    "url": "data/work/2026-12-12_tom/tom_cam.mp4",
+    "source_url": "https://www.youtube.com/watch?v=0xiKLUQTJlM",
+    "layout": "zoom",
+    "start": 12.6,
+    "end": 15.8,
+    "zoom": 1.5,
+    "transition": "cut",
+    "volume": 2.0,
+    "say": "是因為練習量會增加很多。",
+    "callout": {
+     "text": "練習量暴增",
+     "at": 0.3,
+     "dur": 1.6
+    },
+    "note": "Tom facecam 局部放大（臉部特寫）",
+    "source_text": "Tom：상혁이는 연습량도 많이 늘어나니까"
+   },
+   {
+    "url": "data/work/2026-12-12_tom/tom_cam.mp4",
+    "source_url": "https://www.youtube.com/watch?v=0xiKLUQTJlM",
+    "layout": "zoom",
+    "start": 15.8,
+    "end": 18.9,
+    "zoom": 1.35,
+    "fx": "zoomin",
+    "transition": "cut",
+    "volume": 3.0,
+    "say": "平常外部活動、廣告太多，",
+    "callout": {
+     "text": "外部活動＋廣告",
+     "at": 0.2,
+     "dur": 1.8
+    },
+    "note": "Tom facecam 放大",
+    "source_text": "Tom：외부 행사들이 많지… 광고나 그런거"
+   },
+   {
+    "url": "data/work/2026-12-12_tom/tom_cam.mp4",
+    "source_url": "https://www.youtube.com/watch?v=0xiKLUQTJlM",
+    "layout": "zoom",
+    "start": 18.9,
+    "end": 21.95,
+    "zoom": 1.0,
+    "transition": "flash",
+    "volume": 4.0,
+    "callout": {
+     "text": "行程太滿了！",
+     "at": 0.8,
+     "dur": 1.8
+    },
+    "note": "Tom facecam，留 Tom 原聲『일정이 빡빡해 너무 빡빡해』",
+    "source_text": "Tom：일정이 빡빡해 너무 빡빡해"
+   },
+   {
+    "image": "data/cards/2026-12-12_tom/s1a_102days.png",
+    "seconds": 3.3,
+    "layout": "fill",
+    "fx": "zoomin",
+    "transition": "flash",
+    "say": "韓媒調查，2025 年 T1 選手",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": 0.0
+     }
+    ],
+    "note": "自製卡（第一行）",
+    "source_text": "無"
+   },
+   {
+    "image": "data/cards/2026-12-12_tom/s1_102days.png",
+    "seconds": 2.8,
+    "layout": "fill",
+    "transition": "cut",
+    "say": "有 102 天在跑商業行程，",
+    "note": "自製卡（三行全出）",
+    "source_text": "無"
+   },
+   {
+    "start": 67.6,
+    "end": 69.0,
+    "speed": 0.58,
+    "transition": "cut",
+    "say": "約占全年行程三分之一，",
+    "note": "Faker 坐沙發托腮（T1 官方送別片）",
+    "source_text": "無對白",
+    "volume": 0.6
+   },
+   {
+    "start": 230.7,
+    "end": 232.6,
+    "speed": 0.7,
+    "transition": "cut",
+    "say": "贊助商幾乎是 Gen.G 的兩倍。",
+    "note": "Faker 白色隊服外套坐在後台（T1 官方送別片）",
+    "source_text": "無對白",
+    "volume": 0.6
+   },
+   {
+    "url": "data/work/2026-12-12_tom/tom_full.mp4",
+    "source_url": "https://www.youtube.com/watch?v=0xiKLUQTJlM",
+    "start": 0.5,
+    "end": 5.4,
+    "layout": "zoom",
+    "zoom": 1.0,
+    "fx": "zoomin",
+    "transition": "slide",
+    "say": "平常行程太滿，大賽前才能把練習量拉上來。",
+    "note": "Tom 本人 SOOP 直播 facecam 近景（已裁掉整理片字卡）",
+    "source_text": "Tom 韓文直播（壓低）",
+    "volume": 0.6
+   },
+   {
+    "image": "data/cards/2026-12-12_tom/s2a_tom_on_faker.png",
+    "seconds": 3.4,
+    "layout": "fill",
+    "fx": "zoomin",
+    "transition": "flash",
+    "say": "Tom 還說，Faker 是 LoL 不可或缺的人，",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": 0.0
+     }
+    ],
+    "note": "自製卡（第一行）",
+    "source_text": "無"
+   },
+   {
+    "image": "data/cards/2026-12-12_tom/s2_tom_on_faker.png",
+    "seconds": 2.8,
+    "layout": "fill",
+    "transition": "cut",
+    "say": "遊戲理解深，膽子也大。",
+    "note": "自製卡（三行全出）",
+    "source_text": "無"
+   },
+   {
+    "start": 197.27,
+    "end": 198.33,
+    "speed": 0.5,
+    "transition": "flash",
+    "say": "少點行程會更強？",
+    "note": "回到開頭 Faker 特寫（慢放，接回開頭循環）",
+    "source_text": "無對白",
+    "volume": 0.6
+   }
+  ],
+  "word_y": 0.79,
+  "sub_margin": 380
+ }
+]

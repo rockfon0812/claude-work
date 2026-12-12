@@ -1,3 +1,9 @@
+## 2026-12-12（Claude Code）
+- Muse 從 GitHub 交來 Tom 兩支 Shorts v2（handoff/2026-12-12-*）→ 審查退回、本機重做：Tom 自白 56 秒、Tom 直播談 Faker 46 秒（output/2026-12-12/gaming/，上架包 output/2026-12-12/tom_上架包.md）。
+- Muse 問題：Oner 念「歐納」（違反🔒喔呢）、Aria 代用聲、畫面描述不實（Gumayusi 名牌其實是 FLANDRE）、片段跨鏡頭；Faker 那支幾乎整支用整理片作者自製卡（重複使用內容風險）。
+- 事實：Sheep Esports 原文逐條核對 OK；102 天用 PTT 轉載 Sports Seoul 核對；Tom 原聲 110–122s 本機辨識韓文確認。
+- 技能包 §16.2 加這次教訓（整理片只取本人畫面、先場景偵測不跨鏡頭）；交接單回執已填。
+
 ## 2026-12-11
 - Muse 版 T1 大阪見面會被使用者退件（背景＋內容）；Claude 重做 `output/2026-12-10/gaming/01_T1全員到齊_明天大阪見粉絲/`（53 秒，Zeus 入團式＋回歸開台＋4 卡）。Muse 原檔移到 `output/2026-12-10/_muse原版/`。
 - 技能包 docs/muse_skillpack.md 加 0.5 分工（Claude 選題＋指令單、Muse 只執行）、4.8 畫面對題、15 指令單格式、16 退件範例；card.py 新增 rows_area。

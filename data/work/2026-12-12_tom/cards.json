@@ -1,0 +1,168 @@
+[
+ {
+  "out": "data/cards/2026-12-12_tom/c1_two_swaps.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "Tom 的兩次換人",
+  "bg_frame": {
+   "video": "data/work/2026-12-12_tom/farewell.mp4",
+   "t": 63.8
+  },
+  "rows": [
+   [
+    "2025",
+    "Gumayusi 輪替",
+    "report"
+   ],
+   [
+    "2026",
+    "Oner→Painter",
+    "report"
+   ],
+   [
+    "原因",
+    "MSI 後氣氛低迷",
+    "report"
+   ]
+  ],
+  "rows_area": [
+   0.34,
+   0.64
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-12_tom/c2_2026.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "Tom 的最後一年",
+  "bg_frame": {
+   "video": "data/work/2026-12-12_tom/farewell.mp4",
+   "t": 236
+  },
+  "rows": [
+   [
+    "戰績",
+    "2026 全年無冠",
+    "report"
+   ],
+   [
+    "世界賽",
+    "四強輸給 BLG",
+    "report"
+   ],
+   [
+    "2027",
+    "休息＋個人直播",
+    "report"
+   ]
+  ],
+  "rows_area": [
+   0.34,
+   0.64
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-12_tom/s1_102days.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "T1 的 2025 行程",
+  "bg_frame": {
+   "video": "data/work/2026-12-12_tom/farewell.mp4",
+   "t": 232.5
+  },
+  "rows": [
+   [
+    "商業",
+    "102 天",
+    "report"
+   ],
+   [
+    "占比",
+    "全年行程約 1/3",
+    "report"
+   ],
+   [
+    "贊助",
+    "16 家｜Gen.G 約 8",
+    "report"
+   ]
+  ],
+  "rows_area": [
+   0.34,
+   0.64
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-12_tom/s2_tom_on_faker.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "Tom 眼中的 Faker",
+  "bg_frame": {
+   "video": "data/work/2026-12-12_tom/farewell.mp4",
+   "t": 197.5
+  },
+  "rows": [
+   [
+    "地位",
+    "LoL 不可或缺的人",
+    "report"
+   ],
+   [
+    "理解",
+    "遊戲理解非常深",
+    "report"
+   ],
+   [
+    "膽識",
+    "膽子大 敢直接執行",
+    "report"
+   ]
+  ],
+  "rows_area": [
+   0.34,
+   0.64
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-12_tom/s1a_102days.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "T1 的 2025 行程",
+  "bg_frame": {
+   "video": "data/work/2026-12-12_tom/farewell.mp4",
+   "t": 232.5
+  },
+  "rows": [
+   [
+    "商業",
+    "102 天",
+    "report"
+   ]
+  ],
+  "rows_area": [
+   0.34,
+   0.64
+  ]
+ },
+ {
+  "out": "data/cards/2026-12-12_tom/s2a_tom_on_faker.png",
+  "size": "1080x1920",
+  "inline": true,
+  "title": "Tom 眼中的 Faker",
+  "bg_frame": {
+   "video": "data/work/2026-12-12_tom/farewell.mp4",
+   "t": 197.5
+  },
+  "rows": [
+   [
+    "地位",
+    "LoL 不可或缺的人",
+    "report"
+   ]
+  ],
+  "rows_area": [
+   0.34,
+   0.64
+  ]
+ }
+]

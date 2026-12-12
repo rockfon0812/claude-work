@@ -1,0 +1,210 @@
+[
+ {
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "news",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "+10%",
+  "id": "youtube:AeXICD73EWQ@106",
+  "url": "data/work/2026-12-12_tom/farewell.mp4",
+  "source_url": "https://www.youtube.com/watch?v=AeXICD73EWQ",
+  "credit": "T1 官方 YouTube《教練團送別影片》＋LoL Esports 世界賽／LCK 精華＋Tom SOOP 直播",
+  "title": "換下Oner|不是他打不好",
+  "design": "12-12 重做 Muse v2：改 HsiaoChen＋鎖定念法（Oner 喔呢）；每句配對應畫面（三連冠配 Worlds 25 冠軍圍巾、Gumayusi 配其選手鏡頭、Painter 配擊殺 Zeus、打贏 Gen.G 配 VICTORY、掙扎配後台低頭）；2 張自製資訊卡；look news；結尾問句接回開頭 Tom 特寫。",
+  "layout": "zoom",
+  "zoom": 1.3,
+  "bgm": "epic/Volatile Reaction",
+  "bgm_volume": 0.7,
+  "loop": true,
+  "emphasis": [
+   "不是因為他打不好",
+   "三連冠",
+   "兩冠",
+   "謝謝你撐過來了",
+   "Painter",
+   "氣氛太低迷",
+   "掙扎",
+   "罵名",
+   "休息",
+   "直播"
+  ],
+  "cover": {
+   "seg": 1,
+   "t": 107.6,
+   "text": "換下Oner|不是他打不好",
+   "tag": "Tom 自白",
+   "lift": 0.25
+  },
+  "facts": [
+   "[report] Sheep Esports 2026-12-10（轉述國民日報 12-10 專訪）：Tom 在 T1 四年、唯一參與三連冠的教練、2026 賽季後離隊；2025 因無畏征召與 Doran 加入，讓 Gumayusi 與 Smash 競爭；『兩冠還被換下自尊心一定很受傷』『Thank you for hanging in there』；2026 例行賽下半 Oner 暫換 Painter，原因 MSI 出局後氣氛太低迷、『不是因為覺得 Oner 打不好』；決定在 LCK Roadshow 打贏 Gen.G 前已定、看 Oner 贏完下台很掙扎；隔週輸 HLE 後 Oner 回歸；『換人是我決定的，罵名也該由我承擔』；2026 無冠、世界賽被 BLG 淘汰、留下很多遺憾：https://www.sheepesports.com/en/articles/tom-reflects-on-his-time-at-t1-i-m-left-with-a-lot-of-regrets-interview/en",
+   "[report] 直播吧中譯（國民日報專訪 2025 段）：https://news.zhibo8.com/game/2026-12-11/6b1b9649cfcb4native.htm",
+   "[report] 直播吧（國民日報 12-10）：2027 不找新東家、休息，個人直播（單排＋一起看 LCK）：https://news.zhibo8.com/game/2026-12-10/6b1a12d1f13danative.htm",
+   "[report] Painter LCK 首秀對 HLE，T1 1-2：https://riftdaily.com/t1-oner-painter-hle/ ；畫面 t1hle.mp4 57–61s 擊殺訊息『T1 Painter님이 HLE Zeus님을 처치』親眼確認",
+   "[report] 2026 世界賽 T1 四強（半決賽）被 BLG 淘汰：Sheep Esports 同文附〈Worlds 2026: Bilibili Gaming vs. T1 – Semifinal Player Ratings〉（09.11.2026）；直播吧 12-10『T1 的世界賽雖然止步半決賽』：https://news.zhibo8.com/game/2026-12-10/6b1a12d1f13danative.htm"
+  ],
+  "original_value": [
+   "自寫解說旁白（全片）",
+   "2 張自製資訊卡（兩次換人／最後一年）",
+   "英文專訪整理成中文時間線＋結尾觀點提問"
+  ],
+  "segments": [
+   {
+    "start": 106.6,
+    "end": 109.6,
+    "fx": "zoomin",
+    "transition": "cut",
+    "say": "換下 Oner，不是因為他打不好。",
+    "callout": {
+     "text": "教練親口說",
+     "at": 1.2,
+     "dur": 1.4
+    },
+    "sfx": [
+     {
+      "name": "boom",
+      "at": 0.05
+     }
+    ],
+    "note": "Tom 受訪特寫（黑西裝無眼鏡，送別片 Tom 段落）",
+    "source_text": "Tom 韓文受訪（壓低）"
+   },
+   {
+    "start": 170.5,
+    "end": 175.0,
+    "transition": "flash",
+    "say": "說這話的，是陪 T1 拿下三連冠的教練 Tom。",
+    "note": "Tom 圍 Worlds 25 冠軍圍巾，背後 WORLDS 25 CHAMPIONS",
+    "source_text": "無對白"
+   },
+   {
+    "start": 20.3,
+    "end": 24.5,
+    "transition": "cut",
+    "say": "他最近接受韓媒專訪，講出兩次換人的真相。",
+    "note": "Tom 坐姿受訪全景（黑西裝）",
+    "source_text": "Tom 韓文受訪（壓低）"
+   },
+   {
+    "url": "data/work/2026-12-12_tom/guma.mp4",
+    "source_url": "https://www.youtube.com/watch?v=QQTZ3gsUOgs",
+    "start": 66.0,
+    "end": 72.0,
+    "focus": 0.35,
+    "transition": "slide",
+    "say": "2025 年，他讓拿過兩座世界冠軍的 Gumayusi，跟 Smash 競爭先發。",
+    "note": "Worlds 25 T1 vs AL 團戰，左下選手鏡頭名牌 GUMAYUSI",
+    "source_text": "賽事解說（壓低）"
+   },
+   {
+    "start": 59.4,
+    "end": 65.4,
+    "fx": "zoomin",
+    "transition": "cut",
+    "say": "他說，兩冠還被換下，自尊心一定很受傷，謝謝你撐過來了。",
+    "callout": {
+     "text": "謝謝你撐過來了",
+     "at": 3.4,
+     "dur": 1.9
+    },
+    "note": "Tom 受訪全景緩推（送別片 55.5–65.4 同一鏡）",
+    "source_text": "Tom 韓文受訪（壓低）"
+   },
+   {
+    "image": "data/cards/2026-12-12_tom/c1_two_swaps.png",
+    "seconds": 5.2,
+    "layout": "fill",
+    "fx": "zoomin",
+    "transition": "flash",
+    "say": "2026 年例行賽下半季，他換下 Oner，讓新人 Painter 上場，",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": 0.0
+     }
+    ],
+    "note": "自製卡：兩次換人",
+    "source_text": "無"
+   },
+   {
+    "url": "data/work/2026-12-12_tom/t1hle.mp4",
+    "source_url": "https://www.youtube.com/watch?v=cz37LPv4SM8",
+    "start": 57.2,
+    "end": 61.0,
+    "transition": "slide",
+    "say": "理由是 MSI 出局後，隊內氣氛太低迷。",
+    "note": "T1 vs HLE（Painter 首秀），下方選手鏡頭 PAINTER，擊殺訊息 Painter 擊殺 HLE Zeus",
+    "source_text": "韓文解說（壓低）"
+   },
+   {
+    "start": 157.75,
+    "end": 159.6,
+    "transition": "flash",
+    "say": "決定在贏 Gen.G 前就做了，",
+    "note": "舞台 VICTORY 大字、上方 GEN.G 字樣",
+    "source_text": "現場聲",
+    "speed": 0.75
+   },
+   {
+    "start": 234.75,
+    "end": 239.1,
+    "fx": "zoomin",
+    "transition": "cut",
+    "say": "看著 Oner 贏完走下台，他說，心裡非常掙扎。",
+    "note": "後台：灰西裝的 Tom 低頭彎腰（送別片 Tom 段落）",
+    "source_text": "無對白"
+   },
+   {
+    "start": 141.0,
+    "end": 146.6,
+    "transition": "cut",
+    "say": "隔週輸給 HLE，Oner 回歸。Tom 說，罵名該由他來扛。",
+    "callout": {
+     "text": "罵名我來扛",
+     "at": 2.8,
+     "dur": 1.8
+    },
+    "note": "Tom 受訪近景→中景",
+    "source_text": "Tom 韓文受訪（壓低）"
+   },
+   {
+    "image": "data/cards/2026-12-12_tom/c2_2026.png",
+    "seconds": 4.0,
+    "layout": "fill",
+    "fx": "zoomin",
+    "transition": "flash",
+    "say": "今年 T1 一座冠軍都沒拿，他說留下很多遺憾。",
+    "sfx": [
+     {
+      "name": "whoosh",
+      "at": 0.0
+     }
+    ],
+    "note": "自製卡：最後一年",
+    "source_text": "無"
+   },
+   {
+    "url": "data/work/2026-12-12_tom/tom_full.mp4",
+    "source_url": "https://www.youtube.com/watch?v=0xiKLUQTJlM",
+    "start": 1.0,
+    "end": 4.6,
+    "layout": "zoom",
+    "zoom": 1.0,
+    "transition": "cut",
+    "say": "2027 年，他選擇休息、開直播。",
+    "note": "Tom 本人 SOOP 直播 facecam（白 T，已裁掉整理片字幕）",
+    "source_text": "Tom 韓文直播（壓低）"
+   },
+   {
+    "start": 108.0,
+    "end": 110.8,
+    "speed": 0.8,
+    "transition": "flash",
+    "say": "換成你是教練，你敢換下 Oner 嗎？",
+    "note": "回到開頭 Tom 特寫（0.7 慢放，接回開頭循環）",
+    "source_text": "Tom 韓文受訪（壓低）"
+   }
+  ],
+  "word_y": 0.79,
+  "sub_margin": 380
+ }
+]
