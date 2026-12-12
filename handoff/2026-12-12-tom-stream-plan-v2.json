@@ -1,0 +1,64 @@
+{
+ "dup_check": "與 Tom 教練自白（替補風波）不同題材；頻道無 Faker 行程 Shorts",
+ "duration_s": 53,
+ "facts": [
+  {
+   "content": "Tom 2026-12-06 SOOP 直播談 Faker：外部活動很多、行程真的太滿；大賽練習量會增加很多",
+   "level": "report",
+   "url": "https://www.youtube.com/watch?v=0xiKLUQTJlM"
+  },
+  {
+   "content": "Tom 說 Faker 是英雄聯盟不可或缺的人，遊戲理解深、膽識過人；虎撲轉述其商務行程太密集",
+   "level": "report",
+   "url": "https://bbs.hupu.com/644459737.html"
+  },
+  {
+   "content": "Sports Seoul 調查：T1 選手 2025 年 102 天投入贊助拍攝與商業活動，約占全年官方行程三分之一；主要贊助商 16 家，Gen.G 約 8 家",
+   "level": "report",
+   "url": "https://m.sports.naver.com/esports/article/468/0001255529?sid3=79b"
+  },
+  {
+   "content": "102 天數字經 PTT 轉載韓媒報導核對；62 天比賽／13 天外部活動僅見粉絲整理片說明、無獨立出處，本片不使用",
+   "level": "report",
+   "url": "https://www.ptt.cc/bbs/LoL/M.1784810786.A.012.html"
+  }
+ ],
+ "footage": {
+  "segments": [
+   "S1 0-3.58 Faker 指鏡頭特寫（原片98s，zoom 1.41x）",
+   "S2 3.58-8.88 Tom 直播 facecam（原片116s，zoom 2.38x，聊天室模糊遮罩）",
+   "S3a 8.88-10.28 Faker 紅外套坐姿（原片160s，zoom 1.41x）",
+   "S3b 10.28-13.7 Faker 白外套比手勢（原片161.4s，zoom 1.30x）",
+   "S4 13.7-18.62 名譽警察照片→郵票活動（原片175s/177.05s，zoom 1.41x）",
+   "S5 18.62-23.24 同 S4 畫面重播（zoom 1.41x）",
+   "S6 23.24-29.29 Tom 直播 facecam（原片108s，zoom 2.38x，聊天室模糊遮罩）",
+   "S7a 29.29-31.62 Faker 持麥受訪（原片105s，zoom 1.41x）",
+   "S7b 31.62-33.88 Tom 直播 facecam（原片107.33s，zoom 2.38x，聊天室模糊遮罩）",
+   "S8 33.88-38.81 Faker 特寫→指鏡頭（原片95s，zoom 1.41x）",
+   "S9a 38.81-41.10 Tom 直播 facecam（原片76.5s 0.6x慢放，zoom 2.38x，聊天室模糊遮罩）",
+   "S9b 41.10-45.02 Tom 全螢幕 facecam（原片77.875s 0.6x慢放，zoom 1.19x，本來就是近景）",
+   "S10 45.02-50.35 Faker 指鏡頭慢放循環（原片98s，zoom 1.41x）",
+   "S10尾 50.35-53 開頭指鏡頭定格緩推（原片99.8s，原尾段有燒錄字故改定格循環）"
+  ],
+  "source": "Tom SOOP 直播中字整理片 https://www.youtube.com/watch?v=0xiKLUQTJlM（videos/tom-src/tom-stream.mp4）"
+ },
+ "mode": "narrated",
+ "music": "Volatile Reaction — Kevin MacLeod (incompetech.com)，CC BY 4.0，0.10（v2 由 0.18 降低，原片音 0.10→0.08）",
+ "narration": "Faker 一到世界賽就變強，不是玄學。前 T1 教練 Tom 直播親口說：他的行程，真的太滿了。韓媒調查，2025 年 T1 選手有 102 天，在跑贊助拍攝跟商業活動，約占全年官方行程的三分之一。贊助商多達 16 家，差不多是 Gen.G 的兩倍。平常廣告跟外部行程塞滿，真正能專心練習的時間，一直被切碎。一到大賽前，練習量一口氣拉高，狀態就回來了。所以世界賽的 Faker，不是突然開掛，是終於有時間練。Tom 還說，他是英雄聯盟不可或缺的人，遊戲理解深，膽識也過人。如果行程少一半，他會不會更早封神？你覺得呢？",
+ "original_value": [
+  "自寫旁白全片",
+  "102天/16家數據卡",
+  "觀點：不是開掛是終於有時間練"
+ ],
+ "title": "Faker 世界賽變強|不是玄學",
+ "topic": "Tom 直播談 Faker：行程太滿，大賽前練習量拉高才變強",
+ "upload": {
+  "alt_title": "一年 102 天跑商務！Faker 不是開掛，是終於有時間練 #Shorts",
+  "description": "前 T1 教練 Tom 直播談 Faker：平常廣告與外部行程太滿，大賽前練習量一口氣拉高，狀態才回來。韓媒調查 T1 選手 2025 年有 102 天投入贊助與商業活動。\n資料來源：https://www.youtube.com/watch?v=0xiKLUQTJlM\nhttps://bbs.hupu.com/644459737.html\nhttps://m.sports.naver.com/esports/article/468/0001255529?sid3=79b\n畫面出處：Tom SOOP 直播中字整理片\n音樂：Volatile Reaction — Kevin MacLeod (incompetech.com)，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/\n本片為二次創作解說，原始畫面版權屬原權利人所有。",
+  "hashtags": "#Shorts #英雄聯盟 #LOL #T1 #Faker #LCK",
+  "pinned": "如果 Faker 行程少一半，你覺得他會更強，還是少了現在的傳奇感？",
+  "title": "Faker 一到世界賽就變強？Tom：他的行程真的太滿了 #Shorts"
+ },
+ "voice": "Aria avocado_v2:MAI_01 代用（指定 zh-TW-HsiaoChenNeural 本機不可達），speed 110",
+ "v2_changes": "使用者回饋修兩點：(1) 背景逐鏡頭 zoom 裁切（1.30–1.41x，Tom facecam 小窗 2.38x、全螢幕近景 1.19x），整理片底部燒錄字幕條全數裁出畫面，聊天室欄以模糊+壓暗遮罩處理至不可讀；(2) 背景音樂 0.18→0.10、原片音 0.10→0.08。旁白、字幕、時間軸、題材未動。成品 videos/tom-stream-2026-12-12-short-53s-v2.mp4，音量 -14.1 LUFS、真峰 -1.2 dBTP。"
+}
