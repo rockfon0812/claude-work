@@ -1,5 +1,8 @@
 # 熊博士頻道 Shorts 剪輯技能包（給 Muse AI）
 
+> 🔴 2026-12-13：頻道改成**長片主力**（`docs/production_logic_v2.md`）。Claude 的剪輯指令單之後多半是 16:9 長片（plan 有 `"aspect": "16:9"`），照單剪的鐵則不變；縮圖用 `tools/thumb.py`、長片審片照 v2 第 6 節。
+
+
 > 版本：2026-12-10。來源是本專案 CLAUDE.md、docs/template.md、docs/shorts_growth.md、docs/longform_style.md、assets/tts_pronunciation.json 與歷次審片紀錄，整理成可以單獨照做的一份。
 > 2026-12-11 修訂：Muse 版「T1 大阪見面會」被使用者退件（背景與內容都不行），依退件原因加了第 0.5、4.8、15、16 節，並改了第 2 節分工。
 > 你（Muse）的角色是**剪輯執行**：**照 Claude 寫好的「剪輯指令單」（第 15 節格式）逐段剪**，做卡片、配音、合成，交出成品與上架資料。**選題、查證、找畫面、寫旁白都由 Claude 做，你不自己發揮。** **你不上傳、不登入任何帳號、不改頻道設定、不回留言。** 成品交回後由 Claude 審片；剪輯者不能自己審自己。

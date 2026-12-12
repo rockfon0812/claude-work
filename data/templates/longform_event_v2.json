@@ -1,0 +1,42 @@
+[
+ {
+  "_template": "長片 v2 範本：A 事件整理（5–8 分鐘）。複製成 data/plans/<日期>_<代號>-long.json 再改；_ 開頭的欄位是說明，程式會忽略。規格見 docs/production_logic_v2.md",
+  "aspect": "16:9",
+  "style": "gaming",
+  "mode": "narrated",
+  "look": "news",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "+8%",
+  "title": "<人物> <爭議問句／原話>",
+  "yt_title": "<人物＋事件搜尋詞> <衝突／原話> ｜ <具體事實補充>",
+  "id": "youtube:<一手來源影片id>@<起點秒>",
+  "url": "data/work/<日期>_<代號>/<主要素材>.mp4",
+  "source_url": "https://www.youtube.com/watch?v=<一手來源>",
+  "credit": "<一手來源名稱>",
+  "layout": "fit",
+  "bgm": "epic/Volatile Reaction",
+  "bgm_volume": 0.6,
+  "orig_volume": 0.15,
+  "emphasis": ["<關鍵詞>"],
+  "facts": ["[official|report|rumor] <事實> ：<網址>"],
+  "original_value": ["自寫解說旁白", "<n> 張自製卡（數據／時間線／兩派對照）", "章節卡", "熊博士觀點"],
+  "thumb": [
+   {"out": "output/<日期>/longform/01_<標題>/thumb_A.jpg", "video": "<本機影片>", "t": 0, "focus": 0.68,
+    "title": "<大字第一行>|<第二行>", "key": "<金底關鍵詞>", "sub": "<一行事實小字>", "series": "事件整理", "team": "T1"},
+   {"out": "output/<日期>/longform/01_<標題>/thumb_B.jpg", "image": "<官方照>", "focus": 0.68,
+    "title": "<另一種說法>", "key": "<關鍵詞>", "sub": "<事實小字>", "series": "事件整理", "team": "T1"}
+  ],
+  "segments": [
+   {"_part": "鉤子① 問句 0–5 秒", "start": 0, "end": 5, "fx": "zoomin", "say": "<問句重複標題>", "sfx": [{"name": "boom", "at": 0.05}], "chapter": "開場", "note": "", "source_text": ""},
+   {"_part": "鉤子② 預告 5–15 秒", "start": 0, "end": 10, "say": "從 <A>、<B>，到 <C>，全部講一輪。", "note": "", "source_text": ""},
+   {"_part": "鉤子③ 加工 15–25 秒", "image": "data/cards/<日期>_<代號>/hook_card.png", "seconds": 8, "say": "所以我們把 <X> 一筆一筆整理了一遍。", "note": "自製卡", "source_text": "無"},
+   {"_part": "背景 ~30 秒", "start": 0, "end": 30, "say": "<人物是誰、事件怎麼發生>", "chapter": "先說背景", "note": "", "source_text": ""},
+   {"_part": "章節卡（每章開頭 2 秒）", "image": "data/cards/<日期>_<代號>/ch1.png", "seconds": 2.5, "chapter": "<Chapter 1 問題>", "sfx": [{"name": "whoosh", "at": 0}], "note": "章節卡", "source_text": "無"},
+   {"_part": "章節內容：每 30 秒一個小高潮；每段 ≤8 秒換畫面；✂ 標可切 Shorts 的模組", "start": 0, "end": 8, "say": "<…>", "_cut": "✂ 模組 A 開始", "note": "", "source_text": ""},
+   {"_part": "原聲段（本人原話，旁白不蓋）", "start": 0, "end": 4, "volume": 4.0, "callout": {"text": "<原話翻譯 ≤6 字>", "at": 0.5, "dur": 1.8}, "note": "", "source_text": "<原文>"},
+   {"_part": "熊博士觀點 30–60 秒", "image": "data/cards/<日期>_<代號>/view.png", "seconds": 6, "say": "我的看法是……（明說是推論）", "chapter": "熊博士觀點", "note": "觀點卡", "source_text": "無"},
+   {"_part": "收尾：總結＋二選一問句", "start": 0, "end": 6, "say": "<一句話總結>。你覺得是 <A> 還是 <B>？留言告訴我。", "chapter": "收尾", "note": "", "source_text": ""},
+   {"_part": "8 秒熊熊片尾", "url": "assets/outro/bear_outro_16x9.mp4", "start": 0, "end": 8, "mute": false, "bgm": "none", "note": "固定片尾", "source_text": "無"}
+  ]
+ }
+]

@@ -1,6 +1,10 @@
 # 目前狀態（主對話每次收工改寫，40 行以內）
 
-更新：2026-12-12（Claude Code 領導者）
+更新：2026-12-13（Claude Code 領導者）
+
+## 🔴 12-13 底層邏輯 v2：長片主力
+- 規格 `docs/production_logic_v2.md`：每週 4–5 支 16:9 長片（A 事件整理 5–8 分鐘／B 爭議復盤 6–9／C 研究筆記 8–12），Shorts 從長片 ✂ 模組切。範本 `data/templates/longform_event_v2.json`、縮圖 `tools/thumb.py`、長片評分表 v2 §6。對標峽谷韓流。
+- 下一步：挑 24 小時內的 T1 事件做 v2 第一支試作長片。
 
 ## 指揮方式（12-08 起）
 - **暫停派工給 Antigravity**（使用者 12-08）：不跑 agy_run.py。Analyst／Growth／事實關／上架包由領導者自己做；Scout 派 shorts-scout，Editor／Longform 派 shorts-editor，審片派 shorts-director，一次最多 2 個子代理。

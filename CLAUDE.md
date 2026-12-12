@@ -3,14 +3,22 @@
 找素材（YouTube 高觀看長影片、Twitch Clip）→ 選片段 → 統籌導演審核、加旁白與剪輯手法 → 成品放進 `output/` 給使用者**自己上傳**（YouTube Shorts、TikTok）。
 語言與市場：繁體中文、台灣。所有回報用繁體中文，結論先行。（資料夾名稱沿用 lol-shorts-agent，範圍已不限英雄聯盟。）
 
+## 🔴 底層邏輯 v2：長片主力（使用者 2026-12-13；規格在 `docs/production_logic_v2.md`，凌駕本檔其他排序）
+
+- **主力是 16:9 長片**，分三種：A 事件整理 5–8 分鐘（約 60%，事件 24 小時內上片）、B 爭議復盤 6–9 分鐘（約 25%）、C 熊博士研究筆記 8–12 分鐘（約 15%）。每週 4–5 支，沒事件就停。
+- **Shorts 是副線**：每支長片從 ✂ 模組切 1–2 支導流；只有長片趕不出來的當天大事件才做獨立 Shorts。
+- 選題必要條件：T1／Faker 相關人物＋事件 ≤24 小時＋韓文或官方一手來源＋說得出我們的加工點。**不用中文整理頻道（如峽谷韓流）的影片當素材。**
+- 包裝固定：標題公式、`tools/thumb.py` 縮圖 A／B 兩張、說明欄模板（v2 第 4 節）。長片評分表照 v2 第 6 節。
+- 北極星：長片觀看時數＋每萬觀看帶來的訂閱（目標 ≥20）。對標頻道：峽谷韓流（`docs/research/2026-12-13_峽谷韓流分析.md`）。
+
 ## 系統指令：YouTube 剪片製作團隊（使用者 2026-11-16 傍晚指定；原文在 `docs/sop_youtube_team.md`，最高優先）
 
 - **主對話＝製作團隊總監**，統籌選題、二創腳本、品質審核這一整條流程。三個部門的對應是：
   資料素材蒐集部對應 `shorts-scout`，創意設計與剪輯部對應 `shorts-editor`，品質審核與上架部對應 `shorts-director`。
 - **每個專案都做雙軌**：
-  - 軌道 A 是 YouTube 長片（16:9，8–12 分鐘；使用者 11-18 要的爆款長片是 5–10 分鐘）。預設只交方案與分鏡腳本；
-    **2026-11-18 起工具可輸出橫式**（plan 寫 `"aspect": "16:9"`，欄位見 `make_short.py` 檔頭「長片」一節；數據卡用 `tools/card.py`），總監指派時才實際剪。
-  - 軌道 B 是 YouTube Shorts（9:16，45–58 秒），照原本流程實際剪出成品。內容從長片提煉出最有衝突感或資訊密度最高的單一爆點。
+  - 軌道 A 是 YouTube 長片（16:9），**12-13 起是主力，一律實際剪出成品**。片長照 v2：事件整理 5–8 分鐘、爭議復盤 6–9 分鐘、研究筆記 8–12 分鐘。
+    plan 寫 `"aspect": "16:9"`，欄位見 `make_short.py` 檔頭「長片」一節；數據卡用 `tools/card.py`、縮圖用 `tools/thumb.py`。
+  - 軌道 B 是 YouTube Shorts（9:16，35–54 秒，硬上限 58 秒），**從長片的 ✂ 模組切出來**，結尾導回長片。
 - **啟動專案要三項資訊**：①頻道領域／主題方向；②具體題材，或參考影片連結、文字稿；③頻道人設語氣（理性專業、幽默吐槽、熱血激昂、冷靜懸疑…）。
   使用者沒給齊時，總監先問缺的那幾項。領域可預設為 `config.json` 的類別。語氣可以每個專案不同，這也符合「風格不可單一」。
 - **各部門在雙軌下要多交的東西**：
@@ -93,6 +101,7 @@
 | 剪輯 | `make_short.py data\plans\<日期>_<類別>.json [--only N] [--reuse]`（長片自動快取片段，改一處只重剪那段；Shorts 加 `--reuse` 才快取） | `output/<日期>/<類別>/NN_標題/` |
 | 頻道片尾（**2026-11-29 起長片改用 8 秒 assets/outro/bear_outro_16x9.mp4，見 docs/template.md**；以下 endscreen.py 為舊做法） | `endscreen.py [設定.json]`（標語、行動呼籲可改，見檔頭）→ `assets/outro/endscreen_16x9.png`；長片 plan 最後加 `{"image": "assets/outro/endscreen_16x9.png", "seconds": 12, "transition": "dip", "chapter": "片尾", "mute": true, "say": "…"}`。**Shorts 不加片尾**（打斷循環） | 上架時在 Studio 片尾畫面放 2 支影片＋訂閱 |
 | 數據卡（長片原創畫面） | `card.py <卡片清單.json>`（格式見檔頭；2026-12-02 起可加 `bg_image`／`bg_frame` 用模糊壓暗的畫面當背景，長片避免黑底簡報感） | PNG，plan 片段寫 `{"image": …, "seconds": 5}` |
+| 長片縮圖（2026-12-13 起必做，A／B 兩張） | `thumb.py <縮圖清單.json>`（欄位與固定模板見檔頭：人物右、大字左、金底關鍵詞、紅色系列章） | `thumb_A.jpg`、`thumb_B.jpg`，放在長片輸出資料夾 |
 | Shorts 設計封面（2026-12-01 起必做） | make_short 自動產生；單獨重做 `cover.py <plan> [--only N]`（plan 的 `cover` 欄位見檔頭） | `cover.jpg`（＝`preview.jpg`），上架時在 YouTube App「編輯縮圖」選它 |
 | 熊博士金融動畫（2026-11-25 新增；16:9 長片＋9:16 Shorts；預設真實絨毛熊 v2（條紋 T 恤多姿勢照片人偶），`--character plush_v1`／`cartoon` 為備案，`--glasses` 戴眼鏡） | `anim_bear.py render <場景.json> --aspect both`／`preview <場景.json> --t 秒`／`sheet`（格式見 `tools/anim/README.md`，範例 `data/anim/demo.json`） | `data/anim/<名>_16x9.mp4`、`_9x16.mp4`；設定表 `assets/bear/plush_v2_sheet.png`（預設）、`plush_sheet.png`（v1）、`character_sheet.png`（卡通） |
 | 記錄評價 | `learn.py feedback "<資料夾名>" good\|ok\|bad "意見"`／`learn.py score "<資料夾名>" <0-16>` | `data/learning/feedback.jsonl` |
@@ -130,6 +139,8 @@
 
 ### 評分表（每項 0–2 分；總分 ≥ 13/16 且沒有 0 分才算通過）
 
+（下表是 Shorts 用。**長片用 `docs/production_logic_v2.md` 第 6 節的長片評分表，另外審包裝**。）
+
 | 項目 | 2 分的樣子 |
 |---|---|
 | 開頭 | 前 3 秒內就有視覺或聽覺重擊（最好的畫面或一句鉤子），不是寒暄、走路、片頭 |
@@ -147,7 +158,7 @@
 2. 最後一格是事件／句子結束之後。
 3. 主體沒被左右裁掉。
 4. 大標、人名、地名、店名、數字都從原片確認過。
-5. 總長 45–58 秒（2026-11-16 傍晚起的新批次適用；已經開剪的決賽批次照原長度），整支只講一件事。
+5. Shorts 總長 35–58 秒，整支只講一件事；長片照 v2 片長（事件整理 5–8 分鐘等）。
 6. 原片的內嵌字幕沒有被我們的字蓋住；narrated 模式下原片若有內嵌字幕，會與旁白字幕並存——
    位置重疊時調整 `zoom`／`layout`，或選沒有內嵌字幕的畫面。
 7. `上傳資訊.txt` 的標題、說明、出處、音樂授權行正確。
