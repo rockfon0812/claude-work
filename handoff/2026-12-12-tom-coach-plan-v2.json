@@ -1,0 +1,97 @@
+{
+ "do_not_use": [
+  "不要編造 Tom 或選手對話：旁白引言只用已查證的專訪原話（謝謝你堅持住了／不是因為他打不好／罵名我來扛的意譯須對照原文）",
+  "不要把粉絲切片或新聞圖說成官方原片；上傳說明如實標示來源",
+  "不要提未查證的 Tom 2027 去向細節：只寫專訪確認的休息＋個人直播",
+  "背景畫面必須針對旁白內容對位（講誰配誰、講哪場配哪場），找不到就用 Tom 原直播畫面；禁止用無關比賽畫面全程墊底（使用者 2026-12-12 指正，v1 因此作廢）",
+  "送別片含 kkOma／Mata／Tom 三人，Tom 為無眼鏡黑領帶者；直播整理片混有多人，取用前逐格確認是 Tom 本人"
+ ],
+ "dup_check": "頻道內無 Tom 教練／替補風波 Shorts；與 Peyz 擊殺榜、大阪預告、三猴拆炸彈皆不同題材，無重複",
+ "facts": [
+  {
+   "content": "Tom（林在賢）在 T1 四年（2023–2026），是唯一全程參與世界賽三連冠的教練，2026 賽季結束後離隊",
+   "level": "report",
+   "url": "https://www.sheepesports.com/en/articles/tom-reflects-on-his-time-at-t1-i-m-left-with-a-lot-of-regrets-interview/en"
+  },
+  {
+   "content": "2025 年因無畏征召＋Doran 加入，Tom 在 LCK 杯安排 Gumayusi 與 Smash 競爭首發，想增加贏法；他說兩冠還被換下自尊心傷得不輕，並向 Gumayusi 說「謝謝你堅持住了」",
+   "level": "report",
+   "url": "https://news.zhibo8.com/game/2026-12-11/6b1b9649cfcb4native.htm"
+  },
+  {
+   "content": "2026 年 LCK 下半季 Tom 暫時換下 Oner、由新人 Painter 上場，理由是 MSI 出局後隊內氣氛太低迷需要改變；原話：不是因為覺得 Oner 打得不好",
+   "level": "report",
+   "url": "https://www.sheepesports.com/en/articles/tom-reflects-on-his-time-at-t1-i-m-left-with-a-lot-of-regrets-interview/en"
+  },
+  {
+   "content": "換人決定在 LCK Roadshow 打贏 Gen.G 之前就已定案；Tom 看著 Oner 贏完走下台心裡很掙扎；隔週輸給 HLE 後 Oner 回歸首發，Tom 表示罵名由他承擔",
+   "level": "report",
+   "url": "https://www.sheepesports.com/en/articles/tom-reflects-on-his-time-at-t1-i-m-left-with-a-lot-of-regrets-interview/en"
+  },
+  {
+   "content": "Painter 首秀對 HLE，T1 以 1-2 落敗",
+   "level": "report",
+   "url": "https://riftdaily.com/t1-oner-painter-hle/"
+  },
+  {
+   "content": "Tom 2027 年不找新東家、選擇休息，計畫個人直播（單排＋一起看 LCK）",
+   "level": "report",
+   "url": "https://news.zhibo8.com/game/2026-12-10/6b1a12d1f13danative.htm"
+  },
+  {
+   "content": "2026 年 T1 無冠結束賽季，世界賽四強輸給 BLG；Tom 自承留下很多遺憾",
+   "level": "report",
+   "url": "https://www.sheepesports.com/en/articles/tom-reflects-on-his-time-at-t1-i-m-left-with-a-lot-of-regrets-interview/en"
+  }
+ ],
+ "footage": {
+  "sources": [
+   {
+    "file": "videos/tom-src/farewell.mp4",
+    "what": "T1 官方教練團送別影片（Tom 受訪特寫＋後台花絮）",
+    "url": "https://www.youtube.com/watch?v=AeXICD73EWQ"
+   },
+   {
+    "file": "videos/tom-src/tom-stream.mp4",
+    "what": "Tom 2026-12-06 SOOP 直播中字整理片（facecam，含燒錄中字）",
+    "url": "https://www.youtube.com/watch?v=0xiKLUQTJlM"
+   },
+   {
+    "file": "videos/tom-src/guma.mp4",
+    "what": "Gumayusi Worlds 2025 精華（前 200 秒）",
+    "url": "https://www.youtube.com/watch?v=QQTZ3gsUOgs"
+   },
+   {
+    "file": "videos/tom-src/t1-hle.mp4",
+    "what": "T1 vs HLE 精華 Painter 首秀場（前 200 秒）",
+    "url": "https://www.youtube.com/watch?v=cz37LPv4SM8"
+   }
+  ],
+  "segments_note": "按旁白句切段，每句背景對應該句人物／事件；逐句抽格驗證，配錯人或配錯場即重剪。結尾問句慢放循環開頭 Tom 特寫。",
+  "source_note": "Tom 專訪為平面專訪（國民日報 2026-12-10）；Tom 畫面取自 T1 官方送別影片受訪段與其 SOOP 直播整理片。原指定 HLE 精華 g51YbAplzrQ 為私人影片無法下載，改用 cz37LPv4SM8 同場精華。"
+ },
+ "narration": "換下 Oner，不是因為他打不好。這是前 T1 教練 Tom 親口說的。2025 年，兩冠 AD Gumayusi 被安排跟 Smash 競爭首發，Tom 說，自尊心肯定傷得不輕，謝謝你堅持住了。2026 年下半季，他又換下 Oner，讓新人 Painter 上場，理由是 MSI 出局後隊內氣氛太低迷，需要改變。決定在打贏 Gen.G 之前就做了，看著 Oner 贏完走下台，他說心裡很掙扎。隔週輸給 HLE，Oner 回歸，Tom 說，罵名我來扛。2027 年他選擇休息、開直播。換成你是教練，你敢換下 Oner 嗎？",
+ "original_value": "旁白＋引言卡＋觀點結尾；真實比賽畫面經直式重構與字卡整理，非原片重傳",
+ "output": {
+  "bgm": "Volatile Reaction — Kevin MacLeod (incompetech.com), CC BY 4.0，音量 0.18 混音，從 0 秒起",
+  "codec": "h264/aac",
+  "duration_sec": 45,
+  "file": "videos/tom-coach-2026-12-12-short-45s-v2.mp4",
+  "fps": 30,
+  "narration_file": "videos/tom-coach-2026-12-12-narration.mp3",
+  "narration_voice": "代用女聲 Aria（avocado_v2:MAI_01），速度 110（技能包 +10%）；技能包指定 zh-TW-HsiaoChenNeural 在本機 TTS 目錄無此音色、edge-tts 連線被擋",
+  "resolution": "1080x1920"
+ },
+ "pronunciation": "照 assets/tts_pronunciation.json：Gumayusi→姑媽U喜、Oner→歐納、HLE→H L E、MSI→M S I；Smash、Painter、Tom、Gen.G、AD 保留英文。字幕顯示官方英文 ID。",
+ "status": "v2 重剪完成，待使用者人耳確認（v1 背景未對位旁白，已作廢）",
+ "subtitles": "白字＋黑外框＋柔和陰影，無黑底，重點詞黃字；與旁白逐字同步；人名顯示英文",
+ "topic": "Tom 教練自白：換下 Oner 不是因為他打不好",
+ "upload": {
+  "description": "前 T1 教練 Tom 接受《國民日報》專訪，首度談 Gumayusi 與 Oner 替補真相：「換下 Oner，不是因為他打不好。」2025 年兩冠 AD 被安排競爭首發，Tom 向 Gumayusi 說「謝謝你堅持住了」；2026 年換下 Oner 是因 MSI 出局後氣氛低迷，罵名他來扛。\n\n來源：https://www.sheepesports.com/en/articles/tom-reflects-on-his-time-at-t1-i-m-left-with-a-lot-of-regrets-interview/en\n專訪中譯：https://news.zhibo8.com/game/2026-12-11/6b1b9649cfcb4native.htm\n\n畫面：T1 官方教練團送別影片 https://www.youtube.com/watch?v=AeXICD73EWQ\nTom 直播整理：https://www.youtube.com/watch?v=0xiKLUQTJlM\nGumayusi 精華：https://www.youtube.com/watch?v=QQTZ3gsUOgs\nT1 vs HLE 精華：https://www.youtube.com/watch?v=cz37LPv4SM8\n配樂：Volatile Reaction — Kevin MacLeod (incompetech.com)，CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "hashtags": "#Shorts #英雄聯盟 #LOL #T1 #Oner #Gumayusi #LCK",
+  "pinned_comment": "換成你是教練，你敢換下 Oner 嗎？",
+  "title": "換下 Oner 不是因為他打不好？Tom 教練親口說出真相 #Shorts",
+  "title_alt": "兩冠 AD 被換下！Tom 向 Gumayusi 說：謝謝你堅持住了 #Shorts"
+ },
+ "version": "v2"
+}
