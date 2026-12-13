@@ -1,0 +1,170 @@
+[
+  {
+    "aspect": "9:16",
+    "style": "gaming",
+    "mode": "narrated",
+    "look": "impact",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+10%",
+    "sub_font": "rounded",
+    "auto_sfx": false,
+    "loop": true,
+    "title": "船長Faker大翻車|海上撈回Zeus",
+    "title_seconds": 2.2,
+    "title_y": 0.04,
+    "yt_title": "船長 Faker 木筏大翻車！沒有錨遭鯊魚貼臉，隊友海中撈回 Zeus #Shorts",
+    "description": "Zeus 回歸後新 T1 團建玩木筏求生，沒有錨、整艘船漂走，Faker 殘血正面對眼鯊魚，Untara 還在海裡撈起漂浮的 Zeus！\n\n延伸看：完整 6 分鐘〈Zeus 回歸後，T1 新五人第一週〉點左下角相關影片！\n每次 T1 有新消息，熊博士都整理成一支，訂閱不迷路。\n\n資料來源與畫面出處：\n・T1 官方 YouTube〈2년만에 돌아온 캡틴 페이커 [Raft+구스구스덕]〉：https://www.youtube.com/watch?v=410fFnd4ZaY",
+    "hashtags": ["#T1", "#Faker", "#Zeus", "#Oner", "#Peyz", "#LCK", "#英雄聯盟", "#Shorts"],
+    "id": "youtube:410fFnd4ZaY@228",
+    "url": "data/work/2026-12-13_t1week/cap.mp4",
+    "source_url": "https://www.youtube.com/watch?v=410fFnd4ZaY",
+    "credit": "T1 官方 YouTube",
+    "layout": "zoom",
+    "zoom": 1.35,
+    "bgm": "epic/Five Armies",
+    "bgm_volume": 0.65,
+    "orig_volume": 0.18,
+    "emphasis": ["Faker", "Zeus", "鯊魚", "木筏", "左下角"],
+    "facts": [
+      "[official] F7：T1 官方 12/11 上傳〈2 年後回歸的船長 Faker〉，玩 Raft＋鵝鴨殺，片長 26:33 ：https://www.youtube.com/watch?v=410fFnd4ZaY"
+    ],
+    "original_value": [
+      "解說三明治：前提旁白＋原聲笑點＋2 張直式自製拆解卡＋結尾熊博士觀點與導流長片",
+      "韓文原聲逐句查證與繁體中文翻譯"
+    ],
+    "cover": {
+      "image": "data/work/2026-12-13_t1week/inspect/faker_big_264.1.jpg",
+      "text": "船長Faker翻車|海上撈回Zeus",
+      "tag": "T1實況",
+      "tag_color": "22C55E",
+      "focus": 0.50,
+      "lift": 0.14,
+      "cover_subs": 0.24
+    },
+    "segments": [
+      {
+        "url": "data/work/2026-12-13_t1week/cap.mp4",
+        "start": 235.0,
+        "end": 237.5,
+        "mute": true,
+        "focus": 0.62,
+        "cover_subs": 0.18,
+        "fx": "zoomin",
+        "transition": "cut",
+        "sfx": [{"name": "boom", "at": 0.05}],
+        "say": "船長 Faker 木筏翻車！",
+        "note": "CAP 235.4-237.5 鯊魚正面貼臉 Faker（第 0 格即見鯊魚，title_y 0.04 不遮擋）",
+        "source_text": "오 야 눈 마주쳤어（靜音作重擊開場）"
+      },
+      {
+        "image": "data/cards/2026-12-13_t1week/s1_c1.png",
+        "seconds": 5.5,
+        "layout": "fill",
+        "transition": "cut",
+        "say": "整艘木筏沒有錨一路漂走，Faker 殘血游回船上，鯊魚就在正下方！",
+        "note": "直式資訊卡 s1_c1（已修正「沒有錨」，inline，無 title、無底字）",
+        "source_text": "無"
+      },
+      {
+        "url": "data/work/2026-12-13_t1week/cap.mp4",
+        "start": 228.4,
+        "end": 234.0,
+        "volume": 4.0,
+        "cover_subs": 0.18,
+        "transition": "flash",
+        "callout": {"text": "船長喊救命", "at": 0.4, "dur": 2.0, "color": "rumor", "y": 0.22},
+        "subs": [
+          [228.8, 231.2, "（Faker）啊我真的要死了！"],
+          [231.5, 233.9, "（Faker）再被打兩下我就沒了"]
+        ],
+        "note": "CAP 228.4-234.0 Faker 海上狂游求救原聲",
+        "source_text": "아 나 죽는다 진짜 / 나 두 대 맞으면 죽어 이제"
+      },
+      {
+        "url": "data/work/2026-12-13_t1week/cap.mp4",
+        "start": 234.6,
+        "end": 237.5,
+        "volume": 4.0,
+        "cover_subs": 0.18,
+        "transition": "cut",
+        "callout": {"text": "正面對眼！", "at": 0.2, "dur": 2.0, "color": "F2B134", "y": 0.22},
+        "subs": [
+          [235.5, 237.4, "（Zeus）喔欸！跟鯊魚對到眼了！"]
+        ],
+        "note": "CAP 234.6-237.5 鯊魚正對眼＋Zeus 原聲",
+        "source_text": "오 야 눈 마주쳤어"
+      },
+      {
+        "url": "data/work/2026-12-13_t1week/cap.mp4",
+        "start": 262.9,
+        "end": 264.5,
+        "mute": true,
+        "cover_subs": 0.18,
+        "transition": "cut",
+        "say": "Faker 倒下物資全失，另一頭 Untara 下海竟然撈到熟面孔！",
+        "note": "CAP 262.9-264.5 Faker 全螢幕無奈表情",
+        "source_text": "아깝다"
+      },
+      {
+        "url": "data/work/2026-12-13_t1week/cap.mp4",
+        "start": 250.5,
+        "end": 254.0,
+        "mute": true,
+        "cover_subs": 0.18,
+        "transition": "cut",
+        "note": "CAP 250.5-254.0 水中發現漂浮身影（續接前段旁白）",
+        "source_text": "이거 시체야?"
+      },
+      {
+        "url": "data/work/2026-12-13_t1week/cap.mp4",
+        "start": 255.0,
+        "end": 258.2,
+        "volume": 4.0,
+        "cover_subs": 0.18,
+        "transition": "flash",
+        "callout": {"text": "搬運 Zeus！", "at": 0.2, "dur": 2.0, "color": "official", "y": 0.22},
+        "subs": [
+          [255.1, 257.8, "（Untara）欸這不是宇濟嗎？搬運 Zeus！"]
+        ],
+        "note": "CAP 255.0-258.2 畫面顯示 제우스 운반",
+        "source_text": "야 우제인데 이거는? 제우스 운반"
+      },
+      {
+        "url": "data/work/2026-12-13_t1week/cap.mp4",
+        "start": 265.0,
+        "end": 272.0,
+        "volume": 4.0,
+        "cover_subs": 0.18,
+        "transition": "cut",
+        "subs": [
+          [265.1, 268.8, "（Untara）總之先把宇濟扛回來了，快蓋床啊！"],
+          [269.6, 270.6, "（Peanut）宇濟啊！"],
+          [270.6, 271.9, "（Untara）我把宇濟帶回來了！"]
+        ],
+        "note": "CAP 265.0-272.0 左側 Peanut 頭像喊「우제야ㅋㅋ」、下方 Untara 喊「야 우제 데려왔어 내가!」",
+        "source_text": "야 일단 우제 시체 운반해 오긴 했어. 얘들아 침대 만들어야... / 우제야ㅋㅋ / 야 우제 데려왔어 내가!"
+      },
+      {
+        "image": "data/cards/2026-12-13_t1week/s1_c2.png",
+        "seconds": 6.2,
+        "layout": "fill",
+        "transition": "cut",
+        "say": "扛上船卻沒床救！熊博士看來，邊翻車邊互坑，默契超快！",
+        "note": "直式資訊卡 s1_c2＋解說三明治結尾觀點層",
+        "source_text": "無"
+      },
+      {
+        "url": "data/work/2026-12-13_t1week/cap.mp4",
+        "start": 91.2,
+        "end": 95.0,
+        "mute": true,
+        "cover_subs": 0.18,
+        "transition": "cut",
+        "callout": {"text": "完整整理點左下角", "at": 0.3, "dur": 3.0, "color": "22C55E", "y": 0.22},
+        "say": "場外誰最會帶氣氛？點左下角看！",
+        "note": "CAP 91.5-95.0 結尾提問＋導流長片 CTA 接回開頭循環",
+        "source_text": "無"
+      }
+    ]
+  }
+]

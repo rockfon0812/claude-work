@@ -1,0 +1,941 @@
+[
+  {
+    "out": "data/cards/2026-12-13_t1week/c01_hook_merge.png",
+    "size": "1920x1080",
+    "title": "33 分鐘雙來源，一次幫你看完",
+    "rows_area": [
+      0.28,
+      0.72
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "12/11",
+        "T1 官方〈船長 Faker〉木筏＋鵝鴨殺（26:33）",
+        "official"
+      ],
+      [
+        "12/12",
+        "T1 SAGA: OSAKA 大阪見面會直播（7:06）",
+        "report"
+      ],
+      [
+        "加工",
+        "合併時間線＋韓文原話親查翻譯＋場外隊長分析",
+        "F2B134"
+      ]
+    ],
+    "note": "來源：T1 官方 YouTube / SOOP T1 官方台直播",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 15.0
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c02_roster.png",
+    "size": "1920x1080",
+    "title": "2027 T1 新五人陣容（Z-O-F-P-K）",
+    "rows_area": [
+      0.34,
+      0.64
+    ],
+    "scale": 1.05,
+    "rows": [
+      [
+        "上路",
+        "Zeus（崔宇濟）— 睽違 2 年回歸 T1",
+        "official"
+      ],
+      [
+        "打野",
+        "Oner — 續留核心、氣氛帶動者",
+        "official"
+      ],
+      [
+        "中路",
+        "Faker — 場內外定海神針、船長本人",
+        "official"
+      ],
+      [
+        "下路",
+        "Peyz（金洙桓）— 新加入忙內下路",
+        "official"
+      ],
+      [
+        "輔助",
+        "Keria — 全員出席大阪首場見面會",
+        "official"
+      ]
+    ],
+    "note": "出處：KH Games / Insight Korea 報導（韓媒稱新五人組合）",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 187.5
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c03_timeline_48h.png",
+    "size": "1920x1080",
+    "title": "新五人第一週：關鍵 48 小時",
+    "rows_area": [
+      0.28,
+      0.7
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "12/11",
+        "T1 官方上傳團建片〈2 年後回歸的船長 Faker〉",
+        "official"
+      ],
+      [
+        "12/12",
+        "大阪 INTEX 首場大型粉絲見面會 Day 1",
+        "report"
+      ],
+      [
+        "12/13",
+        "Day 2 日本實況主混隊賽（今天開打，結果未出）",
+        "report"
+      ]
+    ],
+    "note": "出處：T1 官方 YouTube / Inven Global",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 105.0
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/ch1_osaka.png",
+    "size": "1920x1080",
+    "title": "CHAPTER 1｜大阪首秀",
+    "rows_area": [
+      0.36,
+      0.64
+    ],
+    "scale": 0.95,
+    "rows": [
+      [
+        "問題",
+        "新五人首度同台出國，五人感想差在哪？",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 165.0
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 14
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c04_osaka_info.png",
+    "size": "1920x1080",
+    "title": "T1 SAGA: OSAKA 日本首場大型見面會",
+    "rows_area": [
+      0.28,
+      0.7
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "主辦",
+        "T1 × 日本 ONDO 合辦｜地點：INTEX 大阪",
+        "report"
+      ],
+      [
+        "直播",
+        "12/12–13 兩天由 SOOP T1 官方台獨家直播",
+        "report"
+      ],
+      [
+        "見證",
+        "讀賣新聞：現場是全球首批親眼看新五人合體",
+        "report"
+      ]
+    ],
+    "note": "出處：Inven Global / KH Games / 讀賣新聞大阪本社 X",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 25.0
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c05_osaka_days.png",
+    "size": "1920x1080",
+    "title": "大阪見面會兩天節目重點",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "12/12",
+        "抽籤買票報名粉絲，與選手同場打 LoL 粉絲賽",
+        "report"
+      ],
+      [
+        "12/13",
+        "k4sen、yutapon 等 5 位日本實況主混隊對戰",
+        "report"
+      ],
+      [
+        "進度",
+        "Day 2 今天舉行中，賽果尚未揭曉",
+        "none"
+      ]
+    ],
+    "note": "出處：Inven Global 報導（僅列已公開行程）",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 185.0
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c06_osaka_quotes.png",
+    "size": "1920x1080",
+    "title": "五人舞台訪問：誰最像「老日本」？",
+    "rows_area": [
+      0.28,
+      0.72
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "大阪",
+        "Faker 首次來大阪、Peyz 首次在大阪見粉絲",
+        "official"
+      ],
+      [
+        "日本",
+        "Oner：第一次這樣來日本，一上台就說很激動",
+        "official"
+      ],
+      [
+        "反差",
+        "Zeus：自爆第三次來日本（旅行＋亞運）",
+        "F2B134"
+      ]
+    ],
+    "note": "依據 SOOP 直播畫面逐位核對與韓文原話整理",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 323.0
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/ch2_raft.png",
+    "size": "1920x1080",
+    "title": "CHAPTER 2｜船長 Faker 回來了",
+    "rows_area": [
+      0.36,
+      0.64
+    ],
+    "scale": 0.95,
+    "rows": [
+      [
+        "問題",
+        "睽違兩年再開木筏，為什麼一開場就翻車？",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 3.2
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 14
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c08_raft_crew.png",
+    "size": "1920x1080",
+    "title": "〈船長 Faker〉木筏團建 7 人名單",
+    "rows_area": [
+      0.28,
+      0.7
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "現役",
+        "Zeus、Oner、Faker、Peyz 四位選手同船",
+        "official"
+      ],
+      [
+        "夥伴",
+        "Roach ＋ 實況主 Untara ＋ Peanut",
+        "official"
+      ],
+      [
+        "笑點",
+        "開局 Peyz 還在下載 Steam，Oner 先誤喝海水",
+        "F2B134"
+      ]
+    ],
+    "note": "出處：T1 官方影片〈2 年後回歸的船長 Faker〉15 秒名單",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 9.0
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c09_shark_crisis.png",
+    "size": "1920x1080",
+    "title": "木筏沒有錨！海上鯊魚危機三連爆",
+    "rows_area": [
+      0.28,
+      0.7
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "失誤",
+        "想停靠小島卻沒有錨，木筏直接漂走",
+        "official"
+      ],
+      [
+        "危機",
+        "Faker 殘血游泳回船，正面與鯊魚對到眼",
+        "rumor"
+      ],
+      [
+        "慘劇",
+        "Faker 倒下物資全失，Zeus 變海面漂流屍體",
+        "F2B134"
+      ]
+    ],
+    "note": "畫面來源：T1 官方〈船長 Faker〉205–276 秒",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 236.5
+    },
+    "bg_dim": 0.28,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c10_raft_recap.png",
+    "size": "1920x1080",
+    "title": "海上救援：把 Zeus 扛上船之後…",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "救援",
+        "Untara 海中撈起 Zeus 角色扛回木筏",
+        "official"
+      ],
+      [
+        "窘境",
+        "船上還沒蓋床，眾人只能看著角色發呆",
+        "official"
+      ],
+      [
+        "下一幕",
+        "剛活下來，一頂鯊魚帽卻引發友情危機",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 264.1
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/ch3_hat.png",
+    "size": "1920x1080",
+    "title": "CHAPTER 3｜鯊魚帽事件",
+    "rows_area": [
+      0.36,
+      0.64
+    ],
+    "scale": 0.95,
+    "rows": [
+      [
+        "問題",
+        "哥哥搶弟弟帽子，最後竟然喊「為了友情丟海裡」？",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 529.5
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 14
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c11_hat_timeline.png",
+    "size": "1920x1080",
+    "title": "鯊魚帽事件：三段式大反轉",
+    "rows_area": [
+      0.28,
+      0.72
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "第1步",
+        "忙內 Peyz 拿到鯊魚頭，大方讓給 Untara 戴",
+        "official"
+      ],
+      [
+        "第2步",
+        "Peanut 吐槽 Untara：「哥搶弟弟的東西好嗎？」",
+        "report"
+      ],
+      [
+        "第3步",
+        "Peanut 自己借去戴，衝到船邊喊要丟進海裡",
+        "rumor"
+      ]
+    ],
+    "note": "依據 T1 官方影片 481–541 秒頭像與視訊框核實",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 496.5
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c12_hat_twist.png",
+    "size": "1920x1080",
+    "title": "「為了我們的友情，這頂帽子得消失」",
+    "rows_area": [
+      0.32,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "原話",
+        "Peanut 假借試戴，轉頭直奔木筏邊緣威脅丟海",
+        "official"
+      ],
+      [
+        "反應",
+        "Untara 當場傻眼回嗆：「你說什麼鬼話！」",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 536.0
+    },
+    "bg_dim": 0.28,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/ch4_ggd.png",
+    "size": "1920x1080",
+    "title": "CHAPTER 4｜鵝鴨殺互相甩鍋",
+    "rows_area": [
+      0.36,
+      0.64
+    ],
+    "scale": 0.95,
+    "rows": [
+      [
+        "問題",
+        "Roach 一口咬定 Tom，最後究竟誰才是鴨子？",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 1143.0
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 14
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c14_ggd_result.png",
+    "size": "1920x1080",
+    "title": "鵝鴨殺兩輪投票：畫面實測結算",
+    "rows_area": [
+      0.28,
+      0.72
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "第1輪",
+        "Roach 指認命中，TOM 被投出確認是鴨子",
+        "official"
+      ],
+      [
+        "第2輪",
+        "Untara 被投出，結算顯示他不是鴨子",
+        "report"
+      ],
+      [
+        "亮點",
+        "Zeus 補刀「下一場打好就行」，Oner 笑翻",
+        "F2B134"
+      ]
+    ],
+    "note": "僅列 T1 官方影片 1088–1195 秒畫面可見之結算結果",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 1413.0
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c16_view_captain.png",
+    "size": "1920x1080",
+    "title": "熊博士觀點（推論）：誰是新 T1 場外隊長？",
+    "rows_area": [
+      0.28,
+      0.72
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "定調",
+        "Faker — 開局領隊玩木筏、大阪舞台穩穩控場",
+        "F2B134"
+      ],
+      [
+        "引擎",
+        "Oner＋Zeus — 喝海水大笑＋鵝鴨殺補刀，笑點不斷",
+        "official"
+      ],
+      [
+        "融入",
+        "Peyz — 主動讓帽、大方示愛日本，低調百搭忙內",
+        "report"
+      ]
+    ],
+    "note": "聲明：本段為熊博士依據兩場公開畫面之個人觀察推論",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 187.5
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c18_view_2027.png",
+    "size": "1920x1080",
+    "title": "熊博士觀點（推論）：對 2027 賽季的意義",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "磨合",
+        "Zeus 回歸零生疏感，立刻和老隊友互嗆玩成一片",
+        "F2B134"
+      ],
+      [
+        "信任",
+        "場外輕鬆互損的氣氛，有助新下路快速卸下壓力",
+        "official"
+      ],
+      [
+        "觀察",
+        "12/13 大阪 Day 2 與 2027 開季實戰仍是關鍵考驗",
+        "none"
+      ]
+    ],
+    "note": "聲明：本段為熊博士觀點分析，非官方定論",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 75.0
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c19_cta.png",
+    "size": "1920x1080",
+    "title": "新 T1 五人，你最期待誰？",
+    "rows_area": [
+      0.32,
+      0.68
+    ],
+    "scale": 0.92,
+    "rows": [
+      [
+        "選項A",
+        "睽違兩年回家的上路 Zeus",
+        "official"
+      ],
+      [
+        "選項B",
+        "首度披上 T1 戰袍的下路 Peyz",
+        "F2B134"
+      ]
+    ],
+    "note": "留言告訴熊博士｜訂閱追 2027 LCK 每日最新整理",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 185.0
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/s1_c1.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "rows_area": [
+      0.24,
+      0.58
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "官方",
+        "12/11 船長Faker回歸",
+        "official"
+      ],
+      [
+        "翻車",
+        "沒有錨木筏直接漂走",
+        "rumor"
+      ],
+      [
+        "慘劇",
+        "Faker正臉對眼鯊魚",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 236.5
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/s1_c2.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "rows_area": [
+      0.24,
+      0.58
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "救援",
+        "海中撈回Zeus角色",
+        "official"
+      ],
+      [
+        "窘境",
+        "沒蓋床根本救不活",
+        "report"
+      ],
+      [
+        "完整",
+        "6分鐘整理點左下角",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 264.1
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/s2_c1.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "rows_area": [
+      0.24,
+      0.58
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "報導",
+        "T1首場日本大型見面會",
+        "report"
+      ],
+      [
+        "地點",
+        "INTEX大阪12/12至13",
+        "official"
+      ],
+      [
+        "合體",
+        "全球首批見證新五人",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 187.5
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/s2_c2.png",
+    "size": "1080x1920",
+    "title": "",
+    "inline": true,
+    "rows_area": [
+      0.24,
+      0.58
+    ],
+    "scale": 0.88,
+    "rows": [
+      [
+        "大阪",
+        "Faker初來大阪",
+        "official"
+      ],
+      [
+        "粉絲",
+        "Peyz首在大阪見粉絲",
+        "report"
+      ],
+      [
+        "反差",
+        "Zeus自爆第三次來日",
+        "F2B134"
+      ]
+    ],
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 395.0
+    },
+    "bg_dim": 0.34,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c04b_yomiuri.png",
+    "size": "1920x1080",
+    "title": "讀賣新聞大阪本社：全球首批見證",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "報導",
+        "讀賣新聞公開 Faker 給日本粉絲的話",
+        "report"
+      ],
+      [
+        "重點",
+        "Zeus 再加入後，現場是全球首批看新五人合體",
+        "F2B134"
+      ]
+    ],
+    "note": "出處：讀賣新聞大阪本社官方 X（2026-12）",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 160.0
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c07_day2_note.png",
+    "size": "1920x1080",
+    "title": "大阪見面會 Day 2：今天登場",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "12/13",
+        "k4sen、yutapon 等 5 位日本實況主混隊賽",
+        "report"
+      ],
+      [
+        "進度",
+        "活動進行中，比賽結果尚未揭曉",
+        "none"
+      ]
+    ],
+    "note": "出處：Inven Global 報導（僅依已公開行程）",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 15.0
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c08b_seawater.png",
+    "size": "1920x1080",
+    "title": "開局名場面：船長教學 vs 打野喝海水",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "船長",
+        "Faker 認真示範怎麼用淨水器裝海水",
+        "official"
+      ],
+      [
+        "失手",
+        "Oner 按錯直接狂灌海水，滿臉問號",
+        "F2B134"
+      ]
+    ],
+    "note": "畫面來源：T1 官方影片〈船長 Faker〉85–101 秒",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 92.0
+    },
+    "bg_dim": 0.28,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c13_hat_chem.png",
+    "size": "1920x1080",
+    "title": "一頂鯊魚帽，看出整團相處模式",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "忙內",
+        "Peyz 拿到稀有裝備，大方讓給前輩試戴",
+        "official"
+      ],
+      [
+        "哥哥",
+        "Peanut 嘴上主持公道，轉頭假裝要丟進海裡",
+        "F2B134"
+      ]
+    ],
+    "note": "依據 T1 官方影片 481–541 秒畫面核實",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 502.5
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c14a_ggd_intro.png",
+    "size": "1920x1080",
+    "title": "下半場鵝鴨殺：矛頭一秒轉向 Tom",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "轉折",
+        "原點名 Zeus，Roach 隨即改口指認 Tom",
+        "report"
+      ],
+      [
+        "喊冤",
+        "Tom 急喊「真的不是我」，轉頭甩鍋給 Peyz",
+        "F2B134"
+      ]
+    ],
+    "note": "畫面來源：T1 官方影片 1090–1105 秒",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/cap.mp4",
+      "t": 1102.5
+    },
+    "bg_dim": 0.3,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c17_view_engines.png",
+    "size": "1920x1080",
+    "title": "熊博士觀點（推論）：氣氛引擎雙人組",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "Oner",
+        "開局誤喝海水＋鵝鴨殺滿屏大笑，情緒拉滿",
+        "official"
+      ],
+      [
+        "Zeus",
+        "對眼鯊魚＋鵝鴨殺補刀＋三訪日本，梗最滿",
+        "F2B134"
+      ]
+    ],
+    "note": "聲明：本段為熊博士個人觀察推論，非官方定論",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 351.0
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 16
+  },
+  {
+    "out": "data/cards/2026-12-13_t1week/c17b_view_peyz.png",
+    "size": "1920x1080",
+    "title": "熊博士觀點（推論）：忙內 Peyz 的融入速度",
+    "rows_area": [
+      0.3,
+      0.68
+    ],
+    "scale": 0.9,
+    "rows": [
+      [
+        "舞台",
+        "大阪見面會大方表達喜歡日本、回應自然",
+        "report"
+      ],
+      [
+        "團建",
+        "木筏主動把鯊魚帽讓給前輩，好相處零包袱",
+        "F2B134"
+      ]
+    ],
+    "note": "聲明：本段為熊博士個人觀察推論，非官方定論",
+    "bg_frame": {
+      "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+      "t": 279.0
+    },
+    "bg_dim": 0.32,
+    "bg_blur": 16
+  }
+]

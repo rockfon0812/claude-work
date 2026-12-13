@@ -4,7 +4,7 @@
 
 ## 🔴 12-13 底層邏輯 v2：長片主力
 - 規格 `docs/production_logic_v2.md`：每週 4–5 支 16:9 長片（A 事件整理 5–8 分鐘／B 爭議復盤 6–9／C 研究筆記 8–12），Shorts 從長片 ✂ 模組切。範本 `data/templates/longform_event_v2.json`、縮圖 `tools/thumb.py`、長片評分表 v2 §6。對標峽谷韓流。
-- v2 第一支長片「Zeus 回歸後 T1 新五人的第一週」（大阪首秀＋船長 Faker）已派 Antigravity：指令單 `handoff/2026-12-13-agy-longform-t1week.md`，log `data/pipeline_runs/agy_2026-12-13_longform.log`。回來後領導者審＋shorts-director 獨立複審。
+- v2 第一支長片「Zeus 回歸後 T1 新五人的第一週」（Antigravity 製作）：三支 PASS（長片 14／S1 15／S2 14），上架包 output/2026-12-13/t1week_上架包.md，待使用者人耳驗收與上傳。教訓：多人遊戲認人看發言頭像（docs/lessons.md）。
 
 ## 指揮方式（12-08 起）
 - **12-13 恢復派工給 Antigravity**（使用者：確認好工作再外派）：領導者先定選題／查證／指令單，Antigravity 只照單做。Analyst／Growth／事實關／上架包由領導者自己做；Scout 派 shorts-scout，Editor／Longform 派 shorts-editor，審片派 shorts-director，一次最多 2 個子代理。

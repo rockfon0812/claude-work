@@ -1,4 +1,5 @@
 ## 2026-12-13（Claude Code）
+- T1 週報：Antigravity 交件→領導者初審修 6 處→director 退回（11/12/9）→修正 #1→複審 14/15/14 有條件→領導者改 4 處並核對→三支 PASS，待人耳。
 - 使用者：「確認好工作外派給ANTIGRAVITY」→ 選題「T1 新五人第一週」（大阪首秀 u9fXMASzlEY＋船長 Faker 410fFnd4ZaY），事實 F1–F7 附網址，指令單 handoff/2026-12-13-agy-longform-t1week.md，背景跑 agy_run.py longform；06_LONGFORM.md 加 v2 指標。
 - 分析對標頻道峽谷韓流（docs/research/2026-12-13_峽谷韓流分析.md）：2 週 10 支長片、522 訂閱、每萬觀看約 25 訂閱（我們約 1）。
 - 使用者：「進行底層邏輯重編 將長片做為主力」→ docs/production_logic_v2.md；改 CLAUDE.md、三部門角色檔、template／longform_style／技能包／orders 加 v2 指標。

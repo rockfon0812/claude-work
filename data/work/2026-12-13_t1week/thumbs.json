@@ -1,0 +1,27 @@
+[
+  {
+    "out": "output/2026-12-13/gaming/01_Zeus回歸後_T1新五人第一週/thumb_A.jpg",
+    "video": "data/work/2026-12-13_t1week/cap.mp4",
+    "t": 264.1,
+    "focus": 0.32,
+    "focus_y": 0.36,
+    "zoom": 1.32,
+    "title": "船長 Faker|回來了",
+    "key": "船長",
+    "sub": "木筏翻車＋大阪首秀一次看",
+    "series": "T1 週報",
+    "team": "T1"
+  },
+  {
+    "out": "output/2026-12-13/gaming/01_Zeus回歸後_T1新五人第一週/thumb_B.jpg",
+    "image": "data/work/2026-12-13_t1week/thumb_b_duo.png",
+    "focus": 0.50,
+    "focus_y": 0.50,
+    "zoom": 1.0,
+    "title": "新 T1|首次同台",
+    "key": "新 T1",
+    "sub": "Zeus 回歸五人大阪同台",
+    "series": "T1 週報",
+    "team": "T1"
+  }
+]
