@@ -1,0 +1,1007 @@
+[
+ {
+  "id": "c01",
+  "seconds": 7.5,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 15,
+   "blur": 26,
+   "dim": 0.6
+  },
+  "elements": [
+   {
+    "type": "chips",
+    "label": "這支影片講了",
+    "items": [
+     "大阪首秀",
+     "船長 Faker",
+     "鯊魚帽",
+     "鵝鴨殺"
+    ],
+    "at": 0.3,
+    "gap": 0.4,
+    "size": 76
+   },
+   {
+    "type": "text",
+    "text": "T1 官方團建片 26 分鐘 ＋ 大阪直播 7 分鐘",
+    "align": "center",
+    "y": 680,
+    "size": 44,
+    "color": "gold",
+    "at": 2.0
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c01.mp4"
+ },
+ {
+  "id": "c02",
+  "seconds": 7.5,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "flow",
+    "title": "2027 T1 新五人",
+    "items": [
+     [
+      "上路",
+      "Zeus",
+      "睽違 2 年回歸"
+     ],
+     [
+      "打野",
+      "Oner",
+      ""
+     ],
+     [
+      "中路",
+      "Faker",
+      ""
+     ],
+     [
+      "下路",
+      "Peyz",
+      "新加入"
+     ],
+     [
+      "輔助",
+      "Keria",
+      ""
+     ]
+    ],
+    "hot": [
+     0,
+     3
+    ],
+    "w": 300,
+    "at": 0.3,
+    "gap": 0.3
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c02.mp4"
+ },
+ {
+  "id": "c03",
+  "seconds": 7.0,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "flow",
+    "title": "新五人的第一週",
+    "items": [
+     [
+      "12/11",
+      "船長 Faker",
+      "T1 官方影片"
+     ],
+     [
+      "12/12",
+      "大阪 Day 1",
+      "粉絲賽"
+     ],
+     [
+      "12/13",
+      "大阪 Day 2",
+      "實況主混隊"
+     ]
+    ],
+    "hot": 1,
+    "at": 0.3,
+    "gap": 0.4
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c03.mp4"
+ },
+ {
+  "id": "ch1",
+  "seconds": 3.0,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 165,
+   "blur": 28,
+   "dim": 0.6
+  },
+  "elements": [
+   {
+    "type": "chapter",
+    "num": 1,
+    "title": "大阪首秀",
+    "at": 0.2
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/ch1.mp4"
+ },
+ {
+  "id": "c04",
+  "seconds": 7.5,
+  "bg": "glow",
+  "layout": "right",
+  "elements": [
+   {
+    "type": "photo",
+    "image": {
+     "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+     "t": 186
+    },
+    "box": [
+     96,
+     250,
+     820,
+     560
+    ],
+    "at": 0.1
+   },
+   {
+    "type": "kicker",
+    "text": "12.12–13 · INTEX 大阪",
+    "y": 330,
+    "at": 0.4
+   },
+   {
+    "type": "headline",
+    "text": "T1 日本首場|大型見面會",
+    "size": 84,
+    "at": 0.7
+   },
+   {
+    "type": "sub",
+    "text": "T1 × ONDO 合辦 · SOOP 獨家直播",
+    "size": 40,
+    "at": 1.2
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c04.mp4"
+ },
+ {
+  "id": "c04b",
+  "seconds": 6.5,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 158,
+   "blur": 26,
+   "dim": 0.62
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "讀賣新聞大阪本社",
+    "y": 330,
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "全球第一批|看到新五人",
+    "at": 0.5
+   },
+   {
+    "type": "sub",
+    "text": "到場觀眾親眼見證 Zeus 回歸後的五人",
+    "size": 42,
+    "at": 1.1
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c04b.mp4"
+ },
+ {
+  "id": "c05",
+  "seconds": 7.5,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "flow",
+    "title": "大阪兩天的節目",
+    "items": [
+     [
+      "DAY 1 · 12/12",
+      "粉絲賽",
+      "抽籤粉絲對戰選手"
+     ],
+     [
+      "DAY 2 · 12/13",
+      "混隊賽",
+      "k4sen 等 5 位實況主"
+     ]
+    ],
+    "w": 560,
+    "at": 0.3,
+    "gap": 0.5
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c05.mp4"
+ },
+ {
+  "id": "c06",
+  "seconds": 7.5,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "flow",
+    "title": "大阪舞台訪問：誰最像老日本？",
+    "items": [
+     [
+      "Faker",
+      "第一次",
+      "來大阪"
+     ],
+     [
+      "Peyz",
+      "第一次",
+      "在大阪見粉絲"
+     ],
+     [
+      "Oner",
+      "第一次",
+      "這樣來日本"
+     ],
+     [
+      "Zeus",
+      "第三次",
+      "來日本"
+     ]
+    ],
+    "hot": 3,
+    "w": 340,
+    "at": 0.3,
+    "gap": 0.45
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c06.mp4"
+ },
+ {
+  "id": "c07",
+  "seconds": 7.5,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 15,
+   "blur": 26,
+   "dim": 0.6
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "12.13 · DAY 2",
+    "y": 330,
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "實況主混隊賽|今天登場",
+    "at": 0.5
+   },
+   {
+    "type": "sub",
+    "text": "k4sen、yutapon 等 5 位日本實況主 · 結果還沒揭曉",
+    "size": 40,
+    "at": 1.1
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c07.mp4"
+ },
+ {
+  "id": "ch2",
+  "seconds": 3.0,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/cap.mp4",
+   "start": 3.2,
+   "blur": 28,
+   "dim": 0.6
+  },
+  "elements": [
+   {
+    "type": "chapter",
+    "num": 2,
+    "title": "船長 Faker 回來了",
+    "at": 0.2
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/ch2.mp4"
+ },
+ {
+  "id": "c08",
+  "seconds": 7.5,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/cap.mp4",
+   "start": 9,
+   "blur": 26,
+   "dim": 0.62
+  },
+  "elements": [
+   {
+    "type": "chips",
+    "label": "上船名單",
+    "items": [
+     "Zeus",
+     "Oner",
+     "Faker",
+     "Peyz",
+     "Roach",
+     "Untara",
+     "Peanut"
+    ],
+    "hot": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "size": 60,
+    "at": 0.3,
+    "gap": 0.25
+   },
+   {
+    "type": "text",
+    "text": "現役選手 4 人 ＋ 3 位夥伴",
+    "align": "center",
+    "y": 660,
+    "size": 44,
+    "color": "gold",
+    "at": 2.3
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c08.mp4"
+ },
+ {
+  "id": "c08b",
+  "seconds": 7.0,
+  "bg": "glow",
+  "layout": "right",
+  "elements": [
+   {
+    "type": "photo",
+    "image": {
+     "video": "data/work/2026-12-13_t1week/cap.mp4",
+     "t": 93
+    },
+    "box": [
+     96,
+     250,
+     820,
+     462
+    ],
+    "at": 0.1
+   },
+   {
+    "type": "kicker",
+    "text": "開局名場面",
+    "y": 330,
+    "at": 0.4
+   },
+   {
+    "type": "headline",
+    "text": "船長教學|打野喝海水",
+    "size": 84,
+    "at": 0.7
+   },
+   {
+    "type": "sub",
+    "text": "Faker 示範淨水器 · Oner 直接喝下去",
+    "size": 40,
+    "at": 1.2
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c08b.mp4"
+ },
+ {
+  "id": "c09",
+  "seconds": 7.5,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "flow",
+    "title": "海上危機三連爆",
+    "items": [
+     [
+      "01",
+      "沒有錨",
+      "木筏直接漂走"
+     ],
+     [
+      "02",
+      "對到眼",
+      "殘血遇上鯊魚"
+     ],
+     [
+      "03",
+      "倒下",
+      "物資全失"
+     ]
+    ],
+    "hot": 1,
+    "at": 0.3,
+    "gap": 0.45
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c09.mp4"
+ },
+ {
+  "id": "c10",
+  "seconds": 7.5,
+  "bg": "glow",
+  "layout": "right",
+  "elements": [
+   {
+    "type": "photo",
+    "image": {
+     "video": "data/work/2026-12-13_t1week/cap.mp4",
+     "t": 268
+    },
+    "box": [
+     96,
+     250,
+     820,
+     462
+    ],
+    "at": 0.1
+   },
+   {
+    "type": "kicker",
+    "text": "海上救援",
+    "y": 330,
+    "at": 0.4
+   },
+   {
+    "type": "headline",
+    "text": "Zeus 扛回來了|但沒有床",
+    "size": 84,
+    "at": 0.7
+   },
+   {
+    "type": "sub",
+    "text": "下一幕：一頂鯊魚帽",
+    "size": 40,
+    "at": 1.3
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c10.mp4"
+ },
+ {
+  "id": "ch3",
+  "seconds": 3.0,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/cap.mp4",
+   "start": 529.5,
+   "blur": 28,
+   "dim": 0.6
+  },
+  "elements": [
+   {
+    "type": "chapter",
+    "num": 3,
+    "title": "鯊魚帽事件",
+    "at": 0.2
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/ch3.mp4"
+ },
+ {
+  "id": "c11",
+  "seconds": 7.0,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "flow",
+    "title": "鯊魚帽：三段式反轉",
+    "items": [
+     [
+      "1",
+      "Peyz",
+      "讓出鯊魚帽"
+     ],
+     [
+      "2",
+      "Peanut",
+      "吐槽搶弟弟的"
+     ],
+     [
+      "3",
+      "Peanut",
+      "說要丟進海裡"
+     ]
+    ],
+    "hot": 2,
+    "at": 0.3,
+    "gap": 0.45
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c11.mp4"
+ },
+ {
+  "id": "c12",
+  "seconds": 7.5,
+  "bg": "glow",
+  "layout": "right",
+  "elements": [
+   {
+    "type": "doc",
+    "meta": "Peanut · 〈船長 Faker〉",
+    "text": "형 내 생각에는 우리 사이를 위해서 이 상어 머리는 바다에 던져야 될 거 같아",
+    "x": 96,
+    "y": 300,
+    "size": 36,
+    "at": 0.2
+   },
+   {
+    "type": "kicker",
+    "text": "原話",
+    "y": 330,
+    "at": 0.6
+   },
+   {
+    "type": "headline",
+    "text": "為了友情|丟進海裡",
+    "at": 0.9
+   },
+   {
+    "type": "sub",
+    "text": "Peanut 借戴之後的發言",
+    "size": 40,
+    "at": 1.4
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c12.mp4"
+ },
+ {
+  "id": "c13",
+  "seconds": 7.0,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/cap.mp4",
+   "start": 502.5,
+   "blur": 26,
+   "dim": 0.62
+  },
+  "elements": [
+   {
+    "type": "chips",
+    "label": "一頂帽子看出",
+    "items": [
+     "忙內讓帽",
+     "哥哥互坑",
+     "氣氛活了"
+    ],
+    "at": 0.3,
+    "gap": 0.45
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c13.mp4"
+ },
+ {
+  "id": "ch4",
+  "seconds": 3.0,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/cap.mp4",
+   "start": 1143,
+   "blur": 28,
+   "dim": 0.6
+  },
+  "elements": [
+   {
+    "type": "chapter",
+    "num": 4,
+    "title": "鵝鴨殺互相甩鍋",
+    "at": 0.2
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/ch4.mp4"
+ },
+ {
+  "id": "c14a",
+  "seconds": 6.0,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/cap.mp4",
+   "start": 1102.5,
+   "blur": 26,
+   "dim": 0.62
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "鵝鴨殺 · 第一輪",
+    "y": 330,
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "矛頭一秒|轉向 Tom",
+    "at": 0.5
+   },
+   {
+    "type": "sub",
+    "text": "Roach 指認 · Tom 喊冤還甩鍋給 Peyz",
+    "size": 40,
+    "at": 1.1
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c14a.mp4"
+ },
+ {
+  "id": "c14",
+  "seconds": 7.5,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "flow",
+    "title": "兩輪投票結算",
+    "items": [
+     [
+      "第 1 輪",
+      "TOM",
+      "是鴨子"
+     ],
+     [
+      "第 2 輪",
+      "Untara",
+      "不是鴨子"
+     ],
+     [
+      "補刀",
+      "Zeus",
+      "下一場打好就行"
+     ]
+    ],
+    "hot": 0,
+    "at": 0.3,
+    "gap": 0.45
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c14.mp4"
+ },
+ {
+  "id": "c16",
+  "seconds": 7.5,
+  "bg": "glow",
+  "layout": "right",
+  "elements": [
+   {
+    "type": "photo",
+    "image": {
+     "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+     "t": 321
+    },
+    "box": [
+     96,
+     250,
+     820,
+     462
+    ],
+    "at": 0.1
+   },
+   {
+    "type": "kicker",
+    "text": "熊博士觀點（推論）",
+    "y": 330,
+    "at": 0.4
+   },
+   {
+    "type": "headline",
+    "text": "場外隊長|還是 Faker",
+    "at": 0.7
+   },
+   {
+    "type": "sub",
+    "text": "帶頭玩木筏 · 舞台穩穩控場",
+    "size": 40,
+    "at": 1.3
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c16.mp4"
+ },
+ {
+  "id": "c17",
+  "seconds": 7.5,
+  "bg": "glow",
+  "layout": "right",
+  "elements": [
+   {
+    "type": "photo",
+    "image": {
+     "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+     "t": 351
+    },
+    "box": [
+     96,
+     250,
+     820,
+     462
+    ],
+    "at": 0.1
+   },
+   {
+    "type": "kicker",
+    "text": "熊博士觀點（推論）",
+    "y": 330,
+    "at": 0.4
+   },
+   {
+    "type": "headline",
+    "text": "氣氛引擎|Oner ＋ Zeus",
+    "size": 84,
+    "at": 0.7
+   },
+   {
+    "type": "sub",
+    "text": "喝海水大笑 · 對眼鯊魚＋補刀",
+    "size": 40,
+    "at": 1.3
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c17.mp4"
+ },
+ {
+  "id": "c17b",
+  "seconds": 7.5,
+  "bg": "glow",
+  "layout": "right",
+  "elements": [
+   {
+    "type": "photo",
+    "image": {
+     "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+     "t": 279
+    },
+    "box": [
+     96,
+     250,
+     820,
+     462
+    ],
+    "at": 0.1
+   },
+   {
+    "type": "kicker",
+    "text": "熊博士觀點（推論）",
+    "y": 330,
+    "at": 0.4
+   },
+   {
+    "type": "headline",
+    "text": "Peyz|融入很快",
+    "at": 0.7
+   },
+   {
+    "type": "sub",
+    "text": "說喜歡日本 · 爽快讓帽",
+    "size": 40,
+    "at": 1.3
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c17b.mp4"
+ },
+ {
+  "id": "c18",
+  "seconds": 7.5,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 75,
+   "blur": 26,
+   "dim": 0.62
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "熊博士觀點（推論）",
+    "y": 330,
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "場外默契|先到位",
+    "at": 0.5
+   },
+   {
+    "type": "sub",
+    "text": "真正的考驗：Day 2 與 2027 開季實戰",
+    "size": 40,
+    "at": 1.1
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c18.mp4"
+ },
+ {
+  "id": "c19",
+  "seconds": 7.5,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "chips",
+    "label": "新 T1 你最期待誰？",
+    "items": [
+     "Zeus",
+     "Peyz"
+    ],
+    "size": 120,
+    "at": 0.3,
+    "gap": 0.5
+   },
+   {
+    "type": "text",
+    "text": "留言告訴熊博士",
+    "align": "center",
+    "y": 700,
+    "size": 48,
+    "color": "white",
+    "at": 1.6
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/c19.mp4"
+ },
+ {
+  "id": "o00",
+  "seconds": 2.9,
+  "bg": "glow",
+  "elements": [
+   {
+    "type": "photo",
+    "image": {
+     "video": "data/work/2026-12-13_t1week/cap.mp4",
+     "t": 236.2
+    },
+    "box": [
+     960,
+     190,
+     864,
+     486
+    ],
+    "at": 0.0
+   },
+   {
+    "type": "kicker",
+    "text": "熊博士 · T1 週報",
+    "y": 300,
+    "at": 0.0
+   },
+   {
+    "type": "headline",
+    "text": "Zeus 回來後|誰在帶隊？",
+    "size": 92,
+    "at": 0.25
+   },
+   {
+    "type": "sub",
+    "text": "新 T1 第一週全整理",
+    "size": 44,
+    "at": 0.6
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/o00.mp4"
+ },
+ {
+  "id": "o17",
+  "seconds": 8.5,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 219.5,
+   "plain": true,
+   "shade": 0.8,
+   "audio": true
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "Keria · 大阪舞台",
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "來大阪|很開心",
+    "at": 0.5
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/o17.mp4"
+ },
+ {
+  "id": "o18",
+  "seconds": 12.8,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 269.0,
+   "plain": true,
+   "shade": 0.8,
+   "audio": true
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "Peyz · 大阪舞台",
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "第一次在|大阪見粉絲",
+    "at": 0.5
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/o18.mp4"
+ },
+ {
+  "id": "o19",
+  "seconds": 8.5,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 318.0,
+   "plain": true,
+   "shade": 0.8,
+   "audio": true
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "Faker · 大阪舞台",
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "第一次|來大阪",
+    "at": 0.5
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/o19.mp4"
+ },
+ {
+  "id": "o20",
+  "seconds": 8.5,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 346.5,
+   "plain": true,
+   "shade": 0.8,
+   "audio": true
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "Oner · 大阪舞台",
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "第一次|這樣來日本",
+    "at": 0.5
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/o20.mp4"
+ },
+ {
+  "id": "o22",
+  "seconds": 11.0,
+  "bg": {
+   "video": "data/work/2026-12-13_t1week/osk_stage.mp4",
+   "start": 387.5,
+   "plain": true,
+   "shade": 0.8,
+   "audio": true
+  },
+  "elements": [
+   {
+    "type": "kicker",
+    "text": "Zeus · 大阪舞台",
+    "at": 0.2
+   },
+   {
+    "type": "headline",
+    "text": "第三次|來日本",
+    "at": 0.5
+   }
+  ],
+  "out": "data/mograph/2026-12-13_t1week/o22.mp4"
+ }
+]

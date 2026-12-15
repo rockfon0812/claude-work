@@ -1,10 +1,11 @@
 # 目前狀態（主對話每次收工改寫，40 行以內）
 
-更新：2026-12-13（Claude Code 領導者）
+更新：2026-12-15（Claude Code 領導者）
 
 ## 🔴 12-13 底層邏輯 v2：長片主力
 - 規格 `docs/production_logic_v2.md`：每週 4–5 支 16:9 長片（A 事件整理 5–8 分鐘／B 爭議復盤 6–9／C 研究筆記 8–12），Shorts 從長片 ✂ 模組切。範本 `data/templates/longform_event_v2.json`、縮圖 `tools/thumb.py`、長片評分表 v2 §6。對標峽谷韓流。
 - v2 第一支長片「Zeus 回歸後 T1 新五人的第一週」（Antigravity 製作）：三支 PASS（長片 14／S1 15／S2 14），上架包 output/2026-12-13/t1week_上架包.md，待使用者人耳驗收與上傳。教訓：多人遊戲認人看發言頭像（docs/lessons.md）。
+- 12-15 使用者：畫面學峽谷韓流、刪晃動 → 新 look editorial＋tools/mograph.py（v2 §3.5）；make_short 停用 zoomin／zoomout；T1 週報長片已改成新風格重剪，兩支 Shorts 去晃動重剪。使用者裝了 yt-* 技能包（本機、英文為主，分數只參考）。
 
 ## 指揮方式（12-08 起）
 - **12-13 恢復派工給 Antigravity**（使用者：確認好工作再外派）：領導者先定選題／查證／指令單，Antigravity 只照單做。Analyst／Growth／事實關／上架包由領導者自己做；Scout 派 shorts-scout，Editor／Longform 派 shorts-editor，審片派 shorts-director，一次最多 2 個子代理。

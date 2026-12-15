@@ -14,7 +14,16 @@
     "title_y": 0.04,
     "yt_title": "新 T1 大阪首秀！Faker 第一次來大阪、Peyz 第一次在大阪見粉絲，Zeus 卻是第三次來日本 #Shorts",
     "description": "12/12 T1 SAGA: OSAKA 日本首場大型見面會，新五人首度同台！Faker 第一次來大阪、Peyz 第一次在大阪見粉絲，壓軸的 Zeus 卻自爆第三次來日本！\n\n延伸看：完整 6 分鐘〈Zeus 回歸後，T1 新五人第一週〉點左下角相關影片！\n訂閱熊博士，不錯過每一場 2027 T1 與 LCK 大事件。\n\n資料來源與畫面出處：\n・Inven Global：https://www.invenglobal.com/articles/29787/soop-to-exclusively-broadcast-t1s-osaka-fan-meeting-live\n・讀賣新聞大阪本社 X：https://x.com/Yomiuri_Osaka/status/2129410515671666938\n・SOOP T1 官方台直播錄影（YouTube 픽셀마스터）：https://www.youtube.com/watch?v=u9fXMASzlEY",
-    "hashtags": ["#T1", "#Faker", "#Zeus", "#Peyz", "#Oner", "#Keria", "#LCK", "#Shorts"],
+    "hashtags": [
+      "#T1",
+      "#Faker",
+      "#Zeus",
+      "#Peyz",
+      "#Oner",
+      "#Keria",
+      "#LCK",
+      "#Shorts"
+    ],
     "id": "youtube:u9fXMASzlEY@185",
     "url": "data/work/2026-12-13_t1week/osk_stage.mp4",
     "source_url": "https://www.youtube.com/watch?v=u9fXMASzlEY",
@@ -24,7 +33,14 @@
     "bgm": "upbeat/Carefree",
     "bgm_volume": 0.65,
     "orig_volume": 0.18,
-    "emphasis": ["大阪", "Zeus", "Faker", "Peyz", "第三次", "左下角"],
+    "emphasis": [
+      "大阪",
+      "Zeus",
+      "Faker",
+      "Peyz",
+      "第三次",
+      "左下角"
+    ],
     "facts": [
       "[report] F1：T1 SAGA: OSAKA 由 T1 與日本 ONDO 合辦，地點 INTEX 大阪，12/12–13 兩天 ：https://www.invenglobal.com/articles/29787/soop-to-exclusively-broadcast-t1s-osaka-fan-meeting-live",
       "[report] F2：Zeus、Oner、Faker、Peyz、Keria 全員出席，SOOP T1 官方台獨家直播 ：https://www.khgames.co.kr/news/articleView.html?idxno=311225",
@@ -41,7 +57,7 @@
       "tag": "LCK快報",
       "tag_color": "E11D48",
       "focus": 0.66,
-      "lift": 0.10,
+      "lift": 0.1,
       "cover_subs": 0.16
     },
     "segments": [
@@ -52,9 +68,13 @@
         "mute": true,
         "zoom": 1.55,
         "cover_subs": 0.14,
-        "fx": "zoomin",
         "transition": "cut",
-        "sfx": [{"name": "boom", "at": 0.05}],
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
         "say": "新 T1 大阪首秀，五人反應差超大！",
         "note": "OSK 110.0-112.4 Faker 藍光比噓近景重擊開場",
         "source_text": "無"
@@ -67,7 +87,13 @@
         "zoom": 1.55,
         "cover_subs": 0.14,
         "transition": "cut",
-        "callout": {"text": "大阪首秀！", "at": 0.2, "dur": 1.4, "color": "F2B134", "y": 0.22},
+        "callout": {
+          "text": "大阪首秀！",
+          "at": 0.2,
+          "dur": 1.4,
+          "color": "F2B134",
+          "y": 0.22
+        },
         "note": "OSK 81.8-83.6 Zeus 微笑近景快切",
         "source_text": "無"
       },
@@ -88,9 +114,19 @@
         "zoom": 1.48,
         "cover_subs": 0.14,
         "transition": "flash",
-        "callout": {"text": "Keria 現場原音", "at": 0.2, "dur": 2.0, "color": "official", "y": 0.20},
+        "callout": {
+          "text": "Keria 現場原音",
+          "at": 0.2,
+          "dur": 2.0,
+          "color": "official",
+          "y": 0.2
+        },
         "subs": [
-          [219.8, 223.2, "（Keria）來到大阪心情非常好"]
+          [
+            219.8,
+            223.2,
+            "（Keria）來到大阪心情非常好"
+          ]
         ],
         "note": "OSK 219.5-223.3 Keria 單人特寫前半",
         "source_text": "오사카와서 기분이 좋고"
@@ -103,9 +139,19 @@
         "zoom": 1.72,
         "cover_subs": 0.14,
         "transition": "cut",
-        "callout": {"text": "留有趣回憶", "at": 0.3, "dur": 2.0, "color": "official", "y": 0.20},
+        "callout": {
+          "text": "留有趣回憶",
+          "at": 0.3,
+          "dur": 2.0,
+          "color": "official",
+          "y": 0.2
+        },
         "subs": [
-          [223.4, 227.3, "（Keria）想和粉絲留下有趣回憶"]
+          [
+            223.4,
+            227.3,
+            "（Keria）想和粉絲留下有趣回憶"
+          ]
         ],
         "note": "OSK 223.3-227.5 Keria 推近特寫後半",
         "source_text": "재미있는 팬분들과 재미있는 경험을..."
@@ -118,9 +164,19 @@
         "zoom": 1.48,
         "cover_subs": 0.14,
         "transition": "cut",
-        "callout": {"text": "Peyz 現場原音", "at": 0.2, "dur": 2.0, "color": "F2B134", "y": 0.20},
+        "callout": {
+          "text": "Peyz 現場原音",
+          "at": 0.2,
+          "dur": 2.0,
+          "color": "F2B134",
+          "y": 0.2
+        },
         "subs": [
-          [269.1, 273.7, "（Peyz）在大阪見粉絲是第一次"]
+          [
+            269.1,
+            273.7,
+            "（Peyz）在大阪見粉絲是第一次"
+          ]
         ],
         "note": "OSK 269.0-273.8 Peyz 單人特寫前半（對齊原音）",
         "source_text": "이렇게 팬분들 오사카에서 만나는 건 처음인데"
@@ -133,10 +189,24 @@
         "zoom": 1.72,
         "cover_subs": 0.14,
         "transition": "cut",
-        "callout": {"text": "平常超愛日本！", "at": 0.3, "dur": 2.2, "color": "F2B134", "y": 0.20},
+        "callout": {
+          "text": "平常超愛日本！",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "F2B134",
+          "y": 0.2
+        },
         "subs": [
-          [276.8, 279.0, "（Peyz）我平常就很喜歡日本"],
-          [279.0, 281.6, "（Peyz）能在日本見面是很棒的機會"]
+          [
+            276.8,
+            279.0,
+            "（Peyz）我平常就很喜歡日本"
+          ],
+          [
+            279.0,
+            281.6,
+            "（Peyz）能在日本見面是很棒的機會"
+          ]
         ],
         "note": "OSK 276.7-281.7 Peyz 推近特寫後半（完整收錄「平常就很喜歡日本」原聲）",
         "source_text": "제가 평소에 일본 좋아하는데 / 일본에서 뵐 수 있어서 너무 좋은 기회인 것 같고"
@@ -149,9 +219,19 @@
         "zoom": 1.48,
         "cover_subs": 0.14,
         "transition": "cut",
-        "callout": {"text": "Faker 現場原音", "at": 0.2, "dur": 2.0, "color": "official", "y": 0.20},
+        "callout": {
+          "text": "Faker 現場原音",
+          "at": 0.2,
+          "dur": 2.0,
+          "color": "official",
+          "y": 0.2
+        },
         "subs": [
-          [318.6, 323.3, "（Faker）第一次來大阪非常期待"]
+          [
+            318.6,
+            323.3,
+            "（Faker）第一次來大阪非常期待"
+          ]
         ],
         "note": "OSK 318.5-323.5 Faker 單人特寫前半（避開 318.0 主持人殘影）",
         "source_text": "오사카에 처음 와봐서 너무 기대하고 있고요."
@@ -165,7 +245,11 @@
         "cover_subs": 0.14,
         "transition": "cut",
         "subs": [
-          [323.6, 326.3, "（Faker）今天會好好玩再回去"]
+          [
+            323.6,
+            326.3,
+            "（Faker）今天會好好玩再回去"
+          ]
         ],
         "note": "OSK 323.5-326.5 Faker 推近特寫後半",
         "source_text": "오늘 재밌게 하고 가겠습니다."
@@ -178,7 +262,13 @@
         "zoom": 1.45,
         "cover_subs": 0.14,
         "transition": "flash",
-        "callout": {"text": "壓軸反差！", "at": 0.2, "dur": 1.5, "color": "F2B134", "y": 0.20},
+        "callout": {
+          "text": "壓軸反差！",
+          "at": 0.2,
+          "dur": 1.5,
+          "color": "F2B134",
+          "y": 0.2
+        },
         "say": "壓軸 Zeus 畫風突變！",
         "note": "OSK 77.2-79.2 Zeus 亮燈揮手切鏡換節奏",
         "source_text": "無"
@@ -191,9 +281,19 @@
         "zoom": 1.48,
         "cover_subs": 0.14,
         "transition": "cut",
-        "callout": {"text": "第三次來日本！", "at": 0.3, "dur": 2.4, "color": "F2B134", "y": 0.20},
+        "callout": {
+          "text": "第三次來日本！",
+          "at": 0.3,
+          "dur": 2.4,
+          "color": "F2B134",
+          "y": 0.2
+        },
         "subs": [
-          [387.8, 393.1, "（Zeus）這其實是我第三次來日本"]
+          [
+            387.8,
+            393.1,
+            "（Zeus）這其實是我第三次來日本"
+          ]
         ],
         "note": "OSK 387.5-393.3 Zeus 單人特寫前半",
         "source_text": "제가 일본을 세 번째 오게 됐는데"
@@ -206,9 +306,19 @@
         "zoom": 1.72,
         "cover_subs": 0.14,
         "transition": "cut",
-        "callout": {"text": "旅行＋打亞運", "at": 0.3, "dur": 2.2, "color": "official", "y": 0.20},
+        "callout": {
+          "text": "旅行＋打亞運",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.2
+        },
         "subs": [
-          [393.5, 398.1, "（Zeus）第一次旅行，第二次是來打亞運"]
+          [
+            393.5,
+            398.1,
+            "（Zeus）第一次旅行，第二次是來打亞運"
+          ]
         ],
         "note": "OSK 393.3-398.3 Zeus 推近特寫後半",
         "source_text": "첫 번째 여행으로 왔고 두 번째는 아시안게임 하러 왔었는데"
@@ -218,7 +328,13 @@
         "seconds": 5.5,
         "layout": "fill",
         "transition": "cut",
-        "callout": {"text": "完整6分鐘點左下角", "at": 2.2, "dur": 3.0, "color": "E11D48", "y": 0.16},
+        "callout": {
+          "text": "完整6分鐘點左下角",
+          "at": 2.2,
+          "dur": 3.0,
+          "color": "E11D48",
+          "y": 0.16
+        },
         "say": "熊博士看來，Zeus 回歸最放得開！完整點左下角看！",
         "note": "直式資訊卡 s2_c2＋解說三明治結尾觀點＋導流長片 CTA 接回開頭循環",
         "source_text": "無"

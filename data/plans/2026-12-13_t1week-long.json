@@ -4,7 +4,7 @@
     "aspect": "16:9",
     "style": "gaming",
     "mode": "narrated",
-    "look": "news",
+    "look": "editorial",
     "voice": "zh-TW-HsiaoChenNeural",
     "rate": "+8%",
     "sub_font": "rounded",
@@ -14,7 +14,16 @@
     "title_y": 0.03,
     "yt_title": "Zeus 回歸後 T1 新五人第一週全整理｜大阪首秀＋船長 Faker 木筏大翻車",
     "description": "Zeus 睽違兩年回歸、Peyz 加入後，T1 新五人第一週 48 小時連爆兩場話題——大阪見面會上 Zeus 笑稱「這其實是我第三次來日本」，前一天〈船長 Faker〉木筏沒錨直接翻車、鵝鴨殺互相甩鍋！\n\n這支影片整理：\n・0:00 開場：誰是新 T1 場外隊長？\n・0:23 新五人是誰？48 小時時間線\n・0:43 第 1 章：大阪首秀，五人感想大反差\n・2:20 第 2 章：船長 Faker 木筏大翻車\n・3:30 第 3 章：鯊魚帽的友情危機\n・4:19 第 4 章：鵝鴨殺互相甩鍋\n・4:55 熊博士觀點：場外誰是隊長？\n・5:37 收尾與留言互動\n\n新 T1 五人你最期待誰？是回家的 Zeus，還是新加入的 Peyz？留言告訴我！\n\n資料來源：\n・Inven Global（T1 SAGA: OSAKA 行程與 SOOP 獨家直播）：https://www.invenglobal.com/articles/29787/soop-to-exclusively-broadcast-t1s-osaka-fan-meeting-live\n・KH Games（五人全員出席名單）：https://www.khgames.co.kr/news/articleView.html?idxno=311225\n・讀賣新聞大阪本社 X（Faker 致日本粉絲訊息）：https://x.com/Yomiuri_Osaka/status/2129410515671666938\n・Insight Korea（新陣容簡稱）：https://www.insight.co.kr/news/585581\n・T1 官方 YouTube〈2년만에 돌아온 캡틴 페이커〉：https://www.youtube.com/watch?v=410fFnd4ZaY\n畫面出處：\n・T1 官方 YouTube：https://www.youtube.com/watch?v=410fFnd4ZaY\n・SOOP T1 官方台直播錄影（YouTube 픽셀마스터）：https://www.youtube.com/watch?v=u9fXMASzlEY",
-    "hashtags": ["#T1", "#Faker", "#Zeus", "#Peyz", "#Oner", "#Keria", "#LCK", "#英雄聯盟"],
+    "hashtags": [
+      "#T1",
+      "#Faker",
+      "#Zeus",
+      "#Peyz",
+      "#Oner",
+      "#Keria",
+      "#LCK",
+      "#英雄聯盟"
+    ],
     "id": "youtube:410fFnd4ZaY@0",
     "url": "data/work/2026-12-13_t1week/cap.mp4",
     "source_url": "https://www.youtube.com/watch?v=410fFnd4ZaY",
@@ -23,7 +32,18 @@
     "bgm": "epic/Volatile Reaction",
     "bgm_volume": 0.6,
     "orig_volume": 0.18,
-    "emphasis": ["Zeus", "Faker", "Peyz", "Oner", "Keria", "大阪", "鯊魚帽", "船長", "熊博士", "鴨子"],
+    "emphasis": [
+      "Zeus",
+      "Faker",
+      "Peyz",
+      "Oner",
+      "Keria",
+      "大阪",
+      "鯊魚帽",
+      "船長",
+      "熊博士",
+      "鴨子"
+    ],
     "facts": [
       "[report] F1：T1 SAGA: OSAKA 由 T1 與日本 ONDO 合辦，是 T1 英雄聯盟隊在日本第一次辦大型粉絲見面會，地點 INTEX 大阪，12/12–13 兩天 ：https://www.invenglobal.com/articles/29787/soop-to-exclusively-broadcast-t1s-osaka-fan-meeting-live",
       "[report] F2：五人全員出席：Zeus（崔宇濟，睽違 2 年回歸）、Oner、Faker、Peyz（金洙桓）、Keria；SOOP 的 T1 官方台兩天獨家直播 ：https://www.khgames.co.kr/news/articleView.html?idxno=311225",
@@ -56,8 +76,8 @@
       {
         "out": "output/2026-12-13/gaming/01_Zeus回歸後_T1新五人第一週/thumb_B.jpg",
         "image": "data/work/2026-12-13_t1week/thumb_b_duo.png",
-        "focus": 0.50,
-        "focus_y": 0.50,
+        "focus": 0.5,
+        "focus_y": 0.5,
         "zoom": 1.0,
         "title": "新 T1|首次同台",
         "key": "新 T1",
@@ -69,19 +89,23 @@
     "segments": [
       {
         "_part": "鉤子① 問句 0-5.4s",
-        "url": "data/work/2026-12-13_t1week/cap.mp4",
-        "start": 234.6,
-        "end": 237.5,
+        "url": "data/mograph/2026-12-13_t1week/o00.mp4",
+        "start": 0,
+        "end": 2.9,
         "mute": true,
-        "cover_subs": 0.18,
-        "fx": "zoomin",
         "transition": "cut",
         "chapter": "開場：誰是新 T1 場外隊長？",
-        "sfx": [{"name": "boom", "at": 0.05}],
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
         "say": "Zeus 回來後，新 T1 首度出門，場外誰在帶隊？",
         "credit": "T1 官方 YouTube",
         "note": "CAP 234.6-237.5 鯊魚正面游向 Faker 鏡頭＋Faker 視訊框（title_y 0.03 不擋鯊魚）",
-        "source_text": "오 야 눈 마주쳤어（靜音作開場鉤子畫面）"
+        "source_text": "오 야 눈 마주쳤어（靜音作開場鉤子畫面）",
+        "layout": "fit"
       },
       {
         "_part": "鉤子① 接鏡 2.0s",
@@ -90,8 +114,14 @@
         "end": 230.5,
         "mute": true,
         "cover_subs": 0.18,
-        "transition": "cut",
-        "callout": {"text": "誰在帶隊？", "at": 0.15, "dur": 1.6, "color": "F2B134", "y": 0.18},
+        "transition": "fade",
+        "callout": {
+          "text": "誰在帶隊？",
+          "at": 0.15,
+          "dur": 1.6,
+          "color": "F2B134",
+          "y": 0.18
+        },
         "credit": "T1 官方 YouTube",
         "note": "CAP 228.5-230.5 Faker 泡海求救畫面",
         "source_text": "無（續接前段旁白）"
@@ -108,7 +138,13 @@
         "focus_y": 0.5,
         "cover_subs": 0.12,
         "transition": "cut",
-        "callout": {"text": "大阪首秀", "at": 0.4, "dur": 2.2, "color": "official", "y": 0.18},
+        "callout": {
+          "text": "大阪首秀",
+          "at": 0.4,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.18
+        },
         "say": "四十八小時內，從大阪首場見面會、船長 Faker 開木筏翻車，到鯊魚帽引發的友情危機，一次看完！",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 156.0-159.5 五人隨升降舞台登場，左 16:9 零聊天室",
@@ -138,21 +174,34 @@
         "mute": true,
         "cover_subs": 0.18,
         "transition": "cut",
-        "callout": {"text": "鯊魚帽危機", "at": 0.3, "dur": 2.0, "color": "rumor", "y": 0.18},
+        "callout": {
+          "text": "鯊魚帽危機",
+          "at": 0.3,
+          "dur": 2.0,
+          "color": "rumor",
+          "y": 0.18
+        },
         "credit": "T1 官方 YouTube",
         "note": "CAP 529.0-531.5 Peanut 戴鯊魚帽衝到木筏邊",
         "source_text": "無（續接預告旁白）"
       },
       {
         "_part": "鉤子③ 加工承諾卡",
-        "image": "data/cards/2026-12-13_t1week/c01_hook_merge.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
-        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "transition": "fade",
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
         "say": "官方團建片二十六分鐘，加上大阪直播七分鐘，總共三十三分鐘。熊博士幫你挑出新五人最真實的化學反應。",
         "note": "自製卡 c01：33 分鐘雙來源加工卡",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c01.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "鉤子③ 接鏡 OSK 燈光全場",
@@ -164,21 +213,23 @@
         "zoom": 1.33,
         "focus": 0.0,
         "focus_y": 0.5,
-        "transition": "cut",
+        "transition": "fade",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 14.0-17.0 大阪現場藍白燈光與觀眾海",
         "source_text": "無（續接鉤子③旁白）"
       },
       {
         "_part": "背景：新五人名單卡",
-        "image": "data/cards/2026-12-13_t1week/c02_roster.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "chapter": "新五人是誰？48 小時時間線",
         "say": "先看新陣容：Zeus 睽違兩年回到 T1，下路加入 Peyz，搭檔 Oner、Faker 和 Keria。",
         "note": "自製卡 c02：新五人名單（7.5s 內念完，不跨到 Zeus 單人畫面）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c02.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "背景：Zeus 大螢幕登場",
@@ -191,7 +242,7 @@
         "focus": 0.0,
         "focus_y": 0.5,
         "cover_subs": 0.12,
-        "transition": "cut",
+        "transition": "fade",
         "say": "大阪舞台上，Zeus 也回來了！",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 75.8-78.8 Zeus 登場畫面對上 Zeus 旁白",
@@ -199,14 +250,21 @@
       },
       {
         "_part": "背景：48 小時雙事件卡",
-        "image": "data/cards/2026-12-13_t1week/c03_timeline_48h.png",
-        "seconds": 7.0,
-        "fx": "zoomout",
-        "transition": "cut",
-        "sfx": [{"name": "ding", "at": 0.2}],
+        "transition": "fade",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
         "say": "韓媒也幫他們取了新簡稱。賽季還沒開打，默契先靠這四十八小時見真章。",
         "note": "自製卡 c03：12/11 團建＋12/12–13 大阪見面會時間線",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c03.mp4",
+        "start": 0,
+        "end": 7.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "背景：Faker 大螢幕過場（打斷連卡）",
@@ -218,32 +276,42 @@
         "zoom": 1.33,
         "focus": 0.0,
         "focus_y": 0.5,
-        "transition": "cut",
+        "transition": "fade",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 103.5-106.5 舞台大螢幕 Faker 照，避免連三卡",
         "source_text": "無（續接前段旁白）"
       },
       {
         "_part": "Chapter 1 章節卡",
-        "image": "data/cards/2026-12-13_t1week/ch1_osaka.png",
-        "seconds": 3.0,
-        "transition": "flash",
+        "transition": "fade",
         "bgm": "upbeat/Life of Riley",
         "chapter": "第 1 章：大阪首秀，五人感想大反差",
-        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
         "note": "章節卡 ch1：大阪首秀",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/ch1.mp4",
+        "start": 0,
+        "end": 3.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch1 ✂ S2 開始：大阪見面會事實卡",
-        "image": "data/cards/2026-12-13_t1week/c04_osaka_info.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "_cut": "✂ S2 模組開始",
         "say": "十二月十二日，T1 與 ONDO 在 INTEX 大阪合辦日本首次大型見面會，SOOP 官方台獨家直播。",
         "note": "自製卡 c04：F1/F2 事實整理（連卡第 2 張，合規）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c04.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch1 舞台全景（打斷連卡）",
@@ -256,8 +324,14 @@
         "focus": 0.0,
         "focus_y": 0.5,
         "cover_subs": 0.12,
-        "transition": "cut",
-        "callout": {"text": "全球首批見證", "at": 0.5, "dur": 2.4, "color": "report", "y": 0.18},
+        "transition": "fade",
+        "callout": {
+          "text": "全球首批見證",
+          "at": 0.5,
+          "dur": 2.4,
+          "color": "report",
+          "y": 0.18
+        },
         "say": "讀賣新聞大阪本社更發文寫道，Zeus 回歸後，到場觀眾是全球第一批親眼看到新五人合體的人。",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 160.0-163.5 五人站上舞台揮手",
@@ -265,22 +339,26 @@
       },
       {
         "_part": "Ch1 讀賣新聞卡片",
-        "image": "data/cards/2026-12-13_t1week/c04b_yomiuri.png",
-        "seconds": 6.5,
-        "fx": "zoomout",
-        "transition": "cut",
+        "transition": "fade",
         "note": "自製卡 c04b：讀賣新聞報導重點（續接前段旁白）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c04b.mp4",
+        "start": 0,
+        "end": 6.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch1 Day 1 & Day 2 節目卡",
-        "image": "data/cards/2026-12-13_t1week/c05_osaka_days.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "say": "第一天抽籤粉絲和選手打粉絲賽，今天十二月十三日還有實況主混隊賽。",
         "note": "自製卡 c05：Day 1 vs Day 2 行程卡（連卡第 2 張）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c05.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch1 引言過場（五人排開）",
@@ -293,7 +371,7 @@
         "focus": 0.0,
         "focus_y": 0.5,
         "cover_subs": 0.12,
-        "transition": "cut",
+        "transition": "fade",
         "say": "主持人一問大阪感想，五人性格立刻分出來！",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 188.5-193.0 五人一排準備受訪（旁白短，絕不蓋到 Keria 原音）",
@@ -301,20 +379,24 @@
       },
       {
         "_part": "Ch1 原音：Keria",
-        "url": "data/work/2026-12-13_t1week/osk.mp4",
-        "start": 219.5,
-        "end": 228.0,
+        "url": "data/mograph/2026-12-13_t1week/o17.mp4",
+        "start": 0,
+        "end": 8.5,
         "volume": 4.0,
-        "layout": "zoom",
-        "zoom": 1.33,
-        "focus": 0.0,
-        "focus_y": 0.5,
+        "layout": "fit",
         "cover_subs": 0.12,
-        "transition": "cut",
-        "callout": {"text": "Keria 現場原音", "at": 0.3, "dur": 2.2, "color": "official", "y": 0.14},
+        "transition": "fade",
         "subs": [
-          [219.8, 224.0, "（Keria）來到大阪心情非常好"],
-          [224.0, 227.9, "（Keria）希望能和粉絲留下有趣的回憶"]
+          [
+            0.3,
+            4.5,
+            "（Keria）來到大阪心情非常好"
+          ],
+          [
+            4.5,
+            8.4,
+            "（Keria）希望能和粉絲留下有趣的回憶"
+          ]
         ],
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 219.5-228.0 Keria 單人特寫（無跨鏡，畫面確認本人）",
@@ -322,22 +404,34 @@
       },
       {
         "_part": "Ch1 原音：Peyz",
-        "url": "data/work/2026-12-13_t1week/osk.mp4",
-        "start": 269.0,
-        "end": 281.8,
+        "url": "data/mograph/2026-12-13_t1week/o18.mp4",
+        "start": 0,
+        "end": 12.8,
         "volume": 4.0,
-        "layout": "zoom",
-        "zoom": 1.33,
-        "focus": 0.0,
-        "focus_y": 0.5,
+        "layout": "fit",
         "cover_subs": 0.12,
-        "transition": "cut",
-        "callout": {"text": "Peyz 現場原音", "at": 0.3, "dur": 2.2, "color": "F2B134", "y": 0.14},
+        "transition": "fade",
         "subs": [
-          [269.1, 274.2, "（Peyz）這樣在大阪和粉絲見面是第一次"],
-          [274.2, 276.7, "（Peyz）藉著這次機會…"],
-          [276.8, 279.1, "（Peyz）我平常就很喜歡日本"],
-          [279.1, 281.7, "（Peyz）能在日本見面是很棒的機會"]
+          [
+            0.1,
+            5.2,
+            "（Peyz）這樣在大阪和粉絲見面是第一次"
+          ],
+          [
+            5.2,
+            7.7,
+            "（Peyz）藉著這次機會…"
+          ],
+          [
+            7.8,
+            10.1,
+            "（Peyz）我平常就很喜歡日本"
+          ],
+          [
+            10.1,
+            12.7,
+            "（Peyz）能在日本見面是很棒的機會"
+          ]
         ],
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 269.0-281.8 Peyz 單人特寫（12.8s 無跨鏡，完整收錄「平常就很喜歡日本」原話）",
@@ -345,20 +439,24 @@
       },
       {
         "_part": "Ch1 原音：Faker",
-        "url": "data/work/2026-12-13_t1week/osk.mp4",
-        "start": 318.0,
-        "end": 326.5,
+        "url": "data/mograph/2026-12-13_t1week/o19.mp4",
+        "start": 0,
+        "end": 8.5,
         "volume": 4.0,
-        "layout": "zoom",
-        "zoom": 1.33,
-        "focus": 0.0,
-        "focus_y": 0.5,
+        "layout": "fit",
         "cover_subs": 0.12,
-        "transition": "cut",
-        "callout": {"text": "Faker 現場原音", "at": 0.3, "dur": 2.2, "color": "official", "y": 0.14},
+        "transition": "fade",
         "subs": [
-          [318.2, 323.2, "（Faker）第一次來大阪非常期待"],
-          [323.2, 326.3, "（Faker）今天會好好玩再回去"]
+          [
+            0.2,
+            5.2,
+            "（Faker）第一次來大阪非常期待"
+          ],
+          [
+            5.2,
+            8.3,
+            "（Faker）今天會好好玩再回去"
+          ]
         ],
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 318.0-326.5 Faker 單人特寫（無跨鏡，畫面確認本人）",
@@ -366,20 +464,24 @@
       },
       {
         "_part": "Ch1 原音：Oner",
-        "url": "data/work/2026-12-13_t1week/osk.mp4",
-        "start": 346.5,
-        "end": 355.0,
+        "url": "data/mograph/2026-12-13_t1week/o20.mp4",
+        "start": 0,
+        "end": 8.5,
         "volume": 4.0,
-        "layout": "zoom",
-        "zoom": 1.33,
-        "focus": 0.0,
-        "focus_y": 0.5,
+        "layout": "fit",
         "cover_subs": 0.12,
-        "transition": "cut",
-        "callout": {"text": "Oner 現場原音", "at": 0.3, "dur": 2.2, "color": "official", "y": 0.14},
+        "transition": "fade",
         "subs": [
-          [346.7, 350.0, "（Oner）我也是第一次這樣來到日本"],
-          [350.0, 354.8, "（Oner）能因為這麼有意義的活動來，已經很激動了"]
+          [
+            0.2,
+            3.5,
+            "（Oner）我也是第一次這樣來到日本"
+          ],
+          [
+            3.5,
+            8.3,
+            "（Oner）能因為這麼有意義的活動來，已經很激動了"
+          ]
         ],
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 346.5-355.0 Oner 單人特寫（無跨鏡，畫面確認本人）",
@@ -387,32 +489,43 @@
       },
       {
         "_part": "Ch1 反差導語＋五人對照卡",
-        "image": "data/cards/2026-12-13_t1week/c06_osaka_quotes.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
-        "sfx": [{"name": "ding", "at": 0.2}],
+        "transition": "fade",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
         "say": "Faker 首次來大阪、Peyz 首次在大阪見粉絲、Oner 首次這樣來日本，Zeus 卻拋出反差！",
         "note": "自製卡 c06：五人大阪感想反差對照卡（7.5s 足夠講完不蓋 Zeus 原音）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c06.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch1 ✂ S2 結束：原音 Zeus",
-        "url": "data/work/2026-12-13_t1week/osk.mp4",
-        "start": 387.5,
-        "end": 398.5,
+        "url": "data/mograph/2026-12-13_t1week/o22.mp4",
+        "start": 0,
+        "end": 11.0,
         "volume": 4.0,
-        "layout": "zoom",
-        "zoom": 1.33,
-        "focus": 0.0,
-        "focus_y": 0.5,
+        "layout": "fit",
         "cover_subs": 0.12,
-        "transition": "cut",
+        "transition": "fade",
         "_cut": "✂ S2 模組結束",
-        "callout": {"text": "第三次來日本！", "at": 0.5, "dur": 2.4, "color": "F2B134", "y": 0.14},
         "subs": [
-          [387.8, 393.8, "（Zeus）這其實是我第三次來日本"],
-          [393.8, 398.3, "（Zeus）第一次是旅行，第二次是來打亞運"]
+          [
+            0.3,
+            6.3,
+            "（Zeus）這其實是我第三次來日本"
+          ],
+          [
+            6.3,
+            10.8,
+            "（Zeus）第一次是旅行，第二次是來打亞運"
+          ]
         ],
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 387.5-398.5 Zeus 單人特寫（無跨鏡，畫面確認本人）",
@@ -420,24 +533,34 @@
       },
       {
         "_part": "Ch1 收尾：Day 2 預告卡",
-        "image": "data/cards/2026-12-13_t1week/c07_day2_note.png",
-        "seconds": 7.5,
-        "fx": "zoomout",
-        "transition": "cut",
+        "transition": "fade",
         "say": "至於今天十二月十三日的實況主混隊賽，結果還沒揭曉，咱們先看前一天這場大翻車！",
         "note": "自製卡 c07：Day 2 進行中不寫結果（連卡第 1 張）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c07.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Chapter 2 章節卡",
-        "image": "data/cards/2026-12-13_t1week/ch2_raft.png",
-        "seconds": 3.0,
-        "transition": "flash",
+        "transition": "fade",
         "bgm": "epic/Crossing the Chasm",
         "chapter": "第 2 章：船長 Faker 木筏大翻車",
-        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
         "note": "章節卡 ch2：船長 Faker 回來了（連卡第 2 張，合規）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/ch2.mp4",
+        "start": 0,
+        "end": 3.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch2 開場介紹（CAP 開場）",
@@ -446,7 +569,7 @@
         "end": 6.6,
         "mute": true,
         "cover_subs": 0.18,
-        "transition": "cut",
+        "transition": "fade",
         "say": "十二月十一日，T1 上傳〈船長 Faker〉。",
         "credit": "T1 官方 YouTube",
         "note": "CAP 2.6-6.6 Faker 開場介紹睽違兩年再玩木筏",
@@ -454,23 +577,27 @@
       },
       {
         "_part": "Ch2 7人名單卡（續接開場介紹＋報隊友）",
-        "image": "data/cards/2026-12-13_t1week/c08_raft_crew.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "say": "上船的有 Zeus、Oner、Faker、Peyz 四位現役選手，加上 Roach、Untara 和 Peanut。",
         "note": "自製卡 c08：木筏 7 人名單（連卡第 1 張）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c08.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch2 開局喝海水鋪陳卡",
-        "image": "data/cards/2026-12-13_t1week/c08b_seawater.png",
-        "seconds": 7.0,
-        "fx": "zoomout",
-        "transition": "cut",
+        "transition": "fade",
         "say": "但剛出航就出包——Faker 才剛認真示範怎麼裝淨水器，Oner 直接把海水當飲料喝下去！",
         "note": "自製卡 c08b：船長教學 vs 打野喝海水（連卡第 2 張）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c08b.mp4",
+        "start": 0,
+        "end": 7.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch2 Faker 教淨水器（承接剩餘旁白，不蓋原音）",
@@ -479,7 +606,7 @@
         "end": 88.5,
         "mute": true,
         "cover_subs": 0.18,
-        "transition": "cut",
+        "transition": "fade",
         "credit": "T1 官方 YouTube",
         "note": "CAP 85.6-88.5 Faker 鏡頭解說淨水器",
         "source_text": "정수기 사용법 설명 중인 페선장님"
@@ -492,9 +619,19 @@
         "volume": 4.0,
         "cover_subs": 0.18,
         "transition": "cut",
-        "callout": {"text": "直接喝海水！", "at": 0.4, "dur": 2.0, "color": "rumor", "y": 0.16},
+        "callout": {
+          "text": "直接喝海水！",
+          "at": 0.4,
+          "dur": 2.0,
+          "color": "rumor",
+          "y": 0.16
+        },
         "subs": [
-          [92.0, 94.8, "（Oner）咦？我為什麼把這個喝下去了？"]
+          [
+            92.0,
+            94.8,
+            "（Oner）咦？我為什麼把這個喝下去了？"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 91.5-95.0 Oner 視訊框誤喝海水一臉問號",
@@ -509,7 +646,11 @@
         "cover_subs": 0.18,
         "transition": "cut",
         "subs": [
-          [97.8, 100.5, "（Oner）我怎麼還在繼續喝海水啊？"]
+          [
+            97.8,
+            100.5,
+            "（Oner）我怎麼還在繼續喝海水啊？"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 97.5-100.8 Oner 繼續誤喝海水",
@@ -517,15 +658,22 @@
       },
       {
         "_part": "Ch2 ✂ S1 開始：鯊魚危機拆解卡",
-        "image": "data/cards/2026-12-13_t1week/c09_shark_crisis.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "_cut": "✂ S1 模組開始",
-        "sfx": [{"name": "boom", "at": 0.1}],
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.1
+          }
+        ],
         "say": "更慘的是，想停靠小島卻發現沒有錨，木筏一路漂走，鯊魚就在海裡等著！",
         "note": "自製卡 c09：鯊魚危機三連爆（7.5s 內念完，不蓋 Faker 原音）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c09.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch2 原音：Faker 喊救命",
@@ -534,11 +682,25 @@
         "end": 234.0,
         "volume": 4.0,
         "cover_subs": 0.18,
-        "transition": "cut",
-        "callout": {"text": "船長殘血求救", "at": 0.4, "dur": 2.2, "color": "rumor", "y": 0.16},
+        "transition": "fade",
+        "callout": {
+          "text": "船長殘血求救",
+          "at": 0.4,
+          "dur": 2.2,
+          "color": "rumor",
+          "y": 0.16
+        },
         "subs": [
-          [228.8, 231.2, "（Faker）啊我真的要死了！"],
-          [231.5, 233.9, "（Faker）再被打兩下我就沒了"]
+          [
+            228.8,
+            231.2,
+            "（Faker）啊我真的要死了！"
+          ],
+          [
+            231.5,
+            233.9,
+            "（Faker）再被打兩下我就沒了"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 228.4-234.0 Faker 鏡頭在海裡狂游喊救命（無跨鏡）",
@@ -552,9 +714,19 @@
         "volume": 4.0,
         "cover_subs": 0.18,
         "transition": "cut",
-        "callout": {"text": "正面對到眼！", "at": 0.2, "dur": 2.2, "color": "F2B134", "y": 0.16},
+        "callout": {
+          "text": "正面對到眼！",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "F2B134",
+          "y": 0.16
+        },
         "subs": [
-          [235.5, 237.4, "（Zeus）喔欸！跟鯊魚對到眼了！"]
+          [
+            235.5,
+            237.4,
+            "（Zeus）喔欸！跟鯊魚對到眼了！"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 234.6-237.5 鯊魚正面迎向 Faker，左側 Zeus 頭像喊對眼（無跨鏡）",
@@ -593,9 +765,19 @@
         "volume": 4.0,
         "cover_subs": 0.18,
         "transition": "cut",
-        "callout": {"text": "搬運 Zeus！", "at": 0.2, "dur": 2.2, "color": "official", "y": 0.16},
+        "callout": {
+          "text": "搬運 Zeus！",
+          "at": 0.2,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.16
+        },
         "subs": [
-          [255.1, 257.8, "（Untara）欸這不是宇濟嗎？搬運 Zeus！"]
+          [
+            255.1,
+            257.8,
+            "（Untara）欸這不是宇濟嗎？搬運 Zeus！"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 255.0-258.2 畫面顯示 제우스 운반（搬運 Zeus）",
@@ -610,9 +792,21 @@
         "cover_subs": 0.18,
         "transition": "cut",
         "subs": [
-          [265.1, 268.8, "（Untara）總之先把宇濟扛回來了，快蓋床啊！"],
-          [269.6, 270.6, "（Peanut）宇濟啊！"],
-          [270.6, 271.9, "（Untara）我把宇濟帶回來了！"]
+          [
+            265.1,
+            268.8,
+            "（Untara）總之先把宇濟扛回來了，快蓋床啊！"
+          ],
+          [
+            269.6,
+            270.6,
+            "（Peanut）宇濟啊！"
+          ],
+          [
+            270.6,
+            271.9,
+            "（Untara）我把宇濟帶回來了！"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 265.0-272.0 左側 Peanut 頭像喊「우제야ㅋㅋ」、下方 Untara 喊「야 우제 데려왔어 내가!」（無跨鏡）",
@@ -620,25 +814,35 @@
       },
       {
         "_part": "Ch2 ✂ S1 結束：翻車小結卡",
-        "image": "data/cards/2026-12-13_t1week/c10_raft_recap.png",
-        "seconds": 7.5,
-        "fx": "zoomout",
-        "transition": "cut",
+        "transition": "fade",
         "_cut": "✂ S1 模組結束",
         "say": "把 Zeus 扛回船上卻沒床可救。但引爆全船內鬨的，其實是下一幕這頂鯊魚帽！",
         "note": "自製卡 c10：海上救援與轉折預告卡（連卡第 1 張）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c10.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Chapter 3 章節卡",
-        "image": "data/cards/2026-12-13_t1week/ch3_hat.png",
-        "seconds": 3.0,
-        "transition": "flash",
+        "transition": "fade",
         "bgm": "funny/Sneaky Snitch",
         "chapter": "第 3 章：鯊魚帽的友情危機",
-        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
         "note": "章節卡 ch3：鯊魚帽事件（連卡第 2 張，合規）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/ch3.mp4",
+        "start": 0,
+        "end": 3.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch3 發現鯊魚帽畫面（打斷連卡）",
@@ -647,7 +851,7 @@
         "end": 487.8,
         "mute": true,
         "cover_subs": 0.18,
-        "transition": "cut",
+        "transition": "fade",
         "say": "這頂稀有鯊魚頭原本是忙內 Peyz 拿到的。Untara 一看到喊好想要，Peyz 立刻讓給他，一旁的 Peanut 馬上開火吐槽！",
         "credit": "T1 官方 YouTube",
         "note": "CAP 484.0-487.8 Untara 看到 Peyz 頭頂鯊魚帽（無跨鏡）",
@@ -655,12 +859,14 @@
       },
       {
         "_part": "Ch3 鯊魚帽三部曲卡片（續接旁白，不蓋 Peanut 原音）",
-        "image": "data/cards/2026-12-13_t1week/c11_hat_timeline.png",
-        "seconds": 7.0,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "note": "自製卡 c11：鯊魚帽三段式反轉（6.0+6.5=12.5s 足夠講完不蓋原音）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c11.mp4",
+        "start": 0,
+        "end": 7.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch3 原音：Peanut 吐槽搶弟弟",
@@ -669,11 +875,25 @@
         "end": 499.6,
         "volume": 4.0,
         "cover_subs": 0.18,
-        "transition": "cut",
-        "callout": {"text": "搶弟弟的帽？", "at": 0.3, "dur": 2.2, "color": "report", "y": 0.16},
+        "transition": "fade",
+        "callout": {
+          "text": "搶弟弟的帽？",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "report",
+          "y": 0.16
+        },
         "subs": [
-          [495.6, 497.9, "（Peanut）哥，你這樣搶弟弟的東西好嗎？"],
-          [497.9, 499.5, "（Untara）是他說要給我的啦…"]
+          [
+            495.6,
+            497.9,
+            "（Peanut）哥，你這樣搶弟弟的東西好嗎？"
+          ],
+          [
+            497.9,
+            499.5,
+            "（Untara）是他說要給我的啦…"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 495.4-499.6 左側 Peanut 頭像吐槽、右下 Untara 視訊框辯解（無跨鏡）",
@@ -688,9 +908,21 @@
         "cover_subs": 0.18,
         "transition": "cut",
         "subs": [
-          [500.1, 502.3, "（Peanut）你開口要，弟弟當然得給你啊！"],
-          [502.4, 503.5, "（Untara）喔，說得不錯喔？"],
-          [503.5, 504.9, "（Peanut）洙桓能不給你嗎？"]
+          [
+            500.1,
+            502.3,
+            "（Peanut）你開口要，弟弟當然得給你啊！"
+          ],
+          [
+            502.4,
+            503.5,
+            "（Untara）喔，說得不錯喔？"
+          ],
+          [
+            503.5,
+            504.9,
+            "（Peanut）洙桓能不給你嗎？"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 500.0-505.0 Peanut 吐槽＋Untara 接話（止於 505.0 避開 505.8 切點，字幕逐秒吻合原聲）",
@@ -698,14 +930,21 @@
       },
       {
         "_part": "Ch3 反轉拆解卡",
-        "image": "data/cards/2026-12-13_t1week/c12_hat_twist.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
-        "sfx": [{"name": "ding", "at": 0.2}],
+        "transition": "fade",
+        "sfx": [
+          {
+            "name": "ding",
+            "at": 0.2
+          }
+        ],
         "say": "沒想到幾秒後，Peanut 自己借去試戴，直接衝到船邊講出全場最荒謬的話！",
         "note": "自製卡 c12：為了友情得消失（7.5s 內講完，不蓋 Peanut 原音）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c12.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch3 原音：為了友情丟進海裡",
@@ -714,12 +953,30 @@
         "end": 539.5,
         "volume": 4.0,
         "cover_subs": 0.18,
-        "transition": "cut",
-        "callout": {"text": "為了友情丟海！", "at": 2.0, "dur": 2.5, "color": "rumor", "y": 0.16},
+        "transition": "fade",
+        "callout": {
+          "text": "為了友情丟海！",
+          "at": 2.0,
+          "dur": 2.5,
+          "color": "rumor",
+          "y": 0.16
+        },
         "subs": [
-          [528.5, 533.8, "（Peanut）哥，為了我們的關係，這頂鯊魚頭應該丟進海裡！"],
-          [534.0, 535.8, "（Untara）你在說什麼鬼話啊！"],
-          [535.9, 539.3, "（Peanut）為了我們的友情，這東西得消失！"]
+          [
+            528.5,
+            533.8,
+            "（Peanut）哥，為了我們的關係，這頂鯊魚頭應該丟進海裡！"
+          ],
+          [
+            534.0,
+            535.8,
+            "（Untara）你在說什麼鬼話啊！"
+          ],
+          [
+            535.9,
+            539.3,
+            "（Peanut）為了我們的友情，這東西得消失！"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 528.2-539.5 Peanut 角色戴鯊魚帽站船邊＋右下 Untara 抱頭大笑（無跨鏡）",
@@ -727,24 +984,34 @@
       },
       {
         "_part": "Ch3 化學反應小結卡",
-        "image": "data/cards/2026-12-13_t1week/c13_hat_chem.png",
-        "seconds": 7.0,
-        "fx": "zoomout",
-        "transition": "cut",
+        "transition": "fade",
         "say": "忙內讓帽、哥哥互坑，氣氛瞬間活起來。但換遊戲後畫風大變！",
         "note": "自製卡 c13：鯊魚帽相處模式小結（連卡第 1 張）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c13.mp4",
+        "start": 0,
+        "end": 7.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Chapter 4 章節卡",
-        "image": "data/cards/2026-12-13_t1week/ch4_ggd.png",
-        "seconds": 3.0,
-        "transition": "dip",
+        "transition": "fade",
         "bgm": "epic/Killers",
         "chapter": "第 4 章：鵝鴨殺互相甩鍋",
-        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
         "note": "章節卡 ch4：鵝鴨殺互相甩鍋（連卡第 2 張，合規）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/ch4.mp4",
+        "start": 0,
+        "end": 3.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch4 鵝鴨殺導入（開局先點名再反轉）",
@@ -753,7 +1020,7 @@
         "end": 1095.0,
         "mute": true,
         "cover_subs": 0.16,
-        "transition": "cut",
+        "transition": "fade",
         "say": "換玩鵝鴨殺，剛點名 Zeus，風向就反轉！",
         "credit": "T1 官方 YouTube",
         "note": "CAP 1090.5-1095.0 鵝鴨殺會議畫面（無跨鏡）",
@@ -761,13 +1028,15 @@
       },
       {
         "_part": "Ch4 鵝鴨殺轉折預告卡（Roach 指認 Tom）",
-        "image": "data/cards/2026-12-13_t1week/c14a_ggd_intro.png",
-        "seconds": 6.0,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "say": "Roach 看了看局勢，直接把矛頭指向 Tom，Tom 當場急喊冤還反手甩鍋！",
         "note": "自製卡 c14a：Roach 指認 Tom → Tom 喊冤甩鍋（6.0s 內念完，不蓋原音）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c14a.mp4",
+        "start": 0,
+        "end": 6.0,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch4 原音：Roach 指認 Tom → Tom 喊冤甩鍋",
@@ -776,12 +1045,30 @@
         "end": 1104.5,
         "volume": 4.0,
         "cover_subs": 0.14,
-        "transition": "cut",
-        "callout": {"text": "Roach 指認 Tom！", "at": 0.3, "dur": 2.0, "color": "F2B134", "y": 0.16},
+        "transition": "fade",
+        "callout": {
+          "text": "Roach 指認 Tom！",
+          "at": 0.3,
+          "dur": 2.0,
+          "color": "F2B134",
+          "y": 0.16
+        },
         "subs": [
-          [1099.6, 1101.8, "（Roach）那不是他，這樣看來是 Tom！"],
-          [1101.9, 1103.2, "（Tom）啊這真的不是我啦！"],
-          [1103.3, 1104.4, "（Tom）欸這是 Peyz 啦！"]
+          [
+            1099.6,
+            1101.8,
+            "（Roach）那不是他，這樣看來是 Tom！"
+          ],
+          [
+            1101.9,
+            1103.2,
+            "（Tom）啊這真的不是我啦！"
+          ],
+          [
+            1103.3,
+            1104.4,
+            "（Tom）欸這是 Peyz 啦！"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 1099.4-1104.5（止於 1104.6 切點前）：1100–1101s 김감독（Roach）西裝笑臉頭像指認 Tom；1102–1104s 西裝頭像＋TOM 格喇叭亮喊冤並甩鍋 Peyz",
@@ -794,9 +1081,19 @@
         "end": 1143.8,
         "volume": 4.0,
         "transition": "cut",
-        "callout": {"text": "Zeus 補刀（Oner 笑翻）", "at": 0.2, "dur": 2.4, "color": "official", "y": 0.16},
+        "callout": {
+          "text": "Zeus 補刀（Oner 笑翻）",
+          "at": 0.2,
+          "dur": 2.4,
+          "color": "official",
+          "y": 0.16
+        },
         "subs": [
-          [1140.8, 1143.7, "（Zeus）下一場打好就行？"]
+          [
+            1140.8,
+            1143.7,
+            "（Zeus）下一場打好就行？"
+          ]
         ],
         "credit": "T1 官方 YouTube",
         "note": "CAP 1140.6-1143.8（無底字、無跨鏡）：左側發言頭像確認為 Zeus，全螢幕大笑為 Oner",
@@ -810,7 +1107,13 @@
         "mute": true,
         "cover_subs": 0.16,
         "transition": "cut",
-        "callout": {"text": "TOM 是鴨子！", "at": 0.3, "dur": 2.2, "color": "official", "y": 0.16},
+        "callout": {
+          "text": "TOM 是鴨子！",
+          "at": 0.3,
+          "dur": 2.2,
+          "color": "official",
+          "y": 0.16
+        },
         "say": "結算證明，Tom 真的是鴨子！",
         "credit": "T1 官方 YouTube",
         "note": "CAP 1145.0-1147.8 結算畫面 TOM 確認為鴨子（止於淡黑前，無跨鏡）",
@@ -818,13 +1121,15 @@
       },
       {
         "_part": "Ch4 兩輪結算對照卡",
-        "image": "data/cards/2026-12-13_t1week/c14_ggd_result.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "say": "下一輪反轉更快。Untara 被大家投出去，結算卻跳出：他根本不是鴨子！",
         "note": "自製卡 c14：兩輪鵝鴨殺畫面實測結算卡",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c14.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "Ch4 結算畫面：Untara 不是鴨子",
@@ -833,24 +1138,37 @@
         "end": 1195.8,
         "mute": true,
         "cover_subs": 0.14,
-        "transition": "cut",
-        "callout": {"text": "投錯人了！", "at": 0.5, "dur": 2.5, "color": "rumor", "y": 0.16},
+        "transition": "fade",
+        "callout": {
+          "text": "投錯人了！",
+          "at": 0.5,
+          "dur": 2.5,
+          "color": "rumor",
+          "y": 0.16
+        },
         "credit": "T1 官方 YouTube",
         "note": "CAP 1191.6-1195.8 結算畫面確認 Untara 不是鴨子（無跨鏡，續接前段旁白）",
         "source_text": "티모님은 더 이상 환대받지 못했습니다. 그는 오리가 아니었습니다."
       },
       {
         "_part": "熊博士觀點 1：場外隊長分工卡",
-        "image": "data/cards/2026-12-13_t1week/c16_view_captain.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "dip",
+        "transition": "fade",
         "bgm": "calm/Inspired",
         "chapter": "熊博士觀點：場外誰是隊長？",
-        "sfx": [{"name": "whoosh", "at": 0.0}],
+        "sfx": [
+          {
+            "name": "whoosh",
+            "at": 0.0
+          }
+        ],
         "say": "回到開頭。以下屬熊博士觀點推論：第一，新 T1 的場外隊長仍是 Faker。",
         "note": "自製卡 c16：熊博士觀點 1（明標推論）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c16.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "觀點 1 畫面：Faker 大阪比噓特寫（未使用新鏡頭）",
@@ -863,7 +1181,7 @@
         "focus": 0.0,
         "focus_y": 0.5,
         "cover_subs": 0.12,
-        "transition": "cut",
+        "transition": "fade",
         "say": "領隊玩木筏、舞台穩控場，都在定調。",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 108.5-112.2 Faker 登場藍光比噓特寫（全新未使用鏡頭）",
@@ -871,13 +1189,15 @@
       },
       {
         "_part": "熊博士觀點 2：氣氛引擎卡",
-        "image": "data/cards/2026-12-13_t1week/c17_view_engines.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "say": "第二，照熊博士觀點，氣氛引擎靠 Oner 和 Zeus：Oner 喝海水又在鵝鴨殺大笑帶節奏，Zeus 對眼鯊魚加補刀，梗最多。",
         "note": "自製卡 c17：熊博士觀點 2（修正後事實重寫，明標熊博士觀點）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c17.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "觀點 2 畫面 A：Oner 登場揮手（未使用新鏡頭）",
@@ -890,7 +1210,7 @@
         "focus": 0.0,
         "focus_y": 0.5,
         "cover_subs": 0.12,
-        "transition": "cut",
+        "transition": "fade",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 94.0-96.4 Oner 綠光揮手（全新未使用鏡頭，續接觀點 2 旁白）",
         "source_text": "無"
@@ -913,13 +1233,15 @@
       },
       {
         "_part": "熊博士觀點 3：忙內 Peyz 融入卡",
-        "image": "data/cards/2026-12-13_t1week/c17b_view_peyz.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "say": "第三，新來的 Peyz 在大阪大方說喜歡日本，玩木筏又爽快讓帽，低調配合的性格正是磨合期最好的潤滑劑。",
         "note": "自製卡 c17b：熊博士觀點 3（Peyz 融入速度）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c17b.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "觀點 3 畫面：Peyz 登場微笑特寫（未使用新鏡頭）",
@@ -932,31 +1254,35 @@
         "focus": 0.0,
         "focus_y": 0.5,
         "cover_subs": 0.12,
-        "transition": "cut",
+        "transition": "fade",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 122.0-125.5 Peyz 紫光登場特寫（全新未使用鏡頭，續接觀點 3 旁白）",
         "source_text": "無"
       },
       {
         "_part": "熊博士觀點 4：對 2027 意義卡",
-        "image": "data/cards/2026-12-13_t1week/c18_view_2027.png",
-        "seconds": 7.5,
-        "fx": "zoomout",
-        "transition": "cut",
+        "transition": "fade",
         "say": "對 2027 賽季，賽場外能輕鬆互損，能幫新陣容更快卸下壓力。",
         "note": "自製卡 c18：熊博士觀點 4（2027 意義，連卡第 1 張）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c18.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "收尾：二選一問句卡",
-        "image": "data/cards/2026-12-13_t1week/c19_cta.png",
-        "seconds": 7.5,
-        "fx": "zoomin",
-        "transition": "cut",
+        "transition": "fade",
         "chapter": "收尾與留言互動",
         "say": "四十八小時兩場考驗，新 T1 第一週話題滿滿。你最期待 Zeus 還是 Peyz？",
         "note": "自製卡 c19：二選一留言問題卡（連卡第 2 張，合規）",
-        "source_text": "無"
+        "source_text": "無",
+        "url": "data/mograph/2026-12-13_t1week/c19.mp4",
+        "start": 0,
+        "end": 7.5,
+        "mute": true,
+        "layout": "fit"
       },
       {
         "_part": "收尾：五人同台導片尾",
@@ -969,7 +1295,7 @@
         "focus": 0.0,
         "focus_y": 0.5,
         "cover_subs": 0.12,
-        "transition": "cut",
+        "transition": "fade",
         "say": "留言告訴我，點旁邊看下一支，訂閱熊博士！",
         "credit": "SOOP T1 官方台直播",
         "note": "OSK 185.5-190.5 五人同台畫面接片尾",
@@ -988,6 +1314,8 @@
         "note": "固定 8 秒熊熊片尾（volume 0.6 防 TP 超標）",
         "source_text": "無"
       }
-    ]
+    ],
+    "sub_size": 54,
+    "transition": "fade"
   }
 ]

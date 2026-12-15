@@ -1,0 +1,20 @@
+[
+ {"out":"data/mograph/demo/d1_headline.mp4","seconds":4,"bg":"glow","elements":[
+   {"type":"kicker","text":"12.12 · INTEX 大阪","at":0.1},
+   {"type":"headline","text":"新 T1|首次同台","at":0.4},
+   {"type":"sub","text":"Zeus 回歸後第一場粉絲見面會","at":0.9},
+   {"type":"photo","image":{"video":"data/work/2026-12-13_t1week/osk_stage.mp4","t":186},"box":[1000,200,820,560],"at":0.2}]},
+ {"out":"data/mograph/demo/d2_chips.mp4","seconds":4,"bg":{"video":"data/work/2026-12-13_t1week/cap.mp4","start":230,"blur":24,"dim":0.55},"elements":[
+   {"type":"chips","label":"這支影片講了","items":["大阪首秀","船長 Faker","鯊魚帽"],"at":0.3,"gap":0.4}]},
+ {"out":"data/mograph/demo/d3_chapter.mp4","seconds":3,"bg":{"video":"data/work/2026-12-13_t1week/osk_stage.mp4","start":150,"blur":26,"dim":0.6},"elements":[
+   {"type":"chapter","num":1,"title":"大阪首秀","at":0.2}]},
+ {"out":"data/mograph/demo/d4_doc.mp4","seconds":4,"bg":"glow","layout":"right","elements":[
+   {"type":"doc","meta":"OSAKA · 12.12 · Zeus","text":"제가 일본을 세 번째 오게 됐는데, 첫 번째 여행으로 왔고 두 번째는 아시안게임 하러 왔었는데","x":96,"y":250,"at":0.2},
+   {"type":"kicker","text":"Zeus 舞台訪問","y":330,"at":0.5},
+   {"type":"headline","text":"第三次|來日本","at":0.8},
+   {"type":"sub","text":"旅行＋打亞運","at":1.2}]},
+ {"out":"data/mograph/demo/d5_flow.mp4","seconds":4,"bg":"glow","elements":[
+   {"type":"flow","title":"新 T1 的 48 小時","items":[["12/11","船長 Faker","T1 官方影片"],["12/12","大阪 Day 1","粉絲賽"],["12/13","大阪 Day 2","實況主混隊"]],"hot":1,"at":0.3,"gap":0.35}]},
+ {"out":"data/mograph/demo/d6_overlay.mp4","seconds":4,"bg":{"video":"data/work/2026-12-13_t1week/osk_stage.mp4","start":388,"plain":true,"shade":0.8,"audio":true},"elements":[
+   {"type":"kicker","text":"Zeus · 大阪舞台","at":0.2},{"type":"headline","text":"第三次|來日本","at":0.5}]}
+]

@@ -17,7 +17,7 @@
   資料素材蒐集部對應 `shorts-scout`，創意設計與剪輯部對應 `shorts-editor`，品質審核與上架部對應 `shorts-director`。
 - **每個專案都做雙軌**：
   - 軌道 A 是 YouTube 長片（16:9），**12-13 起是主力，一律實際剪出成品**。片長照 v2：事件整理 5–8 分鐘、爭議復盤 6–9 分鐘、研究筆記 8–12 分鐘。
-    plan 寫 `"aspect": "16:9"`，欄位見 `make_short.py` 檔頭「長片」一節；數據卡用 `tools/card.py`、縮圖用 `tools/thumb.py`。
+    plan 寫 `"aspect": "16:9"`、`"look": "editorial"`（12-15 起，見 v2 §3.5），欄位見 `make_short.py` 檔頭「長片」一節；字卡用 `tools/mograph.py`（動態字卡，學峽谷韓流）、縮圖用 `tools/thumb.py`。**不准用推近／拉遠（會抖，已停用）**。
   - 軌道 B 是 YouTube Shorts（9:16，35–54 秒，硬上限 58 秒），**從長片的 ✂ 模組切出來**，結尾導回長片。
 - **啟動專案要三項資訊**：①頻道領域／主題方向；②具體題材，或參考影片連結、文字稿；③頻道人設語氣（理性專業、幽默吐槽、熱血激昂、冷靜懸疑…）。
   使用者沒給齊時，總監先問缺的那幾項。領域可預設為 `config.json` 的類別。語氣可以每個專案不同，這也符合「風格不可單一」。
@@ -100,12 +100,14 @@
 | 量旁白長度（剪之前先跑） | `say_check.py <plan> [--only N]` | 每句旁白實際秒數 vs 片段長度 |
 | 剪輯 | `make_short.py data\plans\<日期>_<類別>.json [--only N] [--reuse]`（長片自動快取片段，改一處只重剪那段；Shorts 加 `--reuse` 才快取） | `output/<日期>/<類別>/NN_標題/` |
 | 頻道片尾（**2026-11-29 起長片改用 8 秒 assets/outro/bear_outro_16x9.mp4，見 docs/template.md**；以下 endscreen.py 為舊做法） | `endscreen.py [設定.json]`（標語、行動呼籲可改，見檔頭）→ `assets/outro/endscreen_16x9.png`；長片 plan 最後加 `{"image": "assets/outro/endscreen_16x9.png", "seconds": 12, "transition": "dip", "chapter": "片尾", "mute": true, "say": "…"}`。**Shorts 不加片尾**（打斷循環） | 上架時在 Studio 片尾畫面放 2 支影片＋訂閱 |
-| 數據卡（長片原創畫面） | `card.py <卡片清單.json>`（格式見檔頭；2026-12-02 起可加 `bg_image`／`bg_frame` 用模糊壓暗的畫面當背景，長片避免黑底簡報感） | PNG，plan 片段寫 `{"image": …, "seconds": 5}` |
+| 動態字卡（12-15 起長片標準） | `mograph.py <清單.json> [--only id] [--still 秒]`（kicker／headline／sub／chips／chapter／doc／flow／photo；底 glow／霧化畫面／原畫面＋疊字；格式見檔頭） | MP4，plan 片段寫 `{"url": …, "start": 0, "end": 秒, "mute": true, "layout": "fit"}` |
+| 數據卡（舊，Shorts 仍可用） | `card.py <卡片清單.json>`（格式見檔頭；2026-12-02 起可加 `bg_image`／`bg_frame` 用模糊壓暗的畫面當背景，長片避免黑底簡報感） | PNG，plan 片段寫 `{"image": …, "seconds": 5}` |
 | 長片縮圖（2026-12-13 起必做，A／B 兩張） | `thumb.py <縮圖清單.json>`（欄位與固定模板見檔頭：人物右、大字左、金底關鍵詞、紅色系列章） | `thumb_A.jpg`、`thumb_B.jpg`，放在長片輸出資料夾 |
 | Shorts 設計封面（2026-12-01 起必做） | make_short 自動產生；單獨重做 `cover.py <plan> [--only N]`（plan 的 `cover` 欄位見檔頭） | `cover.jpg`（＝`preview.jpg`），上架時在 YouTube App「編輯縮圖」選它 |
 | 熊博士金融動畫（2026-11-25 新增；16:9 長片＋9:16 Shorts；預設真實絨毛熊 v2（條紋 T 恤多姿勢照片人偶），`--character plush_v1`／`cartoon` 為備案，`--glasses` 戴眼鏡） | `anim_bear.py render <場景.json> --aspect both`／`preview <場景.json> --t 秒`／`sheet`（格式見 `tools/anim/README.md`，範例 `data/anim/demo.json`） | `data/anim/<名>_16x9.mp4`、`_9x16.mp4`；設定表 `assets/bear/plush_v2_sheet.png`（預設）、`plush_sheet.png`（v1）、`character_sheet.png`（卡通） |
 | 記錄評價 | `learn.py feedback "<資料夾名>" good\|ok\|bad "意見"`／`learn.py score "<資料夾名>" <0-16>` | `data/learning/feedback.jsonl` |
 | 蒐集參考短片 | `reference.py <類別>\|all` | `data/learning/reference.jsonl` |
+| YouTube 技能包（12-15 使用者安裝，`~/.claude/skills/yt-*`，純本機、不連網） | yt-package（標題＋縮圖檢查）、yt-chapters（章節驗證）、yt-retention（讀 Studio 留存 CSV）、yt-viral（同領域爆款倍數）、yt-script／yt-shorts／yt-seo／yt-audit | 英文設計：中文字寬與人名判斷不準，分數只當檢查清單 |
 | 拆解爆款（hook-lab skill，2026-11-17 起） | `.venv\Scripts\python.exe -I -X utf8 C:\Users\user\.claude\skills\hook-lab\scripts\analyze-video.py <Shorts 網址>`，再照 `~/.claude/skills/hook-lab/SKILL.md` 寫 hook／結構／為什麼爆 | 播放、讚、長度、字幕（只用 YouTube 網址：TikTok／IG 會讀使用者 Chrome cookie，不要用） |
 | 學習報告 | `learn.py report`（上傳後另跑 `learn.py track`） | `docs/learning.md`＋更新學到的關鍵字／頻道／權重 |
 | 派工給 Antigravity（2026-12-02 起，Claude Code＝領導者） | `agy_run.py analyst\|scout\|editor\|growth\|longform [--date] [--order 指令.md] [--note "…"] [--dry-run]`（背景執行；分工見 `prompts/kr_lol/00_PIPELINE.md`） | `data/pipeline_runs/agy_<日期>_<角色>.log` |

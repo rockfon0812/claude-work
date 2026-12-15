@@ -14,7 +14,16 @@
     "title_y": 0.04,
     "yt_title": "船長 Faker 木筏大翻車！沒有錨遭鯊魚貼臉，隊友海中撈回 Zeus #Shorts",
     "description": "Zeus 回歸後新 T1 團建玩木筏求生，沒有錨、整艘船漂走，Faker 殘血正面對眼鯊魚，Untara 還在海裡撈起漂浮的 Zeus！\n\n延伸看：完整 6 分鐘〈Zeus 回歸後，T1 新五人第一週〉點左下角相關影片！\n每次 T1 有新消息，熊博士都整理成一支，訂閱不迷路。\n\n資料來源與畫面出處：\n・T1 官方 YouTube〈2년만에 돌아온 캡틴 페이커 [Raft+구스구스덕]〉：https://www.youtube.com/watch?v=410fFnd4ZaY",
-    "hashtags": ["#T1", "#Faker", "#Zeus", "#Oner", "#Peyz", "#LCK", "#英雄聯盟", "#Shorts"],
+    "hashtags": [
+      "#T1",
+      "#Faker",
+      "#Zeus",
+      "#Oner",
+      "#Peyz",
+      "#LCK",
+      "#英雄聯盟",
+      "#Shorts"
+    ],
     "id": "youtube:410fFnd4ZaY@228",
     "url": "data/work/2026-12-13_t1week/cap.mp4",
     "source_url": "https://www.youtube.com/watch?v=410fFnd4ZaY",
@@ -24,7 +33,13 @@
     "bgm": "epic/Five Armies",
     "bgm_volume": 0.65,
     "orig_volume": 0.18,
-    "emphasis": ["Faker", "Zeus", "鯊魚", "木筏", "左下角"],
+    "emphasis": [
+      "Faker",
+      "Zeus",
+      "鯊魚",
+      "木筏",
+      "左下角"
+    ],
     "facts": [
       "[official] F7：T1 官方 12/11 上傳〈2 年後回歸的船長 Faker〉，玩 Raft＋鵝鴨殺，片長 26:33 ：https://www.youtube.com/watch?v=410fFnd4ZaY"
     ],
@@ -37,7 +52,7 @@
       "text": "船長Faker翻車|海上撈回Zeus",
       "tag": "T1實況",
       "tag_color": "22C55E",
-      "focus": 0.50,
+      "focus": 0.5,
       "lift": 0.14,
       "cover_subs": 0.24
     },
@@ -49,9 +64,13 @@
         "mute": true,
         "focus": 0.62,
         "cover_subs": 0.18,
-        "fx": "zoomin",
         "transition": "cut",
-        "sfx": [{"name": "boom", "at": 0.05}],
+        "sfx": [
+          {
+            "name": "boom",
+            "at": 0.05
+          }
+        ],
         "say": "船長 Faker 木筏翻車！",
         "note": "CAP 235.4-237.5 鯊魚正面貼臉 Faker（第 0 格即見鯊魚，title_y 0.04 不遮擋）",
         "source_text": "오 야 눈 마주쳤어（靜音作重擊開場）"
@@ -72,10 +91,24 @@
         "volume": 4.0,
         "cover_subs": 0.18,
         "transition": "flash",
-        "callout": {"text": "船長喊救命", "at": 0.4, "dur": 2.0, "color": "rumor", "y": 0.22},
+        "callout": {
+          "text": "船長喊救命",
+          "at": 0.4,
+          "dur": 2.0,
+          "color": "rumor",
+          "y": 0.22
+        },
         "subs": [
-          [228.8, 231.2, "（Faker）啊我真的要死了！"],
-          [231.5, 233.9, "（Faker）再被打兩下我就沒了"]
+          [
+            228.8,
+            231.2,
+            "（Faker）啊我真的要死了！"
+          ],
+          [
+            231.5,
+            233.9,
+            "（Faker）再被打兩下我就沒了"
+          ]
         ],
         "note": "CAP 228.4-234.0 Faker 海上狂游求救原聲",
         "source_text": "아 나 죽는다 진짜 / 나 두 대 맞으면 죽어 이제"
@@ -87,9 +120,19 @@
         "volume": 4.0,
         "cover_subs": 0.18,
         "transition": "cut",
-        "callout": {"text": "正面對眼！", "at": 0.2, "dur": 2.0, "color": "F2B134", "y": 0.22},
+        "callout": {
+          "text": "正面對眼！",
+          "at": 0.2,
+          "dur": 2.0,
+          "color": "F2B134",
+          "y": 0.22
+        },
         "subs": [
-          [235.5, 237.4, "（Zeus）喔欸！跟鯊魚對到眼了！"]
+          [
+            235.5,
+            237.4,
+            "（Zeus）喔欸！跟鯊魚對到眼了！"
+          ]
         ],
         "note": "CAP 234.6-237.5 鯊魚正對眼＋Zeus 原聲",
         "source_text": "오 야 눈 마주쳤어"
@@ -122,9 +165,19 @@
         "volume": 4.0,
         "cover_subs": 0.18,
         "transition": "flash",
-        "callout": {"text": "搬運 Zeus！", "at": 0.2, "dur": 2.0, "color": "official", "y": 0.22},
+        "callout": {
+          "text": "搬運 Zeus！",
+          "at": 0.2,
+          "dur": 2.0,
+          "color": "official",
+          "y": 0.22
+        },
         "subs": [
-          [255.1, 257.8, "（Untara）欸這不是宇濟嗎？搬運 Zeus！"]
+          [
+            255.1,
+            257.8,
+            "（Untara）欸這不是宇濟嗎？搬運 Zeus！"
+          ]
         ],
         "note": "CAP 255.0-258.2 畫面顯示 제우스 운반",
         "source_text": "야 우제인데 이거는? 제우스 운반"
@@ -137,9 +190,21 @@
         "cover_subs": 0.18,
         "transition": "cut",
         "subs": [
-          [265.1, 268.8, "（Untara）總之先把宇濟扛回來了，快蓋床啊！"],
-          [269.6, 270.6, "（Peanut）宇濟啊！"],
-          [270.6, 271.9, "（Untara）我把宇濟帶回來了！"]
+          [
+            265.1,
+            268.8,
+            "（Untara）總之先把宇濟扛回來了，快蓋床啊！"
+          ],
+          [
+            269.6,
+            270.6,
+            "（Peanut）宇濟啊！"
+          ],
+          [
+            270.6,
+            271.9,
+            "（Untara）我把宇濟帶回來了！"
+          ]
         ],
         "note": "CAP 265.0-272.0 左側 Peanut 頭像喊「우제야ㅋㅋ」、下方 Untara 喊「야 우제 데려왔어 내가!」",
         "source_text": "야 일단 우제 시체 운반해 오긴 했어. 얘들아 침대 만들어야... / 우제야ㅋㅋ / 야 우제 데려왔어 내가!"
@@ -160,7 +225,13 @@
         "mute": true,
         "cover_subs": 0.18,
         "transition": "cut",
-        "callout": {"text": "完整整理點左下角", "at": 0.3, "dur": 3.0, "color": "22C55E", "y": 0.22},
+        "callout": {
+          "text": "完整整理點左下角",
+          "at": 0.3,
+          "dur": 3.0,
+          "color": "22C55E",
+          "y": 0.22
+        },
         "say": "場外誰最會帶氣氛？點左下角看！",
         "note": "CAP 91.5-95.0 結尾提問＋導流長片 CTA 接回開頭循環",
         "source_text": "無"

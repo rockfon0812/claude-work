@@ -1,3 +1,7 @@
+## 2026-12-15（Claude Code）
+- 使用者：學峽谷韓流畫面、刪晃動。拆解它 0xiKLUQTJlM 的畫面語言→新工具 tools/mograph.py（動態字卡 8 種元素）、make_short 新 look editorial（白底字幕、無標題帶、fade 換場）、停用 zoompan（抖動元兇）。T1 週報 32 段字卡重做。
+- 使用者裝 youtube-agent-skill（~/.claude/skills/yt-*）：審過純 stdlib、不連網；yt-package 對中文字寬不準。
+
 ## 2026-12-13（Claude Code）
 - T1 週報：Antigravity 交件→領導者初審修 6 處→director 退回（11/12/9）→修正 #1→複審 14/15/14 有條件→領導者改 4 處並核對→三支 PASS，待人耳。
 - 使用者：「確認好工作外派給ANTIGRAVITY」→ 選題「T1 新五人第一週」（大阪首秀 u9fXMASzlEY＋船長 Faker 410fFnd4ZaY），事實 F1–F7 附網址，指令單 handoff/2026-12-13-agy-longform-t1week.md，背景跑 agy_run.py longform；06_LONGFORM.md 加 v2 指標。

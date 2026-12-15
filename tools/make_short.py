@@ -20,8 +20,8 @@ plan 檔是一個清單，每一項：
              片段可加 "url" 取自另一支影片、"mute": true 讓該段原音靜音。
              剪輯手法（每個片段可選）：
                "speed": 0.5–2.0   慢動作（0.5）或快轉（1.5–2）；同一段可先正常播、再放一次 0.5 當重播
-               "fx": "zoomin"／"zoomout"   緩慢推近／拉遠（介紹型類別沒寫時會自動輪流套用）
-               "transition": "flash"（白閃，預設）／"dip"（黑場淡入）／"cut"（硬切）   這一段開頭的轉場
+               "fx": "zoomin"／"zoomout"   2026-12-13 起停用（zoompan 會抖，使用者要求刪掉）；寫了也不會動
+               "transition": "flash"（白閃，預設）／"dip"（黑場淡入）／"fade"（深藍淡入，editorial）／"cut"（硬切）   這一段開頭的轉場
                "callout": "文字" 或 {"text": "文字", "at": 0.3, "dur": 1.8, "color": "rumor"}   這一段出現的跳字（at 是相對這一段起點的秒數）
                           color 可省略（用 look 的強調色）；消息等級 official 綠／report 黃／rumor 紅，或 RRGGBB 色碼
                           "y": 0.15 可指定這張跳字的高度（畫面高度比例 0–1；預設約 0.36），用來避開臉
@@ -47,6 +47,7 @@ plan 檔是一個清單，每一項：
                news     深色純色背景＋紅色橫幅白字標題（資訊、賽事、解說）
                meme     黑底＋白色橫幅黑字標題（搞笑、反應）
                elegant  深色背景＋襯線字體米金色標題（旅遊、知識、質感）
+               editorial  2026-12-13 長片標準（學峽谷韓流）：無標題帶、白底黑字字幕（人名紅）、深藍底、轉場 fade；字卡用 tools/mograph.py
              可在 config.json 的 "looks" 新增或覆蓋。"title_seconds" 可調整 impact／pop 大標停留秒數
   sub_size   一般字幕（classic／news／meme／elegant）的字級，預設 64；萌寵 OS 這類「字幕是主角」可設 76–84
   sub_font   字幕字體（2026-11-27 起；字幕一律白字黑框＋柔和陰影、不加黑底）：kai 標楷體／wenkai 霞鶩文楷／
@@ -248,8 +249,10 @@ def ass_time(t: float) -> str:
 WHITE = r"{\c&HFFFFFF&}"
 
 
-def ass_text(text: str, emphasis: list[str], accent: str = "00E0FF") -> str:
-    """清掉會被當成標籤的字元；*關鍵字* 與 emphasis 清單裡的詞標成強調色（accent 是 ASS 的 BGR 色碼）。"""
+def ass_text(text: str, emphasis: list[str], accent: str = "00E0FF", base: str | None = None) -> str:
+    """清掉會被當成標籤的字元；*關鍵字* 與 emphasis 清單裡的詞標成強調色（accent 是 ASS 的 BGR 色碼）。
+    base：強調詞之後回復的字色（預設白；editorial 白底字幕是黑 141414）。"""
+    WHITE = r"{\c&H" + base + "&}" if base else globals()["WHITE"]
     hi = r"{\c&H" + accent + "&}"
     clean = str(text).replace("\n", "\\N").replace("{", "(").replace("}", ")")
     clean = re.sub(r"\*(.+?)\*", lambda m: hi + m[1] + WHITE, clean)
@@ -402,15 +405,19 @@ def write_ass(path: Path, events: list[tuple[float, float, str]], margin_v: int,
         align, margin_v = 8, sub_top
     border = "3,10,0" if mode == "box" else "1,5,3"     # BorderStyle, Outline, Shadow（外框＋柔和陰影，貼進畫面）
     outline_c = "&H50000000" if mode == "box" else "&H00000000"
+    primary = "&H00FFFFFF"
+    if mode == "plate":   # editorial：白底黑字（BorderStyle 3 的底色用 OutlineColour）
+        border, outline_c, primary = "3,9,0", "&H00F4F4F4", "&H00141414"
+    pop_accent = look.get("pop_accent", accent)
     head = (f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 0\n\n"
             "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
             "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
             "Alignment, MarginL, MarginR, MarginV, Encoding\n"
-            f"Style: Default,{font},{sub_size},&H00FFFFFF,&H00FFFFFF,{outline_c},&HA0000000,-1,0,0,0,100,100,0,0,"
+            f"Style: Default,{font},{sub_size},{primary},{primary},{outline_c},&HA0000000,-1,0,0,0,100,100,0,0,"
             f"{border},{align},60,60,{margin_v},1\n"
             f"Style: Word,{font},112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,"
             "1,10,4,5,40,40,0,1\n"
-            f"Style: Pop,{font},104,&H00{accent},&H00{accent},&H00000000,&H80000000,-1,0,0,0,100,100,0,0,"
+            f"Style: Pop,{font},104,&H00{pop_accent},&H00{pop_accent},&H00000000,&H80000000,-1,0,0,0,100,100,0,0,"
             "1,9,3,5,40,40,0,1\n\n"
             "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     lines = []
@@ -449,7 +456,7 @@ def write_ass(path: Path, events: list[tuple[float, float, str]], margin_v: int,
         # 字幕出現時輕微放大再回彈
         pop = r"{\fad(50,0)\fscx90\fscy90\t(0,110,\fscx104\fscy104)\t(110,190,\fscx100\fscy100)}"
         lines.append(f"Dialogue: 0,{ass_time(s)},{ass_time(e)},Default,,0,0,0,,{pop}"
-                     + ass_text(text, emphasis or [], accent))
+                     + ass_text(text, emphasis or [], accent, "141414" if mode == "plate" else None))
     for c in callouts or []:
         s, e, text = c[:3]
         col = callout_color(c[3] if len(c) > 3 else None)
@@ -459,7 +466,7 @@ def write_ass(path: Path, events: list[tuple[float, float, str]], margin_v: int,
         pop = (rf"{{\pos({W // 2},{cy}){tint}\fad(40,140)\fscx40\fscy40\t(0,130,\fscx118\fscy118)"
                r"\t(130,230,\fscx100\fscy100)}")
         lines.append(f"Dialogue: 1,{ass_time(float(s))},{ass_time(float(e))},Pop,,0,0,0,,{pop}"
-                     f"{ass_text(text, [], col or accent)}")
+                     f"{ass_text(text, [], col or pop_accent)}")
     path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8-sig")
     return len(lines)
 
@@ -593,6 +600,11 @@ LOOKS = {
     "elegant": {"layout": "zoom", "font": "C:/Windows/Fonts/NotoSerifTC-VF.ttf", "font_name": "Noto Serif TC",
                 "title_mode": "persistent", "title_color": "0xF5E9D0", "title_accent": "0xE8B86D", "title_box": None,
                 "title_bar": None, "bg": "0x14181F", "sub": "outline", "accent": "6DB8E8", "bar": "0xE8B86D"},
+    # 2026-12-13 editorial（學對標頻道峽谷韓流）：沒有標題帶、白底黑字字幕（人名紅色）、深藍底、淡入換場
+    "editorial": {"layout": "fill", "font": "C:/Windows/Fonts/msjhbd.ttc", "font_name": "Microsoft JhengHei",
+                  "title_mode": "none", "title_color": "white", "title_accent": "white", "title_box": None,
+                  "title_bar": None, "bg": "0x10121A", "sub": "plate", "accent": "3D26D7", "pop_accent": "4AB0E2",
+                  "bar": None},
     "pop": {"layout": "fill", "font": "C:/Windows/Fonts/msjhbd.ttc", "font_name": "Microsoft JhengHei",
             "title_mode": "intro", "title_color": "white", "title_accent": "white", "title_box": "0xFF2D75",
             "title_bar": None, "bg": "blur", "sub": "word", "accent": "752DFF", "bar": "0xFF2D75"},
@@ -816,6 +828,10 @@ def render_segment(src: Path, out: Path, work: Path, g: dict, info: dict, start:
     sw, full_h, cw, sh = g["sw"], g["full_h"], g["cw"], g["ch"]
     fo, fy = g.get("focus", 0.5), g.get("focus_y", 0.0)
     crop = f"scale={sw}:{full_h},crop={cw}:{sh}:(iw-{cw})*{fo}:(ih-{sh})*{fy}"
+    if fx in ("zoomin", "zoomout") and not g.get("allow_zoompan"):
+        # 2026-12-13 使用者：「畫面晃動的效果刪掉」。zoompan 每格把位置取整數像素，慢推時畫面一抖一抖，
+        # 所以推近／拉遠一律停用（畫面靜止，比照對標頻道）。動態改用 tools/mograph.py 的文字淡入。
+        fx = None
     if fx in ("zoomin", "zoomout"):
         # 用 zoompan 做推近／拉遠：所有尺寸固定。（逐格改變 scale 尺寸的寫法在拉遠＋滿版時會讓 ffmpeg 崩潰）
         n = max(int(length * 30), 1)
@@ -839,6 +855,8 @@ def render_segment(src: Path, out: Path, work: Path, g: dict, info: dict, start:
         tail += ",fade=t=in:st=0:d=0.22:color=white"
     elif intro == "dip":
         tail += ",fade=t=in:st=0:d=0.3:color=black"
+    elif intro == "fade":   # 2026-12-13 editorial：從深藍底淡入（對標頻道換場的做法）
+        tail += ",fade=t=in:st=0:d=0.35:color=0x10121A"
     back = ("boxblur=24:4,eq=brightness=-0.14" if bg == "blur"
             else f"drawbox=x=0:y=0:w=iw:h=ih:color={bg}:t=fill")
     fc = (f"[0:v]split=2[a][b];"
@@ -898,7 +916,7 @@ def finish(body: Path, out: Path, work: Path, item: dict, cfg: dict, st: dict, g
     if look["title_bar"]:   # 整條橫幅底色（新聞條、迷因白條）
         vf.append(f"[{last}]drawbox=x=0:y={ty - 30}:w=iw:h={block + 44}:color={look['title_bar']}:t=fill{show}[vbar]")
         last = "vbar"
-    for i, line in enumerate(lines):
+    for i, line in enumerate(lines if look["title_mode"] != "none" else []):   # editorial：不畫標題帶
         (work / f"t{i}.txt").write_text(line, encoding="utf-8")
         color = look["title_accent"] if (len(lines) > 1 and i == len(lines) - 1) else look["title_color"]
         if boxed:
